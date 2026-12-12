@@ -1,0 +1,92 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_dfn_draenei_infantry"
+        file = "gfx/models/wwu_animated_draenei_npc/wwu_anim_dfn_draenei_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dfn_draenei_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_dfn_draenei_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_dfn_draenei_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dfn_draenei_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_dfn_draenei_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dfn_draenei_rider"
+        file = "gfx/models/wwu_animated_draenei_npc/wwu_anim_dfn_draenei_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dfn_draenei_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_dfn_draenei_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_dfn_draenei_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dfn_draenei_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_dfn_draenei_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dfn_draenei_mount"
+        file = "gfx/models/wwu_animated_draenei_npc/wwu_anim_dfn_draenei_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dfn_draenei_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_dfn_draenei_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_dfn_draenei_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dfn_draenei_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_dfn_draenei_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dfn_broken_infantry"
+        file = "gfx/models/wwu_animated_draenei_npc/wwu_anim_dfn_broken_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dfn_broken_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_dfn_broken_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_dfn_broken_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dfn_broken_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_dfn_broken_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dfn_broken_rider"
+        file = "gfx/models/wwu_animated_draenei_npc/wwu_anim_dfn_broken_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dfn_broken_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_dfn_broken_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_dfn_broken_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dfn_broken_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_dfn_broken_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dfn_broken_mount"
+        file = "gfx/models/wwu_animated_draenei_npc/wwu_anim_dfn_broken_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dfn_broken_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_dfn_broken_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_dfn_broken_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dfn_broken_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_dfn_broken_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dfn_lightforged_infantry"
+        file = "gfx/models/wwu_animated_draenei_npc/wwu_anim_dfn_lightforged_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dfn_lightforged_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_dfn_lightforged_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_dfn_lightforged_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dfn_lightforged_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_dfn_lightforged_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dfn_lightforged_rider"
+        file = "gfx/models/wwu_animated_draenei_npc/wwu_anim_dfn_lightforged_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dfn_lightforged_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_dfn_lightforged_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_dfn_lightforged_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dfn_lightforged_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_dfn_lightforged_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dfn_lightforged_mount"
+        file = "gfx/models/wwu_animated_draenei_npc/wwu_anim_dfn_lightforged_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dfn_lightforged_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_dfn_lightforged_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_dfn_lightforged_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dfn_lightforged_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_dfn_lightforged_mount_death" }
+    }
+}

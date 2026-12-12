@@ -1,0 +1,524 @@
+wwu_role_finish_05_gnoll_gnoll_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { gnoll_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_gnoll_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { gnoll_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_AXW_artillery = {
+    country_trigger = { tag = AXW }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_AXW_cavalry = {
+    country_trigger = { tag = AXW }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_BMM_artillery = {
+    country_trigger = { tag = BMM }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_BMM_cavalry = {
+    country_trigger = { tag = BMM }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_B12_artillery = {
+    country_trigger = { tag = B12 }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_B12_cavalry = {
+    country_trigger = { tag = B12 }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_BND_artillery = {
+    country_trigger = { tag = BND }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_BND_cavalry = {
+    country_trigger = { tag = BND }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_DED_artillery = {
+    country_trigger = { tag = DED }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_DED_cavalry = {
+    country_trigger = { tag = DED }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_DRT_artillery = {
+    country_trigger = { tag = DRT }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_DRT_cavalry = {
+    country_trigger = { tag = DRT }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_DRY_artillery = {
+    country_trigger = { tag = DRY }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_DRY_cavalry = {
+    country_trigger = { tag = DRY }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_DKP_artillery = {
+    country_trigger = { tag = DKP }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_DKP_cavalry = {
+    country_trigger = { tag = DKP }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_FTD_artillery = {
+    country_trigger = { tag = FTD }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_FTD_cavalry = {
+    country_trigger = { tag = FTD }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_GNB_artillery = {
+    country_trigger = { tag = GNB }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_GNB_cavalry = {
+    country_trigger = { tag = GNB }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_GHR_artillery = {
+    country_trigger = { tag = GHR }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_GHR_cavalry = {
+    country_trigger = { tag = GHR }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_GTL_artillery = {
+    country_trigger = { tag = GTL }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_GTL_cavalry = {
+    country_trigger = { tag = GTL }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_B13_artillery = {
+    country_trigger = { tag = B13 }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_B13_cavalry = {
+    country_trigger = { tag = B13 }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_B14_artillery = {
+    country_trigger = { tag = B14 }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_B14_cavalry = {
+    country_trigger = { tag = B14 }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_B18_artillery = {
+    country_trigger = { tag = B18 }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_B18_cavalry = {
+    country_trigger = { tag = B18 }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_RDP_artillery = {
+    country_trigger = { tag = RDP }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_RDP_cavalry = {
+    country_trigger = { tag = RDP }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_B17_artillery = {
+    country_trigger = { tag = B17 }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_B17_cavalry = {
+    country_trigger = { tag = B17 }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_B15_artillery = {
+    country_trigger = { tag = B15 }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_B15_cavalry = {
+    country_trigger = { tag = B15 }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_B19_artillery = {
+    country_trigger = { tag = B19 }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_B19_cavalry = {
+    country_trigger = { tag = B19 }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_RTW_artillery = {
+    country_trigger = { tag = RTW }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_RTW_cavalry = {
+    country_trigger = { tag = RTW }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_SGH_artillery = {
+    country_trigger = { tag = SGH }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_SGH_cavalry = {
+    country_trigger = { tag = SGH }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_SDW_artillery = {
+    country_trigger = { tag = SDW }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_SDW_cavalry = {
+    country_trigger = { tag = SDW }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_B16_artillery = {
+    country_trigger = { tag = B16 }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_B16_cavalry = {
+    country_trigger = { tag = B16 }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_SLB_artillery = {
+    country_trigger = { tag = SLB }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_SLB_cavalry = {
+    country_trigger = { tag = SLB }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_NOH_artillery = {
+    country_trigger = { tag = NOH }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_NOH_cavalry = {
+    country_trigger = { tag = NOH }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_STF_artillery = {
+    country_trigger = { tag = STF }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_STF_cavalry = {
+    country_trigger = { tag = STF }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_G25_artillery = {
+    country_trigger = { tag = G25 }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_G25_cavalry = {
+    country_trigger = { tag = G25 }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_05_gnoll_WDP_artillery = {
+    country_trigger = { tag = WDP }
+    sprite_artillery = {
+        0 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_1
+        1 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_2
+        2 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_3
+        3 = wwu_anim_rf5_gnoll_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_05_gnoll_WDP_cavalry = {
+    country_trigger = { tag = WDP }
+    sprite_cavalry = {
+        0 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_1
+        1 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_2
+        2 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_3
+        3 = wwu_anim_rf5_gnoll_cavalry_CAVALRY_4
+    }
+}

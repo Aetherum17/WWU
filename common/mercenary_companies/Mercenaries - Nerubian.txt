@@ -9,7 +9,7 @@ wwu_specialist_hadronox = {
 	artillery_weight = 0.2 
 	home_province = 4789
     
-	sprites = { sprite_pack_nerubian_boss }
+	sprites = { wwu_mercenary_hadronox }
     
 	trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -31,7 +31,7 @@ wwu_specialist_nerubian_skitters_1 = {
 	artillery_weight = 0.2 
 	home_province = 4792
     
-	sprites = { sprite_pack_nerubian_caster }
+	sprites = { wwu_mercenary_nerubian_skitter }
     
 	trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -50,7 +50,7 @@ wwu_specialist_nerubian_skitters_2 = {
 	artillery_weight = 0.2 
 	home_province = 4792
     
-	sprites = { sprite_pack_nerubian_caster }
+	sprites = { wwu_mercenary_nerubian_skitter }
     
 	trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -69,7 +69,7 @@ wwu_specialist_nerubian_skitters_3 = {
 	artillery_weight = 0.2 
 	home_province = 4792
     
-	sprites = { sprite_pack_nerubian_caster }
+	sprites = { wwu_mercenary_nerubian_skitter }
     
 	trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -90,7 +90,7 @@ wwu_specialist_nerubian_spellcasters_1 = {
 	artillery_weight = 0.2 
 	home_province = 2487
     
-	sprites = { sprite_pack_nerubian_caster }
+	sprites = { wwu_mercenary_nerubian_spellcaster }
     
 	trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -109,7 +109,7 @@ wwu_specialist_nerubian_spellcasters_2 = {
 	artillery_weight = 0.2 
 	home_province = 2487
     
-	sprites = { sprite_pack_nerubian_caster }
+	sprites = { wwu_mercenary_nerubian_spellcaster }
     
 	trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -128,7 +128,7 @@ wwu_specialist_nerubian_spellcasters_3 = {
 	artillery_weight = 0.2 
 	home_province = 2487
     
-	sprites = { sprite_pack_nerubian_caster }
+	sprites = { wwu_mercenary_nerubian_spellcaster }
     
 	trigger = {
         is_allowed_to_recruit_mercenaries = yes

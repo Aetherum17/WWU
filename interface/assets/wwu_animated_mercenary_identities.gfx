@@ -1,0 +1,282 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_merc_dreadlord"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_dreadlord/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_dreadlord_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_dreadlord_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_dreadlord_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_dreadlord_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_dreadlord_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_doomguard"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_doomguard/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_doomguard_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_doomguard_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_doomguard_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_doomguard_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_doomguard_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_shivarra"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_shivarra/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_shivarra_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_shivarra_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_shivarra_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_shivarra_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_shivarra_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_pit_lord"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_pit_lord/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_pit_lord_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_pit_lord_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_pit_lord_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_pit_lord_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_pit_lord_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_abomination"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_abomination/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_abomination_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_abomination_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_abomination_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_abomination_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_abomination_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_deathspeaker"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_deathspeaker/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_deathspeaker_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_deathspeaker_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_deathspeaker_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_deathspeaker_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_deathspeaker_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_frostwyrm"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_frostwyrm/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_frostwyrm_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_frostwyrm_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_frostwyrm_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_frostwyrm_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_frostwyrm_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_void_revenant"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_void_revenant/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_void_revenant_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_void_revenant_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_void_revenant_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_void_revenant_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_void_revenant_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_voidwraith"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_voidwraith/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_voidwraith_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_voidwraith_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_voidwraith_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_voidwraith_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_voidwraith_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_voidlord"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_voidlord/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_voidlord_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_voidlord_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_voidlord_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_voidlord_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_voidlord_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_yulon"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_yulon/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_yulon_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_yulon_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_yulon_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_yulon_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_yulon_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_chiji"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_chiji/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_chiji_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_chiji_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_chiji_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_chiji_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_chiji_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_niuzao"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_niuzao/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_niuzao_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_niuzao_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_niuzao_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_niuzao_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_niuzao_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_xuen"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_xuen/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_xuen_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_xuen_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_xuen_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_xuen_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_xuen_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_rezan"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_rezan/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_rezan_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_rezan_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_rezan_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_rezan_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_rezan_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_oondasta"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_oondasta/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_oondasta_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_oondasta_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_oondasta_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_oondasta_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_oondasta_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_devilsaur"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_devilsaur/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_devilsaur_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_devilsaur_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_devilsaur_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_devilsaur_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_devilsaur_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_ruby_construct"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_ruby_construct/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_ruby_construct_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_ruby_construct_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_ruby_construct_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_ruby_construct_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_ruby_construct_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_emerald_construct"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_emerald_construct/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_emerald_construct_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_emerald_construct_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_emerald_construct_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_emerald_construct_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_emerald_construct_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_golden_guardian"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_golden_guardian/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_golden_guardian_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_golden_guardian_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_golden_guardian_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_golden_guardian_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_golden_guardian_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_paku"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_paku/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_paku_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_paku_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_paku_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_paku_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_paku_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_gonk"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_gonk/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_gonk_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_gonk_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_gonk_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_gonk_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_gonk_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_torcali"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_torcali/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_torcali_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_torcali_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_torcali_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_torcali_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_torcali_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_mythrax"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_mythrax/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_mythrax_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_mythrax_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_mythrax_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_mythrax_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_mythrax_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_hadronox"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_hadronox/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_hadronox_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_hadronox_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_hadronox_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_hadronox_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_hadronox_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_nerubian_skitter"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_nerubian_skitter/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_nerubian_skitter_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_nerubian_skitter_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_nerubian_skitter_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_nerubian_skitter_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_nerubian_skitter_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_nerubian_spellcaster"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_nerubian_spellcaster/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_nerubian_spellcaster_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_nerubian_spellcaster_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_nerubian_spellcaster_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_nerubian_spellcaster_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_nerubian_spellcaster_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_merc_dwarf_sniper"
+        file = "gfx/models/wwu_animated_mercenary_identities/wwu_anim_merc_dwarf_sniper/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_merc_dwarf_sniper_idle" }
+        animation = { id = "walk" type = "wwu_anim_merc_dwarf_sniper_walk" }
+        animation = { id = "attack" type = "wwu_anim_merc_dwarf_sniper_attack" }
+        animation = { id = "retreat" type = "wwu_anim_merc_dwarf_sniper_retreat" }
+        animation = { id = "death" type = "wwu_anim_merc_dwarf_sniper_death" }
+    }
+}

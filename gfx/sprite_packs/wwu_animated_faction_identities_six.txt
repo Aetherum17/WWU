@@ -1,0 +1,200 @@
+wwu_faction_identities_six_algari_earthen_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { algari_earthen_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_fi6_algari_infantry_INFANTRY_1
+        1 = wwu_anim_fi6_algari_infantry_INFANTRY_2
+        2 = wwu_anim_fi6_algari_infantry_INFANTRY_3
+        3 = wwu_anim_fi6_algari_infantry_INFANTRY_4
+    }
+}
+wwu_faction_identities_six_algari_earthen_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { algari_earthen_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_fi6_algari_mount_CAVALRY_1
+        1 = wwu_anim_fi6_algari_mount_CAVALRY_2
+        2 = wwu_anim_fi6_algari_mount_CAVALRY_3
+        3 = wwu_anim_fi6_algari_mount_CAVALRY_4
+    }
+}
+wwu_faction_identities_six_MSK_infantry = {
+    country_trigger = { tag = MSK }
+    sprite_infantry = {
+        0 = wwu_anim_fi6_algari_infantry_INFANTRY_1
+        1 = wwu_anim_fi6_algari_infantry_INFANTRY_2
+        2 = wwu_anim_fi6_algari_infantry_INFANTRY_3
+        3 = wwu_anim_fi6_algari_infantry_INFANTRY_4
+    }
+}
+wwu_faction_identities_six_MSK_cavalry = {
+    country_trigger = { tag = MSK }
+    sprite_cavalry = {
+        0 = wwu_anim_fi6_algari_mount_CAVALRY_1
+        1 = wwu_anim_fi6_algari_mount_CAVALRY_2
+        2 = wwu_anim_fi6_algari_mount_CAVALRY_3
+        3 = wwu_anim_fi6_algari_mount_CAVALRY_4
+    }
+}
+wwu_faction_identities_six_OAT_infantry = {
+    country_trigger = { tag = OAT }
+    sprite_infantry = {
+        0 = wwu_anim_fi6_algari_infantry_INFANTRY_1
+        1 = wwu_anim_fi6_algari_infantry_INFANTRY_2
+        2 = wwu_anim_fi6_algari_infantry_INFANTRY_3
+        3 = wwu_anim_fi6_algari_infantry_INFANTRY_4
+    }
+}
+wwu_faction_identities_six_OAT_cavalry = {
+    country_trigger = { tag = OAT }
+    sprite_cavalry = {
+        0 = wwu_anim_fi6_algari_mount_CAVALRY_1
+        1 = wwu_anim_fi6_algari_mount_CAVALRY_2
+        2 = wwu_anim_fi6_algari_mount_CAVALRY_3
+        3 = wwu_anim_fi6_algari_mount_CAVALRY_4
+    }
+}
+wwu_faction_identities_six_SKD_infantry = {
+    country_trigger = { tag = SKD }
+    sprite_infantry = {
+        0 = wwu_anim_fi6_algari_infantry_INFANTRY_1
+        1 = wwu_anim_fi6_algari_infantry_INFANTRY_2
+        2 = wwu_anim_fi6_algari_infantry_INFANTRY_3
+        3 = wwu_anim_fi6_algari_infantry_INFANTRY_4
+    }
+}
+wwu_faction_identities_six_SKD_cavalry = {
+    country_trigger = { tag = SKD }
+    sprite_cavalry = {
+        0 = wwu_anim_fi6_algari_mount_CAVALRY_1
+        1 = wwu_anim_fi6_algari_mount_CAVALRY_2
+        2 = wwu_anim_fi6_algari_mount_CAVALRY_3
+        3 = wwu_anim_fi6_algari_mount_CAVALRY_4
+    }
+}
+wwu_faction_identities_six_SRD_infantry = {
+    country_trigger = { tag = SRD }
+    sprite_infantry = {
+        0 = wwu_anim_fi6_algari_infantry_INFANTRY_1
+        1 = wwu_anim_fi6_algari_infantry_INFANTRY_2
+        2 = wwu_anim_fi6_algari_infantry_INFANTRY_3
+        3 = wwu_anim_fi6_algari_infantry_INFANTRY_4
+    }
+}
+wwu_faction_identities_six_SRD_cavalry = {
+    country_trigger = { tag = SRD }
+    sprite_cavalry = {
+        0 = wwu_anim_fi6_algari_mount_CAVALRY_1
+        1 = wwu_anim_fi6_algari_mount_CAVALRY_2
+        2 = wwu_anim_fi6_algari_mount_CAVALRY_3
+        3 = wwu_anim_fi6_algari_mount_CAVALRY_4
+    }
+}
+wwu_faction_identities_six_UBN_infantry = {
+    country_trigger = { tag = UBN }
+    sprite_infantry = {
+        0 = wwu_anim_fi6_algari_infantry_INFANTRY_1
+        1 = wwu_anim_fi6_algari_infantry_INFANTRY_2
+        2 = wwu_anim_fi6_algari_infantry_INFANTRY_3
+        3 = wwu_anim_fi6_algari_infantry_INFANTRY_4
+    }
+}
+wwu_faction_identities_six_UBN_cavalry = {
+    country_trigger = { tag = UBN }
+    sprite_cavalry = {
+        0 = wwu_anim_fi6_algari_mount_CAVALRY_1
+        1 = wwu_anim_fi6_algari_mount_CAVALRY_2
+        2 = wwu_anim_fi6_algari_mount_CAVALRY_3
+        3 = wwu_anim_fi6_algari_mount_CAVALRY_4
+    }
+}
+wwu_faction_identities_six_A32_infantry = {
+    country_trigger = { tag = A32 }
+    sprite_infantry = {
+        0 = wwu_anim_fi6_gnomeregan_infantry_INFANTRY_1
+        1 = wwu_anim_fi6_gnomeregan_infantry_INFANTRY_2
+        2 = wwu_anim_fi6_gnomeregan_infantry_INFANTRY_3
+        3 = wwu_anim_fi6_gnomeregan_infantry_INFANTRY_4
+    }
+}
+wwu_faction_identities_six_A32_cavalry = {
+    country_trigger = { tag = A32 }
+    sprite_cavalry = {
+        0 = wwu_anim_fi6_gnomeregan_mount_CAVALRY_1
+        1 = wwu_anim_fi6_gnomeregan_mount_CAVALRY_2
+        2 = wwu_anim_fi6_gnomeregan_mount_CAVALRY_3
+        3 = wwu_anim_fi6_gnomeregan_mount_CAVALRY_4
+    }
+}
+wwu_faction_identities_six_A33_infantry = {
+    country_trigger = { tag = A33 }
+    sprite_infantry = {
+        0 = wwu_anim_fi6_thermaplugg_infantry_INFANTRY_1
+        1 = wwu_anim_fi6_thermaplugg_infantry_INFANTRY_2
+        2 = wwu_anim_fi6_thermaplugg_infantry_INFANTRY_3
+        3 = wwu_anim_fi6_thermaplugg_infantry_INFANTRY_4
+    }
+}
+wwu_faction_identities_six_A33_cavalry = {
+    country_trigger = { tag = A33 }
+    sprite_cavalry = {
+        0 = wwu_anim_fi6_thermaplugg_mount_CAVALRY_1
+        1 = wwu_anim_fi6_thermaplugg_mount_CAVALRY_2
+        2 = wwu_anim_fi6_thermaplugg_mount_CAVALRY_3
+        3 = wwu_anim_fi6_thermaplugg_mount_CAVALRY_4
+    }
+}
+wwu_faction_identities_six_HFE_infantry = {
+    country_trigger = { tag = HFE }
+    sprite_infantry = {
+        0 = wwu_anim_fi6_hallowfall_infantry_INFANTRY_1
+        1 = wwu_anim_fi6_hallowfall_infantry_INFANTRY_2
+        2 = wwu_anim_fi6_hallowfall_infantry_INFANTRY_3
+        3 = wwu_anim_fi6_hallowfall_infantry_INFANTRY_4
+    }
+}
+wwu_faction_identities_six_HFE_cavalry = {
+    country_trigger = { tag = HFE }
+    sprite_cavalry = {
+        0 = wwu_anim_fi6_hallowfall_mount_CAVALRY_1
+        1 = wwu_anim_fi6_hallowfall_mount_CAVALRY_2
+        2 = wwu_anim_fi6_hallowfall_mount_CAVALRY_3
+        3 = wwu_anim_fi6_hallowfall_mount_CAVALRY_4
+    }
+}
+wwu_faction_identities_six_F27_infantry = {
+    country_trigger = { tag = F27 }
+    sprite_infantry = {
+        0 = wwu_anim_fi6_elwynn_infantry_INFANTRY_1
+        1 = wwu_anim_fi6_elwynn_infantry_INFANTRY_2
+        2 = wwu_anim_fi6_elwynn_infantry_INFANTRY_3
+        3 = wwu_anim_fi6_elwynn_infantry_INFANTRY_4
+    }
+}
+wwu_faction_identities_six_F27_cavalry = {
+    country_trigger = { tag = F27 }
+    sprite_cavalry = {
+        0 = wwu_anim_fi6_elwynn_mount_CAVALRY_1
+        1 = wwu_anim_fi6_elwynn_mount_CAVALRY_2
+        2 = wwu_anim_fi6_elwynn_mount_CAVALRY_3
+        3 = wwu_anim_fi6_elwynn_mount_CAVALRY_4
+    }
+}
+wwu_faction_identities_six_LGA_infantry = {
+    country_trigger = { tag = LGA }
+    sprite_infantry = {
+        0 = wwu_anim_fi6_arathor_league_infantry_INFANTRY_1
+        1 = wwu_anim_fi6_arathor_league_infantry_INFANTRY_2
+        2 = wwu_anim_fi6_arathor_league_infantry_INFANTRY_3
+        3 = wwu_anim_fi6_arathor_league_infantry_INFANTRY_4
+    }
+}
+wwu_faction_identities_six_LGA_cavalry = {
+    country_trigger = { tag = LGA }
+    sprite_cavalry = {
+        0 = wwu_anim_fi6_arathor_league_mount_CAVALRY_1
+        1 = wwu_anim_fi6_arathor_league_mount_CAVALRY_2
+        2 = wwu_anim_fi6_arathor_league_mount_CAVALRY_3
+        3 = wwu_anim_fi6_arathor_league_mount_CAVALRY_4
+    }
+}

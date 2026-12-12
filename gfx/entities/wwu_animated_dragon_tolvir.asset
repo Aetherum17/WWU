@@ -1,0 +1,616 @@
+entity = {
+    name = "wwu_anim_dt_black_dragoni_INFANTRY_1"
+    pdxmesh = "wwu_anim_dt_black_dragoni"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_black_dragoni_INFANTRY_2"
+    pdxmesh = "wwu_anim_dt_black_dragoni"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_black_dragoni_INFANTRY_3"
+    pdxmesh = "wwu_anim_dt_black_dragoni"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_black_dragoni_INFANTRY_4"
+    pdxmesh = "wwu_anim_dt_black_dragoni"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_black_dragonc_CAVALRY_1"
+    pdxmesh = "wwu_anim_dt_black_dragonc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_black_dragonc_CAVALRY_2"
+    pdxmesh = "wwu_anim_dt_black_dragonc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_black_dragonc_CAVALRY_3"
+    pdxmesh = "wwu_anim_dt_black_dragonc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_black_dragonc_CAVALRY_4"
+    pdxmesh = "wwu_anim_dt_black_dragonc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_all_dragona_ARTILLERY_1"
+    pdxmesh = "wwu_anim_dt_all_dragona"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_all_dragona_ARTILLERY_2"
+    pdxmesh = "wwu_anim_dt_all_dragona"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_all_dragona_ARTILLERY_3"
+    pdxmesh = "wwu_anim_dt_all_dragona"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_all_dragona_ARTILLERY_4"
+    pdxmesh = "wwu_anim_dt_all_dragona"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_green_dragoni_INFANTRY_1"
+    pdxmesh = "wwu_anim_dt_green_dragoni"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_green_dragoni_INFANTRY_2"
+    pdxmesh = "wwu_anim_dt_green_dragoni"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_green_dragoni_INFANTRY_3"
+    pdxmesh = "wwu_anim_dt_green_dragoni"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_green_dragoni_INFANTRY_4"
+    pdxmesh = "wwu_anim_dt_green_dragoni"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_green_dragonc_CAVALRY_1"
+    pdxmesh = "wwu_anim_dt_green_dragonc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_green_dragonc_CAVALRY_2"
+    pdxmesh = "wwu_anim_dt_green_dragonc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_green_dragonc_CAVALRY_3"
+    pdxmesh = "wwu_anim_dt_green_dragonc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_green_dragonc_CAVALRY_4"
+    pdxmesh = "wwu_anim_dt_green_dragonc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_tolviri_INFANTRY_1"
+    pdxmesh = "wwu_anim_dt_tolviri"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_tolviri_INFANTRY_2"
+    pdxmesh = "wwu_anim_dt_tolviri"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_tolviri_INFANTRY_3"
+    pdxmesh = "wwu_anim_dt_tolviri"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_tolviri_INFANTRY_4"
+    pdxmesh = "wwu_anim_dt_tolviri"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_tolvirc_CAVALRY_1"
+    pdxmesh = "wwu_anim_dt_tolvirc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_tolvirc_CAVALRY_2"
+    pdxmesh = "wwu_anim_dt_tolvirc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_tolvirc_CAVALRY_3"
+    pdxmesh = "wwu_anim_dt_tolvirc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_tolvirc_CAVALRY_4"
+    pdxmesh = "wwu_anim_dt_tolvirc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_tolvira_ARTILLERY_1"
+    pdxmesh = "wwu_anim_dt_tolvira"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_tolvira_ARTILLERY_2"
+    pdxmesh = "wwu_anim_dt_tolvira"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_tolvira_ARTILLERY_3"
+    pdxmesh = "wwu_anim_dt_tolvira"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_tolvira_ARTILLERY_4"
+    pdxmesh = "wwu_anim_dt_tolvira"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_blue_dragoni_INFANTRY_1"
+    pdxmesh = "wwu_anim_dt_blue_dragoni"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_blue_dragoni_INFANTRY_2"
+    pdxmesh = "wwu_anim_dt_blue_dragoni"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_blue_dragoni_INFANTRY_3"
+    pdxmesh = "wwu_anim_dt_blue_dragoni"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_blue_dragoni_INFANTRY_4"
+    pdxmesh = "wwu_anim_dt_blue_dragoni"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_blue_dragonc_CAVALRY_1"
+    pdxmesh = "wwu_anim_dt_blue_dragonc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_blue_dragonc_CAVALRY_2"
+    pdxmesh = "wwu_anim_dt_blue_dragonc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_blue_dragonc_CAVALRY_3"
+    pdxmesh = "wwu_anim_dt_blue_dragonc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_blue_dragonc_CAVALRY_4"
+    pdxmesh = "wwu_anim_dt_blue_dragonc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_bronze_dragoni_INFANTRY_1"
+    pdxmesh = "wwu_anim_dt_bronze_dragoni"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_bronze_dragoni_INFANTRY_2"
+    pdxmesh = "wwu_anim_dt_bronze_dragoni"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_bronze_dragoni_INFANTRY_3"
+    pdxmesh = "wwu_anim_dt_bronze_dragoni"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_bronze_dragoni_INFANTRY_4"
+    pdxmesh = "wwu_anim_dt_bronze_dragoni"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_bronze_dragonc_CAVALRY_1"
+    pdxmesh = "wwu_anim_dt_bronze_dragonc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_bronze_dragonc_CAVALRY_2"
+    pdxmesh = "wwu_anim_dt_bronze_dragonc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_bronze_dragonc_CAVALRY_3"
+    pdxmesh = "wwu_anim_dt_bronze_dragonc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_bronze_dragonc_CAVALRY_4"
+    pdxmesh = "wwu_anim_dt_bronze_dragonc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_red_dragoni_INFANTRY_1"
+    pdxmesh = "wwu_anim_dt_red_dragoni"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_red_dragoni_INFANTRY_2"
+    pdxmesh = "wwu_anim_dt_red_dragoni"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_red_dragoni_INFANTRY_3"
+    pdxmesh = "wwu_anim_dt_red_dragoni"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_red_dragoni_INFANTRY_4"
+    pdxmesh = "wwu_anim_dt_red_dragoni"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_red_dragonc_CAVALRY_1"
+    pdxmesh = "wwu_anim_dt_red_dragonc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_red_dragonc_CAVALRY_2"
+    pdxmesh = "wwu_anim_dt_red_dragonc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_red_dragonc_CAVALRY_3"
+    pdxmesh = "wwu_anim_dt_red_dragonc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_dt_red_dragonc_CAVALRY_4"
+    pdxmesh = "wwu_anim_dt_red_dragonc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}

@@ -1,0 +1,20 @@
+wwu_quillboar_npc_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { quillboar_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_qbn_INFANTRY_1
+        1 = wwu_anim_qbn_INFANTRY_2
+        2 = wwu_anim_qbn_INFANTRY_3
+        3 = wwu_anim_qbn_INFANTRY_4
+    }
+}
+wwu_quillboar_npc_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { quillboar_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_qbn_CAVALRY_1
+        1 = wwu_anim_qbn_CAVALRY_2
+        2 = wwu_anim_qbn_CAVALRY_3
+        3 = wwu_anim_qbn_CAVALRY_4
+    }
+}

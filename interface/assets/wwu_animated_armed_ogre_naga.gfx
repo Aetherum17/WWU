@@ -1,0 +1,82 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_aon_ogre_infantry"
+        file = "gfx/models/wwu_animated_armed_ogre_naga/wwu_anim_aon_ogre_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_aon_ogre_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_aon_ogre_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_aon_ogre_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_aon_ogre_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_aon_ogre_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_aon_ogre_rider"
+        file = "gfx/models/wwu_animated_armed_ogre_naga/wwu_anim_aon_ogre_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_aon_ogre_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_aon_ogre_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_aon_ogre_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_aon_ogre_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_aon_ogre_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_aon_naga_caster"
+        file = "gfx/models/wwu_animated_armed_ogre_naga/wwu_anim_aon_naga_caster/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_aon_naga_caster_idle" }
+        animation = { id = "walk" type = "wwu_anim_aon_naga_caster_walk" }
+        animation = { id = "attack" type = "wwu_anim_aon_naga_caster_attack" }
+        animation = { id = "retreat" type = "wwu_anim_aon_naga_caster_retreat" }
+        animation = { id = "death" type = "wwu_anim_aon_naga_caster_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_aon_koboldi"
+        file = "gfx/models/wwu_animated_armed_ogre_naga/wwu_anim_aon_koboldi/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_aon_koboldi_idle" }
+        animation = { id = "walk" type = "wwu_anim_aon_koboldi_walk" }
+        animation = { id = "attack" type = "wwu_anim_aon_koboldi_attack" }
+        animation = { id = "retreat" type = "wwu_anim_aon_koboldi_retreat" }
+        animation = { id = "death" type = "wwu_anim_aon_koboldi_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_aon_koboldc_rider"
+        file = "gfx/models/wwu_animated_armed_ogre_naga/wwu_anim_aon_koboldc_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_aon_koboldc_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_aon_koboldc_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_aon_koboldc_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_aon_koboldc_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_aon_koboldc_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_aon_murloci"
+        file = "gfx/models/wwu_animated_armed_ogre_naga/wwu_anim_aon_murloci/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_aon_murloci_idle" }
+        animation = { id = "walk" type = "wwu_anim_aon_murloci_walk" }
+        animation = { id = "attack" type = "wwu_anim_aon_murloci_attack" }
+        animation = { id = "retreat" type = "wwu_anim_aon_murloci_retreat" }
+        animation = { id = "death" type = "wwu_anim_aon_murloci_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_aon_murlocc_rider"
+        file = "gfx/models/wwu_animated_armed_ogre_naga/wwu_anim_aon_murlocc_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_aon_murlocc_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_aon_murlocc_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_aon_murlocc_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_aon_murlocc_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_aon_murlocc_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_aon_ogre_mount"
+        file = "gfx/models/wwu_animated_armed_ogre_naga/wwu_anim_aon_ogre_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_aon_ogre_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_aon_ogre_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_aon_ogre_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_aon_ogre_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_aon_ogre_mount_death" }
+    }
+}

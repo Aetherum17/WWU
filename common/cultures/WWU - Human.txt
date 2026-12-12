@@ -82,6 +82,15 @@ culture_group_human = {
         }
 	}
 
+    culture_hallowfall_arathi = {
+        graphical_culture = human_gfx
+        primary = HFE
+        province = { local_tax_modifier = 0.10 }
+        male_names = { "Thoradin" "Anduin" "Thaed" "Raen" "Kyron" "Stefan" }
+        female_names = { "Vaelisia" "Faerin" "Auralia" "Etna" "Haelsey" "Elaena" }
+        dynasty_names = { "Steelstrike" "Lothar" "Dawncavalyr" "Lancekat" "Blayze" "Pyremaker" "Murrpray" }
+    }
+
 	culture_lordaeron = {
         graphical_culture = lordaeron_gfx
 		primary = A08

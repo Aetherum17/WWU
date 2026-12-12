@@ -1,0 +1,180 @@
+wwu_animated_dg_gnome_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { gnome_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_dg_gnomei_INFANTRY_1
+        1 = wwu_anim_dg_gnomei_INFANTRY_2
+        2 = wwu_anim_dg_gnomei_INFANTRY_3
+        3 = wwu_anim_dg_gnomei_INFANTRY_4
+    }
+}
+wwu_animated_dg_gnome_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { gnome_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_dg_gnomec_CAVALRY_1
+        1 = wwu_anim_dg_gnomec_CAVALRY_2
+        2 = wwu_anim_dg_gnomec_CAVALRY_3
+        3 = wwu_anim_dg_gnomec_CAVALRY_4
+    }
+}
+wwu_animated_dg_gnome_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { gnome_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_dg_gnomea_ARTILLERY_1
+        1 = wwu_anim_dg_gnomea_ARTILLERY_2
+        2 = wwu_anim_dg_gnomea_ARTILLERY_3
+        3 = wwu_anim_dg_gnomea_ARTILLERY_4
+    }
+}
+wwu_animated_dg_mecha_gnome_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { mecha_gnome_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_dg_gnomei_INFANTRY_1
+        1 = wwu_anim_dg_gnomei_INFANTRY_2
+        2 = wwu_anim_dg_gnomei_INFANTRY_3
+        3 = wwu_anim_dg_gnomei_INFANTRY_4
+    }
+}
+wwu_animated_dg_mecha_gnome_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { mecha_gnome_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_dg_gnomec_CAVALRY_1
+        1 = wwu_anim_dg_gnomec_CAVALRY_2
+        2 = wwu_anim_dg_gnomec_CAVALRY_3
+        3 = wwu_anim_dg_gnomec_CAVALRY_4
+    }
+}
+wwu_animated_dg_mecha_gnome_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { mecha_gnome_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_dg_gnomea_ARTILLERY_1
+        1 = wwu_anim_dg_gnomea_ARTILLERY_2
+        2 = wwu_anim_dg_gnomea_ARTILLERY_3
+        3 = wwu_anim_dg_gnomea_ARTILLERY_4
+    }
+}
+wwu_animated_dg_dwarf_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { dwarf_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_dg_dwarfi_INFANTRY_1
+        1 = wwu_anim_dg_dwarfi_INFANTRY_2
+        2 = wwu_anim_dg_dwarfi_INFANTRY_3
+        3 = wwu_anim_dg_dwarfi_INFANTRY_4
+    }
+}
+wwu_animated_dg_dwarf_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { dwarf_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_dg_dwarfc_CAVALRY_1
+        1 = wwu_anim_dg_dwarfc_CAVALRY_2
+        2 = wwu_anim_dg_dwarfc_CAVALRY_3
+        3 = wwu_anim_dg_dwarfc_CAVALRY_4
+    }
+}
+wwu_animated_dg_dwarf_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { dwarf_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_dg_dwarfa_ARTILLERY_1
+        1 = wwu_anim_dg_dwarfa_ARTILLERY_2
+        2 = wwu_anim_dg_dwarfa_ARTILLERY_3
+        3 = wwu_anim_dg_dwarfa_ARTILLERY_4
+    }
+}
+wwu_animated_dg_dark_iron_dwarf_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { dark_iron_dwarf_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_dg_blackrocki_INFANTRY_1
+        1 = wwu_anim_dg_blackrocki_INFANTRY_2
+        2 = wwu_anim_dg_blackrocki_INFANTRY_3
+        3 = wwu_anim_dg_blackrocki_INFANTRY_4
+    }
+}
+wwu_animated_dg_dark_iron_dwarf_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { dark_iron_dwarf_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_dg_blackrockc_CAVALRY_1
+        1 = wwu_anim_dg_blackrockc_CAVALRY_2
+        2 = wwu_anim_dg_blackrockc_CAVALRY_3
+        3 = wwu_anim_dg_blackrockc_CAVALRY_4
+    }
+}
+wwu_animated_dg_dark_iron_dwarf_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { dark_iron_dwarf_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_dg_blackrocka_ARTILLERY_1
+        1 = wwu_anim_dg_blackrocka_ARTILLERY_2
+        2 = wwu_anim_dg_blackrocka_ARTILLERY_3
+        3 = wwu_anim_dg_blackrocka_ARTILLERY_4
+    }
+}
+wwu_animated_dg_frost_dwarf_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { frost_dwarf_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_dg_dwarfi_INFANTRY_1
+        1 = wwu_anim_dg_dwarfi_INFANTRY_2
+        2 = wwu_anim_dg_dwarfi_INFANTRY_3
+        3 = wwu_anim_dg_dwarfi_INFANTRY_4
+    }
+}
+wwu_animated_dg_frost_dwarf_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { frost_dwarf_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_dg_dwarfc_CAVALRY_1
+        1 = wwu_anim_dg_dwarfc_CAVALRY_2
+        2 = wwu_anim_dg_dwarfc_CAVALRY_3
+        3 = wwu_anim_dg_dwarfc_CAVALRY_4
+    }
+}
+wwu_animated_dg_frost_dwarf_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { frost_dwarf_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_dg_dwarfa_ARTILLERY_1
+        1 = wwu_anim_dg_dwarfa_ARTILLERY_2
+        2 = wwu_anim_dg_dwarfa_ARTILLERY_3
+        3 = wwu_anim_dg_dwarfa_ARTILLERY_4
+    }
+}
+wwu_animated_dg_wildhammer_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { wildhammer_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_dg_dwarfi_INFANTRY_1
+        1 = wwu_anim_dg_dwarfi_INFANTRY_2
+        2 = wwu_anim_dg_dwarfi_INFANTRY_3
+        3 = wwu_anim_dg_dwarfi_INFANTRY_4
+    }
+}
+wwu_animated_dg_wildhammer_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { wildhammer_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_dg_dwarfc_CAVALRY_1
+        1 = wwu_anim_dg_dwarfc_CAVALRY_2
+        2 = wwu_anim_dg_dwarfc_CAVALRY_3
+        3 = wwu_anim_dg_dwarfc_CAVALRY_4
+    }
+}
+wwu_animated_dg_wildhammer_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { wildhammer_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_dg_dwarfa_ARTILLERY_1
+        1 = wwu_anim_dg_dwarfa_ARTILLERY_2
+        2 = wwu_anim_dg_dwarfa_ARTILLERY_3
+        3 = wwu_anim_dg_dwarfa_ARTILLERY_4
+    }
+}

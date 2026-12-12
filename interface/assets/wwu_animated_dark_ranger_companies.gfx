@@ -1,0 +1,32 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_drc_elite"
+        file = "gfx/models/wwu_animated_dark_ranger_companies/wwu_anim_drc_elite/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_drc_elite_idle" }
+        animation = { id = "walk" type = "wwu_anim_drc_elite_walk" }
+        animation = { id = "attack" type = "wwu_anim_drc_elite_attack" }
+        animation = { id = "retreat" type = "wwu_anim_drc_elite_retreat" }
+        animation = { id = "death" type = "wwu_anim_drc_elite_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_drc_blades"
+        file = "gfx/models/wwu_animated_dark_ranger_companies/wwu_anim_drc_blades/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_drc_blades_idle" }
+        animation = { id = "walk" type = "wwu_anim_drc_blades_walk" }
+        animation = { id = "attack" type = "wwu_anim_drc_blades_attack" }
+        animation = { id = "retreat" type = "wwu_anim_drc_blades_retreat" }
+        animation = { id = "death" type = "wwu_anim_drc_blades_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_drc_elite_blades"
+        file = "gfx/models/wwu_animated_dark_ranger_companies/wwu_anim_drc_elite_blades/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_drc_elite_blades_idle" }
+        animation = { id = "walk" type = "wwu_anim_drc_elite_blades_walk" }
+        animation = { id = "attack" type = "wwu_anim_drc_elite_blades_attack" }
+        animation = { id = "retreat" type = "wwu_anim_drc_elite_blades_retreat" }
+        animation = { id = "death" type = "wwu_anim_drc_elite_blades_death" }
+    }
+}

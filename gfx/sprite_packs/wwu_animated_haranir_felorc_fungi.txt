@@ -1,0 +1,225 @@
+wwu_haranir_felorc_fungi_haranir_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { haranir_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_hff_haranir_infantry_INFANTRY_1
+        1 = wwu_anim_hff_haranir_infantry_INFANTRY_2
+        2 = wwu_anim_hff_haranir_infantry_INFANTRY_3
+        3 = wwu_anim_hff_haranir_infantry_INFANTRY_4
+    }
+}
+wwu_haranir_felorc_fungi_haranir_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { haranir_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_hff_haranir_mount_CAVALRY_1
+        1 = wwu_anim_hff_haranir_mount_CAVALRY_2
+        2 = wwu_anim_hff_haranir_mount_CAVALRY_3
+        3 = wwu_anim_hff_haranir_mount_CAVALRY_4
+    }
+}
+wwu_haranir_felorc_fungi_haranir_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { haranir_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_hff_haranir_artillery_ARTILLERY_1
+        1 = wwu_anim_hff_haranir_artillery_ARTILLERY_2
+        2 = wwu_anim_hff_haranir_artillery_ARTILLERY_3
+        3 = wwu_anim_hff_haranir_artillery_ARTILLERY_4
+    }
+}
+wwu_haranir_felorc_fungi_B89_infantry = {
+    country_trigger = { tag = B89 }
+    sprite_infantry = {
+        0 = wwu_anim_hff_felorc_infantry_INFANTRY_1
+        1 = wwu_anim_hff_felorc_infantry_INFANTRY_2
+        2 = wwu_anim_hff_felorc_infantry_INFANTRY_3
+        3 = wwu_anim_hff_felorc_infantry_INFANTRY_4
+    }
+}
+wwu_haranir_felorc_fungi_B89_cavalry = {
+    country_trigger = { tag = B89 }
+    sprite_cavalry = {
+        0 = wwu_anim_hff_felorc_mount_CAVALRY_1
+        1 = wwu_anim_hff_felorc_mount_CAVALRY_2
+        2 = wwu_anim_hff_felorc_mount_CAVALRY_3
+        3 = wwu_anim_hff_felorc_mount_CAVALRY_4
+    }
+}
+wwu_haranir_felorc_fungi_B89_artillery = {
+    country_trigger = { tag = B89 }
+    sprite_artillery = {
+        0 = wwu_anim_hff_felorc_artillery_ARTILLERY_1
+        1 = wwu_anim_hff_felorc_artillery_ARTILLERY_2
+        2 = wwu_anim_hff_felorc_artillery_ARTILLERY_3
+        3 = wwu_anim_hff_felorc_artillery_ARTILLERY_4
+    }
+}
+wwu_haranir_felorc_fungi_B95_infantry = {
+    country_trigger = { tag = B95 }
+    sprite_infantry = {
+        0 = wwu_anim_hff_felorc_infantry_INFANTRY_1
+        1 = wwu_anim_hff_felorc_infantry_INFANTRY_2
+        2 = wwu_anim_hff_felorc_infantry_INFANTRY_3
+        3 = wwu_anim_hff_felorc_infantry_INFANTRY_4
+    }
+}
+wwu_haranir_felorc_fungi_B95_cavalry = {
+    country_trigger = { tag = B95 }
+    sprite_cavalry = {
+        0 = wwu_anim_hff_felorc_mount_CAVALRY_1
+        1 = wwu_anim_hff_felorc_mount_CAVALRY_2
+        2 = wwu_anim_hff_felorc_mount_CAVALRY_3
+        3 = wwu_anim_hff_felorc_mount_CAVALRY_4
+    }
+}
+wwu_haranir_felorc_fungi_B95_artillery = {
+    country_trigger = { tag = B95 }
+    sprite_artillery = {
+        0 = wwu_anim_hff_felorc_artillery_ARTILLERY_1
+        1 = wwu_anim_hff_felorc_artillery_ARTILLERY_2
+        2 = wwu_anim_hff_felorc_artillery_ARTILLERY_3
+        3 = wwu_anim_hff_felorc_artillery_ARTILLERY_4
+    }
+}
+wwu_haranir_felorc_fungi_F48_infantry = {
+    country_trigger = { tag = F48 }
+    sprite_infantry = {
+        0 = wwu_anim_hff_felorc_infantry_INFANTRY_1
+        1 = wwu_anim_hff_felorc_infantry_INFANTRY_2
+        2 = wwu_anim_hff_felorc_infantry_INFANTRY_3
+        3 = wwu_anim_hff_felorc_infantry_INFANTRY_4
+    }
+}
+wwu_haranir_felorc_fungi_F48_cavalry = {
+    country_trigger = { tag = F48 }
+    sprite_cavalry = {
+        0 = wwu_anim_hff_felorc_mount_CAVALRY_1
+        1 = wwu_anim_hff_felorc_mount_CAVALRY_2
+        2 = wwu_anim_hff_felorc_mount_CAVALRY_3
+        3 = wwu_anim_hff_felorc_mount_CAVALRY_4
+    }
+}
+wwu_haranir_felorc_fungi_F48_artillery = {
+    country_trigger = { tag = F48 }
+    sprite_artillery = {
+        0 = wwu_anim_hff_felorc_artillery_ARTILLERY_1
+        1 = wwu_anim_hff_felorc_artillery_ARTILLERY_2
+        2 = wwu_anim_hff_felorc_artillery_ARTILLERY_3
+        3 = wwu_anim_hff_felorc_artillery_ARTILLERY_4
+    }
+}
+wwu_haranir_felorc_fungi_fungarian_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { fungarian_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_hff_fungarian_infantry_INFANTRY_1
+        1 = wwu_anim_hff_fungarian_infantry_INFANTRY_2
+        2 = wwu_anim_hff_fungarian_infantry_INFANTRY_3
+        3 = wwu_anim_hff_fungarian_infantry_INFANTRY_4
+    }
+}
+wwu_haranir_felorc_fungi_fungarian_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { fungarian_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_hff_sporebat_cavalry_CAVALRY_1
+        1 = wwu_anim_hff_sporebat_cavalry_CAVALRY_2
+        2 = wwu_anim_hff_sporebat_cavalry_CAVALRY_3
+        3 = wwu_anim_hff_sporebat_cavalry_CAVALRY_4
+    }
+}
+wwu_haranir_felorc_fungi_fungarian_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { fungarian_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_hff_fungal_giant_ARTILLERY_1
+        1 = wwu_anim_hff_fungal_giant_ARTILLERY_2
+        2 = wwu_anim_hff_fungal_giant_ARTILLERY_3
+        3 = wwu_anim_hff_fungal_giant_ARTILLERY_4
+    }
+}
+wwu_haranir_felorc_fungi_zangar_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { zangar_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_hff_sporeling_infantry_INFANTRY_1
+        1 = wwu_anim_hff_sporeling_infantry_INFANTRY_2
+        2 = wwu_anim_hff_sporeling_infantry_INFANTRY_3
+        3 = wwu_anim_hff_sporeling_infantry_INFANTRY_4
+    }
+}
+wwu_haranir_felorc_fungi_zangar_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { zangar_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_hff_sporebat_cavalry_CAVALRY_1
+        1 = wwu_anim_hff_sporebat_cavalry_CAVALRY_2
+        2 = wwu_anim_hff_sporebat_cavalry_CAVALRY_3
+        3 = wwu_anim_hff_sporebat_cavalry_CAVALRY_4
+    }
+}
+wwu_haranir_felorc_fungi_zangar_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { zangar_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_hff_fungal_giant_ARTILLERY_1
+        1 = wwu_anim_hff_fungal_giant_ARTILLERY_2
+        2 = wwu_anim_hff_fungal_giant_ARTILLERY_3
+        3 = wwu_anim_hff_fungal_giant_ARTILLERY_4
+    }
+}
+wwu_haranir_felorc_fungi_FN1_infantry = {
+    country_trigger = { tag = FN1 }
+    sprite_infantry = {
+        0 = wwu_anim_hff_fungarian_infantry_INFANTRY_1
+        1 = wwu_anim_hff_fungarian_infantry_INFANTRY_2
+        2 = wwu_anim_hff_fungarian_infantry_INFANTRY_3
+        3 = wwu_anim_hff_fungarian_infantry_INFANTRY_4
+    }
+}
+wwu_haranir_felorc_fungi_FN1_cavalry = {
+    country_trigger = { tag = FN1 }
+    sprite_cavalry = {
+        0 = wwu_anim_hff_sporebat_cavalry_CAVALRY_1
+        1 = wwu_anim_hff_sporebat_cavalry_CAVALRY_2
+        2 = wwu_anim_hff_sporebat_cavalry_CAVALRY_3
+        3 = wwu_anim_hff_sporebat_cavalry_CAVALRY_4
+    }
+}
+wwu_haranir_felorc_fungi_FN1_artillery = {
+    country_trigger = { tag = FN1 }
+    sprite_artillery = {
+        0 = wwu_anim_hff_fungal_giant_ARTILLERY_1
+        1 = wwu_anim_hff_fungal_giant_ARTILLERY_2
+        2 = wwu_anim_hff_fungal_giant_ARTILLERY_3
+        3 = wwu_anim_hff_fungal_giant_ARTILLERY_4
+    }
+}
+wwu_haranir_felorc_fungi_F51_infantry = {
+    country_trigger = { tag = F51 }
+    sprite_infantry = {
+        0 = wwu_anim_hff_fungal_giant_INFANTRY_1
+        1 = wwu_anim_hff_fungal_giant_INFANTRY_2
+        2 = wwu_anim_hff_fungal_giant_INFANTRY_3
+        3 = wwu_anim_hff_fungal_giant_INFANTRY_4
+    }
+}
+wwu_haranir_felorc_fungi_F51_cavalry = {
+    country_trigger = { tag = F51 }
+    sprite_cavalry = {
+        0 = wwu_anim_hff_fungal_giant_CAVALRY_1
+        1 = wwu_anim_hff_fungal_giant_CAVALRY_2
+        2 = wwu_anim_hff_fungal_giant_CAVALRY_3
+        3 = wwu_anim_hff_fungal_giant_CAVALRY_4
+    }
+}
+wwu_haranir_felorc_fungi_F51_artillery = {
+    country_trigger = { tag = F51 }
+    sprite_artillery = {
+        0 = wwu_anim_hff_fungal_giant_ARTILLERY_1
+        1 = wwu_anim_hff_fungal_giant_ARTILLERY_2
+        2 = wwu_anim_hff_fungal_giant_ARTILLERY_3
+        3 = wwu_anim_hff_fungal_giant_ARTILLERY_4
+    }
+}

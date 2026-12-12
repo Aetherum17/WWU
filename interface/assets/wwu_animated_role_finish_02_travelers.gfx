@@ -1,0 +1,72 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_rf2_tolvir_artillery"
+        file = "gfx/models/wwu_animated_role_finish_02_travelers/wwu_anim_rf2_tolvir_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf2_tolvir_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf2_tolvir_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf2_tolvir_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf2_tolvir_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf2_tolvir_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf2_felorc_artillery"
+        file = "gfx/models/wwu_animated_role_finish_02_travelers/wwu_anim_rf2_felorc_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf2_felorc_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf2_felorc_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf2_felorc_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf2_felorc_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf2_felorc_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf2_grummle_artillery"
+        file = "gfx/models/wwu_animated_role_finish_02_travelers/wwu_anim_rf2_grummle_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf2_grummle_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf2_grummle_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf2_grummle_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf2_grummle_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf2_grummle_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf2_tuskarr_artillery"
+        file = "gfx/models/wwu_animated_role_finish_02_travelers/wwu_anim_rf2_tuskarr_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf2_tuskarr_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf2_tuskarr_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf2_tuskarr_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf2_tuskarr_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf2_tuskarr_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf2_vulpera_artillery"
+        file = "gfx/models/wwu_animated_role_finish_02_travelers/wwu_anim_rf2_vulpera_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf2_vulpera_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf2_vulpera_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf2_vulpera_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf2_vulpera_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf2_vulpera_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf2_spriteling_artillery"
+        file = "gfx/models/wwu_animated_role_finish_02_travelers/wwu_anim_rf2_spriteling_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf2_spriteling_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf2_spriteling_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf2_spriteling_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf2_spriteling_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf2_spriteling_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf2_spriteling_cavalry"
+        file = "gfx/models/wwu_animated_role_finish_02_travelers/wwu_anim_rf2_spriteling_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf2_spriteling_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf2_spriteling_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf2_spriteling_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf2_spriteling_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf2_spriteling_cavalry_death" }
+    }
+}

@@ -1,0 +1,182 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_fi6_algari_infantry"
+        file = "gfx/models/wwu_animated_faction_identities_six/wwu_anim_fi6_algari_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fi6_algari_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_fi6_algari_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_fi6_algari_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fi6_algari_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_fi6_algari_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fi6_algari_rider"
+        file = "gfx/models/wwu_animated_faction_identities_six/wwu_anim_fi6_algari_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fi6_algari_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_fi6_algari_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_fi6_algari_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fi6_algari_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_fi6_algari_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fi6_gnomeregan_infantry"
+        file = "gfx/models/wwu_animated_faction_identities_six/wwu_anim_fi6_gnomeregan_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fi6_gnomeregan_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_fi6_gnomeregan_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_fi6_gnomeregan_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fi6_gnomeregan_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_fi6_gnomeregan_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fi6_gnomeregan_rider"
+        file = "gfx/models/wwu_animated_faction_identities_six/wwu_anim_fi6_gnomeregan_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fi6_gnomeregan_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_fi6_gnomeregan_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_fi6_gnomeregan_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fi6_gnomeregan_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_fi6_gnomeregan_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fi6_thermaplugg_infantry"
+        file = "gfx/models/wwu_animated_faction_identities_six/wwu_anim_fi6_thermaplugg_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fi6_thermaplugg_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_fi6_thermaplugg_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_fi6_thermaplugg_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fi6_thermaplugg_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_fi6_thermaplugg_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fi6_thermaplugg_rider"
+        file = "gfx/models/wwu_animated_faction_identities_six/wwu_anim_fi6_thermaplugg_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fi6_thermaplugg_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_fi6_thermaplugg_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_fi6_thermaplugg_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fi6_thermaplugg_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_fi6_thermaplugg_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fi6_hallowfall_infantry"
+        file = "gfx/models/wwu_animated_faction_identities_six/wwu_anim_fi6_hallowfall_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fi6_hallowfall_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_fi6_hallowfall_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_fi6_hallowfall_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fi6_hallowfall_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_fi6_hallowfall_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fi6_hallowfall_rider"
+        file = "gfx/models/wwu_animated_faction_identities_six/wwu_anim_fi6_hallowfall_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fi6_hallowfall_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_fi6_hallowfall_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_fi6_hallowfall_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fi6_hallowfall_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_fi6_hallowfall_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fi6_elwynn_infantry"
+        file = "gfx/models/wwu_animated_faction_identities_six/wwu_anim_fi6_elwynn_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fi6_elwynn_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_fi6_elwynn_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_fi6_elwynn_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fi6_elwynn_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_fi6_elwynn_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fi6_elwynn_rider"
+        file = "gfx/models/wwu_animated_faction_identities_six/wwu_anim_fi6_elwynn_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fi6_elwynn_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_fi6_elwynn_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_fi6_elwynn_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fi6_elwynn_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_fi6_elwynn_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fi6_arathor_league_infantry"
+        file = "gfx/models/wwu_animated_faction_identities_six/wwu_anim_fi6_arathor_league_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fi6_arathor_league_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_fi6_arathor_league_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_fi6_arathor_league_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fi6_arathor_league_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_fi6_arathor_league_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fi6_arathor_league_rider"
+        file = "gfx/models/wwu_animated_faction_identities_six/wwu_anim_fi6_arathor_league_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fi6_arathor_league_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_fi6_arathor_league_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_fi6_arathor_league_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fi6_arathor_league_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_fi6_arathor_league_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fi6_algari_mount"
+        file = "gfx/models/wwu_animated_faction_identities_six/wwu_anim_fi6_algari_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fi6_algari_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_fi6_algari_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_fi6_algari_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fi6_algari_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_fi6_algari_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fi6_gnomeregan_mount"
+        file = "gfx/models/wwu_animated_faction_identities_six/wwu_anim_fi6_gnomeregan_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fi6_gnomeregan_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_fi6_gnomeregan_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_fi6_gnomeregan_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fi6_gnomeregan_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_fi6_gnomeregan_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fi6_thermaplugg_mount"
+        file = "gfx/models/wwu_animated_faction_identities_six/wwu_anim_fi6_thermaplugg_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fi6_thermaplugg_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_fi6_thermaplugg_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_fi6_thermaplugg_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fi6_thermaplugg_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_fi6_thermaplugg_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fi6_hallowfall_mount"
+        file = "gfx/models/wwu_animated_faction_identities_six/wwu_anim_fi6_hallowfall_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fi6_hallowfall_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_fi6_hallowfall_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_fi6_hallowfall_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fi6_hallowfall_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_fi6_hallowfall_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fi6_elwynn_mount"
+        file = "gfx/models/wwu_animated_faction_identities_six/wwu_anim_fi6_elwynn_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fi6_elwynn_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_fi6_elwynn_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_fi6_elwynn_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fi6_elwynn_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_fi6_elwynn_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fi6_arathor_league_mount"
+        file = "gfx/models/wwu_animated_faction_identities_six/wwu_anim_fi6_arathor_league_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fi6_arathor_league_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_fi6_arathor_league_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_fi6_arathor_league_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fi6_arathor_league_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_fi6_arathor_league_mount_death" }
+    }
+}

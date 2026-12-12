@@ -1,0 +1,45 @@
+entity = {
+    name = "wwu_animated_human_artillery_1"
+    pdxmesh = "wwu_local_stw_artillery"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_animated_human_artillery_2"
+    pdxmesh = "wwu_local_stw_artillery"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_animated_human_artillery_3"
+    pdxmesh = "wwu_local_stw_artillery"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_animated_human_artillery_4"
+    pdxmesh = "wwu_local_stw_artillery"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+

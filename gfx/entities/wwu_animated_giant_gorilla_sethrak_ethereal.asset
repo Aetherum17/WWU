@@ -1,0 +1,528 @@
+entity = {
+    name = "wwu_anim_ggse_ethereali_INFANTRY_1"
+    pdxmesh = "wwu_anim_ggse_ethereali"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_ethereali_INFANTRY_2"
+    pdxmesh = "wwu_anim_ggse_ethereali"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_ethereali_INFANTRY_3"
+    pdxmesh = "wwu_anim_ggse_ethereali"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_ethereali_INFANTRY_4"
+    pdxmesh = "wwu_anim_ggse_ethereali"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_etherealc_CAVALRY_1"
+    pdxmesh = "wwu_anim_ggse_etherealc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_etherealc_CAVALRY_2"
+    pdxmesh = "wwu_anim_ggse_etherealc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_etherealc_CAVALRY_3"
+    pdxmesh = "wwu_anim_ggse_etherealc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_etherealc_CAVALRY_4"
+    pdxmesh = "wwu_anim_ggse_etherealc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_ethereala_ARTILLERY_1"
+    pdxmesh = "wwu_anim_ggse_ethereala"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_ethereala_ARTILLERY_2"
+    pdxmesh = "wwu_anim_ggse_ethereala"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_ethereala_ARTILLERY_3"
+    pdxmesh = "wwu_anim_ggse_ethereala"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_ethereala_ARTILLERY_4"
+    pdxmesh = "wwu_anim_ggse_ethereala"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_sea_gianti_INFANTRY_1"
+    pdxmesh = "wwu_anim_ggse_sea_gianti"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_sea_gianti_INFANTRY_2"
+    pdxmesh = "wwu_anim_ggse_sea_gianti"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_sea_gianti_INFANTRY_3"
+    pdxmesh = "wwu_anim_ggse_sea_gianti"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_sea_gianti_INFANTRY_4"
+    pdxmesh = "wwu_anim_ggse_sea_gianti"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_sea_giantc_CAVALRY_1"
+    pdxmesh = "wwu_anim_ggse_sea_giantc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_sea_giantc_CAVALRY_2"
+    pdxmesh = "wwu_anim_ggse_sea_giantc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_sea_giantc_CAVALRY_3"
+    pdxmesh = "wwu_anim_ggse_sea_giantc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_sea_giantc_CAVALRY_4"
+    pdxmesh = "wwu_anim_ggse_sea_giantc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_sea_gianta_ARTILLERY_1"
+    pdxmesh = "wwu_anim_ggse_sea_gianta"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_sea_gianta_ARTILLERY_2"
+    pdxmesh = "wwu_anim_ggse_sea_gianta"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_sea_gianta_ARTILLERY_3"
+    pdxmesh = "wwu_anim_ggse_sea_gianta"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_sea_gianta_ARTILLERY_4"
+    pdxmesh = "wwu_anim_ggse_sea_gianta"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_gorillai_INFANTRY_1"
+    pdxmesh = "wwu_anim_ggse_gorillai"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_gorillai_INFANTRY_2"
+    pdxmesh = "wwu_anim_ggse_gorillai"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_gorillai_INFANTRY_3"
+    pdxmesh = "wwu_anim_ggse_gorillai"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_gorillai_INFANTRY_4"
+    pdxmesh = "wwu_anim_ggse_gorillai"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_gorillac_CAVALRY_1"
+    pdxmesh = "wwu_anim_ggse_gorillac"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_gorillac_CAVALRY_2"
+    pdxmesh = "wwu_anim_ggse_gorillac"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_gorillac_CAVALRY_3"
+    pdxmesh = "wwu_anim_ggse_gorillac"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_gorillac_CAVALRY_4"
+    pdxmesh = "wwu_anim_ggse_gorillac"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_gorillaa_ARTILLERY_1"
+    pdxmesh = "wwu_anim_ggse_gorillaa"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_gorillaa_ARTILLERY_2"
+    pdxmesh = "wwu_anim_ggse_gorillaa"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_gorillaa_ARTILLERY_3"
+    pdxmesh = "wwu_anim_ggse_gorillaa"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_gorillaa_ARTILLERY_4"
+    pdxmesh = "wwu_anim_ggse_gorillaa"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_sethraki_INFANTRY_1"
+    pdxmesh = "wwu_anim_ggse_sethraki"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_sethraki_INFANTRY_2"
+    pdxmesh = "wwu_anim_ggse_sethraki"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_sethraki_INFANTRY_3"
+    pdxmesh = "wwu_anim_ggse_sethraki"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_sethraki_INFANTRY_4"
+    pdxmesh = "wwu_anim_ggse_sethraki"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_sethrakc_CAVALRY_1"
+    pdxmesh = "wwu_anim_ggse_sethrakc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_sethrakc_CAVALRY_2"
+    pdxmesh = "wwu_anim_ggse_sethrakc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_sethrakc_CAVALRY_3"
+    pdxmesh = "wwu_anim_ggse_sethrakc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_sethrakc_CAVALRY_4"
+    pdxmesh = "wwu_anim_ggse_sethrakc"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_mesh_serpentine_cannon_ARTILLERY_1"
+    pdxmesh = "wwu_anim_ggse_mesh_serpentine_cannon"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_mesh_serpentine_cannon_ARTILLERY_2"
+    pdxmesh = "wwu_anim_ggse_mesh_serpentine_cannon"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_mesh_serpentine_cannon_ARTILLERY_3"
+    pdxmesh = "wwu_anim_ggse_mesh_serpentine_cannon"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_ggse_mesh_serpentine_cannon_ARTILLERY_4"
+    pdxmesh = "wwu_anim_ggse_mesh_serpentine_cannon"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}

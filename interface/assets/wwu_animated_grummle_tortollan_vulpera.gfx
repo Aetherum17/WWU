@@ -1,0 +1,122 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_gtv_grummlei"
+        file = "gfx/models/wwu_animated_grummle_tortollan_vulpera/wwu_anim_gtv_grummlei/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gtv_grummlei_idle" }
+        animation = { id = "walk" type = "wwu_anim_gtv_grummlei_walk" }
+        animation = { id = "attack" type = "wwu_anim_gtv_grummlei_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gtv_grummlei_retreat" }
+        animation = { id = "death" type = "wwu_anim_gtv_grummlei_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_gtv_grummlec_rider"
+        file = "gfx/models/wwu_animated_grummle_tortollan_vulpera/wwu_anim_gtv_grummlec_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gtv_grummlec_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_gtv_grummlec_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_gtv_grummlec_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gtv_grummlec_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_gtv_grummlec_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_gtv_grummlec"
+        file = "gfx/models/wwu_animated_grummle_tortollan_vulpera/wwu_anim_gtv_grummlec/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gtv_grummlec_idle" }
+        animation = { id = "walk" type = "wwu_anim_gtv_grummlec_walk" }
+        animation = { id = "attack" type = "wwu_anim_gtv_grummlec_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gtv_grummlec_retreat" }
+        animation = { id = "death" type = "wwu_anim_gtv_grummlec_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_gtv_grummlea"
+        file = "gfx/models/wwu_animated_grummle_tortollan_vulpera/wwu_anim_gtv_grummlea/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gtv_grummlea_idle" }
+        animation = { id = "walk" type = "wwu_anim_gtv_grummlea_walk" }
+        animation = { id = "attack" type = "wwu_anim_gtv_grummlea_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gtv_grummlea_retreat" }
+        animation = { id = "death" type = "wwu_anim_gtv_grummlea_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_gtv_tortollani"
+        file = "gfx/models/wwu_animated_grummle_tortollan_vulpera/wwu_anim_gtv_tortollani/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gtv_tortollani_idle" }
+        animation = { id = "walk" type = "wwu_anim_gtv_tortollani_walk" }
+        animation = { id = "attack" type = "wwu_anim_gtv_tortollani_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gtv_tortollani_retreat" }
+        animation = { id = "death" type = "wwu_anim_gtv_tortollani_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_gtv_tortollanc_rider"
+        file = "gfx/models/wwu_animated_grummle_tortollan_vulpera/wwu_anim_gtv_tortollanc_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gtv_tortollanc_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_gtv_tortollanc_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_gtv_tortollanc_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gtv_tortollanc_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_gtv_tortollanc_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_gtv_tortollanc"
+        file = "gfx/models/wwu_animated_grummle_tortollan_vulpera/wwu_anim_gtv_tortollanc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gtv_tortollanc_idle" }
+        animation = { id = "walk" type = "wwu_anim_gtv_tortollanc_walk" }
+        animation = { id = "attack" type = "wwu_anim_gtv_tortollanc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gtv_tortollanc_retreat" }
+        animation = { id = "death" type = "wwu_anim_gtv_tortollanc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_gtv_tortollana"
+        file = "gfx/models/wwu_animated_grummle_tortollan_vulpera/wwu_anim_gtv_tortollana/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gtv_tortollana_idle" }
+        animation = { id = "walk" type = "wwu_anim_gtv_tortollana_walk" }
+        animation = { id = "attack" type = "wwu_anim_gtv_tortollana_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gtv_tortollana_retreat" }
+        animation = { id = "death" type = "wwu_anim_gtv_tortollana_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_gtv_vulperai"
+        file = "gfx/models/wwu_animated_grummle_tortollan_vulpera/wwu_anim_gtv_vulperai/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gtv_vulperai_idle" }
+        animation = { id = "walk" type = "wwu_anim_gtv_vulperai_walk" }
+        animation = { id = "attack" type = "wwu_anim_gtv_vulperai_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gtv_vulperai_retreat" }
+        animation = { id = "death" type = "wwu_anim_gtv_vulperai_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_gtv_vulperac_rider"
+        file = "gfx/models/wwu_animated_grummle_tortollan_vulpera/wwu_anim_gtv_vulperac_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gtv_vulperac_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_gtv_vulperac_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_gtv_vulperac_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gtv_vulperac_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_gtv_vulperac_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_gtv_vulperac"
+        file = "gfx/models/wwu_animated_grummle_tortollan_vulpera/wwu_anim_gtv_vulperac/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gtv_vulperac_idle" }
+        animation = { id = "walk" type = "wwu_anim_gtv_vulperac_walk" }
+        animation = { id = "attack" type = "wwu_anim_gtv_vulperac_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gtv_vulperac_retreat" }
+        animation = { id = "death" type = "wwu_anim_gtv_vulperac_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_gtv_vulperaa"
+        file = "gfx/models/wwu_animated_grummle_tortollan_vulpera/wwu_anim_gtv_vulperaa/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gtv_vulperaa_idle" }
+        animation = { id = "walk" type = "wwu_anim_gtv_vulperaa_walk" }
+        animation = { id = "attack" type = "wwu_anim_gtv_vulperaa_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gtv_vulperaa_retreat" }
+        animation = { id = "death" type = "wwu_anim_gtv_vulperaa_death" }
+    }
+}

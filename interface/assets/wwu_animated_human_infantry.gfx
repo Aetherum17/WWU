@@ -1,0 +1,134 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_humani"
+        file = "gfx/models/wwu_animated_humans/wwu_anim_humani/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_humani_idle" }
+        animation = { id = "walk" type = "wwu_anim_humani_walk" }
+        animation = { id = "attack" type = "wwu_anim_humani_attack" }
+        animation = { id = "retreat" type = "wwu_anim_humani_retreat" }
+        animation = { id = "death" type = "wwu_anim_humani_death" }
+        animation = { id = "ready" type = "wwu_anim_humani_ready" }
+        animation = { id = "defend" type = "wwu_anim_humani_defend" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_kultirasi"
+        file = "gfx/models/wwu_animated_humans/wwu_anim_kultirasi/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_kultirasi_idle" }
+        animation = { id = "walk" type = "wwu_anim_kultirasi_walk" }
+        animation = { id = "attack" type = "wwu_anim_kultirasi_attack" }
+        animation = { id = "retreat" type = "wwu_anim_kultirasi_retreat" }
+        animation = { id = "death" type = "wwu_anim_kultirasi_death" }
+        animation = { id = "ready" type = "wwu_anim_kultirasi_ready" }
+        animation = { id = "defend" type = "wwu_anim_kultirasi_defend" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_alteraci"
+        file = "gfx/models/wwu_animated_humans/wwu_anim_alteraci/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_alteraci_idle" }
+        animation = { id = "walk" type = "wwu_anim_alteraci_walk" }
+        animation = { id = "attack" type = "wwu_anim_alteraci_attack" }
+        animation = { id = "retreat" type = "wwu_anim_alteraci_retreat" }
+        animation = { id = "death" type = "wwu_anim_alteraci_death" }
+        animation = { id = "ready" type = "wwu_anim_alteraci_ready" }
+        animation = { id = "defend" type = "wwu_anim_alteraci_defend" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_argent_crusadei"
+        file = "gfx/models/wwu_animated_humans/wwu_anim_argent_crusadei/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_argent_crusadei_idle" }
+        animation = { id = "walk" type = "wwu_anim_argent_crusadei_walk" }
+        animation = { id = "attack" type = "wwu_anim_argent_crusadei_attack" }
+        animation = { id = "retreat" type = "wwu_anim_argent_crusadei_retreat" }
+        animation = { id = "death" type = "wwu_anim_argent_crusadei_death" }
+        animation = { id = "ready" type = "wwu_anim_argent_crusadei_ready" }
+        animation = { id = "defend" type = "wwu_anim_argent_crusadei_defend" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_stormwindi"
+        file = "gfx/models/wwu_animated_humans/wwu_anim_stormwindi/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_stormwindi_idle" }
+        animation = { id = "walk" type = "wwu_anim_stormwindi_walk" }
+        animation = { id = "attack" type = "wwu_anim_stormwindi_attack" }
+        animation = { id = "retreat" type = "wwu_anim_stormwindi_retreat" }
+        animation = { id = "death" type = "wwu_anim_stormwindi_death" }
+        animation = { id = "ready" type = "wwu_anim_stormwindi_ready" }
+        animation = { id = "defend" type = "wwu_anim_stormwindi_defend" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_lordaeroni"
+        file = "gfx/models/wwu_animated_humans/wwu_anim_lordaeroni/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_lordaeroni_idle" }
+        animation = { id = "walk" type = "wwu_anim_lordaeroni_walk" }
+        animation = { id = "attack" type = "wwu_anim_lordaeroni_attack" }
+        animation = { id = "retreat" type = "wwu_anim_lordaeroni_retreat" }
+        animation = { id = "death" type = "wwu_anim_lordaeroni_death" }
+        animation = { id = "ready" type = "wwu_anim_lordaeroni_ready" }
+        animation = { id = "defend" type = "wwu_anim_lordaeroni_defend" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_scarleti"
+        file = "gfx/models/wwu_animated_humans/wwu_anim_scarleti/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_scarleti_idle" }
+        animation = { id = "walk" type = "wwu_anim_scarleti_walk" }
+        animation = { id = "attack" type = "wwu_anim_scarleti_attack" }
+        animation = { id = "retreat" type = "wwu_anim_scarleti_retreat" }
+        animation = { id = "death" type = "wwu_anim_scarleti_death" }
+        animation = { id = "ready" type = "wwu_anim_scarleti_ready" }
+        animation = { id = "defend" type = "wwu_anim_scarleti_defend" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dalarani"
+        file = "gfx/models/wwu_animated_humans/wwu_anim_dalarani/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dalarani_idle" }
+        animation = { id = "walk" type = "wwu_anim_dalarani_walk" }
+        animation = { id = "attack" type = "wwu_anim_dalarani_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dalarani_retreat" }
+        animation = { id = "death" type = "wwu_anim_dalarani_death" }
+        animation = { id = "ready" type = "wwu_anim_dalarani_ready" }
+        animation = { id = "defend" type = "wwu_anim_dalarani_defend" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_gilneasi"
+        file = "gfx/models/wwu_animated_humans/wwu_anim_gilneasi/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gilneasi_idle" }
+        animation = { id = "walk" type = "wwu_anim_gilneasi_walk" }
+        animation = { id = "attack" type = "wwu_anim_gilneasi_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gilneasi_retreat" }
+        animation = { id = "death" type = "wwu_anim_gilneasi_death" }
+        animation = { id = "ready" type = "wwu_anim_gilneasi_ready" }
+        animation = { id = "defend" type = "wwu_anim_gilneasi_defend" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_stromgardei"
+        file = "gfx/models/wwu_animated_humans/wwu_anim_stromgardei/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_stromgardei_idle" }
+        animation = { id = "walk" type = "wwu_anim_stromgardei_walk" }
+        animation = { id = "attack" type = "wwu_anim_stromgardei_attack" }
+        animation = { id = "retreat" type = "wwu_anim_stromgardei_retreat" }
+        animation = { id = "death" type = "wwu_anim_stromgardei_death" }
+        animation = { id = "ready" type = "wwu_anim_stromgardei_ready" }
+        animation = { id = "defend" type = "wwu_anim_stromgardei_defend" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_silver_handi"
+        file = "gfx/models/wwu_animated_humans/wwu_anim_silver_handi/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_silver_handi_idle" }
+        animation = { id = "walk" type = "wwu_anim_silver_handi_walk" }
+        animation = { id = "attack" type = "wwu_anim_silver_handi_attack" }
+        animation = { id = "retreat" type = "wwu_anim_silver_handi_retreat" }
+        animation = { id = "death" type = "wwu_anim_silver_handi_death" }
+        animation = { id = "ready" type = "wwu_anim_silver_handi_ready" }
+        animation = { id = "defend" type = "wwu_anim_silver_handi_defend" }
+    }
+}

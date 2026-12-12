@@ -3,6 +3,10 @@ infantry = {
 }
 cavalry = {
 	factor = 1
+	modifier = {
+		factor = 1000
+		primary_culture = culture_wildhammer
+	}
 }
 artillery = {
 	factor = 1

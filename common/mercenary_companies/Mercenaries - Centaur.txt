@@ -10,7 +10,7 @@ wwu_specialist_aratas = {
 	artillery_weight = 0.1 
 	home_province = 3667
     
-	sprites = { sprite_pack_centaur }
+	sprites = { wwu_mercenary_kalimdor_centaur }
     
 	trigger = {
         is_allowed_to_recruit_mercenaries = yes

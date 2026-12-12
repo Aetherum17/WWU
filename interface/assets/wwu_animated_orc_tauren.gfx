@@ -1,0 +1,242 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_ot_orc_infantry_1"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_orc_infantry_1/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_orc_infantry_1_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_orc_infantry_1_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_orc_infantry_1_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_orc_infantry_1_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_orc_infantry_1_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_orc_infantry_2"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_orc_infantry_2/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_orc_infantry_2_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_orc_infantry_2_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_orc_infantry_2_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_orc_infantry_2_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_orc_infantry_2_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_orc_infantry_3"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_orc_infantry_3/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_orc_infantry_3_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_orc_infantry_3_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_orc_infantry_3_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_orc_infantry_3_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_orc_infantry_3_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_orc_cavalry_1_rider"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_orc_cavalry_1_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_orc_cavalry_1_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_orc_cavalry_1_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_orc_cavalry_1_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_orc_cavalry_1_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_orc_cavalry_1_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_orc_cavalry_1"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_orc_cavalry_1/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_orc_cavalry_1_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_orc_cavalry_1_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_orc_cavalry_1_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_orc_cavalry_1_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_orc_cavalry_1_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_orc_cavalry_2_rider"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_orc_cavalry_2_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_orc_cavalry_2_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_orc_cavalry_2_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_orc_cavalry_2_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_orc_cavalry_2_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_orc_cavalry_2_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_orc_cavalry_2"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_orc_cavalry_2/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_orc_cavalry_2_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_orc_cavalry_2_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_orc_cavalry_2_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_orc_cavalry_2_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_orc_cavalry_2_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_orc_cavalry_3_rider"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_orc_cavalry_3_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_orc_cavalry_3_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_orc_cavalry_3_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_orc_cavalry_3_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_orc_cavalry_3_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_orc_cavalry_3_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_orc_cavalry_3"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_orc_cavalry_3/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_orc_cavalry_3_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_orc_cavalry_3_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_orc_cavalry_3_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_orc_cavalry_3_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_orc_cavalry_3_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_demolisher"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_demolisher/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_demolisher_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_demolisher_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_demolisher_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_demolisher_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_demolisher_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_blackrock_orc"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_blackrock_orc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_blackrock_orc_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_blackrock_orc_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_blackrock_orc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_blackrock_orc_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_blackrock_orc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_bleeding_hollow_orc"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_bleeding_hollow_orc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_bleeding_hollow_orc_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_bleeding_hollow_orc_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_bleeding_hollow_orc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_bleeding_hollow_orc_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_bleeding_hollow_orc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_burning_blade_orc"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_burning_blade_orc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_burning_blade_orc_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_burning_blade_orc_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_burning_blade_orc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_burning_blade_orc_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_burning_blade_orc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_dragonmaw_orc"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_dragonmaw_orc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_dragonmaw_orc_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_dragonmaw_orc_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_dragonmaw_orc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_dragonmaw_orc_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_dragonmaw_orc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_frostwolf_orc"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_frostwolf_orc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_frostwolf_orc_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_frostwolf_orc_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_frostwolf_orc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_frostwolf_orc_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_frostwolf_orc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_laughing_skull_orc"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_laughing_skull_orc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_laughing_skull_orc_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_laughing_skull_orc_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_laughing_skull_orc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_laughing_skull_orc_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_laughing_skull_orc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_shadowmoon_orc"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_shadowmoon_orc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_shadowmoon_orc_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_shadowmoon_orc_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_shadowmoon_orc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_shadowmoon_orc_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_shadowmoon_orc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_shattered_hand_orc"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_shattered_hand_orc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_shattered_hand_orc_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_shattered_hand_orc_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_shattered_hand_orc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_shattered_hand_orc_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_shattered_hand_orc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_warlock_orc"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_warlock_orc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_warlock_orc_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_warlock_orc_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_warlock_orc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_warlock_orc_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_warlock_orc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_warsong_orc"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_warsong_orc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_warsong_orc_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_warsong_orc_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_warsong_orc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_warsong_orc_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_warsong_orc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_taureni"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_taureni/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_taureni_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_taureni_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_taureni_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_taureni_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_taureni_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_taurenc_rider"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_taurenc_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_taurenc_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_taurenc_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_taurenc_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_taurenc_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_taurenc_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_taurenc"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_taurenc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_taurenc_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_taurenc_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_taurenc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_taurenc_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_taurenc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ot_taurena"
+        file = "gfx/models/wwu_animated_orc_tauren/wwu_anim_ot_taurena/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ot_taurena_idle" }
+        animation = { id = "walk" type = "wwu_anim_ot_taurena_walk" }
+        animation = { id = "attack" type = "wwu_anim_ot_taurena_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ot_taurena_retreat" }
+        animation = { id = "death" type = "wwu_anim_ot_taurena_death" }
+    }
+}

@@ -1,0 +1,150 @@
+wwu_animated_botani_arakkoa_insectoids_botani_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { botani_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_bai_botanii_INFANTRY_1
+        1 = wwu_anim_bai_botanii_INFANTRY_2
+        2 = wwu_anim_bai_botanii_INFANTRY_3
+        3 = wwu_anim_bai_botanii_INFANTRY_4
+    }
+}
+wwu_animated_botani_arakkoa_insectoids_botani_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { botani_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_bai_botanic_CAVALRY_1
+        1 = wwu_anim_bai_botanic_CAVALRY_2
+        2 = wwu_anim_bai_botanic_CAVALRY_3
+        3 = wwu_anim_bai_botanic_CAVALRY_4
+    }
+}
+wwu_animated_botani_arakkoa_insectoids_botani_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { botani_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_bai_botania_ARTILLERY_1
+        1 = wwu_anim_bai_botania_ARTILLERY_2
+        2 = wwu_anim_bai_botania_ARTILLERY_3
+        3 = wwu_anim_bai_botania_ARTILLERY_4
+    }
+}
+wwu_animated_botani_arakkoa_insectoids_arakkoa_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { arakkoa_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_bai_arakkoai_INFANTRY_1
+        1 = wwu_anim_bai_arakkoai_INFANTRY_2
+        2 = wwu_anim_bai_arakkoai_INFANTRY_3
+        3 = wwu_anim_bai_arakkoai_INFANTRY_4
+    }
+}
+wwu_animated_botani_arakkoa_insectoids_arakkoa_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { arakkoa_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_bai_arakkoac_CAVALRY_1
+        1 = wwu_anim_bai_arakkoac_CAVALRY_2
+        2 = wwu_anim_bai_arakkoac_CAVALRY_3
+        3 = wwu_anim_bai_arakkoac_CAVALRY_4
+    }
+}
+wwu_animated_botani_arakkoa_insectoids_arakkoa_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { arakkoa_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_bai_arakkoaa_ARTILLERY_1
+        1 = wwu_anim_bai_arakkoaa_ARTILLERY_2
+        2 = wwu_anim_bai_arakkoaa_ARTILLERY_3
+        3 = wwu_anim_bai_arakkoaa_ARTILLERY_4
+    }
+}
+wwu_animated_botani_arakkoa_insectoids_fallen_arakkoa_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { fallen_arakkoa_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_bai_arakkoai_INFANTRY_1
+        1 = wwu_anim_bai_arakkoai_INFANTRY_2
+        2 = wwu_anim_bai_arakkoai_INFANTRY_3
+        3 = wwu_anim_bai_arakkoai_INFANTRY_4
+    }
+}
+wwu_animated_botani_arakkoa_insectoids_fallen_arakkoa_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { fallen_arakkoa_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_bai_arakkoac_CAVALRY_1
+        1 = wwu_anim_bai_arakkoac_CAVALRY_2
+        2 = wwu_anim_bai_arakkoac_CAVALRY_3
+        3 = wwu_anim_bai_arakkoac_CAVALRY_4
+    }
+}
+wwu_animated_botani_arakkoa_insectoids_fallen_arakkoa_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { fallen_arakkoa_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_bai_arakkoaa_ARTILLERY_1
+        1 = wwu_anim_bai_arakkoaa_ARTILLERY_2
+        2 = wwu_anim_bai_arakkoaa_ARTILLERY_3
+        3 = wwu_anim_bai_arakkoaa_ARTILLERY_4
+    }
+}
+wwu_animated_botani_arakkoa_insectoids_nerubian_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { nerubian_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_bai_nerubiani_INFANTRY_1
+        1 = wwu_anim_bai_nerubiani_INFANTRY_2
+        2 = wwu_anim_bai_nerubiani_INFANTRY_3
+        3 = wwu_anim_bai_nerubiani_INFANTRY_4
+    }
+}
+wwu_animated_botani_arakkoa_insectoids_nerubian_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { nerubian_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_bai_nerubianc_CAVALRY_1
+        1 = wwu_anim_bai_nerubianc_CAVALRY_2
+        2 = wwu_anim_bai_nerubianc_CAVALRY_3
+        3 = wwu_anim_bai_nerubianc_CAVALRY_4
+    }
+}
+wwu_animated_botani_arakkoa_insectoids_nerubian_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { nerubian_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_bai_nerubiana_ARTILLERY_1
+        1 = wwu_anim_bai_nerubiana_ARTILLERY_2
+        2 = wwu_anim_bai_nerubiana_ARTILLERY_3
+        3 = wwu_anim_bai_nerubiana_ARTILLERY_4
+    }
+}
+wwu_animated_botani_arakkoa_insectoids_mantid_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { mantid_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_bai_mantidi_INFANTRY_1
+        1 = wwu_anim_bai_mantidi_INFANTRY_2
+        2 = wwu_anim_bai_mantidi_INFANTRY_3
+        3 = wwu_anim_bai_mantidi_INFANTRY_4
+    }
+}
+wwu_animated_botani_arakkoa_insectoids_mantid_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { mantid_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_bai_mantidc_CAVALRY_1
+        1 = wwu_anim_bai_mantidc_CAVALRY_2
+        2 = wwu_anim_bai_mantidc_CAVALRY_3
+        3 = wwu_anim_bai_mantidc_CAVALRY_4
+    }
+}
+wwu_animated_botani_arakkoa_insectoids_mantid_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { mantid_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_bai_mantida_ARTILLERY_1
+        1 = wwu_anim_bai_mantida_ARTILLERY_2
+        2 = wwu_anim_bai_mantida_ARTILLERY_3
+        3 = wwu_anim_bai_mantida_ARTILLERY_4
+    }
+}

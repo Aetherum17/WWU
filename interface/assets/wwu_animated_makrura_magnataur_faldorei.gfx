@@ -1,0 +1,92 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_mmf_makrura_infantry"
+        file = "gfx/models/wwu_animated_makrura_magnataur_faldorei/wwu_anim_mmf_makrura_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_mmf_makrura_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_mmf_makrura_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_mmf_makrura_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_mmf_makrura_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_mmf_makrura_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_mmf_makrura_cavalry"
+        file = "gfx/models/wwu_animated_makrura_magnataur_faldorei/wwu_anim_mmf_makrura_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_mmf_makrura_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_mmf_makrura_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_mmf_makrura_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_mmf_makrura_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_mmf_makrura_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_mmf_makrura_artillery"
+        file = "gfx/models/wwu_animated_makrura_magnataur_faldorei/wwu_anim_mmf_makrura_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_mmf_makrura_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_mmf_makrura_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_mmf_makrura_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_mmf_makrura_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_mmf_makrura_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_mmf_magnataur_infantry"
+        file = "gfx/models/wwu_animated_makrura_magnataur_faldorei/wwu_anim_mmf_magnataur_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_mmf_magnataur_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_mmf_magnataur_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_mmf_magnataur_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_mmf_magnataur_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_mmf_magnataur_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_mmf_magnataur_cavalry"
+        file = "gfx/models/wwu_animated_makrura_magnataur_faldorei/wwu_anim_mmf_magnataur_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_mmf_magnataur_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_mmf_magnataur_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_mmf_magnataur_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_mmf_magnataur_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_mmf_magnataur_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_mmf_magnataur_artillery"
+        file = "gfx/models/wwu_animated_makrura_magnataur_faldorei/wwu_anim_mmf_magnataur_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_mmf_magnataur_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_mmf_magnataur_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_mmf_magnataur_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_mmf_magnataur_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_mmf_magnataur_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_mmf_faldorei_infantry"
+        file = "gfx/models/wwu_animated_makrura_magnataur_faldorei/wwu_anim_mmf_faldorei_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_mmf_faldorei_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_mmf_faldorei_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_mmf_faldorei_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_mmf_faldorei_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_mmf_faldorei_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_mmf_faldorei_cavalry"
+        file = "gfx/models/wwu_animated_makrura_magnataur_faldorei/wwu_anim_mmf_faldorei_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_mmf_faldorei_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_mmf_faldorei_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_mmf_faldorei_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_mmf_faldorei_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_mmf_faldorei_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_mmf_faldorei_artillery"
+        file = "gfx/models/wwu_animated_makrura_magnataur_faldorei/wwu_anim_mmf_faldorei_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_mmf_faldorei_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_mmf_faldorei_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_mmf_faldorei_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_mmf_faldorei_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_mmf_faldorei_artillery_death" }
+    }
+}

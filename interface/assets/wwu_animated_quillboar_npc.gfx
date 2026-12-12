@@ -1,0 +1,32 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_qbn_infantry"
+        file = "gfx/models/wwu_animated_quillboar_npc/wwu_anim_qbn_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_qbn_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_qbn_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_qbn_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_qbn_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_qbn_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_qbn_rider"
+        file = "gfx/models/wwu_animated_quillboar_npc/wwu_anim_qbn_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_qbn_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_qbn_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_qbn_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_qbn_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_qbn_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_qbn_boar"
+        file = "gfx/models/wwu_animated_quillboar_npc/wwu_anim_qbn_boar/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_qbn_boar_idle" }
+        animation = { id = "walk" type = "wwu_anim_qbn_boar_walk" }
+        animation = { id = "attack" type = "wwu_anim_qbn_boar_attack" }
+        animation = { id = "retreat" type = "wwu_anim_qbn_boar_retreat" }
+        animation = { id = "death" type = "wwu_anim_qbn_boar_death" }
+    }
+}

@@ -1,0 +1,285 @@
+wwu_role_finish_02_travelers_tolvir_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { tolvir_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_B89_artillery = {
+    country_trigger = { tag = B89 }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_felorc_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_felorc_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_felorc_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_felorc_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_B95_artillery = {
+    country_trigger = { tag = B95 }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_felorc_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_felorc_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_felorc_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_felorc_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_F48_artillery = {
+    country_trigger = { tag = F48 }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_felorc_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_felorc_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_felorc_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_felorc_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_grummle_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { grummle_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_grummle_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_grummle_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_grummle_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_grummle_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_tuskarr_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { tuskarr_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_vulpera_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { vulpera_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_vulpera_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_vulpera_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_vulpera_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_vulpera_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_spriteling_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { spriteling_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_spriteling_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_spriteling_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_spriteling_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_spriteling_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_spriteling_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { spriteling_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_rf2_spriteling_cavalry_CAVALRY_1
+        1 = wwu_anim_rf2_spriteling_cavalry_CAVALRY_2
+        2 = wwu_anim_rf2_spriteling_cavalry_CAVALRY_3
+        3 = wwu_anim_rf2_spriteling_cavalry_CAVALRY_4
+    }
+}
+wwu_role_finish_02_travelers_AMT_artillery = {
+    country_trigger = { tag = AMT }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_NHO_artillery = {
+    country_trigger = { tag = NHO }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_B72_artillery = {
+    country_trigger = { tag = B72 }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_G10_artillery = {
+    country_trigger = { tag = G10 }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_POA_artillery = {
+    country_trigger = { tag = POA }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_G09_artillery = {
+    country_trigger = { tag = G09 }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_G14_artillery = {
+    country_trigger = { tag = G14 }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_tolvir_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_P93_artillery = {
+    country_trigger = { tag = P93 }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_grummle_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_grummle_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_grummle_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_grummle_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_IMB_artillery = {
+    country_trigger = { tag = IMB }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_ISK_artillery = {
+    country_trigger = { tag = ISK }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_B81_artillery = {
+    country_trigger = { tag = B81 }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_KMG_artillery = {
+    country_trigger = { tag = KMG }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_KAK_artillery = {
+    country_trigger = { tag = KAK }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_KAU_artillery = {
+    country_trigger = { tag = KAU }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_B82_artillery = {
+    country_trigger = { tag = B82 }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_MOQ_artillery = {
+    country_trigger = { tag = MOQ }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_PLE_artillery = {
+    country_trigger = { tag = PLE }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_UKT_artillery = {
+    country_trigger = { tag = UKT }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_UNP_artillery = {
+    country_trigger = { tag = UNP }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_tuskarr_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_VLC_artillery = {
+    country_trigger = { tag = VLC }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_vulpera_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_vulpera_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_vulpera_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_vulpera_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_P87_artillery = {
+    country_trigger = { tag = P87 }
+    sprite_artillery = {
+        0 = wwu_anim_rf2_spriteling_artillery_ARTILLERY_1
+        1 = wwu_anim_rf2_spriteling_artillery_ARTILLERY_2
+        2 = wwu_anim_rf2_spriteling_artillery_ARTILLERY_3
+        3 = wwu_anim_rf2_spriteling_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_02_travelers_P87_cavalry = {
+    country_trigger = { tag = P87 }
+    sprite_cavalry = {
+        0 = wwu_anim_rf2_spriteling_cavalry_CAVALRY_1
+        1 = wwu_anim_rf2_spriteling_cavalry_CAVALRY_2
+        2 = wwu_anim_rf2_spriteling_cavalry_CAVALRY_3
+        3 = wwu_anim_rf2_spriteling_cavalry_CAVALRY_4
+    }
+}

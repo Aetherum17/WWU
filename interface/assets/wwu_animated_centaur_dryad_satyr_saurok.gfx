@@ -1,0 +1,122 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_cdss_centauri"
+        file = "gfx/models/wwu_animated_centaur_dryad_satyr_saurok/wwu_anim_cdss_centauri/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_cdss_centauri_idle" }
+        animation = { id = "walk" type = "wwu_anim_cdss_centauri_walk" }
+        animation = { id = "attack" type = "wwu_anim_cdss_centauri_attack" }
+        animation = { id = "retreat" type = "wwu_anim_cdss_centauri_retreat" }
+        animation = { id = "death" type = "wwu_anim_cdss_centauri_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_cdss_centaurc"
+        file = "gfx/models/wwu_animated_centaur_dryad_satyr_saurok/wwu_anim_cdss_centaurc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_cdss_centaurc_idle" }
+        animation = { id = "walk" type = "wwu_anim_cdss_centaurc_walk" }
+        animation = { id = "attack" type = "wwu_anim_cdss_centaurc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_cdss_centaurc_retreat" }
+        animation = { id = "death" type = "wwu_anim_cdss_centaurc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_cdss_mesh_demolisher"
+        file = "gfx/models/wwu_animated_centaur_dryad_satyr_saurok/wwu_anim_cdss_mesh_demolisher/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_cdss_mesh_demolisher_idle" }
+        animation = { id = "walk" type = "wwu_anim_cdss_mesh_demolisher_walk" }
+        animation = { id = "attack" type = "wwu_anim_cdss_mesh_demolisher_attack" }
+        animation = { id = "retreat" type = "wwu_anim_cdss_mesh_demolisher_retreat" }
+        animation = { id = "death" type = "wwu_anim_cdss_mesh_demolisher_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_cdss_dryadi"
+        file = "gfx/models/wwu_animated_centaur_dryad_satyr_saurok/wwu_anim_cdss_dryadi/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_cdss_dryadi_idle" }
+        animation = { id = "walk" type = "wwu_anim_cdss_dryadi_walk" }
+        animation = { id = "attack" type = "wwu_anim_cdss_dryadi_attack" }
+        animation = { id = "retreat" type = "wwu_anim_cdss_dryadi_retreat" }
+        animation = { id = "death" type = "wwu_anim_cdss_dryadi_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_cdss_dryadc"
+        file = "gfx/models/wwu_animated_centaur_dryad_satyr_saurok/wwu_anim_cdss_dryadc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_cdss_dryadc_idle" }
+        animation = { id = "walk" type = "wwu_anim_cdss_dryadc_walk" }
+        animation = { id = "attack" type = "wwu_anim_cdss_dryadc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_cdss_dryadc_retreat" }
+        animation = { id = "death" type = "wwu_anim_cdss_dryadc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_cdss_dryada"
+        file = "gfx/models/wwu_animated_centaur_dryad_satyr_saurok/wwu_anim_cdss_dryada/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_cdss_dryada_idle" }
+        animation = { id = "walk" type = "wwu_anim_cdss_dryada_walk" }
+        animation = { id = "attack" type = "wwu_anim_cdss_dryada_attack" }
+        animation = { id = "retreat" type = "wwu_anim_cdss_dryada_retreat" }
+        animation = { id = "death" type = "wwu_anim_cdss_dryada_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_cdss_satyri"
+        file = "gfx/models/wwu_animated_centaur_dryad_satyr_saurok/wwu_anim_cdss_satyri/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_cdss_satyri_idle" }
+        animation = { id = "walk" type = "wwu_anim_cdss_satyri_walk" }
+        animation = { id = "attack" type = "wwu_anim_cdss_satyri_attack" }
+        animation = { id = "retreat" type = "wwu_anim_cdss_satyri_retreat" }
+        animation = { id = "death" type = "wwu_anim_cdss_satyri_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_cdss_satyrc"
+        file = "gfx/models/wwu_animated_centaur_dryad_satyr_saurok/wwu_anim_cdss_satyrc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_cdss_satyrc_idle" }
+        animation = { id = "walk" type = "wwu_anim_cdss_satyrc_walk" }
+        animation = { id = "attack" type = "wwu_anim_cdss_satyrc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_cdss_satyrc_retreat" }
+        animation = { id = "death" type = "wwu_anim_cdss_satyrc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_cdss_demona"
+        file = "gfx/models/wwu_animated_centaur_dryad_satyr_saurok/wwu_anim_cdss_demona/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_cdss_demona_idle" }
+        animation = { id = "walk" type = "wwu_anim_cdss_demona_walk" }
+        animation = { id = "attack" type = "wwu_anim_cdss_demona_attack" }
+        animation = { id = "retreat" type = "wwu_anim_cdss_demona_retreat" }
+        animation = { id = "death" type = "wwu_anim_cdss_demona_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_cdss_sauroki"
+        file = "gfx/models/wwu_animated_centaur_dryad_satyr_saurok/wwu_anim_cdss_sauroki/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_cdss_sauroki_idle" }
+        animation = { id = "walk" type = "wwu_anim_cdss_sauroki_walk" }
+        animation = { id = "attack" type = "wwu_anim_cdss_sauroki_attack" }
+        animation = { id = "retreat" type = "wwu_anim_cdss_sauroki_retreat" }
+        animation = { id = "death" type = "wwu_anim_cdss_sauroki_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_cdss_saurokc"
+        file = "gfx/models/wwu_animated_centaur_dryad_satyr_saurok/wwu_anim_cdss_saurokc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_cdss_saurokc_idle" }
+        animation = { id = "walk" type = "wwu_anim_cdss_saurokc_walk" }
+        animation = { id = "attack" type = "wwu_anim_cdss_saurokc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_cdss_saurokc_retreat" }
+        animation = { id = "death" type = "wwu_anim_cdss_saurokc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_cdss_sauroka"
+        file = "gfx/models/wwu_animated_centaur_dryad_satyr_saurok/wwu_anim_cdss_sauroka/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_cdss_sauroka_idle" }
+        animation = { id = "walk" type = "wwu_anim_cdss_sauroka_walk" }
+        animation = { id = "attack" type = "wwu_anim_cdss_sauroka_attack" }
+        animation = { id = "retreat" type = "wwu_anim_cdss_sauroka_retreat" }
+        animation = { id = "death" type = "wwu_anim_cdss_sauroka_death" }
+    }
+}

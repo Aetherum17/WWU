@@ -6,7 +6,7 @@ wwu_cultural_specialist_void_revenant_1 = {
     cavalry_weight = 0.0
     artillery_weight = 0.0
     cost_modifier = 1.75
-	sprites = { sprite_pack_voidwalker }
+	sprites = { wwu_mercenary_void_revenant }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -24,7 +24,7 @@ wwu_cultural_specialist_void_revenant_2 = {
     cavalry_weight = 0.0
     artillery_weight = 0.0
     cost_modifier = 1.5
-	sprites = { sprite_pack_voidwalker }
+	sprites = { wwu_mercenary_void_revenant }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -42,7 +42,7 @@ wwu_cultural_specialist_void_revenant_3 = {
     cavalry_weight = 0.0
     artillery_weight = 0.0
     cost_modifier = 1.25
-	sprites = { sprite_pack_voidwalker }
+	sprites = { wwu_mercenary_void_revenant }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -64,7 +64,7 @@ wwu_cultural_specialist_voidwraith_1 = {
     cavalry_weight = 0.0
     artillery_weight = 0.0
     cost_modifier = 1.75
-	sprites = { sprite_pack_voidwalker }
+	sprites = { wwu_mercenary_voidwraith }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -83,7 +83,7 @@ wwu_cultural_specialist_voidwraith_2 = {
     cavalry_weight = 0.0
     artillery_weight = 0.0
     cost_modifier = 1.5
-	sprites = { sprite_pack_voidwalker }
+	sprites = { wwu_mercenary_voidwraith }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -102,7 +102,7 @@ wwu_cultural_specialist_voidwraith_3 = {
     cavalry_weight = 0.0
     artillery_weight = 0.0
     cost_modifier = 1.25
-	sprites = { sprite_pack_voidwalker }
+	sprites = { wwu_mercenary_voidwraith }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -125,7 +125,7 @@ wwu_cultural_specialist_voidlord_1 = {
     cavalry_weight = 0.0
     artillery_weight = 0.0
     cost_modifier = 5.0
-	sprites = { sprite_pack_voidwalker }
+	sprites = { wwu_mercenary_voidlord }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -143,7 +143,7 @@ wwu_cultural_specialist_voidlord_2 = {
     cavalry_weight = 0.0
     artillery_weight = 0.0
     cost_modifier = 4.0
-	sprites = { sprite_pack_voidwalker }
+	sprites = { wwu_mercenary_voidlord }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -161,7 +161,7 @@ wwu_cultural_specialist_voidlord_3 = {
     cavalry_weight = 0.0
     artillery_weight = 0.0
     cost_modifier = 3.0
-	sprites = { sprite_pack_voidwalker }
+	sprites = { wwu_mercenary_voidlord }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes

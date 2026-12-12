@@ -1,0 +1,102 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_psn_pygmy_infantry"
+        file = "gfx/models/wwu_animated_pygmy_spriteling_nightmare/wwu_anim_psn_pygmy_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_psn_pygmy_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_psn_pygmy_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_psn_pygmy_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_psn_pygmy_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_psn_pygmy_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_psn_pygmy_rider"
+        file = "gfx/models/wwu_animated_pygmy_spriteling_nightmare/wwu_anim_psn_pygmy_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_psn_pygmy_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_psn_pygmy_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_psn_pygmy_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_psn_pygmy_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_psn_pygmy_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_psn_pygmy_mount"
+        file = "gfx/models/wwu_animated_pygmy_spriteling_nightmare/wwu_anim_psn_pygmy_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_psn_pygmy_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_psn_pygmy_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_psn_pygmy_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_psn_pygmy_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_psn_pygmy_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_psn_pygmy_artillery"
+        file = "gfx/models/wwu_animated_pygmy_spriteling_nightmare/wwu_anim_psn_pygmy_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_psn_pygmy_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_psn_pygmy_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_psn_pygmy_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_psn_pygmy_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_psn_pygmy_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_psn_spriteling_infantry"
+        file = "gfx/models/wwu_animated_pygmy_spriteling_nightmare/wwu_anim_psn_spriteling_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_psn_spriteling_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_psn_spriteling_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_psn_spriteling_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_psn_spriteling_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_psn_spriteling_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_psn_spriteling_cavalry"
+        file = "gfx/models/wwu_animated_pygmy_spriteling_nightmare/wwu_anim_psn_spriteling_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_psn_spriteling_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_psn_spriteling_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_psn_spriteling_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_psn_spriteling_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_psn_spriteling_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_psn_spriteling_artillery"
+        file = "gfx/models/wwu_animated_pygmy_spriteling_nightmare/wwu_anim_psn_spriteling_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_psn_spriteling_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_psn_spriteling_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_psn_spriteling_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_psn_spriteling_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_psn_spriteling_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_psn_nightmare_infantry"
+        file = "gfx/models/wwu_animated_pygmy_spriteling_nightmare/wwu_anim_psn_nightmare_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_psn_nightmare_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_psn_nightmare_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_psn_nightmare_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_psn_nightmare_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_psn_nightmare_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_psn_nightmare_cavalry"
+        file = "gfx/models/wwu_animated_pygmy_spriteling_nightmare/wwu_anim_psn_nightmare_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_psn_nightmare_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_psn_nightmare_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_psn_nightmare_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_psn_nightmare_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_psn_nightmare_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_psn_nightmare_artillery"
+        file = "gfx/models/wwu_animated_pygmy_spriteling_nightmare/wwu_anim_psn_nightmare_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_psn_nightmare_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_psn_nightmare_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_psn_nightmare_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_psn_nightmare_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_psn_nightmare_artillery_death" }
+    }
+}

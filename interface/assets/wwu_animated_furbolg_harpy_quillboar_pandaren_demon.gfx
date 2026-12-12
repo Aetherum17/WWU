@@ -1,0 +1,192 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_fhqpd_demoni"
+        file = "gfx/models/wwu_animated_furbolg_harpy_quillboar_pandaren_demon/wwu_anim_fhqpd_demoni/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fhqpd_demoni_idle" }
+        animation = { id = "walk" type = "wwu_anim_fhqpd_demoni_walk" }
+        animation = { id = "attack" type = "wwu_anim_fhqpd_demoni_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fhqpd_demoni_retreat" }
+        animation = { id = "death" type = "wwu_anim_fhqpd_demoni_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fhqpd_demonc"
+        file = "gfx/models/wwu_animated_furbolg_harpy_quillboar_pandaren_demon/wwu_anim_fhqpd_demonc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fhqpd_demonc_idle" }
+        animation = { id = "walk" type = "wwu_anim_fhqpd_demonc_walk" }
+        animation = { id = "attack" type = "wwu_anim_fhqpd_demonc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fhqpd_demonc_retreat" }
+        animation = { id = "death" type = "wwu_anim_fhqpd_demonc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fhqpd_demona"
+        file = "gfx/models/wwu_animated_furbolg_harpy_quillboar_pandaren_demon/wwu_anim_fhqpd_demona/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fhqpd_demona_idle" }
+        animation = { id = "walk" type = "wwu_anim_fhqpd_demona_walk" }
+        animation = { id = "attack" type = "wwu_anim_fhqpd_demona_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fhqpd_demona_retreat" }
+        animation = { id = "death" type = "wwu_anim_fhqpd_demona_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fhqpd_furbolgi"
+        file = "gfx/models/wwu_animated_furbolg_harpy_quillboar_pandaren_demon/wwu_anim_fhqpd_furbolgi/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fhqpd_furbolgi_idle" }
+        animation = { id = "walk" type = "wwu_anim_fhqpd_furbolgi_walk" }
+        animation = { id = "attack" type = "wwu_anim_fhqpd_furbolgi_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fhqpd_furbolgi_retreat" }
+        animation = { id = "death" type = "wwu_anim_fhqpd_furbolgi_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fhqpd_furbolgc_rider"
+        file = "gfx/models/wwu_animated_furbolg_harpy_quillboar_pandaren_demon/wwu_anim_fhqpd_furbolgc_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fhqpd_furbolgc_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_fhqpd_furbolgc_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_fhqpd_furbolgc_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fhqpd_furbolgc_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_fhqpd_furbolgc_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fhqpd_furbolgc"
+        file = "gfx/models/wwu_animated_furbolg_harpy_quillboar_pandaren_demon/wwu_anim_fhqpd_furbolgc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fhqpd_furbolgc_idle" }
+        animation = { id = "walk" type = "wwu_anim_fhqpd_furbolgc_walk" }
+        animation = { id = "attack" type = "wwu_anim_fhqpd_furbolgc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fhqpd_furbolgc_retreat" }
+        animation = { id = "death" type = "wwu_anim_fhqpd_furbolgc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fhqpd_furbolga"
+        file = "gfx/models/wwu_animated_furbolg_harpy_quillboar_pandaren_demon/wwu_anim_fhqpd_furbolga/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fhqpd_furbolga_idle" }
+        animation = { id = "walk" type = "wwu_anim_fhqpd_furbolga_walk" }
+        animation = { id = "attack" type = "wwu_anim_fhqpd_furbolga_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fhqpd_furbolga_retreat" }
+        animation = { id = "death" type = "wwu_anim_fhqpd_furbolga_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fhqpd_harpyi"
+        file = "gfx/models/wwu_animated_furbolg_harpy_quillboar_pandaren_demon/wwu_anim_fhqpd_harpyi/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fhqpd_harpyi_idle" }
+        animation = { id = "walk" type = "wwu_anim_fhqpd_harpyi_walk" }
+        animation = { id = "attack" type = "wwu_anim_fhqpd_harpyi_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fhqpd_harpyi_retreat" }
+        animation = { id = "death" type = "wwu_anim_fhqpd_harpyi_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fhqpd_harpyc"
+        file = "gfx/models/wwu_animated_furbolg_harpy_quillboar_pandaren_demon/wwu_anim_fhqpd_harpyc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fhqpd_harpyc_idle" }
+        animation = { id = "walk" type = "wwu_anim_fhqpd_harpyc_walk" }
+        animation = { id = "attack" type = "wwu_anim_fhqpd_harpyc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fhqpd_harpyc_retreat" }
+        animation = { id = "death" type = "wwu_anim_fhqpd_harpyc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fhqpd_harpya"
+        file = "gfx/models/wwu_animated_furbolg_harpy_quillboar_pandaren_demon/wwu_anim_fhqpd_harpya/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fhqpd_harpya_idle" }
+        animation = { id = "walk" type = "wwu_anim_fhqpd_harpya_walk" }
+        animation = { id = "attack" type = "wwu_anim_fhqpd_harpya_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fhqpd_harpya_retreat" }
+        animation = { id = "death" type = "wwu_anim_fhqpd_harpya_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fhqpd_quillboari"
+        file = "gfx/models/wwu_animated_furbolg_harpy_quillboar_pandaren_demon/wwu_anim_fhqpd_quillboari/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fhqpd_quillboari_idle" }
+        animation = { id = "walk" type = "wwu_anim_fhqpd_quillboari_walk" }
+        animation = { id = "attack" type = "wwu_anim_fhqpd_quillboari_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fhqpd_quillboari_retreat" }
+        animation = { id = "death" type = "wwu_anim_fhqpd_quillboari_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fhqpd_quillboarc_rider"
+        file = "gfx/models/wwu_animated_furbolg_harpy_quillboar_pandaren_demon/wwu_anim_fhqpd_quillboarc_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fhqpd_quillboarc_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_fhqpd_quillboarc_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_fhqpd_quillboarc_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fhqpd_quillboarc_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_fhqpd_quillboarc_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fhqpd_quillboarc"
+        file = "gfx/models/wwu_animated_furbolg_harpy_quillboar_pandaren_demon/wwu_anim_fhqpd_quillboarc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fhqpd_quillboarc_idle" }
+        animation = { id = "walk" type = "wwu_anim_fhqpd_quillboarc_walk" }
+        animation = { id = "attack" type = "wwu_anim_fhqpd_quillboarc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fhqpd_quillboarc_retreat" }
+        animation = { id = "death" type = "wwu_anim_fhqpd_quillboarc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fhqpd_quillboara"
+        file = "gfx/models/wwu_animated_furbolg_harpy_quillboar_pandaren_demon/wwu_anim_fhqpd_quillboara/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fhqpd_quillboara_idle" }
+        animation = { id = "walk" type = "wwu_anim_fhqpd_quillboara_walk" }
+        animation = { id = "attack" type = "wwu_anim_fhqpd_quillboara_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fhqpd_quillboara_retreat" }
+        animation = { id = "death" type = "wwu_anim_fhqpd_quillboara_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fhqpd_pandareni"
+        file = "gfx/models/wwu_animated_furbolg_harpy_quillboar_pandaren_demon/wwu_anim_fhqpd_pandareni/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fhqpd_pandareni_idle" }
+        animation = { id = "walk" type = "wwu_anim_fhqpd_pandareni_walk" }
+        animation = { id = "attack" type = "wwu_anim_fhqpd_pandareni_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fhqpd_pandareni_retreat" }
+        animation = { id = "death" type = "wwu_anim_fhqpd_pandareni_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fhqpd_pandarenc_rider"
+        file = "gfx/models/wwu_animated_furbolg_harpy_quillboar_pandaren_demon/wwu_anim_fhqpd_pandarenc_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fhqpd_pandarenc_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_fhqpd_pandarenc_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_fhqpd_pandarenc_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fhqpd_pandarenc_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_fhqpd_pandarenc_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fhqpd_pandarenc"
+        file = "gfx/models/wwu_animated_furbolg_harpy_quillboar_pandaren_demon/wwu_anim_fhqpd_pandarenc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fhqpd_pandarenc_idle" }
+        animation = { id = "walk" type = "wwu_anim_fhqpd_pandarenc_walk" }
+        animation = { id = "attack" type = "wwu_anim_fhqpd_pandarenc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fhqpd_pandarenc_retreat" }
+        animation = { id = "death" type = "wwu_anim_fhqpd_pandarenc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fhqpd_pandarena_rider"
+        file = "gfx/models/wwu_animated_furbolg_harpy_quillboar_pandaren_demon/wwu_anim_fhqpd_pandarena_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fhqpd_pandarena_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_fhqpd_pandarena_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_fhqpd_pandarena_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fhqpd_pandarena_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_fhqpd_pandarena_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_fhqpd_pandarena"
+        file = "gfx/models/wwu_animated_furbolg_harpy_quillboar_pandaren_demon/wwu_anim_fhqpd_pandarena/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_fhqpd_pandarena_idle" }
+        animation = { id = "walk" type = "wwu_anim_fhqpd_pandarena_walk" }
+        animation = { id = "attack" type = "wwu_anim_fhqpd_pandarena_attack" }
+        animation = { id = "retreat" type = "wwu_anim_fhqpd_pandarena_retreat" }
+        animation = { id = "death" type = "wwu_anim_fhqpd_pandarena_death" }
+    }
+}

@@ -1,0 +1,182 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_ss6_mawsworn_infantry"
+        file = "gfx/models/wwu_animated_shadowlands_sha_six/wwu_anim_ss6_mawsworn_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ss6_mawsworn_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ss6_mawsworn_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ss6_mawsworn_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ss6_mawsworn_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ss6_mawsworn_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ss6_mawsworn_cavalry"
+        file = "gfx/models/wwu_animated_shadowlands_sha_six/wwu_anim_ss6_mawsworn_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ss6_mawsworn_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ss6_mawsworn_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ss6_mawsworn_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ss6_mawsworn_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ss6_mawsworn_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ss6_mawsworn_artillery"
+        file = "gfx/models/wwu_animated_shadowlands_sha_six/wwu_anim_ss6_mawsworn_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ss6_mawsworn_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_ss6_mawsworn_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_ss6_mawsworn_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ss6_mawsworn_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_ss6_mawsworn_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ss6_sha_infantry"
+        file = "gfx/models/wwu_animated_shadowlands_sha_six/wwu_anim_ss6_sha_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ss6_sha_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ss6_sha_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ss6_sha_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ss6_sha_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ss6_sha_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ss6_sha_cavalry"
+        file = "gfx/models/wwu_animated_shadowlands_sha_six/wwu_anim_ss6_sha_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ss6_sha_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ss6_sha_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ss6_sha_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ss6_sha_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ss6_sha_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ss6_sha_artillery"
+        file = "gfx/models/wwu_animated_shadowlands_sha_six/wwu_anim_ss6_sha_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ss6_sha_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_ss6_sha_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_ss6_sha_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ss6_sha_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_ss6_sha_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ss6_night_fae_infantry"
+        file = "gfx/models/wwu_animated_shadowlands_sha_six/wwu_anim_ss6_night_fae_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ss6_night_fae_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ss6_night_fae_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ss6_night_fae_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ss6_night_fae_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ss6_night_fae_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ss6_night_fae_cavalry"
+        file = "gfx/models/wwu_animated_shadowlands_sha_six/wwu_anim_ss6_night_fae_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ss6_night_fae_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ss6_night_fae_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ss6_night_fae_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ss6_night_fae_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ss6_night_fae_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ss6_night_fae_artillery"
+        file = "gfx/models/wwu_animated_shadowlands_sha_six/wwu_anim_ss6_night_fae_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ss6_night_fae_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_ss6_night_fae_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_ss6_night_fae_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ss6_night_fae_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_ss6_night_fae_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ss6_kyrian_infantry"
+        file = "gfx/models/wwu_animated_shadowlands_sha_six/wwu_anim_ss6_kyrian_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ss6_kyrian_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ss6_kyrian_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ss6_kyrian_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ss6_kyrian_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ss6_kyrian_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ss6_kyrian_cavalry"
+        file = "gfx/models/wwu_animated_shadowlands_sha_six/wwu_anim_ss6_kyrian_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ss6_kyrian_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ss6_kyrian_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ss6_kyrian_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ss6_kyrian_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ss6_kyrian_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ss6_kyrian_artillery"
+        file = "gfx/models/wwu_animated_shadowlands_sha_six/wwu_anim_ss6_kyrian_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ss6_kyrian_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_ss6_kyrian_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_ss6_kyrian_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ss6_kyrian_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_ss6_kyrian_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ss6_maldraxxi_infantry"
+        file = "gfx/models/wwu_animated_shadowlands_sha_six/wwu_anim_ss6_maldraxxi_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ss6_maldraxxi_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ss6_maldraxxi_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ss6_maldraxxi_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ss6_maldraxxi_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ss6_maldraxxi_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ss6_maldraxxi_cavalry"
+        file = "gfx/models/wwu_animated_shadowlands_sha_six/wwu_anim_ss6_maldraxxi_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ss6_maldraxxi_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ss6_maldraxxi_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ss6_maldraxxi_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ss6_maldraxxi_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ss6_maldraxxi_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ss6_maldraxxi_artillery"
+        file = "gfx/models/wwu_animated_shadowlands_sha_six/wwu_anim_ss6_maldraxxi_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ss6_maldraxxi_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_ss6_maldraxxi_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_ss6_maldraxxi_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ss6_maldraxxi_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_ss6_maldraxxi_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ss6_venthyr_infantry"
+        file = "gfx/models/wwu_animated_shadowlands_sha_six/wwu_anim_ss6_venthyr_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ss6_venthyr_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ss6_venthyr_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ss6_venthyr_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ss6_venthyr_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ss6_venthyr_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ss6_venthyr_cavalry"
+        file = "gfx/models/wwu_animated_shadowlands_sha_six/wwu_anim_ss6_venthyr_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ss6_venthyr_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ss6_venthyr_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ss6_venthyr_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ss6_venthyr_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ss6_venthyr_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ss6_venthyr_artillery"
+        file = "gfx/models/wwu_animated_shadowlands_sha_six/wwu_anim_ss6_venthyr_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ss6_venthyr_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_ss6_venthyr_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_ss6_venthyr_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ss6_venthyr_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_ss6_venthyr_artillery_death" }
+    }
+}

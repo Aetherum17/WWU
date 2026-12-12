@@ -1,0 +1,32 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_worgen_arugal"
+        file = "gfx/models/wwu_animated_worgen/wwu_anim_worgen_arugal/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_worgen_arugal_idle" }
+        animation = { id = "walk" type = "wwu_anim_worgen_arugal_walk" }
+        animation = { id = "attack" type = "wwu_anim_worgen_arugal_attack" }
+        animation = { id = "retreat" type = "wwu_anim_worgen_arugal_retreat" }
+        animation = { id = "death" type = "wwu_anim_worgen_arugal_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_worgen_base_infantry"
+        file = "gfx/models/wwu_animated_worgen/wwu_anim_worgen_base_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_worgen_base_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_worgen_base_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_worgen_base_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_worgen_base_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_worgen_base_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_worgen_base_cavalry"
+        file = "gfx/models/wwu_animated_worgen/wwu_anim_worgen_base_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_worgen_base_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_worgen_base_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_worgen_base_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_worgen_base_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_worgen_base_cavalry_death" }
+    }
+}

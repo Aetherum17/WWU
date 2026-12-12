@@ -1,0 +1,57 @@
+wwu_centaur_kalimdor_maruuk_culture_maruuk_centaur_infantry = {
+    country_trigger = { primary_culture = culture_maruuk_centaur }
+    sprite_infantry = {
+        0 = wwu_anim_ckm_maruuk_infantry_INFANTRY_1
+        1 = wwu_anim_ckm_maruuk_infantry_INFANTRY_2
+        2 = wwu_anim_ckm_maruuk_infantry_INFANTRY_3
+        3 = wwu_anim_ckm_maruuk_infantry_INFANTRY_4
+    }
+}
+wwu_centaur_kalimdor_maruuk_culture_maruuk_centaur_cavalry = {
+    country_trigger = { primary_culture = culture_maruuk_centaur }
+    sprite_cavalry = {
+        0 = wwu_anim_ckm_maruuk_cavalry_CAVALRY_1
+        1 = wwu_anim_ckm_maruuk_cavalry_CAVALRY_2
+        2 = wwu_anim_ckm_maruuk_cavalry_CAVALRY_3
+        3 = wwu_anim_ckm_maruuk_cavalry_CAVALRY_4
+    }
+}
+wwu_centaur_kalimdor_maruuk_culture_maruuk_centaur_artillery = {
+    country_trigger = { primary_culture = culture_maruuk_centaur }
+    sprite_artillery = {
+        0 = wwu_anim_ckm_maruuk_artillery_ARTILLERY_1
+        1 = wwu_anim_ckm_maruuk_artillery_ARTILLERY_2
+        2 = wwu_anim_ckm_maruuk_artillery_ARTILLERY_3
+        3 = wwu_anim_ckm_maruuk_artillery_ARTILLERY_4
+    }
+}
+wwu_centaur_kalimdor_maruuk_centaur_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { centaur_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_ckm_kalimdor_infantry_INFANTRY_1
+        1 = wwu_anim_ckm_kalimdor_infantry_INFANTRY_2
+        2 = wwu_anim_ckm_kalimdor_infantry_INFANTRY_3
+        3 = wwu_anim_ckm_kalimdor_infantry_INFANTRY_4
+    }
+}
+wwu_centaur_kalimdor_maruuk_centaur_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { centaur_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_ckm_kalimdor_cavalry_CAVALRY_1
+        1 = wwu_anim_ckm_kalimdor_cavalry_CAVALRY_2
+        2 = wwu_anim_ckm_kalimdor_cavalry_CAVALRY_3
+        3 = wwu_anim_ckm_kalimdor_cavalry_CAVALRY_4
+    }
+}
+wwu_centaur_kalimdor_maruuk_centaur_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { centaur_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_ckm_kalimdor_artillery_ARTILLERY_1
+        1 = wwu_anim_ckm_kalimdor_artillery_ARTILLERY_2
+        2 = wwu_anim_ckm_kalimdor_artillery_ARTILLERY_3
+        3 = wwu_anim_ckm_kalimdor_artillery_ARTILLERY_4
+    }
+}

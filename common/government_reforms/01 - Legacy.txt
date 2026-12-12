@@ -545,16 +545,16 @@ silithid_lair_legacy = {
 the_military_state_forsaken_legacy = {
     icon = "crown"
 	legacy_government = yes # legacy_equivalent = despotic_monarchy_legacy
-    
+
     monarchy = yes
-  
+
 	ai = { factor = 1 }
-    
-    valid_for_new_country = yes   
-    allow_normal_conversion = yes 
-	allow_convert = yes           
-    
-	valid_for_nation_designer = yes
+
+    valid_for_new_country = no
+    allow_normal_conversion = no
+	allow_convert = no
+
+	valid_for_nation_designer = no
 	nation_designer_cost = 0
 }
 the_forsaken_legacy = {

@@ -1,0 +1,30 @@
+wwu_animated_goblin_goblin_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { goblin_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_gb_goblini_INFANTRY_1
+        1 = wwu_anim_gb_goblini_INFANTRY_2
+        2 = wwu_anim_gb_goblini_INFANTRY_3
+        3 = wwu_anim_gb_goblini_INFANTRY_4
+    }
+}
+wwu_animated_goblin_goblin_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { goblin_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_gb_goblinc_CAVALRY_1
+        1 = wwu_anim_gb_goblinc_CAVALRY_2
+        2 = wwu_anim_gb_goblinc_CAVALRY_3
+        3 = wwu_anim_gb_goblinc_CAVALRY_4
+    }
+}
+wwu_animated_goblin_goblin_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { goblin_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_gb_goblina_ARTILLERY_1
+        1 = wwu_anim_gb_goblina_ARTILLERY_2
+        2 = wwu_anim_gb_goblina_ARTILLERY_3
+        3 = wwu_anim_gb_goblina_ARTILLERY_4
+    }
+}

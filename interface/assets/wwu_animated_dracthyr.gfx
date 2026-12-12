@@ -1,0 +1,32 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_dracthyr_infantry"
+        file = "gfx/models/wwu_animated_dracthyr/wwu_anim_dracthyr_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dracthyr_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_dracthyr_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_dracthyr_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dracthyr_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_dracthyr_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dracthyr_cavalry"
+        file = "gfx/models/wwu_animated_dracthyr/wwu_anim_dracthyr_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dracthyr_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_dracthyr_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_dracthyr_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dracthyr_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_dracthyr_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dracthyr_artillery"
+        file = "gfx/models/wwu_animated_dracthyr/wwu_anim_dracthyr_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dracthyr_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_dracthyr_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_dracthyr_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dracthyr_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_dracthyr_artillery_death" }
+    }
+}

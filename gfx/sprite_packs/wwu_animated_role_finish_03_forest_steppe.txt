@@ -1,0 +1,213 @@
+wwu_role_finish_03_forest_steppe_centaur_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { centaur_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_kalimdor_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_kalimdor_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_kalimdor_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_kalimdor_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_culture_maruuk_centaur_artillery = {
+    country_trigger = { primary_culture = culture_maruuk_centaur }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_maruuk_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_maruuk_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_maruuk_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_maruuk_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_haranir_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { haranir_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_haranir_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_haranir_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_haranir_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_haranir_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_faldorei_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { faldorei_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_faldorei_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_faldorei_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_faldorei_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_faldorei_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_hozen_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { hozen_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_hozen_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_hozen_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_hozen_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_hozen_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_mountain_hozen_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { mountain_hozen_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_hozen_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_hozen_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_hozen_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_hozen_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_jinyu_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { jinyu_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_HEX_artillery = {
+    country_trigger = { tag = HEX }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_haranir_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_haranir_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_haranir_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_haranir_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_FAL_artillery = {
+    country_trigger = { tag = FAL }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_faldorei_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_faldorei_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_faldorei_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_faldorei_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_P68_artillery = {
+    country_trigger = { tag = P68 }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_hozen_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_hozen_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_hozen_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_hozen_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_KUN_artillery = {
+    country_trigger = { tag = KUN }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_hozen_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_hozen_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_hozen_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_hozen_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_NOK_artillery = {
+    country_trigger = { tag = NOK }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_hozen_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_hozen_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_hozen_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_hozen_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_P69_artillery = {
+    country_trigger = { tag = P69 }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_hozen_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_hozen_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_hozen_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_hozen_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_HZS_artillery = {
+    country_trigger = { tag = HZS }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_hozen_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_hozen_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_hozen_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_hozen_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_HZL_artillery = {
+    country_trigger = { tag = HZL }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_hozen_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_hozen_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_hozen_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_hozen_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_HZQ_artillery = {
+    country_trigger = { tag = HZQ }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_hozen_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_hozen_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_hozen_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_hozen_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_HZU_artillery = {
+    country_trigger = { tag = HZU }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_hozen_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_hozen_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_hozen_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_hozen_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_P94_artillery = {
+    country_trigger = { tag = P94 }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_hozen_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_hozen_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_hozen_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_hozen_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_P82_artillery = {
+    country_trigger = { tag = P82 }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_P95_artillery = {
+    country_trigger = { tag = P95 }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_P70_artillery = {
+    country_trigger = { tag = P70 }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_RZF_artillery = {
+    country_trigger = { tag = RZF }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_4
+    }
+}
+wwu_role_finish_03_forest_steppe_WAE_artillery = {
+    country_trigger = { tag = WAE }
+    sprite_artillery = {
+        0 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_1
+        1 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_2
+        2 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_3
+        3 = wwu_anim_rf3_jinyu_artillery_ARTILLERY_4
+    }
+}

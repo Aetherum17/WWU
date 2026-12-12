@@ -1,0 +1,24 @@
+wwu_animated_human_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = {
+        alterac_gfx
+        argent_crusader_gfx
+        bandit_gfx
+        dalaran_gfx
+        gilneas_gfx
+        human_gfx
+        kul_tiran_gfx
+        lordaeron_gfx
+        pirate_gfx
+        scarlet_crusader_gfx
+        silver_hand_gfx
+        stormwind_gfx
+        stromgarde_gfx
+    }
+    sprite_artillery = {
+        0 = wwu_animated_human_artillery_1
+        1 = wwu_animated_human_artillery_2
+        2 = wwu_animated_human_artillery_3
+        3 = wwu_animated_human_artillery_4
+    }
+}

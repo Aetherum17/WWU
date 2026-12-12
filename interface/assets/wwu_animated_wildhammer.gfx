@@ -1,0 +1,32 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_wildhammer_raider"
+        file = "gfx/models/wwu_animated_wildhammer/wwu_anim_wildhammer_raider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_wildhammer_raider_idle" }
+        animation = { id = "walk" type = "wwu_anim_wildhammer_raider_walk" }
+        animation = { id = "attack" type = "wwu_anim_wildhammer_raider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_wildhammer_raider_retreat" }
+        animation = { id = "death" type = "wwu_anim_wildhammer_raider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_wildhammer_rider"
+        file = "gfx/models/wwu_animated_wildhammer/wwu_anim_wildhammer_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_wildhammer_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_wildhammer_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_wildhammer_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_wildhammer_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_wildhammer_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_wildhammer_gryphon"
+        file = "gfx/models/wwu_animated_wildhammer/wwu_anim_wildhammer_gryphon/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_wildhammer_gryphon_idle" }
+        animation = { id = "walk" type = "wwu_anim_wildhammer_gryphon_walk" }
+        animation = { id = "attack" type = "wwu_anim_wildhammer_gryphon_attack" }
+        animation = { id = "retreat" type = "wwu_anim_wildhammer_gryphon_retreat" }
+        animation = { id = "death" type = "wwu_anim_wildhammer_gryphon_death" }
+    }
+}

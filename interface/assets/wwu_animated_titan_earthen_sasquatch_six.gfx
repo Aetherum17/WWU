@@ -1,0 +1,212 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_tew_sasquatch_infantry"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_sasquatch_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_sasquatch_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_sasquatch_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_sasquatch_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_sasquatch_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_sasquatch_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tew_sasquatch_cavalry"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_sasquatch_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_sasquatch_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_sasquatch_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_sasquatch_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_sasquatch_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_sasquatch_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tew_sasquatch_artillery"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_sasquatch_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_sasquatch_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_sasquatch_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_sasquatch_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_sasquatch_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_sasquatch_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tew_algari_earthen_infantry"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_algari_earthen_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_algari_earthen_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_algari_earthen_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_algari_earthen_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_algari_earthen_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_algari_earthen_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tew_algari_earthen_rider"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_algari_earthen_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_algari_earthen_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_algari_earthen_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_algari_earthen_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_algari_earthen_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_algari_earthen_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tew_algari_earthen_mount"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_algari_earthen_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_algari_earthen_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_algari_earthen_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_algari_earthen_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_algari_earthen_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_algari_earthen_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tew_algari_earthen_artillery"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_algari_earthen_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_algari_earthen_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_algari_earthen_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_algari_earthen_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_algari_earthen_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_algari_earthen_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tew_desert_titan_infantry"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_desert_titan_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_desert_titan_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_desert_titan_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_desert_titan_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_desert_titan_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_desert_titan_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tew_desert_titan_cavalry"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_desert_titan_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_desert_titan_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_desert_titan_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_desert_titan_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_desert_titan_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_desert_titan_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tew_desert_titan_artillery"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_desert_titan_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_desert_titan_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_desert_titan_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_desert_titan_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_desert_titan_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_desert_titan_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tew_titan_infantry"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_titan_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_titan_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_titan_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_titan_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_titan_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_titan_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tew_titan_rider"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_titan_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_titan_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_titan_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_titan_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_titan_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_titan_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tew_titan_mount"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_titan_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_titan_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_titan_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_titan_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_titan_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_titan_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tew_titan_artillery"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_titan_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_titan_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_titan_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_titan_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_titan_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_titan_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tew_stone_titan_infantry"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_stone_titan_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_stone_titan_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_stone_titan_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_stone_titan_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_stone_titan_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_stone_titan_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tew_stone_titan_rider"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_stone_titan_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_stone_titan_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_stone_titan_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_stone_titan_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_stone_titan_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_stone_titan_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tew_stone_titan_mount"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_stone_titan_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_stone_titan_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_stone_titan_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_stone_titan_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_stone_titan_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_stone_titan_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tew_stone_titan_artillery"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_stone_titan_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_stone_titan_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_stone_titan_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_stone_titan_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_stone_titan_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_stone_titan_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tew_earthen_rider"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_earthen_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_earthen_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_earthen_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_earthen_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_earthen_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_earthen_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tew_earthen_mount"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_earthen_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_earthen_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_earthen_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_earthen_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_earthen_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_earthen_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tew_earthen_artillery"
+        file = "gfx/models/wwu_animated_titan_earthen_sasquatch_six/wwu_anim_tew_earthen_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tew_earthen_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_tew_earthen_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_tew_earthen_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tew_earthen_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_tew_earthen_artillery_death" }
+    }
+}

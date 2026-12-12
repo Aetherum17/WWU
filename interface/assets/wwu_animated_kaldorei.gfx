@@ -1,0 +1,62 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_kaldorei_sentinel"
+        file = "gfx/models/wwu_animated_kaldorei/wwu_anim_kaldorei_sentinel/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_kaldorei_sentinel_idle" }
+        animation = { id = "walk" type = "wwu_anim_kaldorei_sentinel_walk" }
+        animation = { id = "attack" type = "wwu_anim_kaldorei_sentinel_attack" }
+        animation = { id = "retreat" type = "wwu_anim_kaldorei_sentinel_retreat" }
+        animation = { id = "death" type = "wwu_anim_kaldorei_sentinel_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_kaldorei_sentinel_rider"
+        file = "gfx/models/wwu_animated_kaldorei/wwu_anim_kaldorei_sentinel_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_kaldorei_sentinel_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_kaldorei_sentinel_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_kaldorei_sentinel_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_kaldorei_sentinel_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_kaldorei_sentinel_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_kaldorei_bear"
+        file = "gfx/models/wwu_animated_kaldorei/wwu_anim_kaldorei_bear/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_kaldorei_bear_idle" }
+        animation = { id = "walk" type = "wwu_anim_kaldorei_bear_walk" }
+        animation = { id = "attack" type = "wwu_anim_kaldorei_bear_attack" }
+        animation = { id = "retreat" type = "wwu_anim_kaldorei_bear_retreat" }
+        animation = { id = "death" type = "wwu_anim_kaldorei_bear_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_kaldorei_feral_cat"
+        file = "gfx/models/wwu_animated_kaldorei/wwu_anim_kaldorei_feral_cat/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_kaldorei_feral_cat_idle" }
+        animation = { id = "walk" type = "wwu_anim_kaldorei_feral_cat_walk" }
+        animation = { id = "attack" type = "wwu_anim_kaldorei_feral_cat_attack" }
+        animation = { id = "retreat" type = "wwu_anim_kaldorei_feral_cat_retreat" }
+        animation = { id = "death" type = "wwu_anim_kaldorei_feral_cat_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_kaldorei_treant"
+        file = "gfx/models/wwu_animated_kaldorei/wwu_anim_kaldorei_treant/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_kaldorei_treant_idle" }
+        animation = { id = "walk" type = "wwu_anim_kaldorei_treant_walk" }
+        animation = { id = "attack" type = "wwu_anim_kaldorei_treant_attack" }
+        animation = { id = "retreat" type = "wwu_anim_kaldorei_treant_retreat" }
+        animation = { id = "death" type = "wwu_anim_kaldorei_treant_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_kaldorei_nightsaber"
+        file = "gfx/models/wwu_animated_kaldorei/wwu_anim_kaldorei_nightsaber/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_kaldorei_nightsaber_idle" }
+        animation = { id = "walk" type = "wwu_anim_kaldorei_nightsaber_walk" }
+        animation = { id = "attack" type = "wwu_anim_kaldorei_nightsaber_attack" }
+        animation = { id = "retreat" type = "wwu_anim_kaldorei_nightsaber_retreat" }
+        animation = { id = "death" type = "wwu_anim_kaldorei_nightsaber_death" }
+    }
+}

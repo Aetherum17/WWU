@@ -1,0 +1,92 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_dt_draeneii"
+        file = "gfx/models/wwu_animated_draenei_tuskarr/wwu_anim_dt_draeneii/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_draeneii_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_draeneii_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_draeneii_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_draeneii_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_draeneii_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_draeneic_rider"
+        file = "gfx/models/wwu_animated_draenei_tuskarr/wwu_anim_dt_draeneic_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_draeneic_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_draeneic_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_draeneic_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_draeneic_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_draeneic_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_draeneic"
+        file = "gfx/models/wwu_animated_draenei_tuskarr/wwu_anim_dt_draeneic/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_draeneic_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_draeneic_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_draeneic_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_draeneic_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_draeneic_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_draeneia"
+        file = "gfx/models/wwu_animated_draenei_tuskarr/wwu_anim_dt_draeneia/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_draeneia_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_draeneia_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_draeneia_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_draeneia_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_draeneia_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_tuskarri"
+        file = "gfx/models/wwu_animated_draenei_tuskarr/wwu_anim_dt_tuskarri/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_tuskarri_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_tuskarri_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_tuskarri_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_tuskarri_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_tuskarri_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_tuskarrc_rider"
+        file = "gfx/models/wwu_animated_draenei_tuskarr/wwu_anim_dt_tuskarrc_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_tuskarrc_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_tuskarrc_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_tuskarrc_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_tuskarrc_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_tuskarrc_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_tuskarrc"
+        file = "gfx/models/wwu_animated_draenei_tuskarr/wwu_anim_dt_tuskarrc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_tuskarrc_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_tuskarrc_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_tuskarrc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_tuskarrc_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_tuskarrc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_tuskarra_rider"
+        file = "gfx/models/wwu_animated_draenei_tuskarr/wwu_anim_dt_tuskarra_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_tuskarra_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_tuskarra_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_tuskarra_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_tuskarra_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_tuskarra_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_tuskarra"
+        file = "gfx/models/wwu_animated_draenei_tuskarr/wwu_anim_dt_tuskarra/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_tuskarra_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_tuskarra_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_tuskarra_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_tuskarra_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_tuskarra_death" }
+    }
+}

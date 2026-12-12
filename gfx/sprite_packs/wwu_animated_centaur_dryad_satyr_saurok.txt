@@ -1,0 +1,120 @@
+wwu_animated_centaur_dryad_satyr_saurok_centaur_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { centaur_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_cdss_centauri_INFANTRY_1
+        1 = wwu_anim_cdss_centauri_INFANTRY_2
+        2 = wwu_anim_cdss_centauri_INFANTRY_3
+        3 = wwu_anim_cdss_centauri_INFANTRY_4
+    }
+}
+wwu_animated_centaur_dryad_satyr_saurok_centaur_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { centaur_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_cdss_centaurc_CAVALRY_1
+        1 = wwu_anim_cdss_centaurc_CAVALRY_2
+        2 = wwu_anim_cdss_centaurc_CAVALRY_3
+        3 = wwu_anim_cdss_centaurc_CAVALRY_4
+    }
+}
+wwu_animated_centaur_dryad_satyr_saurok_centaur_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { centaur_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_cdss_mesh_demolisher_ARTILLERY_1
+        1 = wwu_anim_cdss_mesh_demolisher_ARTILLERY_2
+        2 = wwu_anim_cdss_mesh_demolisher_ARTILLERY_3
+        3 = wwu_anim_cdss_mesh_demolisher_ARTILLERY_4
+    }
+}
+wwu_animated_centaur_dryad_satyr_saurok_dryad_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { dryad_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_cdss_dryadi_INFANTRY_1
+        1 = wwu_anim_cdss_dryadi_INFANTRY_2
+        2 = wwu_anim_cdss_dryadi_INFANTRY_3
+        3 = wwu_anim_cdss_dryadi_INFANTRY_4
+    }
+}
+wwu_animated_centaur_dryad_satyr_saurok_dryad_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { dryad_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_cdss_dryadc_CAVALRY_1
+        1 = wwu_anim_cdss_dryadc_CAVALRY_2
+        2 = wwu_anim_cdss_dryadc_CAVALRY_3
+        3 = wwu_anim_cdss_dryadc_CAVALRY_4
+    }
+}
+wwu_animated_centaur_dryad_satyr_saurok_dryad_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { dryad_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_cdss_dryada_ARTILLERY_1
+        1 = wwu_anim_cdss_dryada_ARTILLERY_2
+        2 = wwu_anim_cdss_dryada_ARTILLERY_3
+        3 = wwu_anim_cdss_dryada_ARTILLERY_4
+    }
+}
+wwu_animated_centaur_dryad_satyr_saurok_satyr_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { satyr_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_cdss_satyri_INFANTRY_1
+        1 = wwu_anim_cdss_satyri_INFANTRY_2
+        2 = wwu_anim_cdss_satyri_INFANTRY_3
+        3 = wwu_anim_cdss_satyri_INFANTRY_4
+    }
+}
+wwu_animated_centaur_dryad_satyr_saurok_satyr_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { satyr_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_cdss_satyrc_CAVALRY_1
+        1 = wwu_anim_cdss_satyrc_CAVALRY_2
+        2 = wwu_anim_cdss_satyrc_CAVALRY_3
+        3 = wwu_anim_cdss_satyrc_CAVALRY_4
+    }
+}
+wwu_animated_centaur_dryad_satyr_saurok_satyr_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { satyr_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_cdss_demona_ARTILLERY_1
+        1 = wwu_anim_cdss_demona_ARTILLERY_2
+        2 = wwu_anim_cdss_demona_ARTILLERY_3
+        3 = wwu_anim_cdss_demona_ARTILLERY_4
+    }
+}
+wwu_animated_centaur_dryad_satyr_saurok_saurok_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { saurok_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_cdss_sauroki_INFANTRY_1
+        1 = wwu_anim_cdss_sauroki_INFANTRY_2
+        2 = wwu_anim_cdss_sauroki_INFANTRY_3
+        3 = wwu_anim_cdss_sauroki_INFANTRY_4
+    }
+}
+wwu_animated_centaur_dryad_satyr_saurok_saurok_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { saurok_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_cdss_saurokc_CAVALRY_1
+        1 = wwu_anim_cdss_saurokc_CAVALRY_2
+        2 = wwu_anim_cdss_saurokc_CAVALRY_3
+        3 = wwu_anim_cdss_saurokc_CAVALRY_4
+    }
+}
+wwu_animated_centaur_dryad_satyr_saurok_saurok_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { saurok_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_cdss_sauroka_ARTILLERY_1
+        1 = wwu_anim_cdss_sauroka_ARTILLERY_2
+        2 = wwu_anim_cdss_sauroka_ARTILLERY_3
+        3 = wwu_anim_cdss_sauroka_ARTILLERY_4
+    }
+}

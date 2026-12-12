@@ -1,0 +1,10 @@
+wwu_animated_forsaken_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { forsaken_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_forsaken_artillery_ARTILLERY_1
+        1 = wwu_anim_forsaken_artillery_ARTILLERY_2
+        2 = wwu_anim_forsaken_artillery_ARTILLERY_3
+        3 = wwu_anim_forsaken_artillery_ARTILLERY_4
+    }
+}

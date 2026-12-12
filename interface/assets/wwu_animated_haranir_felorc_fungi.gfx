@@ -1,0 +1,122 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_hff_haranir_infantry"
+        file = "gfx/models/wwu_animated_haranir_felorc_fungi/wwu_anim_hff_haranir_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_hff_haranir_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_hff_haranir_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_hff_haranir_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_hff_haranir_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_hff_haranir_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_hff_haranir_rider"
+        file = "gfx/models/wwu_animated_haranir_felorc_fungi/wwu_anim_hff_haranir_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_hff_haranir_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_hff_haranir_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_hff_haranir_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_hff_haranir_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_hff_haranir_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_hff_haranir_mount"
+        file = "gfx/models/wwu_animated_haranir_felorc_fungi/wwu_anim_hff_haranir_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_hff_haranir_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_hff_haranir_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_hff_haranir_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_hff_haranir_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_hff_haranir_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_hff_haranir_artillery"
+        file = "gfx/models/wwu_animated_haranir_felorc_fungi/wwu_anim_hff_haranir_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_hff_haranir_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_hff_haranir_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_hff_haranir_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_hff_haranir_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_hff_haranir_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_hff_felorc_infantry"
+        file = "gfx/models/wwu_animated_haranir_felorc_fungi/wwu_anim_hff_felorc_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_hff_felorc_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_hff_felorc_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_hff_felorc_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_hff_felorc_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_hff_felorc_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_hff_felorc_rider"
+        file = "gfx/models/wwu_animated_haranir_felorc_fungi/wwu_anim_hff_felorc_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_hff_felorc_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_hff_felorc_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_hff_felorc_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_hff_felorc_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_hff_felorc_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_hff_felorc_mount"
+        file = "gfx/models/wwu_animated_haranir_felorc_fungi/wwu_anim_hff_felorc_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_hff_felorc_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_hff_felorc_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_hff_felorc_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_hff_felorc_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_hff_felorc_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_hff_felorc_artillery"
+        file = "gfx/models/wwu_animated_haranir_felorc_fungi/wwu_anim_hff_felorc_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_hff_felorc_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_hff_felorc_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_hff_felorc_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_hff_felorc_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_hff_felorc_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_hff_fungarian_infantry"
+        file = "gfx/models/wwu_animated_haranir_felorc_fungi/wwu_anim_hff_fungarian_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_hff_fungarian_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_hff_fungarian_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_hff_fungarian_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_hff_fungarian_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_hff_fungarian_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_hff_sporeling_infantry"
+        file = "gfx/models/wwu_animated_haranir_felorc_fungi/wwu_anim_hff_sporeling_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_hff_sporeling_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_hff_sporeling_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_hff_sporeling_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_hff_sporeling_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_hff_sporeling_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_hff_sporebat_cavalry"
+        file = "gfx/models/wwu_animated_haranir_felorc_fungi/wwu_anim_hff_sporebat_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_hff_sporebat_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_hff_sporebat_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_hff_sporebat_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_hff_sporebat_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_hff_sporebat_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_hff_fungal_giant"
+        file = "gfx/models/wwu_animated_haranir_felorc_fungi/wwu_anim_hff_fungal_giant/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_hff_fungal_giant_idle" }
+        animation = { id = "walk" type = "wwu_anim_hff_fungal_giant_walk" }
+        animation = { id = "attack" type = "wwu_anim_hff_fungal_giant_attack" }
+        animation = { id = "retreat" type = "wwu_anim_hff_fungal_giant_retreat" }
+        animation = { id = "death" type = "wwu_anim_hff_fungal_giant_death" }
+    }
+}

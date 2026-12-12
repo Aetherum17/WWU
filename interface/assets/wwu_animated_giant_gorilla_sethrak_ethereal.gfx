@@ -1,0 +1,122 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_ggse_ethereali"
+        file = "gfx/models/wwu_animated_giant_gorilla_sethrak_ethereal/wwu_anim_ggse_ethereali/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ggse_ethereali_idle" }
+        animation = { id = "walk" type = "wwu_anim_ggse_ethereali_walk" }
+        animation = { id = "attack" type = "wwu_anim_ggse_ethereali_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ggse_ethereali_retreat" }
+        animation = { id = "death" type = "wwu_anim_ggse_ethereali_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ggse_etherealc"
+        file = "gfx/models/wwu_animated_giant_gorilla_sethrak_ethereal/wwu_anim_ggse_etherealc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ggse_etherealc_idle" }
+        animation = { id = "walk" type = "wwu_anim_ggse_etherealc_walk" }
+        animation = { id = "attack" type = "wwu_anim_ggse_etherealc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ggse_etherealc_retreat" }
+        animation = { id = "death" type = "wwu_anim_ggse_etherealc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ggse_ethereala"
+        file = "gfx/models/wwu_animated_giant_gorilla_sethrak_ethereal/wwu_anim_ggse_ethereala/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ggse_ethereala_idle" }
+        animation = { id = "walk" type = "wwu_anim_ggse_ethereala_walk" }
+        animation = { id = "attack" type = "wwu_anim_ggse_ethereala_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ggse_ethereala_retreat" }
+        animation = { id = "death" type = "wwu_anim_ggse_ethereala_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ggse_sea_gianti"
+        file = "gfx/models/wwu_animated_giant_gorilla_sethrak_ethereal/wwu_anim_ggse_sea_gianti/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ggse_sea_gianti_idle" }
+        animation = { id = "walk" type = "wwu_anim_ggse_sea_gianti_walk" }
+        animation = { id = "attack" type = "wwu_anim_ggse_sea_gianti_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ggse_sea_gianti_retreat" }
+        animation = { id = "death" type = "wwu_anim_ggse_sea_gianti_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ggse_sea_giantc"
+        file = "gfx/models/wwu_animated_giant_gorilla_sethrak_ethereal/wwu_anim_ggse_sea_giantc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ggse_sea_giantc_idle" }
+        animation = { id = "walk" type = "wwu_anim_ggse_sea_giantc_walk" }
+        animation = { id = "attack" type = "wwu_anim_ggse_sea_giantc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ggse_sea_giantc_retreat" }
+        animation = { id = "death" type = "wwu_anim_ggse_sea_giantc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ggse_sea_gianta"
+        file = "gfx/models/wwu_animated_giant_gorilla_sethrak_ethereal/wwu_anim_ggse_sea_gianta/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ggse_sea_gianta_idle" }
+        animation = { id = "walk" type = "wwu_anim_ggse_sea_gianta_walk" }
+        animation = { id = "attack" type = "wwu_anim_ggse_sea_gianta_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ggse_sea_gianta_retreat" }
+        animation = { id = "death" type = "wwu_anim_ggse_sea_gianta_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ggse_gorillai"
+        file = "gfx/models/wwu_animated_giant_gorilla_sethrak_ethereal/wwu_anim_ggse_gorillai/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ggse_gorillai_idle" }
+        animation = { id = "walk" type = "wwu_anim_ggse_gorillai_walk" }
+        animation = { id = "attack" type = "wwu_anim_ggse_gorillai_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ggse_gorillai_retreat" }
+        animation = { id = "death" type = "wwu_anim_ggse_gorillai_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ggse_gorillac"
+        file = "gfx/models/wwu_animated_giant_gorilla_sethrak_ethereal/wwu_anim_ggse_gorillac/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ggse_gorillac_idle" }
+        animation = { id = "walk" type = "wwu_anim_ggse_gorillac_walk" }
+        animation = { id = "attack" type = "wwu_anim_ggse_gorillac_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ggse_gorillac_retreat" }
+        animation = { id = "death" type = "wwu_anim_ggse_gorillac_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ggse_gorillaa"
+        file = "gfx/models/wwu_animated_giant_gorilla_sethrak_ethereal/wwu_anim_ggse_gorillaa/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ggse_gorillaa_idle" }
+        animation = { id = "walk" type = "wwu_anim_ggse_gorillaa_walk" }
+        animation = { id = "attack" type = "wwu_anim_ggse_gorillaa_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ggse_gorillaa_retreat" }
+        animation = { id = "death" type = "wwu_anim_ggse_gorillaa_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ggse_sethraki"
+        file = "gfx/models/wwu_animated_giant_gorilla_sethrak_ethereal/wwu_anim_ggse_sethraki/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ggse_sethraki_idle" }
+        animation = { id = "walk" type = "wwu_anim_ggse_sethraki_walk" }
+        animation = { id = "attack" type = "wwu_anim_ggse_sethraki_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ggse_sethraki_retreat" }
+        animation = { id = "death" type = "wwu_anim_ggse_sethraki_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ggse_sethrakc"
+        file = "gfx/models/wwu_animated_giant_gorilla_sethrak_ethereal/wwu_anim_ggse_sethrakc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ggse_sethrakc_idle" }
+        animation = { id = "walk" type = "wwu_anim_ggse_sethrakc_walk" }
+        animation = { id = "attack" type = "wwu_anim_ggse_sethrakc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ggse_sethrakc_retreat" }
+        animation = { id = "death" type = "wwu_anim_ggse_sethrakc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ggse_mesh_serpentine_cannon"
+        file = "gfx/models/wwu_animated_giant_gorilla_sethrak_ethereal/wwu_anim_ggse_mesh_serpentine_cannon/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ggse_mesh_serpentine_cannon_idle" }
+        animation = { id = "walk" type = "wwu_anim_ggse_mesh_serpentine_cannon_walk" }
+        animation = { id = "attack" type = "wwu_anim_ggse_mesh_serpentine_cannon_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ggse_mesh_serpentine_cannon_retreat" }
+        animation = { id = "death" type = "wwu_anim_ggse_mesh_serpentine_cannon_death" }
+    }
+}

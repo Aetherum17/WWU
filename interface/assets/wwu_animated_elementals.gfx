@@ -1,0 +1,122 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_el_water_elementali"
+        file = "gfx/models/wwu_animated_elementals/wwu_anim_el_water_elementali/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_el_water_elementali_idle" }
+        animation = { id = "walk" type = "wwu_anim_el_water_elementali_walk" }
+        animation = { id = "attack" type = "wwu_anim_el_water_elementali_attack" }
+        animation = { id = "retreat" type = "wwu_anim_el_water_elementali_retreat" }
+        animation = { id = "death" type = "wwu_anim_el_water_elementali_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_el_water_elementalc"
+        file = "gfx/models/wwu_animated_elementals/wwu_anim_el_water_elementalc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_el_water_elementalc_idle" }
+        animation = { id = "walk" type = "wwu_anim_el_water_elementalc_walk" }
+        animation = { id = "attack" type = "wwu_anim_el_water_elementalc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_el_water_elementalc_retreat" }
+        animation = { id = "death" type = "wwu_anim_el_water_elementalc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_el_water_elementala"
+        file = "gfx/models/wwu_animated_elementals/wwu_anim_el_water_elementala/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_el_water_elementala_idle" }
+        animation = { id = "walk" type = "wwu_anim_el_water_elementala_walk" }
+        animation = { id = "attack" type = "wwu_anim_el_water_elementala_attack" }
+        animation = { id = "retreat" type = "wwu_anim_el_water_elementala_retreat" }
+        animation = { id = "death" type = "wwu_anim_el_water_elementala_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_el_fire_elementali"
+        file = "gfx/models/wwu_animated_elementals/wwu_anim_el_fire_elementali/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_el_fire_elementali_idle" }
+        animation = { id = "walk" type = "wwu_anim_el_fire_elementali_walk" }
+        animation = { id = "attack" type = "wwu_anim_el_fire_elementali_attack" }
+        animation = { id = "retreat" type = "wwu_anim_el_fire_elementali_retreat" }
+        animation = { id = "death" type = "wwu_anim_el_fire_elementali_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_el_fire_elementalc"
+        file = "gfx/models/wwu_animated_elementals/wwu_anim_el_fire_elementalc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_el_fire_elementalc_idle" }
+        animation = { id = "walk" type = "wwu_anim_el_fire_elementalc_walk" }
+        animation = { id = "attack" type = "wwu_anim_el_fire_elementalc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_el_fire_elementalc_retreat" }
+        animation = { id = "death" type = "wwu_anim_el_fire_elementalc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_el_fire_elementala"
+        file = "gfx/models/wwu_animated_elementals/wwu_anim_el_fire_elementala/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_el_fire_elementala_idle" }
+        animation = { id = "walk" type = "wwu_anim_el_fire_elementala_walk" }
+        animation = { id = "attack" type = "wwu_anim_el_fire_elementala_attack" }
+        animation = { id = "retreat" type = "wwu_anim_el_fire_elementala_retreat" }
+        animation = { id = "death" type = "wwu_anim_el_fire_elementala_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_el_earth_elementali"
+        file = "gfx/models/wwu_animated_elementals/wwu_anim_el_earth_elementali/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_el_earth_elementali_idle" }
+        animation = { id = "walk" type = "wwu_anim_el_earth_elementali_walk" }
+        animation = { id = "attack" type = "wwu_anim_el_earth_elementali_attack" }
+        animation = { id = "retreat" type = "wwu_anim_el_earth_elementali_retreat" }
+        animation = { id = "death" type = "wwu_anim_el_earth_elementali_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_el_earth_elementalc"
+        file = "gfx/models/wwu_animated_elementals/wwu_anim_el_earth_elementalc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_el_earth_elementalc_idle" }
+        animation = { id = "walk" type = "wwu_anim_el_earth_elementalc_walk" }
+        animation = { id = "attack" type = "wwu_anim_el_earth_elementalc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_el_earth_elementalc_retreat" }
+        animation = { id = "death" type = "wwu_anim_el_earth_elementalc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_el_earth_elementala"
+        file = "gfx/models/wwu_animated_elementals/wwu_anim_el_earth_elementala/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_el_earth_elementala_idle" }
+        animation = { id = "walk" type = "wwu_anim_el_earth_elementala_walk" }
+        animation = { id = "attack" type = "wwu_anim_el_earth_elementala_attack" }
+        animation = { id = "retreat" type = "wwu_anim_el_earth_elementala_retreat" }
+        animation = { id = "death" type = "wwu_anim_el_earth_elementala_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_el_wind_elementali"
+        file = "gfx/models/wwu_animated_elementals/wwu_anim_el_wind_elementali/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_el_wind_elementali_idle" }
+        animation = { id = "walk" type = "wwu_anim_el_wind_elementali_walk" }
+        animation = { id = "attack" type = "wwu_anim_el_wind_elementali_attack" }
+        animation = { id = "retreat" type = "wwu_anim_el_wind_elementali_retreat" }
+        animation = { id = "death" type = "wwu_anim_el_wind_elementali_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_el_wind_elementalc"
+        file = "gfx/models/wwu_animated_elementals/wwu_anim_el_wind_elementalc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_el_wind_elementalc_idle" }
+        animation = { id = "walk" type = "wwu_anim_el_wind_elementalc_walk" }
+        animation = { id = "attack" type = "wwu_anim_el_wind_elementalc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_el_wind_elementalc_retreat" }
+        animation = { id = "death" type = "wwu_anim_el_wind_elementalc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_el_wind_elementala"
+        file = "gfx/models/wwu_animated_elementals/wwu_anim_el_wind_elementala/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_el_wind_elementala_idle" }
+        animation = { id = "walk" type = "wwu_anim_el_wind_elementala_walk" }
+        animation = { id = "attack" type = "wwu_anim_el_wind_elementala_attack" }
+        animation = { id = "retreat" type = "wwu_anim_el_wind_elementala_retreat" }
+        animation = { id = "death" type = "wwu_anim_el_wind_elementala_death" }
+    }
+}

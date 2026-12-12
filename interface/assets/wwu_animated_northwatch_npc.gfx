@@ -1,0 +1,32 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_nwg_infantry"
+        file = "gfx/models/wwu_animated_northwatch_npc/wwu_anim_nwg_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_nwg_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_nwg_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_nwg_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_nwg_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_nwg_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_nwg_rider"
+        file = "gfx/models/wwu_animated_northwatch_npc/wwu_anim_nwg_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_nwg_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_nwg_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_nwg_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_nwg_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_nwg_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_nwg_mount"
+        file = "gfx/models/wwu_animated_northwatch_npc/wwu_anim_nwg_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_nwg_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_nwg_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_nwg_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_nwg_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_nwg_mount_death" }
+    }
+}

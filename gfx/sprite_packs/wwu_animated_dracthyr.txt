@@ -1,0 +1,30 @@
+wwu_animated_dracthyr_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { dracthyr_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_dracthyr_infantry_INFANTRY_1
+        1 = wwu_anim_dracthyr_infantry_INFANTRY_2
+        2 = wwu_anim_dracthyr_infantry_INFANTRY_3
+        3 = wwu_anim_dracthyr_infantry_INFANTRY_4
+    }
+}
+wwu_animated_dracthyr_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { dracthyr_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_dracthyr_cavalry_CAVALRY_1
+        1 = wwu_anim_dracthyr_cavalry_CAVALRY_2
+        2 = wwu_anim_dracthyr_cavalry_CAVALRY_3
+        3 = wwu_anim_dracthyr_cavalry_CAVALRY_4
+    }
+}
+wwu_animated_dracthyr_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { dracthyr_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_dracthyr_artillery_ARTILLERY_1
+        1 = wwu_anim_dracthyr_artillery_ARTILLERY_2
+        2 = wwu_anim_dracthyr_artillery_ARTILLERY_3
+        3 = wwu_anim_dracthyr_artillery_ARTILLERY_4
+    }
+}

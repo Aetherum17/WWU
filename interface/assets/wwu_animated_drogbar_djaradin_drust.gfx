@@ -1,0 +1,102 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_ddd_drogbar_infantry"
+        file = "gfx/models/wwu_animated_drogbar_djaradin_drust/wwu_anim_ddd_drogbar_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ddd_drogbar_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ddd_drogbar_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ddd_drogbar_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ddd_drogbar_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ddd_drogbar_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ddd_drogbar_cavalry"
+        file = "gfx/models/wwu_animated_drogbar_djaradin_drust/wwu_anim_ddd_drogbar_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ddd_drogbar_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ddd_drogbar_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ddd_drogbar_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ddd_drogbar_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ddd_drogbar_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ddd_drogbar_artillery"
+        file = "gfx/models/wwu_animated_drogbar_djaradin_drust/wwu_anim_ddd_drogbar_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ddd_drogbar_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_ddd_drogbar_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_ddd_drogbar_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ddd_drogbar_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_ddd_drogbar_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ddd_djaradin_infantry"
+        file = "gfx/models/wwu_animated_drogbar_djaradin_drust/wwu_anim_ddd_djaradin_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ddd_djaradin_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ddd_djaradin_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ddd_djaradin_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ddd_djaradin_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ddd_djaradin_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ddd_djaradin_rider"
+        file = "gfx/models/wwu_animated_drogbar_djaradin_drust/wwu_anim_ddd_djaradin_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ddd_djaradin_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_ddd_djaradin_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_ddd_djaradin_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ddd_djaradin_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_ddd_djaradin_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ddd_djaradin_mount"
+        file = "gfx/models/wwu_animated_drogbar_djaradin_drust/wwu_anim_ddd_djaradin_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ddd_djaradin_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_ddd_djaradin_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_ddd_djaradin_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ddd_djaradin_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_ddd_djaradin_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ddd_djaradin_artillery"
+        file = "gfx/models/wwu_animated_drogbar_djaradin_drust/wwu_anim_ddd_djaradin_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ddd_djaradin_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_ddd_djaradin_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_ddd_djaradin_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ddd_djaradin_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_ddd_djaradin_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ddd_drust_infantry"
+        file = "gfx/models/wwu_animated_drogbar_djaradin_drust/wwu_anim_ddd_drust_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ddd_drust_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ddd_drust_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ddd_drust_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ddd_drust_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ddd_drust_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ddd_drust_cavalry"
+        file = "gfx/models/wwu_animated_drogbar_djaradin_drust/wwu_anim_ddd_drust_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ddd_drust_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ddd_drust_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ddd_drust_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ddd_drust_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ddd_drust_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ddd_drust_artillery"
+        file = "gfx/models/wwu_animated_drogbar_djaradin_drust/wwu_anim_ddd_drust_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ddd_drust_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_ddd_drust_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_ddd_drust_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ddd_drust_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_ddd_drust_artillery_death" }
+    }
+}

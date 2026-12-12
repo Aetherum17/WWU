@@ -6,7 +6,7 @@ wwu_cultural_specialist_earth_elemental_1 = {
     cavalry_weight = 1.0
     artillery_weight = 0.0
     cost_modifier = 1.5
-	sprites = { sprite_pack_earth_elemental }
+	sprites = { wwu_mercenary_earth_elemental }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -21,7 +21,7 @@ wwu_cultural_specialist_earth_elemental_2 = {
     cavalry_weight = 1.0
     artillery_weight = 0.0
     cost_modifier = 1.25
-	sprites = { sprite_pack_earth_elemental }
+	sprites = { wwu_mercenary_earth_elemental }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -36,7 +36,7 @@ wwu_cultural_specialist_earth_elemental_3 = {
     cavalry_weight = 1.0
     artillery_weight = 0.0
     cost_modifier = 1.0
-	sprites = { sprite_pack_earth_elemental }
+	sprites = { wwu_mercenary_earth_elemental }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes

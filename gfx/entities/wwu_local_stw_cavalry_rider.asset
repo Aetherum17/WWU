@@ -1,0 +1,12 @@
+entity = {
+    name = "wwu_local_stw_cavalry_rider"
+    pdxmesh = "wwu_local_stw_cavalry_rider"
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+    state = { name = "ready" animation = "ready" }
+    state = { name = "defend" animation = "defend" }
+}

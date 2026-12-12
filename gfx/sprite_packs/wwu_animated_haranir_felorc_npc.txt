@@ -1,0 +1,74 @@
+wwu_haranir_felorc_npc_haranir_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { haranir_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_hfn_haranir_infantry_INFANTRY_1
+        1 = wwu_anim_hfn_haranir_infantry_INFANTRY_2
+        2 = wwu_anim_hfn_haranir_infantry_INFANTRY_3
+        3 = wwu_anim_hfn_haranir_infantry_INFANTRY_4
+    }
+}
+wwu_haranir_felorc_npc_haranir_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { haranir_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_hfn_haranir_mount_CAVALRY_1
+        1 = wwu_anim_hfn_haranir_mount_CAVALRY_2
+        2 = wwu_anim_hfn_haranir_mount_CAVALRY_3
+        3 = wwu_anim_hfn_haranir_mount_CAVALRY_4
+    }
+}
+wwu_haranir_felorc_npc_B89_infantry = {
+    country_trigger = { tag = B89 }
+    sprite_infantry = {
+        0 = wwu_anim_hfn_felorc_infantry_INFANTRY_1
+        1 = wwu_anim_hfn_felorc_infantry_INFANTRY_2
+        2 = wwu_anim_hfn_felorc_infantry_INFANTRY_3
+        3 = wwu_anim_hfn_felorc_infantry_INFANTRY_4
+    }
+}
+wwu_haranir_felorc_npc_B89_cavalry = {
+    country_trigger = { tag = B89 }
+    sprite_cavalry = {
+        0 = wwu_anim_hfn_felorc_mount_CAVALRY_1
+        1 = wwu_anim_hfn_felorc_mount_CAVALRY_2
+        2 = wwu_anim_hfn_felorc_mount_CAVALRY_3
+        3 = wwu_anim_hfn_felorc_mount_CAVALRY_4
+    }
+}
+wwu_haranir_felorc_npc_B95_infantry = {
+    country_trigger = { tag = B95 }
+    sprite_infantry = {
+        0 = wwu_anim_hfn_felorc_infantry_INFANTRY_1
+        1 = wwu_anim_hfn_felorc_infantry_INFANTRY_2
+        2 = wwu_anim_hfn_felorc_infantry_INFANTRY_3
+        3 = wwu_anim_hfn_felorc_infantry_INFANTRY_4
+    }
+}
+wwu_haranir_felorc_npc_B95_cavalry = {
+    country_trigger = { tag = B95 }
+    sprite_cavalry = {
+        0 = wwu_anim_hfn_felorc_mount_CAVALRY_1
+        1 = wwu_anim_hfn_felorc_mount_CAVALRY_2
+        2 = wwu_anim_hfn_felorc_mount_CAVALRY_3
+        3 = wwu_anim_hfn_felorc_mount_CAVALRY_4
+    }
+}
+wwu_haranir_felorc_npc_F48_infantry = {
+    country_trigger = { tag = F48 }
+    sprite_infantry = {
+        0 = wwu_anim_hfn_felorc_infantry_INFANTRY_1
+        1 = wwu_anim_hfn_felorc_infantry_INFANTRY_2
+        2 = wwu_anim_hfn_felorc_infantry_INFANTRY_3
+        3 = wwu_anim_hfn_felorc_infantry_INFANTRY_4
+    }
+}
+wwu_haranir_felorc_npc_F48_cavalry = {
+    country_trigger = { tag = F48 }
+    sprite_cavalry = {
+        0 = wwu_anim_hfn_felorc_mount_CAVALRY_1
+        1 = wwu_anim_hfn_felorc_mount_CAVALRY_2
+        2 = wwu_anim_hfn_felorc_mount_CAVALRY_3
+        3 = wwu_anim_hfn_felorc_mount_CAVALRY_4
+    }
+}

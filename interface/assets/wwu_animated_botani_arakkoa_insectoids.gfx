@@ -1,0 +1,122 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_bai_arakkoai"
+        file = "gfx/models/wwu_animated_botani_arakkoa_insectoids/wwu_anim_bai_arakkoai/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_bai_arakkoai_idle" }
+        animation = { id = "walk" type = "wwu_anim_bai_arakkoai_walk" }
+        animation = { id = "attack" type = "wwu_anim_bai_arakkoai_attack" }
+        animation = { id = "retreat" type = "wwu_anim_bai_arakkoai_retreat" }
+        animation = { id = "death" type = "wwu_anim_bai_arakkoai_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_bai_arakkoac"
+        file = "gfx/models/wwu_animated_botani_arakkoa_insectoids/wwu_anim_bai_arakkoac/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_bai_arakkoac_idle" }
+        animation = { id = "walk" type = "wwu_anim_bai_arakkoac_walk" }
+        animation = { id = "attack" type = "wwu_anim_bai_arakkoac_attack" }
+        animation = { id = "retreat" type = "wwu_anim_bai_arakkoac_retreat" }
+        animation = { id = "death" type = "wwu_anim_bai_arakkoac_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_bai_arakkoaa"
+        file = "gfx/models/wwu_animated_botani_arakkoa_insectoids/wwu_anim_bai_arakkoaa/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_bai_arakkoaa_idle" }
+        animation = { id = "walk" type = "wwu_anim_bai_arakkoaa_walk" }
+        animation = { id = "attack" type = "wwu_anim_bai_arakkoaa_attack" }
+        animation = { id = "retreat" type = "wwu_anim_bai_arakkoaa_retreat" }
+        animation = { id = "death" type = "wwu_anim_bai_arakkoaa_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_bai_botanii"
+        file = "gfx/models/wwu_animated_botani_arakkoa_insectoids/wwu_anim_bai_botanii/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_bai_botanii_idle" }
+        animation = { id = "walk" type = "wwu_anim_bai_botanii_walk" }
+        animation = { id = "attack" type = "wwu_anim_bai_botanii_attack" }
+        animation = { id = "retreat" type = "wwu_anim_bai_botanii_retreat" }
+        animation = { id = "death" type = "wwu_anim_bai_botanii_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_bai_botanic"
+        file = "gfx/models/wwu_animated_botani_arakkoa_insectoids/wwu_anim_bai_botanic/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_bai_botanic_idle" }
+        animation = { id = "walk" type = "wwu_anim_bai_botanic_walk" }
+        animation = { id = "attack" type = "wwu_anim_bai_botanic_attack" }
+        animation = { id = "retreat" type = "wwu_anim_bai_botanic_retreat" }
+        animation = { id = "death" type = "wwu_anim_bai_botanic_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_bai_botania"
+        file = "gfx/models/wwu_animated_botani_arakkoa_insectoids/wwu_anim_bai_botania/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_bai_botania_idle" }
+        animation = { id = "walk" type = "wwu_anim_bai_botania_walk" }
+        animation = { id = "attack" type = "wwu_anim_bai_botania_attack" }
+        animation = { id = "retreat" type = "wwu_anim_bai_botania_retreat" }
+        animation = { id = "death" type = "wwu_anim_bai_botania_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_bai_mantidi"
+        file = "gfx/models/wwu_animated_botani_arakkoa_insectoids/wwu_anim_bai_mantidi/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_bai_mantidi_idle" }
+        animation = { id = "walk" type = "wwu_anim_bai_mantidi_walk" }
+        animation = { id = "attack" type = "wwu_anim_bai_mantidi_attack" }
+        animation = { id = "retreat" type = "wwu_anim_bai_mantidi_retreat" }
+        animation = { id = "death" type = "wwu_anim_bai_mantidi_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_bai_mantidc"
+        file = "gfx/models/wwu_animated_botani_arakkoa_insectoids/wwu_anim_bai_mantidc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_bai_mantidc_idle" }
+        animation = { id = "walk" type = "wwu_anim_bai_mantidc_walk" }
+        animation = { id = "attack" type = "wwu_anim_bai_mantidc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_bai_mantidc_retreat" }
+        animation = { id = "death" type = "wwu_anim_bai_mantidc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_bai_mantida"
+        file = "gfx/models/wwu_animated_botani_arakkoa_insectoids/wwu_anim_bai_mantida/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_bai_mantida_idle" }
+        animation = { id = "walk" type = "wwu_anim_bai_mantida_walk" }
+        animation = { id = "attack" type = "wwu_anim_bai_mantida_attack" }
+        animation = { id = "retreat" type = "wwu_anim_bai_mantida_retreat" }
+        animation = { id = "death" type = "wwu_anim_bai_mantida_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_bai_nerubiani"
+        file = "gfx/models/wwu_animated_botani_arakkoa_insectoids/wwu_anim_bai_nerubiani/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_bai_nerubiani_idle" }
+        animation = { id = "walk" type = "wwu_anim_bai_nerubiani_walk" }
+        animation = { id = "attack" type = "wwu_anim_bai_nerubiani_attack" }
+        animation = { id = "retreat" type = "wwu_anim_bai_nerubiani_retreat" }
+        animation = { id = "death" type = "wwu_anim_bai_nerubiani_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_bai_nerubianc"
+        file = "gfx/models/wwu_animated_botani_arakkoa_insectoids/wwu_anim_bai_nerubianc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_bai_nerubianc_idle" }
+        animation = { id = "walk" type = "wwu_anim_bai_nerubianc_walk" }
+        animation = { id = "attack" type = "wwu_anim_bai_nerubianc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_bai_nerubianc_retreat" }
+        animation = { id = "death" type = "wwu_anim_bai_nerubianc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_bai_nerubiana"
+        file = "gfx/models/wwu_animated_botani_arakkoa_insectoids/wwu_anim_bai_nerubiana/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_bai_nerubiana_idle" }
+        animation = { id = "walk" type = "wwu_anim_bai_nerubiana_walk" }
+        animation = { id = "attack" type = "wwu_anim_bai_nerubiana_attack" }
+        animation = { id = "retreat" type = "wwu_anim_bai_nerubiana_retreat" }
+        animation = { id = "death" type = "wwu_anim_bai_nerubiana_death" }
+    }
+}

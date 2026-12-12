@@ -1,0 +1,170 @@
+wwu_titan_earthen_sasquatch_six_sasquash_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { sasquash_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_tew_sasquatch_infantry_INFANTRY_1
+        1 = wwu_anim_tew_sasquatch_infantry_INFANTRY_2
+        2 = wwu_anim_tew_sasquatch_infantry_INFANTRY_3
+        3 = wwu_anim_tew_sasquatch_infantry_INFANTRY_4
+    }
+}
+wwu_titan_earthen_sasquatch_six_sasquash_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { sasquash_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_tew_sasquatch_cavalry_CAVALRY_1
+        1 = wwu_anim_tew_sasquatch_cavalry_CAVALRY_2
+        2 = wwu_anim_tew_sasquatch_cavalry_CAVALRY_3
+        3 = wwu_anim_tew_sasquatch_cavalry_CAVALRY_4
+    }
+}
+wwu_titan_earthen_sasquatch_six_sasquash_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { sasquash_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_tew_sasquatch_artillery_ARTILLERY_1
+        1 = wwu_anim_tew_sasquatch_artillery_ARTILLERY_2
+        2 = wwu_anim_tew_sasquatch_artillery_ARTILLERY_3
+        3 = wwu_anim_tew_sasquatch_artillery_ARTILLERY_4
+    }
+}
+wwu_titan_earthen_sasquatch_six_algari_earthen_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { algari_earthen_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_tew_algari_earthen_infantry_INFANTRY_1
+        1 = wwu_anim_tew_algari_earthen_infantry_INFANTRY_2
+        2 = wwu_anim_tew_algari_earthen_infantry_INFANTRY_3
+        3 = wwu_anim_tew_algari_earthen_infantry_INFANTRY_4
+    }
+}
+wwu_titan_earthen_sasquatch_six_algari_earthen_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { algari_earthen_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_tew_algari_earthen_mount_CAVALRY_1
+        1 = wwu_anim_tew_algari_earthen_mount_CAVALRY_2
+        2 = wwu_anim_tew_algari_earthen_mount_CAVALRY_3
+        3 = wwu_anim_tew_algari_earthen_mount_CAVALRY_4
+    }
+}
+wwu_titan_earthen_sasquatch_six_algari_earthen_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { algari_earthen_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_tew_algari_earthen_artillery_ARTILLERY_1
+        1 = wwu_anim_tew_algari_earthen_artillery_ARTILLERY_2
+        2 = wwu_anim_tew_algari_earthen_artillery_ARTILLERY_3
+        3 = wwu_anim_tew_algari_earthen_artillery_ARTILLERY_4
+    }
+}
+wwu_titan_earthen_sasquatch_six_desert_titan_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { desert_titan_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_tew_desert_titan_infantry_INFANTRY_1
+        1 = wwu_anim_tew_desert_titan_infantry_INFANTRY_2
+        2 = wwu_anim_tew_desert_titan_infantry_INFANTRY_3
+        3 = wwu_anim_tew_desert_titan_infantry_INFANTRY_4
+    }
+}
+wwu_titan_earthen_sasquatch_six_desert_titan_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { desert_titan_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_tew_desert_titan_cavalry_CAVALRY_1
+        1 = wwu_anim_tew_desert_titan_cavalry_CAVALRY_2
+        2 = wwu_anim_tew_desert_titan_cavalry_CAVALRY_3
+        3 = wwu_anim_tew_desert_titan_cavalry_CAVALRY_4
+    }
+}
+wwu_titan_earthen_sasquatch_six_desert_titan_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { desert_titan_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_tew_desert_titan_artillery_ARTILLERY_1
+        1 = wwu_anim_tew_desert_titan_artillery_ARTILLERY_2
+        2 = wwu_anim_tew_desert_titan_artillery_ARTILLERY_3
+        3 = wwu_anim_tew_desert_titan_artillery_ARTILLERY_4
+    }
+}
+wwu_titan_earthen_sasquatch_six_titan_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { titan_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_tew_titan_infantry_INFANTRY_1
+        1 = wwu_anim_tew_titan_infantry_INFANTRY_2
+        2 = wwu_anim_tew_titan_infantry_INFANTRY_3
+        3 = wwu_anim_tew_titan_infantry_INFANTRY_4
+    }
+}
+wwu_titan_earthen_sasquatch_six_titan_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { titan_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_tew_titan_mount_CAVALRY_1
+        1 = wwu_anim_tew_titan_mount_CAVALRY_2
+        2 = wwu_anim_tew_titan_mount_CAVALRY_3
+        3 = wwu_anim_tew_titan_mount_CAVALRY_4
+    }
+}
+wwu_titan_earthen_sasquatch_six_titan_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { titan_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_tew_titan_artillery_ARTILLERY_1
+        1 = wwu_anim_tew_titan_artillery_ARTILLERY_2
+        2 = wwu_anim_tew_titan_artillery_ARTILLERY_3
+        3 = wwu_anim_tew_titan_artillery_ARTILLERY_4
+    }
+}
+wwu_titan_earthen_sasquatch_six_stone_titan_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { stone_titan_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_tew_stone_titan_infantry_INFANTRY_1
+        1 = wwu_anim_tew_stone_titan_infantry_INFANTRY_2
+        2 = wwu_anim_tew_stone_titan_infantry_INFANTRY_3
+        3 = wwu_anim_tew_stone_titan_infantry_INFANTRY_4
+    }
+}
+wwu_titan_earthen_sasquatch_six_stone_titan_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { stone_titan_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_tew_stone_titan_mount_CAVALRY_1
+        1 = wwu_anim_tew_stone_titan_mount_CAVALRY_2
+        2 = wwu_anim_tew_stone_titan_mount_CAVALRY_3
+        3 = wwu_anim_tew_stone_titan_mount_CAVALRY_4
+    }
+}
+wwu_titan_earthen_sasquatch_six_stone_titan_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { stone_titan_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_tew_stone_titan_artillery_ARTILLERY_1
+        1 = wwu_anim_tew_stone_titan_artillery_ARTILLERY_2
+        2 = wwu_anim_tew_stone_titan_artillery_ARTILLERY_3
+        3 = wwu_anim_tew_stone_titan_artillery_ARTILLERY_4
+    }
+}
+wwu_titan_earthen_sasquatch_six_earthen_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { earthen_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_tew_earthen_mount_CAVALRY_1
+        1 = wwu_anim_tew_earthen_mount_CAVALRY_2
+        2 = wwu_anim_tew_earthen_mount_CAVALRY_3
+        3 = wwu_anim_tew_earthen_mount_CAVALRY_4
+    }
+}
+wwu_titan_earthen_sasquatch_six_earthen_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { earthen_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_tew_earthen_artillery_ARTILLERY_1
+        1 = wwu_anim_tew_earthen_artillery_ARTILLERY_2
+        2 = wwu_anim_tew_earthen_artillery_ARTILLERY_3
+        3 = wwu_anim_tew_earthen_artillery_ARTILLERY_4
+    }
+}

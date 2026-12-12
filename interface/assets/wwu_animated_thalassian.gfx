@@ -1,0 +1,82 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_te_quelthalasi"
+        file = "gfx/models/wwu_animated_thalassian/wwu_anim_te_quelthalasi/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_te_quelthalasi_idle" }
+        animation = { id = "walk" type = "wwu_anim_te_quelthalasi_walk" }
+        animation = { id = "attack" type = "wwu_anim_te_quelthalasi_attack" }
+        animation = { id = "retreat" type = "wwu_anim_te_quelthalasi_retreat" }
+        animation = { id = "death" type = "wwu_anim_te_quelthalasi_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_te_quelthalasc_rider"
+        file = "gfx/models/wwu_animated_thalassian/wwu_anim_te_quelthalasc_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_te_quelthalasc_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_te_quelthalasc_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_te_quelthalasc_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_te_quelthalasc_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_te_quelthalasc_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_te_quelthalasc"
+        file = "gfx/models/wwu_animated_thalassian/wwu_anim_te_quelthalasc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_te_quelthalasc_idle" }
+        animation = { id = "walk" type = "wwu_anim_te_quelthalasc_walk" }
+        animation = { id = "attack" type = "wwu_anim_te_quelthalasc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_te_quelthalasc_retreat" }
+        animation = { id = "death" type = "wwu_anim_te_quelthalasc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_te_quelthalasa"
+        file = "gfx/models/wwu_animated_thalassian/wwu_anim_te_quelthalasa/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_te_quelthalasa_idle" }
+        animation = { id = "walk" type = "wwu_anim_te_quelthalasa_walk" }
+        animation = { id = "attack" type = "wwu_anim_te_quelthalasa_attack" }
+        animation = { id = "retreat" type = "wwu_anim_te_quelthalasa_retreat" }
+        animation = { id = "death" type = "wwu_anim_te_quelthalasa_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_te_silvermooni"
+        file = "gfx/models/wwu_animated_thalassian/wwu_anim_te_silvermooni/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_te_silvermooni_idle" }
+        animation = { id = "walk" type = "wwu_anim_te_silvermooni_walk" }
+        animation = { id = "attack" type = "wwu_anim_te_silvermooni_attack" }
+        animation = { id = "retreat" type = "wwu_anim_te_silvermooni_retreat" }
+        animation = { id = "death" type = "wwu_anim_te_silvermooni_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_te_silvermoonc_rider"
+        file = "gfx/models/wwu_animated_thalassian/wwu_anim_te_silvermoonc_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_te_silvermoonc_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_te_silvermoonc_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_te_silvermoonc_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_te_silvermoonc_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_te_silvermoonc_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_te_silvermoonc"
+        file = "gfx/models/wwu_animated_thalassian/wwu_anim_te_silvermoonc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_te_silvermoonc_idle" }
+        animation = { id = "walk" type = "wwu_anim_te_silvermoonc_walk" }
+        animation = { id = "attack" type = "wwu_anim_te_silvermoonc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_te_silvermoonc_retreat" }
+        animation = { id = "death" type = "wwu_anim_te_silvermoonc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_te_silvermoona"
+        file = "gfx/models/wwu_animated_thalassian/wwu_anim_te_silvermoona/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_te_silvermoona_idle" }
+        animation = { id = "walk" type = "wwu_anim_te_silvermoona_walk" }
+        animation = { id = "attack" type = "wwu_anim_te_silvermoona_attack" }
+        animation = { id = "retreat" type = "wwu_anim_te_silvermoona_retreat" }
+        animation = { id = "death" type = "wwu_anim_te_silvermoona_death" }
+    }
+}

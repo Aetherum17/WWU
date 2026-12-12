@@ -6,7 +6,7 @@ wwu_cultural_specialist_abomination_1 = {
     cavalry_weight = 0.0
     artillery_weight = 0.0
     cost_modifier = 4.0
-	sprites = { sprite_pack_scourge }
+	sprites = { wwu_mercenary_abomination }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -25,7 +25,7 @@ wwu_cultural_specialist_abomination_2 = {
     cavalry_weight = 0.0
     artillery_weight = 0.0
     cost_modifier = 3.0
-	sprites = { sprite_pack_scourge }
+	sprites = { wwu_mercenary_abomination }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -44,7 +44,7 @@ wwu_cultural_specialist_abomination_3 = {
     cavalry_weight = 0.0
     artillery_weight = 0.0
     cost_modifier = 2.0
-	sprites = { sprite_pack_scourge }
+	sprites = { wwu_mercenary_abomination }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -67,7 +67,7 @@ wwu_cultural_specialist_deathspeaker_1 = {
     cavalry_weight = 0.0
     artillery_weight = 0.0
     cost_modifier = 1.5
-	sprites = { sprite_pack_scourge }
+	sprites = { wwu_mercenary_deathspeaker }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -86,7 +86,7 @@ wwu_cultural_specialist_deathspeaker_2 = {
     cavalry_weight = 0.0
     artillery_weight = 0.0
     cost_modifier = 1.25
-	sprites = { sprite_pack_scourge }
+	sprites = { wwu_mercenary_deathspeaker }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -105,7 +105,7 @@ wwu_cultural_specialist_deathspeaker_3 = {
     cavalry_weight = 0.0
     artillery_weight = 0.0
     cost_modifier = 1.0
-	sprites = { sprite_pack_scourge }
+	sprites = { wwu_mercenary_deathspeaker }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -128,7 +128,7 @@ wwu_cultural_specialist_frostwyrm_1 = {
     cavalry_weight = 1.0
     artillery_weight = 0.0
     cost_modifier = 1.5
-	sprites = { sprite_pack_scourge }
+	sprites = { wwu_mercenary_frostwyrm }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -147,7 +147,7 @@ wwu_cultural_specialist_frostwyrm_2 = {
     cavalry_weight = 1.0
     artillery_weight = 0.0
     cost_modifier = 1.25
-	sprites = { sprite_pack_scourge }
+	sprites = { wwu_mercenary_frostwyrm }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes
@@ -166,7 +166,7 @@ wwu_cultural_specialist_frostwyrm_3 = {
     cavalry_weight = 1.0
     artillery_weight = 0.0
     cost_modifier = 1.0
-	sprites = { sprite_pack_scourge }
+	sprites = { wwu_mercenary_frostwyrm }
     
     trigger = {
         is_allowed_to_recruit_mercenaries = yes

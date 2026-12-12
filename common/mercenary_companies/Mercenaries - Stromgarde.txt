@@ -9,7 +9,7 @@ wwu_specialist_stromgarde_defenders = {
     artillery_weight = 0.0
 
     cavalry_cap = 6
-    sprites = { sprite_pack_stromgarde_gfx }
+    sprites = { wwu_mercenary_stromgarde }
     trigger = {
         is_allowed_to_recruit_mercenaries = yes
         tag = A16
@@ -34,7 +34,7 @@ wwu_specialist_stromgarde_snipers = {
     cavalry_weight = 0.0
     artillery_weight = 0.2
 
-    sprites = { sprite_pack_dwarf_gfx }
+    sprites = { wwu_mercenary_dwarf_snipers }
     trigger = {
         is_allowed_to_recruit_mercenaries = yes
         tag = A16

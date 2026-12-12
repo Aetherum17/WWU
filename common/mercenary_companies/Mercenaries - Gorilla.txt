@@ -9,7 +9,7 @@ wwu_specialist_mukla = {
 	cavalry_weight = 0.0
 	artillery_weight = 0.0 
     
-	sprites = { sprite_pack_gorilla }
+	sprites = { wwu_mercenary_gorilla }
     
 	trigger = {
         is_allowed_to_recruit_mercenaries = yes

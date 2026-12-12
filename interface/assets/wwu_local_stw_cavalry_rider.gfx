@@ -1,0 +1,14 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_local_stw_cavalry_rider"
+        file = "gfx/models/wwu_local/wwu_local_stw_cavalry/rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_local_stw_cavalry_rider_idle" }
+        animation = { id = "walk" type = "wwu_local_stw_cavalry_rider_walk" }
+        animation = { id = "attack" type = "wwu_local_stw_cavalry_rider_attack" }
+        animation = { id = "retreat" type = "wwu_local_stw_cavalry_rider_retreat" }
+        animation = { id = "death" type = "wwu_local_stw_cavalry_rider_death" }
+        animation = { id = "ready" type = "wwu_local_stw_cavalry_rider_ready" }
+        animation = { id = "defend" type = "wwu_local_stw_cavalry_rider_defend" }
+    }
+}

@@ -1,0 +1,57 @@
+wwu_animated_thalassian_high_elf_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { high_elf_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_te_quelthalasi_INFANTRY_1
+        1 = wwu_anim_te_quelthalasi_INFANTRY_2
+        2 = wwu_anim_te_quelthalasi_INFANTRY_3
+        3 = wwu_anim_te_quelthalasi_INFANTRY_4
+    }
+}
+wwu_animated_thalassian_high_elf_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { high_elf_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_te_quelthalasc_CAVALRY_1
+        1 = wwu_anim_te_quelthalasc_CAVALRY_2
+        2 = wwu_anim_te_quelthalasc_CAVALRY_3
+        3 = wwu_anim_te_quelthalasc_CAVALRY_4
+    }
+}
+wwu_animated_thalassian_high_elf_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { high_elf_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_te_quelthalasa_ARTILLERY_1
+        1 = wwu_anim_te_quelthalasa_ARTILLERY_2
+        2 = wwu_anim_te_quelthalasa_ARTILLERY_3
+        3 = wwu_anim_te_quelthalasa_ARTILLERY_4
+    }
+}
+wwu_animated_thalassian_A91_infantry = {
+    country_trigger = { tag = A91 }
+    sprite_infantry = {
+        0 = wwu_anim_te_silvermooni_INFANTRY_1
+        1 = wwu_anim_te_silvermooni_INFANTRY_2
+        2 = wwu_anim_te_silvermooni_INFANTRY_3
+        3 = wwu_anim_te_silvermooni_INFANTRY_4
+    }
+}
+wwu_animated_thalassian_A91_cavalry = {
+    country_trigger = { tag = A91 }
+    sprite_cavalry = {
+        0 = wwu_anim_te_silvermoonc_CAVALRY_1
+        1 = wwu_anim_te_silvermoonc_CAVALRY_2
+        2 = wwu_anim_te_silvermoonc_CAVALRY_3
+        3 = wwu_anim_te_silvermoonc_CAVALRY_4
+    }
+}
+wwu_animated_thalassian_A91_artillery = {
+    country_trigger = { tag = A91 }
+    sprite_artillery = {
+        0 = wwu_anim_te_silvermoona_ARTILLERY_1
+        1 = wwu_anim_te_silvermoona_ARTILLERY_2
+        2 = wwu_anim_te_silvermoona_ARTILLERY_3
+        3 = wwu_anim_te_silvermoona_ARTILLERY_4
+    }
+}

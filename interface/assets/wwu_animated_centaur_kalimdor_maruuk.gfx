@@ -1,0 +1,62 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_ckm_kalimdor_infantry"
+        file = "gfx/models/wwu_animated_centaur_kalimdor_maruuk/wwu_anim_ckm_kalimdor_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ckm_kalimdor_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ckm_kalimdor_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ckm_kalimdor_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ckm_kalimdor_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ckm_kalimdor_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ckm_kalimdor_cavalry"
+        file = "gfx/models/wwu_animated_centaur_kalimdor_maruuk/wwu_anim_ckm_kalimdor_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ckm_kalimdor_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ckm_kalimdor_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ckm_kalimdor_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ckm_kalimdor_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ckm_kalimdor_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ckm_kalimdor_artillery"
+        file = "gfx/models/wwu_animated_centaur_kalimdor_maruuk/wwu_anim_ckm_kalimdor_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ckm_kalimdor_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_ckm_kalimdor_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_ckm_kalimdor_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ckm_kalimdor_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_ckm_kalimdor_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ckm_maruuk_infantry"
+        file = "gfx/models/wwu_animated_centaur_kalimdor_maruuk/wwu_anim_ckm_maruuk_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ckm_maruuk_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ckm_maruuk_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ckm_maruuk_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ckm_maruuk_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ckm_maruuk_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ckm_maruuk_cavalry"
+        file = "gfx/models/wwu_animated_centaur_kalimdor_maruuk/wwu_anim_ckm_maruuk_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ckm_maruuk_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ckm_maruuk_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ckm_maruuk_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ckm_maruuk_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ckm_maruuk_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ckm_maruuk_artillery"
+        file = "gfx/models/wwu_animated_centaur_kalimdor_maruuk/wwu_anim_ckm_maruuk_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ckm_maruuk_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_ckm_maruuk_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_ckm_maruuk_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ckm_maruuk_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_ckm_maruuk_artillery_death" }
+    }
+}

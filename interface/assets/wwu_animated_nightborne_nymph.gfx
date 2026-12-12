@@ -1,0 +1,92 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_nn_nightbornei"
+        file = "gfx/models/wwu_animated_nightborne_nymph/wwu_anim_nn_nightbornei/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_nn_nightbornei_idle" }
+        animation = { id = "walk" type = "wwu_anim_nn_nightbornei_walk" }
+        animation = { id = "attack" type = "wwu_anim_nn_nightbornei_attack" }
+        animation = { id = "retreat" type = "wwu_anim_nn_nightbornei_retreat" }
+        animation = { id = "death" type = "wwu_anim_nn_nightbornei_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_nn_nightbornec_rider"
+        file = "gfx/models/wwu_animated_nightborne_nymph/wwu_anim_nn_nightbornec_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_nn_nightbornec_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_nn_nightbornec_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_nn_nightbornec_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_nn_nightbornec_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_nn_nightbornec_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_nn_nightbornec"
+        file = "gfx/models/wwu_animated_nightborne_nymph/wwu_anim_nn_nightbornec/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_nn_nightbornec_idle" }
+        animation = { id = "walk" type = "wwu_anim_nn_nightbornec_walk" }
+        animation = { id = "attack" type = "wwu_anim_nn_nightbornec_attack" }
+        animation = { id = "retreat" type = "wwu_anim_nn_nightbornec_retreat" }
+        animation = { id = "death" type = "wwu_anim_nn_nightbornec_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_nn_nightbornea"
+        file = "gfx/models/wwu_animated_nightborne_nymph/wwu_anim_nn_nightbornea/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_nn_nightbornea_idle" }
+        animation = { id = "walk" type = "wwu_anim_nn_nightbornea_walk" }
+        animation = { id = "attack" type = "wwu_anim_nn_nightbornea_attack" }
+        animation = { id = "retreat" type = "wwu_anim_nn_nightbornea_retreat" }
+        animation = { id = "death" type = "wwu_anim_nn_nightbornea_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_nn_frost_nymphi"
+        file = "gfx/models/wwu_animated_nightborne_nymph/wwu_anim_nn_frost_nymphi/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_nn_frost_nymphi_idle" }
+        animation = { id = "walk" type = "wwu_anim_nn_frost_nymphi_walk" }
+        animation = { id = "attack" type = "wwu_anim_nn_frost_nymphi_attack" }
+        animation = { id = "retreat" type = "wwu_anim_nn_frost_nymphi_retreat" }
+        animation = { id = "death" type = "wwu_anim_nn_frost_nymphi_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_nn_frost_nymphc"
+        file = "gfx/models/wwu_animated_nightborne_nymph/wwu_anim_nn_frost_nymphc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_nn_frost_nymphc_idle" }
+        animation = { id = "walk" type = "wwu_anim_nn_frost_nymphc_walk" }
+        animation = { id = "attack" type = "wwu_anim_nn_frost_nymphc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_nn_frost_nymphc_retreat" }
+        animation = { id = "death" type = "wwu_anim_nn_frost_nymphc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_nn_frost_nympha"
+        file = "gfx/models/wwu_animated_nightborne_nymph/wwu_anim_nn_frost_nympha/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_nn_frost_nympha_idle" }
+        animation = { id = "walk" type = "wwu_anim_nn_frost_nympha_walk" }
+        animation = { id = "attack" type = "wwu_anim_nn_frost_nympha_attack" }
+        animation = { id = "retreat" type = "wwu_anim_nn_frost_nympha_retreat" }
+        animation = { id = "death" type = "wwu_anim_nn_frost_nympha_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_nn_crystal_nymphi"
+        file = "gfx/models/wwu_animated_nightborne_nymph/wwu_anim_nn_crystal_nymphi/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_nn_crystal_nymphi_idle" }
+        animation = { id = "walk" type = "wwu_anim_nn_crystal_nymphi_walk" }
+        animation = { id = "attack" type = "wwu_anim_nn_crystal_nymphi_attack" }
+        animation = { id = "retreat" type = "wwu_anim_nn_crystal_nymphi_retreat" }
+        animation = { id = "death" type = "wwu_anim_nn_crystal_nymphi_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_nn_crystal_nympha"
+        file = "gfx/models/wwu_animated_nightborne_nymph/wwu_anim_nn_crystal_nympha/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_nn_crystal_nympha_idle" }
+        animation = { id = "walk" type = "wwu_anim_nn_crystal_nympha_walk" }
+        animation = { id = "attack" type = "wwu_anim_nn_crystal_nympha_attack" }
+        animation = { id = "retreat" type = "wwu_anim_nn_crystal_nympha_retreat" }
+        animation = { id = "death" type = "wwu_anim_nn_crystal_nympha_death" }
+    }
+}

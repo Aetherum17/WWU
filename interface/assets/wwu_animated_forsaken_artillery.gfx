@@ -1,0 +1,12 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_forsaken_artillery"
+        file = "gfx/models/wwu_animated_forsaken_artillery/wwu_anim_forsaken_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_forsaken_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_forsaken_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_forsaken_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_forsaken_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_forsaken_artillery_death" }
+    }
+}

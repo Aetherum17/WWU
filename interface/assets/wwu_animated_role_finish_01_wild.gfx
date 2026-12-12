@@ -1,0 +1,112 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_rf1_drogbar_artillery"
+        file = "gfx/models/wwu_animated_role_finish_01_wild/wwu_anim_rf1_drogbar_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf1_drogbar_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf1_drogbar_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf1_drogbar_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf1_drogbar_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf1_drogbar_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf1_drogbar_cavalry"
+        file = "gfx/models/wwu_animated_role_finish_01_wild/wwu_anim_rf1_drogbar_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf1_drogbar_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf1_drogbar_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf1_drogbar_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf1_drogbar_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf1_drogbar_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf1_wolvar_artillery"
+        file = "gfx/models/wwu_animated_role_finish_01_wild/wwu_anim_rf1_wolvar_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf1_wolvar_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf1_wolvar_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf1_wolvar_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf1_wolvar_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf1_wolvar_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf1_wolvar_cavalry"
+        file = "gfx/models/wwu_animated_role_finish_01_wild/wwu_anim_rf1_wolvar_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf1_wolvar_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf1_wolvar_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf1_wolvar_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf1_wolvar_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf1_wolvar_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf1_virmen_artillery"
+        file = "gfx/models/wwu_animated_role_finish_01_wild/wwu_anim_rf1_virmen_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf1_virmen_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf1_virmen_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf1_virmen_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf1_virmen_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf1_virmen_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf1_virmen_cavalry"
+        file = "gfx/models/wwu_animated_role_finish_01_wild/wwu_anim_rf1_virmen_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf1_virmen_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf1_virmen_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf1_virmen_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf1_virmen_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf1_virmen_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf1_gorloc_artillery"
+        file = "gfx/models/wwu_animated_role_finish_01_wild/wwu_anim_rf1_gorloc_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf1_gorloc_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf1_gorloc_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf1_gorloc_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf1_gorloc_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf1_gorloc_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf1_gorloc_cavalry"
+        file = "gfx/models/wwu_animated_role_finish_01_wild/wwu_anim_rf1_gorloc_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf1_gorloc_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf1_gorloc_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf1_gorloc_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf1_gorloc_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf1_gorloc_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf1_broker_artillery"
+        file = "gfx/models/wwu_animated_role_finish_01_wild/wwu_anim_rf1_broker_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf1_broker_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf1_broker_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf1_broker_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf1_broker_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf1_broker_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf1_broker_cavalry"
+        file = "gfx/models/wwu_animated_role_finish_01_wild/wwu_anim_rf1_broker_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf1_broker_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf1_broker_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf1_broker_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf1_broker_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf1_broker_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf1_northrend_titan_artillery"
+        file = "gfx/models/wwu_animated_role_finish_01_wild/wwu_anim_rf1_northrend_titan_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf1_northrend_titan_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf1_northrend_titan_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf1_northrend_titan_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf1_northrend_titan_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf1_northrend_titan_artillery_death" }
+    }
+}

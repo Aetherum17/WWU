@@ -1,0 +1,112 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_dg_gnomei"
+        file = "gfx/models/wwu_animated_dwarf_gnome/wwu_anim_dg_gnomei/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dg_gnomei_idle" }
+        animation = { id = "walk" type = "wwu_anim_dg_gnomei_walk" }
+        animation = { id = "attack" type = "wwu_anim_dg_gnomei_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dg_gnomei_retreat" }
+        animation = { id = "death" type = "wwu_anim_dg_gnomei_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dg_gnomec"
+        file = "gfx/models/wwu_animated_dwarf_gnome/wwu_anim_dg_gnomec/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dg_gnomec_idle" }
+        animation = { id = "walk" type = "wwu_anim_dg_gnomec_walk" }
+        animation = { id = "attack" type = "wwu_anim_dg_gnomec_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dg_gnomec_retreat" }
+        animation = { id = "death" type = "wwu_anim_dg_gnomec_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dg_gnomea"
+        file = "gfx/models/wwu_animated_dwarf_gnome/wwu_anim_dg_gnomea/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dg_gnomea_idle" }
+        animation = { id = "walk" type = "wwu_anim_dg_gnomea_walk" }
+        animation = { id = "attack" type = "wwu_anim_dg_gnomea_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dg_gnomea_retreat" }
+        animation = { id = "death" type = "wwu_anim_dg_gnomea_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dg_dwarfi"
+        file = "gfx/models/wwu_animated_dwarf_gnome/wwu_anim_dg_dwarfi/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dg_dwarfi_idle" }
+        animation = { id = "walk" type = "wwu_anim_dg_dwarfi_walk" }
+        animation = { id = "attack" type = "wwu_anim_dg_dwarfi_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dg_dwarfi_retreat" }
+        animation = { id = "death" type = "wwu_anim_dg_dwarfi_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dg_dwarfc_rider"
+        file = "gfx/models/wwu_animated_dwarf_gnome/wwu_anim_dg_dwarfc_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dg_dwarfc_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_dg_dwarfc_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_dg_dwarfc_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dg_dwarfc_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_dg_dwarfc_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dg_dwarfc"
+        file = "gfx/models/wwu_animated_dwarf_gnome/wwu_anim_dg_dwarfc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dg_dwarfc_idle" }
+        animation = { id = "walk" type = "wwu_anim_dg_dwarfc_walk" }
+        animation = { id = "attack" type = "wwu_anim_dg_dwarfc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dg_dwarfc_retreat" }
+        animation = { id = "death" type = "wwu_anim_dg_dwarfc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dg_dwarfa"
+        file = "gfx/models/wwu_animated_dwarf_gnome/wwu_anim_dg_dwarfa/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dg_dwarfa_idle" }
+        animation = { id = "walk" type = "wwu_anim_dg_dwarfa_walk" }
+        animation = { id = "attack" type = "wwu_anim_dg_dwarfa_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dg_dwarfa_retreat" }
+        animation = { id = "death" type = "wwu_anim_dg_dwarfa_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dg_blackrocki"
+        file = "gfx/models/wwu_animated_dwarf_gnome/wwu_anim_dg_blackrocki/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dg_blackrocki_idle" }
+        animation = { id = "walk" type = "wwu_anim_dg_blackrocki_walk" }
+        animation = { id = "attack" type = "wwu_anim_dg_blackrocki_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dg_blackrocki_retreat" }
+        animation = { id = "death" type = "wwu_anim_dg_blackrocki_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dg_blackrockc_rider"
+        file = "gfx/models/wwu_animated_dwarf_gnome/wwu_anim_dg_blackrockc_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dg_blackrockc_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_dg_blackrockc_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_dg_blackrockc_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dg_blackrockc_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_dg_blackrockc_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dg_blackrockc"
+        file = "gfx/models/wwu_animated_dwarf_gnome/wwu_anim_dg_blackrockc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dg_blackrockc_idle" }
+        animation = { id = "walk" type = "wwu_anim_dg_blackrockc_walk" }
+        animation = { id = "attack" type = "wwu_anim_dg_blackrockc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dg_blackrockc_retreat" }
+        animation = { id = "death" type = "wwu_anim_dg_blackrockc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dg_blackrocka"
+        file = "gfx/models/wwu_animated_dwarf_gnome/wwu_anim_dg_blackrocka/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dg_blackrocka_idle" }
+        animation = { id = "walk" type = "wwu_anim_dg_blackrocka_walk" }
+        animation = { id = "attack" type = "wwu_anim_dg_blackrocka_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dg_blackrocka_retreat" }
+        animation = { id = "death" type = "wwu_anim_dg_blackrocka_death" }
+    }
+}

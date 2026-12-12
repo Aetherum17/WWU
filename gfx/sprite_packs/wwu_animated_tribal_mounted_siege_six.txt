@@ -1,0 +1,80 @@
+wwu_tribal_mounted_siege_six_iron_dwarf_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { iron_dwarf_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_tms_iron_dwarf_mount_CAVALRY_1
+        1 = wwu_anim_tms_iron_dwarf_mount_CAVALRY_2
+        2 = wwu_anim_tms_iron_dwarf_mount_CAVALRY_3
+        3 = wwu_anim_tms_iron_dwarf_mount_CAVALRY_4
+    }
+}
+wwu_tribal_mounted_siege_six_iron_dwarf_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { iron_dwarf_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_tms_iron_dwarf_artillery_ARTILLERY_1
+        1 = wwu_anim_tms_iron_dwarf_artillery_ARTILLERY_2
+        2 = wwu_anim_tms_iron_dwarf_artillery_ARTILLERY_3
+        3 = wwu_anim_tms_iron_dwarf_artillery_ARTILLERY_4
+    }
+}
+wwu_tribal_mounted_siege_six_kobyss_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { kobyss_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_tms_kobyss_mount_CAVALRY_1
+        1 = wwu_anim_tms_kobyss_mount_CAVALRY_2
+        2 = wwu_anim_tms_kobyss_mount_CAVALRY_3
+        3 = wwu_anim_tms_kobyss_mount_CAVALRY_4
+    }
+}
+wwu_tribal_mounted_siege_six_kobyss_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { kobyss_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_tms_kobyss_artillery_ARTILLERY_1
+        1 = wwu_anim_tms_kobyss_artillery_ARTILLERY_2
+        2 = wwu_anim_tms_kobyss_artillery_ARTILLERY_3
+        3 = wwu_anim_tms_kobyss_artillery_ARTILLERY_4
+    }
+}
+wwu_tribal_mounted_siege_six_djaradin_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { djaradin_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_tms_djaradin_artillery_ARTILLERY_1
+        1 = wwu_anim_tms_djaradin_artillery_ARTILLERY_2
+        2 = wwu_anim_tms_djaradin_artillery_ARTILLERY_3
+        3 = wwu_anim_tms_djaradin_artillery_ARTILLERY_4
+    }
+}
+wwu_tribal_mounted_siege_six_saberon_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { saberon_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_tms_saberon_artillery_ARTILLERY_1
+        1 = wwu_anim_tms_saberon_artillery_ARTILLERY_2
+        2 = wwu_anim_tms_saberon_artillery_ARTILLERY_3
+        3 = wwu_anim_tms_saberon_artillery_ARTILLERY_4
+    }
+}
+wwu_tribal_mounted_siege_six_pygmy_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { pygmy_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_tms_pygmy_artillery_ARTILLERY_1
+        1 = wwu_anim_tms_pygmy_artillery_ARTILLERY_2
+        2 = wwu_anim_tms_pygmy_artillery_ARTILLERY_3
+        3 = wwu_anim_tms_pygmy_artillery_ARTILLERY_4
+    }
+}
+wwu_tribal_mounted_siege_six_niffen_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { niffen_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_tms_niffen_artillery_ARTILLERY_1
+        1 = wwu_anim_tms_niffen_artillery_ARTILLERY_2
+        2 = wwu_anim_tms_niffen_artillery_ARTILLERY_3
+        3 = wwu_anim_tms_niffen_artillery_ARTILLERY_4
+    }
+}

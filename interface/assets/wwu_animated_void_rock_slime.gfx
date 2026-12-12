@@ -1,0 +1,92 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_vrs_faceless_infantry"
+        file = "gfx/models/wwu_animated_void_rock_slime/wwu_anim_vrs_faceless_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_vrs_faceless_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_vrs_faceless_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_vrs_faceless_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_vrs_faceless_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_vrs_faceless_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_vrs_faceless_cavalry"
+        file = "gfx/models/wwu_animated_void_rock_slime/wwu_anim_vrs_faceless_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_vrs_faceless_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_vrs_faceless_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_vrs_faceless_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_vrs_faceless_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_vrs_faceless_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_vrs_faceless_artillery"
+        file = "gfx/models/wwu_animated_void_rock_slime/wwu_anim_vrs_faceless_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_vrs_faceless_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_vrs_faceless_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_vrs_faceless_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_vrs_faceless_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_vrs_faceless_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_vrs_rock_flayer_infantry"
+        file = "gfx/models/wwu_animated_void_rock_slime/wwu_anim_vrs_rock_flayer_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_vrs_rock_flayer_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_vrs_rock_flayer_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_vrs_rock_flayer_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_vrs_rock_flayer_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_vrs_rock_flayer_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_vrs_rock_flayer_cavalry"
+        file = "gfx/models/wwu_animated_void_rock_slime/wwu_anim_vrs_rock_flayer_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_vrs_rock_flayer_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_vrs_rock_flayer_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_vrs_rock_flayer_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_vrs_rock_flayer_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_vrs_rock_flayer_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_vrs_rock_flayer_artillery"
+        file = "gfx/models/wwu_animated_void_rock_slime/wwu_anim_vrs_rock_flayer_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_vrs_rock_flayer_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_vrs_rock_flayer_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_vrs_rock_flayer_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_vrs_rock_flayer_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_vrs_rock_flayer_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_vrs_ooze_infantry"
+        file = "gfx/models/wwu_animated_void_rock_slime/wwu_anim_vrs_ooze_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_vrs_ooze_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_vrs_ooze_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_vrs_ooze_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_vrs_ooze_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_vrs_ooze_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_vrs_ooze_cavalry"
+        file = "gfx/models/wwu_animated_void_rock_slime/wwu_anim_vrs_ooze_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_vrs_ooze_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_vrs_ooze_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_vrs_ooze_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_vrs_ooze_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_vrs_ooze_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_vrs_ooze_artillery"
+        file = "gfx/models/wwu_animated_void_rock_slime/wwu_anim_vrs_ooze_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_vrs_ooze_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_vrs_ooze_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_vrs_ooze_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_vrs_ooze_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_vrs_ooze_artillery_death" }
+    }
+}

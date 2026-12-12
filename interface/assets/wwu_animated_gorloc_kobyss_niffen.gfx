@@ -1,0 +1,92 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_gkn_gorloc_infantry"
+        file = "gfx/models/wwu_animated_gorloc_kobyss_niffen/wwu_anim_gkn_gorloc_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gkn_gorloc_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_gkn_gorloc_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_gkn_gorloc_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gkn_gorloc_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_gkn_gorloc_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_gkn_gorloc_cavalry"
+        file = "gfx/models/wwu_animated_gorloc_kobyss_niffen/wwu_anim_gkn_gorloc_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gkn_gorloc_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_gkn_gorloc_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_gkn_gorloc_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gkn_gorloc_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_gkn_gorloc_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_gkn_gorloc_artillery"
+        file = "gfx/models/wwu_animated_gorloc_kobyss_niffen/wwu_anim_gkn_gorloc_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gkn_gorloc_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_gkn_gorloc_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_gkn_gorloc_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gkn_gorloc_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_gkn_gorloc_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_gkn_kobyss_infantry"
+        file = "gfx/models/wwu_animated_gorloc_kobyss_niffen/wwu_anim_gkn_kobyss_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gkn_kobyss_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_gkn_kobyss_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_gkn_kobyss_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gkn_kobyss_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_gkn_kobyss_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_gkn_kobyss_cavalry"
+        file = "gfx/models/wwu_animated_gorloc_kobyss_niffen/wwu_anim_gkn_kobyss_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gkn_kobyss_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_gkn_kobyss_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_gkn_kobyss_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gkn_kobyss_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_gkn_kobyss_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_gkn_kobyss_artillery"
+        file = "gfx/models/wwu_animated_gorloc_kobyss_niffen/wwu_anim_gkn_kobyss_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gkn_kobyss_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_gkn_kobyss_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_gkn_kobyss_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gkn_kobyss_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_gkn_kobyss_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_gkn_niffen_infantry"
+        file = "gfx/models/wwu_animated_gorloc_kobyss_niffen/wwu_anim_gkn_niffen_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gkn_niffen_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_gkn_niffen_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_gkn_niffen_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gkn_niffen_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_gkn_niffen_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_gkn_niffen_cavalry"
+        file = "gfx/models/wwu_animated_gorloc_kobyss_niffen/wwu_anim_gkn_niffen_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gkn_niffen_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_gkn_niffen_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_gkn_niffen_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gkn_niffen_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_gkn_niffen_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_gkn_niffen_artillery"
+        file = "gfx/models/wwu_animated_gorloc_kobyss_niffen/wwu_anim_gkn_niffen_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_gkn_niffen_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_gkn_niffen_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_gkn_niffen_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_gkn_niffen_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_gkn_niffen_artillery_death" }
+    }
+}

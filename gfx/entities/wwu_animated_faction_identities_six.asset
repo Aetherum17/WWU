@@ -1,0 +1,618 @@
+entity = {
+    name = "wwu_anim_fi6_algari_rider"
+    pdxmesh = "wwu_anim_fi6_algari_rider"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_gnomeregan_rider"
+    pdxmesh = "wwu_anim_fi6_gnomeregan_rider"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_thermaplugg_rider"
+    pdxmesh = "wwu_anim_fi6_thermaplugg_rider"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_hallowfall_rider"
+    pdxmesh = "wwu_anim_fi6_hallowfall_rider"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_elwynn_rider"
+    pdxmesh = "wwu_anim_fi6_elwynn_rider"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_arathor_league_rider"
+    pdxmesh = "wwu_anim_fi6_arathor_league_rider"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_algari_infantry_INFANTRY_1"
+    pdxmesh = "wwu_anim_fi6_algari_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_algari_infantry_INFANTRY_2"
+    pdxmesh = "wwu_anim_fi6_algari_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_algari_infantry_INFANTRY_3"
+    pdxmesh = "wwu_anim_fi6_algari_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_algari_infantry_INFANTRY_4"
+    pdxmesh = "wwu_anim_fi6_algari_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_algari_mount_CAVALRY_1"
+    pdxmesh = "wwu_anim_fi6_algari_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_algari_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_algari_mount_CAVALRY_2"
+    pdxmesh = "wwu_anim_fi6_algari_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_algari_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_algari_mount_CAVALRY_3"
+    pdxmesh = "wwu_anim_fi6_algari_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_algari_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_algari_mount_CAVALRY_4"
+    pdxmesh = "wwu_anim_fi6_algari_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_algari_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_gnomeregan_infantry_INFANTRY_1"
+    pdxmesh = "wwu_anim_fi6_gnomeregan_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_gnomeregan_infantry_INFANTRY_2"
+    pdxmesh = "wwu_anim_fi6_gnomeregan_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_gnomeregan_infantry_INFANTRY_3"
+    pdxmesh = "wwu_anim_fi6_gnomeregan_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_gnomeregan_infantry_INFANTRY_4"
+    pdxmesh = "wwu_anim_fi6_gnomeregan_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_gnomeregan_mount_CAVALRY_1"
+    pdxmesh = "wwu_anim_fi6_gnomeregan_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_gnomeregan_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_gnomeregan_mount_CAVALRY_2"
+    pdxmesh = "wwu_anim_fi6_gnomeregan_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_gnomeregan_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_gnomeregan_mount_CAVALRY_3"
+    pdxmesh = "wwu_anim_fi6_gnomeregan_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_gnomeregan_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_gnomeregan_mount_CAVALRY_4"
+    pdxmesh = "wwu_anim_fi6_gnomeregan_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_gnomeregan_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_thermaplugg_infantry_INFANTRY_1"
+    pdxmesh = "wwu_anim_fi6_thermaplugg_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_thermaplugg_infantry_INFANTRY_2"
+    pdxmesh = "wwu_anim_fi6_thermaplugg_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_thermaplugg_infantry_INFANTRY_3"
+    pdxmesh = "wwu_anim_fi6_thermaplugg_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_thermaplugg_infantry_INFANTRY_4"
+    pdxmesh = "wwu_anim_fi6_thermaplugg_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_thermaplugg_mount_CAVALRY_1"
+    pdxmesh = "wwu_anim_fi6_thermaplugg_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_thermaplugg_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_thermaplugg_mount_CAVALRY_2"
+    pdxmesh = "wwu_anim_fi6_thermaplugg_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_thermaplugg_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_thermaplugg_mount_CAVALRY_3"
+    pdxmesh = "wwu_anim_fi6_thermaplugg_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_thermaplugg_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_thermaplugg_mount_CAVALRY_4"
+    pdxmesh = "wwu_anim_fi6_thermaplugg_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_thermaplugg_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_hallowfall_infantry_INFANTRY_1"
+    pdxmesh = "wwu_anim_fi6_hallowfall_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_hallowfall_infantry_INFANTRY_2"
+    pdxmesh = "wwu_anim_fi6_hallowfall_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_hallowfall_infantry_INFANTRY_3"
+    pdxmesh = "wwu_anim_fi6_hallowfall_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_hallowfall_infantry_INFANTRY_4"
+    pdxmesh = "wwu_anim_fi6_hallowfall_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_hallowfall_mount_CAVALRY_1"
+    pdxmesh = "wwu_anim_fi6_hallowfall_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_hallowfall_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_hallowfall_mount_CAVALRY_2"
+    pdxmesh = "wwu_anim_fi6_hallowfall_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_hallowfall_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_hallowfall_mount_CAVALRY_3"
+    pdxmesh = "wwu_anim_fi6_hallowfall_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_hallowfall_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_hallowfall_mount_CAVALRY_4"
+    pdxmesh = "wwu_anim_fi6_hallowfall_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_hallowfall_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_elwynn_infantry_INFANTRY_1"
+    pdxmesh = "wwu_anim_fi6_elwynn_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_elwynn_infantry_INFANTRY_2"
+    pdxmesh = "wwu_anim_fi6_elwynn_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_elwynn_infantry_INFANTRY_3"
+    pdxmesh = "wwu_anim_fi6_elwynn_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_elwynn_infantry_INFANTRY_4"
+    pdxmesh = "wwu_anim_fi6_elwynn_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_elwynn_mount_CAVALRY_1"
+    pdxmesh = "wwu_anim_fi6_elwynn_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_elwynn_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_elwynn_mount_CAVALRY_2"
+    pdxmesh = "wwu_anim_fi6_elwynn_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_elwynn_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_elwynn_mount_CAVALRY_3"
+    pdxmesh = "wwu_anim_fi6_elwynn_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_elwynn_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_elwynn_mount_CAVALRY_4"
+    pdxmesh = "wwu_anim_fi6_elwynn_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_elwynn_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_arathor_league_infantry_INFANTRY_1"
+    pdxmesh = "wwu_anim_fi6_arathor_league_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_arathor_league_infantry_INFANTRY_2"
+    pdxmesh = "wwu_anim_fi6_arathor_league_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_arathor_league_infantry_INFANTRY_3"
+    pdxmesh = "wwu_anim_fi6_arathor_league_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_arathor_league_infantry_INFANTRY_4"
+    pdxmesh = "wwu_anim_fi6_arathor_league_infantry"
+    version = 1
+    default_state = "idle"
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_arathor_league_mount_CAVALRY_1"
+    pdxmesh = "wwu_anim_fi6_arathor_league_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_arathor_league_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_arathor_league_mount_CAVALRY_2"
+    pdxmesh = "wwu_anim_fi6_arathor_league_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_arathor_league_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_arathor_league_mount_CAVALRY_3"
+    pdxmesh = "wwu_anim_fi6_arathor_league_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_arathor_league_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}
+entity = {
+    name = "wwu_anim_fi6_arathor_league_mount_CAVALRY_4"
+    pdxmesh = "wwu_anim_fi6_arathor_league_mount"
+    version = 1
+    default_state = "idle"
+    attach = { rider = "wwu_anim_fi6_arathor_league_rider" }
+    state = { name = "idle" animation = "idle" }
+    state = { name = "walk" animation = "walk" }
+    state = { name = "attack" animation = "attack" }
+    state = { name = "retreat" animation = "retreat" }
+    state = { name = "death" animation = "death" }
+}

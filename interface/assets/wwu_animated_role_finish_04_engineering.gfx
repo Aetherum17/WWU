@@ -1,0 +1,62 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_rf4_murloc_artillery"
+        file = "gfx/models/wwu_animated_role_finish_04_engineering/wwu_anim_rf4_murloc_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf4_murloc_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf4_murloc_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf4_murloc_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf4_murloc_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf4_murloc_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf4_kobold_artillery"
+        file = "gfx/models/wwu_animated_role_finish_04_engineering/wwu_anim_rf4_kobold_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf4_kobold_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf4_kobold_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf4_kobold_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf4_kobold_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf4_kobold_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf4_trogg_artillery"
+        file = "gfx/models/wwu_animated_role_finish_04_engineering/wwu_anim_rf4_trogg_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf4_trogg_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf4_trogg_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf4_trogg_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf4_trogg_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf4_trogg_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf4_goblin_artillery"
+        file = "gfx/models/wwu_animated_role_finish_04_engineering/wwu_anim_rf4_goblin_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf4_goblin_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf4_goblin_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf4_goblin_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf4_goblin_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf4_goblin_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf4_pandaren_artillery"
+        file = "gfx/models/wwu_animated_role_finish_04_engineering/wwu_anim_rf4_pandaren_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf4_pandaren_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf4_pandaren_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf4_pandaren_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf4_pandaren_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf4_pandaren_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf4_tortollan_artillery"
+        file = "gfx/models/wwu_animated_role_finish_04_engineering/wwu_anim_rf4_tortollan_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf4_tortollan_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf4_tortollan_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf4_tortollan_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf4_tortollan_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf4_tortollan_artillery_death" }
+    }
+}

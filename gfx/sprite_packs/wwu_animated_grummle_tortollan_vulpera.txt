@@ -1,0 +1,90 @@
+wwu_animated_grummle_tortollan_vulpera_grummle_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { grummle_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_gtv_grummlei_INFANTRY_1
+        1 = wwu_anim_gtv_grummlei_INFANTRY_2
+        2 = wwu_anim_gtv_grummlei_INFANTRY_3
+        3 = wwu_anim_gtv_grummlei_INFANTRY_4
+    }
+}
+wwu_animated_grummle_tortollan_vulpera_grummle_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { grummle_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_gtv_grummlec_CAVALRY_1
+        1 = wwu_anim_gtv_grummlec_CAVALRY_2
+        2 = wwu_anim_gtv_grummlec_CAVALRY_3
+        3 = wwu_anim_gtv_grummlec_CAVALRY_4
+    }
+}
+wwu_animated_grummle_tortollan_vulpera_grummle_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { grummle_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_gtv_grummlea_ARTILLERY_1
+        1 = wwu_anim_gtv_grummlea_ARTILLERY_2
+        2 = wwu_anim_gtv_grummlea_ARTILLERY_3
+        3 = wwu_anim_gtv_grummlea_ARTILLERY_4
+    }
+}
+wwu_animated_grummle_tortollan_vulpera_tortollan_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { tortollan_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_gtv_tortollani_INFANTRY_1
+        1 = wwu_anim_gtv_tortollani_INFANTRY_2
+        2 = wwu_anim_gtv_tortollani_INFANTRY_3
+        3 = wwu_anim_gtv_tortollani_INFANTRY_4
+    }
+}
+wwu_animated_grummle_tortollan_vulpera_tortollan_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { tortollan_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_gtv_tortollanc_CAVALRY_1
+        1 = wwu_anim_gtv_tortollanc_CAVALRY_2
+        2 = wwu_anim_gtv_tortollanc_CAVALRY_3
+        3 = wwu_anim_gtv_tortollanc_CAVALRY_4
+    }
+}
+wwu_animated_grummle_tortollan_vulpera_tortollan_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { tortollan_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_gtv_tortollana_ARTILLERY_1
+        1 = wwu_anim_gtv_tortollana_ARTILLERY_2
+        2 = wwu_anim_gtv_tortollana_ARTILLERY_3
+        3 = wwu_anim_gtv_tortollana_ARTILLERY_4
+    }
+}
+wwu_animated_grummle_tortollan_vulpera_vulpera_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { vulpera_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_gtv_vulperai_INFANTRY_1
+        1 = wwu_anim_gtv_vulperai_INFANTRY_2
+        2 = wwu_anim_gtv_vulperai_INFANTRY_3
+        3 = wwu_anim_gtv_vulperai_INFANTRY_4
+    }
+}
+wwu_animated_grummle_tortollan_vulpera_vulpera_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { vulpera_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_gtv_vulperac_CAVALRY_1
+        1 = wwu_anim_gtv_vulperac_CAVALRY_2
+        2 = wwu_anim_gtv_vulperac_CAVALRY_3
+        3 = wwu_anim_gtv_vulperac_CAVALRY_4
+    }
+}
+wwu_animated_grummle_tortollan_vulpera_vulpera_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { vulpera_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_gtv_vulperaa_ARTILLERY_1
+        1 = wwu_anim_gtv_vulperaa_ARTILLERY_2
+        2 = wwu_anim_gtv_vulperaa_ARTILLERY_3
+        3 = wwu_anim_gtv_vulperaa_ARTILLERY_4
+    }
+}

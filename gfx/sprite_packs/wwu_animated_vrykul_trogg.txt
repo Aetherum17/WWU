@@ -1,0 +1,60 @@
+wwu_animated_vrykul_trogg_vrykul_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { vrykul_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_vt_vrykuli_INFANTRY_1
+        1 = wwu_anim_vt_vrykuli_INFANTRY_2
+        2 = wwu_anim_vt_vrykuli_INFANTRY_3
+        3 = wwu_anim_vt_vrykuli_INFANTRY_4
+    }
+}
+wwu_animated_vrykul_trogg_vrykul_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { vrykul_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_vt_vrykulc_CAVALRY_1
+        1 = wwu_anim_vt_vrykulc_CAVALRY_2
+        2 = wwu_anim_vt_vrykulc_CAVALRY_3
+        3 = wwu_anim_vt_vrykulc_CAVALRY_4
+    }
+}
+wwu_animated_vrykul_trogg_vrykul_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { vrykul_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_vt_vrykula_ARTILLERY_1
+        1 = wwu_anim_vt_vrykula_ARTILLERY_2
+        2 = wwu_anim_vt_vrykula_ARTILLERY_3
+        3 = wwu_anim_vt_vrykula_ARTILLERY_4
+    }
+}
+wwu_animated_vrykul_trogg_trogg_gfx_infantry = {
+    country_trigger = { always = no }
+    graphical_cultures = { trogg_gfx }
+    sprite_infantry = {
+        0 = wwu_anim_vt_troggi_INFANTRY_1
+        1 = wwu_anim_vt_troggi_INFANTRY_2
+        2 = wwu_anim_vt_troggi_INFANTRY_3
+        3 = wwu_anim_vt_troggi_INFANTRY_4
+    }
+}
+wwu_animated_vrykul_trogg_trogg_gfx_cavalry = {
+    country_trigger = { always = no }
+    graphical_cultures = { trogg_gfx }
+    sprite_cavalry = {
+        0 = wwu_anim_vt_troggc_CAVALRY_1
+        1 = wwu_anim_vt_troggc_CAVALRY_2
+        2 = wwu_anim_vt_troggc_CAVALRY_3
+        3 = wwu_anim_vt_troggc_CAVALRY_4
+    }
+}
+wwu_animated_vrykul_trogg_trogg_gfx_artillery = {
+    country_trigger = { always = no }
+    graphical_cultures = { trogg_gfx }
+    sprite_artillery = {
+        0 = wwu_anim_vt_trogga_ARTILLERY_1
+        1 = wwu_anim_vt_trogga_ARTILLERY_2
+        2 = wwu_anim_vt_trogga_ARTILLERY_3
+        3 = wwu_anim_vt_trogga_ARTILLERY_4
+    }
+}

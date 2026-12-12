@@ -1,0 +1,152 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_sms_mawsworn_rider"
+        file = "gfx/models/wwu_animated_shadowlands_mounted_siege/wwu_anim_sms_mawsworn_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_sms_mawsworn_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_sms_mawsworn_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_sms_mawsworn_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_sms_mawsworn_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_sms_mawsworn_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_sms_mawsworn_mount"
+        file = "gfx/models/wwu_animated_shadowlands_mounted_siege/wwu_anim_sms_mawsworn_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_sms_mawsworn_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_sms_mawsworn_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_sms_mawsworn_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_sms_mawsworn_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_sms_mawsworn_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_sms_night_fae_rider"
+        file = "gfx/models/wwu_animated_shadowlands_mounted_siege/wwu_anim_sms_night_fae_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_sms_night_fae_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_sms_night_fae_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_sms_night_fae_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_sms_night_fae_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_sms_night_fae_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_sms_night_fae_mount"
+        file = "gfx/models/wwu_animated_shadowlands_mounted_siege/wwu_anim_sms_night_fae_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_sms_night_fae_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_sms_night_fae_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_sms_night_fae_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_sms_night_fae_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_sms_night_fae_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_sms_kyrian_rider"
+        file = "gfx/models/wwu_animated_shadowlands_mounted_siege/wwu_anim_sms_kyrian_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_sms_kyrian_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_sms_kyrian_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_sms_kyrian_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_sms_kyrian_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_sms_kyrian_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_sms_kyrian_mount"
+        file = "gfx/models/wwu_animated_shadowlands_mounted_siege/wwu_anim_sms_kyrian_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_sms_kyrian_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_sms_kyrian_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_sms_kyrian_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_sms_kyrian_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_sms_kyrian_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_sms_maldraxxi_rider"
+        file = "gfx/models/wwu_animated_shadowlands_mounted_siege/wwu_anim_sms_maldraxxi_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_sms_maldraxxi_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_sms_maldraxxi_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_sms_maldraxxi_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_sms_maldraxxi_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_sms_maldraxxi_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_sms_maldraxxi_mount"
+        file = "gfx/models/wwu_animated_shadowlands_mounted_siege/wwu_anim_sms_maldraxxi_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_sms_maldraxxi_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_sms_maldraxxi_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_sms_maldraxxi_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_sms_maldraxxi_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_sms_maldraxxi_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_sms_venthyr_rider"
+        file = "gfx/models/wwu_animated_shadowlands_mounted_siege/wwu_anim_sms_venthyr_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_sms_venthyr_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_sms_venthyr_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_sms_venthyr_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_sms_venthyr_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_sms_venthyr_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_sms_venthyr_mount"
+        file = "gfx/models/wwu_animated_shadowlands_mounted_siege/wwu_anim_sms_venthyr_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_sms_venthyr_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_sms_venthyr_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_sms_venthyr_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_sms_venthyr_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_sms_venthyr_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_sms_mawsworn_artillery"
+        file = "gfx/models/wwu_animated_shadowlands_mounted_siege/wwu_anim_sms_mawsworn_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_sms_mawsworn_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_sms_mawsworn_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_sms_mawsworn_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_sms_mawsworn_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_sms_mawsworn_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_sms_night_fae_artillery"
+        file = "gfx/models/wwu_animated_shadowlands_mounted_siege/wwu_anim_sms_night_fae_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_sms_night_fae_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_sms_night_fae_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_sms_night_fae_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_sms_night_fae_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_sms_night_fae_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_sms_kyrian_artillery"
+        file = "gfx/models/wwu_animated_shadowlands_mounted_siege/wwu_anim_sms_kyrian_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_sms_kyrian_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_sms_kyrian_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_sms_kyrian_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_sms_kyrian_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_sms_kyrian_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_sms_maldraxxi_artillery"
+        file = "gfx/models/wwu_animated_shadowlands_mounted_siege/wwu_anim_sms_maldraxxi_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_sms_maldraxxi_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_sms_maldraxxi_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_sms_maldraxxi_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_sms_maldraxxi_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_sms_maldraxxi_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_sms_venthyr_artillery"
+        file = "gfx/models/wwu_animated_shadowlands_mounted_siege/wwu_anim_sms_venthyr_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_sms_venthyr_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_sms_venthyr_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_sms_venthyr_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_sms_venthyr_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_sms_venthyr_artillery_death" }
+    }
+}

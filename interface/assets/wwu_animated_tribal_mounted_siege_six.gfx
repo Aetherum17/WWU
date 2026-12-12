@@ -1,0 +1,102 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_tms_iron_dwarf_rider"
+        file = "gfx/models/wwu_animated_tribal_mounted_siege_six/wwu_anim_tms_iron_dwarf_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tms_iron_dwarf_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_tms_iron_dwarf_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_tms_iron_dwarf_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tms_iron_dwarf_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_tms_iron_dwarf_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tms_iron_dwarf_mount"
+        file = "gfx/models/wwu_animated_tribal_mounted_siege_six/wwu_anim_tms_iron_dwarf_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tms_iron_dwarf_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_tms_iron_dwarf_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_tms_iron_dwarf_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tms_iron_dwarf_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_tms_iron_dwarf_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tms_kobyss_rider"
+        file = "gfx/models/wwu_animated_tribal_mounted_siege_six/wwu_anim_tms_kobyss_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tms_kobyss_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_tms_kobyss_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_tms_kobyss_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tms_kobyss_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_tms_kobyss_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tms_kobyss_mount"
+        file = "gfx/models/wwu_animated_tribal_mounted_siege_six/wwu_anim_tms_kobyss_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tms_kobyss_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_tms_kobyss_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_tms_kobyss_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tms_kobyss_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_tms_kobyss_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tms_iron_dwarf_artillery"
+        file = "gfx/models/wwu_animated_tribal_mounted_siege_six/wwu_anim_tms_iron_dwarf_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tms_iron_dwarf_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_tms_iron_dwarf_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_tms_iron_dwarf_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tms_iron_dwarf_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_tms_iron_dwarf_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tms_kobyss_artillery"
+        file = "gfx/models/wwu_animated_tribal_mounted_siege_six/wwu_anim_tms_kobyss_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tms_kobyss_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_tms_kobyss_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_tms_kobyss_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tms_kobyss_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_tms_kobyss_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tms_djaradin_artillery"
+        file = "gfx/models/wwu_animated_tribal_mounted_siege_six/wwu_anim_tms_djaradin_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tms_djaradin_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_tms_djaradin_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_tms_djaradin_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tms_djaradin_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_tms_djaradin_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tms_saberon_artillery"
+        file = "gfx/models/wwu_animated_tribal_mounted_siege_six/wwu_anim_tms_saberon_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tms_saberon_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_tms_saberon_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_tms_saberon_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tms_saberon_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_tms_saberon_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tms_pygmy_artillery"
+        file = "gfx/models/wwu_animated_tribal_mounted_siege_six/wwu_anim_tms_pygmy_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tms_pygmy_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_tms_pygmy_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_tms_pygmy_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tms_pygmy_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_tms_pygmy_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_tms_niffen_artillery"
+        file = "gfx/models/wwu_animated_tribal_mounted_siege_six/wwu_anim_tms_niffen_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_tms_niffen_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_tms_niffen_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_tms_niffen_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_tms_niffen_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_tms_niffen_artillery_death" }
+    }
+}

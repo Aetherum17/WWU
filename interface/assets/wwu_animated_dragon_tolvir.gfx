@@ -1,0 +1,142 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_dt_black_dragoni"
+        file = "gfx/models/wwu_animated_dragon_tolvir/wwu_anim_dt_black_dragoni/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_black_dragoni_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_black_dragoni_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_black_dragoni_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_black_dragoni_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_black_dragoni_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_black_dragonc"
+        file = "gfx/models/wwu_animated_dragon_tolvir/wwu_anim_dt_black_dragonc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_black_dragonc_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_black_dragonc_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_black_dragonc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_black_dragonc_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_black_dragonc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_all_dragona"
+        file = "gfx/models/wwu_animated_dragon_tolvir/wwu_anim_dt_all_dragona/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_all_dragona_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_all_dragona_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_all_dragona_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_all_dragona_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_all_dragona_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_green_dragoni"
+        file = "gfx/models/wwu_animated_dragon_tolvir/wwu_anim_dt_green_dragoni/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_green_dragoni_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_green_dragoni_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_green_dragoni_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_green_dragoni_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_green_dragoni_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_green_dragonc"
+        file = "gfx/models/wwu_animated_dragon_tolvir/wwu_anim_dt_green_dragonc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_green_dragonc_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_green_dragonc_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_green_dragonc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_green_dragonc_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_green_dragonc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_tolviri"
+        file = "gfx/models/wwu_animated_dragon_tolvir/wwu_anim_dt_tolviri/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_tolviri_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_tolviri_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_tolviri_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_tolviri_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_tolviri_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_tolvirc"
+        file = "gfx/models/wwu_animated_dragon_tolvir/wwu_anim_dt_tolvirc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_tolvirc_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_tolvirc_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_tolvirc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_tolvirc_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_tolvirc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_tolvira"
+        file = "gfx/models/wwu_animated_dragon_tolvir/wwu_anim_dt_tolvira/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_tolvira_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_tolvira_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_tolvira_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_tolvira_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_tolvira_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_blue_dragoni"
+        file = "gfx/models/wwu_animated_dragon_tolvir/wwu_anim_dt_blue_dragoni/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_blue_dragoni_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_blue_dragoni_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_blue_dragoni_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_blue_dragoni_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_blue_dragoni_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_blue_dragonc"
+        file = "gfx/models/wwu_animated_dragon_tolvir/wwu_anim_dt_blue_dragonc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_blue_dragonc_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_blue_dragonc_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_blue_dragonc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_blue_dragonc_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_blue_dragonc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_bronze_dragoni"
+        file = "gfx/models/wwu_animated_dragon_tolvir/wwu_anim_dt_bronze_dragoni/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_bronze_dragoni_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_bronze_dragoni_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_bronze_dragoni_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_bronze_dragoni_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_bronze_dragoni_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_bronze_dragonc"
+        file = "gfx/models/wwu_animated_dragon_tolvir/wwu_anim_dt_bronze_dragonc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_bronze_dragonc_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_bronze_dragonc_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_bronze_dragonc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_bronze_dragonc_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_bronze_dragonc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_red_dragoni"
+        file = "gfx/models/wwu_animated_dragon_tolvir/wwu_anim_dt_red_dragoni/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_red_dragoni_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_red_dragoni_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_red_dragoni_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_red_dragoni_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_red_dragoni_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_dt_red_dragonc"
+        file = "gfx/models/wwu_animated_dragon_tolvir/wwu_anim_dt_red_dragonc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_dt_red_dragonc_idle" }
+        animation = { id = "walk" type = "wwu_anim_dt_red_dragonc_walk" }
+        animation = { id = "attack" type = "wwu_anim_dt_red_dragonc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_dt_red_dragonc_retreat" }
+        animation = { id = "death" type = "wwu_anim_dt_red_dragonc_death" }
+    }
+}

@@ -1,0 +1,212 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_npc_forsaken_infantry"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_forsaken_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_forsaken_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_forsaken_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_forsaken_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_forsaken_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_forsaken_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_npc_forsaken_rider"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_forsaken_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_forsaken_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_forsaken_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_forsaken_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_forsaken_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_forsaken_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_npc_dark_ranger"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_dark_ranger/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_dark_ranger_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_dark_ranger_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_dark_ranger_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_dark_ranger_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_dark_ranger_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_npc_kirin_tor_infantry"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_kirin_tor_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_kirin_tor_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_kirin_tor_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_kirin_tor_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_kirin_tor_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_kirin_tor_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_npc_kirin_tor_rider"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_kirin_tor_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_kirin_tor_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_kirin_tor_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_kirin_tor_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_kirin_tor_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_kirin_tor_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_npc_defias_infantry"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_defias_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_defias_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_defias_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_defias_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_defias_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_defias_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_npc_defias_rider"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_defias_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_defias_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_defias_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_defias_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_defias_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_defias_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_npc_pirate_infantry"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_pirate_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_pirate_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_pirate_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_pirate_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_pirate_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_pirate_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_npc_pirate_rider"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_pirate_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_pirate_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_pirate_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_pirate_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_pirate_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_pirate_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_npc_syndicate_infantry"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_syndicate_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_syndicate_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_syndicate_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_syndicate_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_syndicate_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_syndicate_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_npc_syndicate_rider"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_syndicate_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_syndicate_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_syndicate_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_syndicate_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_syndicate_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_syndicate_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_npc_kul_tiras_infantry"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_kul_tiras_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_kul_tiras_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_kul_tiras_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_kul_tiras_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_kul_tiras_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_kul_tiras_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_npc_kul_tiras_rider"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_kul_tiras_rider/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_kul_tiras_rider_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_kul_tiras_rider_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_kul_tiras_rider_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_kul_tiras_rider_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_kul_tiras_rider_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_npc_furbolg_infantry"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_furbolg_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_furbolg_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_furbolg_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_furbolg_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_furbolg_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_furbolg_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_npc_furbolg_cavalry"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_furbolg_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_furbolg_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_furbolg_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_furbolg_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_furbolg_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_furbolg_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_npc_gilneas_worgen_infantry"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_gilneas_worgen_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_gilneas_worgen_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_gilneas_worgen_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_gilneas_worgen_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_gilneas_worgen_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_gilneas_worgen_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_npc_gilneas_worgen_cavalry"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_gilneas_worgen_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_gilneas_worgen_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_gilneas_worgen_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_gilneas_worgen_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_gilneas_worgen_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_gilneas_worgen_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_npc_forsaken_mount"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_forsaken_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_forsaken_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_forsaken_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_forsaken_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_forsaken_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_forsaken_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_npc_human_mount"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_human_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_human_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_human_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_human_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_human_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_human_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_npc_kirin_tor_mount"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_kirin_tor_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_kirin_tor_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_kirin_tor_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_kirin_tor_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_kirin_tor_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_kirin_tor_mount_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_npc_kul_tiras_mount"
+        file = "gfx/models/wwu_animated_npc_customizations/wwu_anim_npc_kul_tiras_mount/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_npc_kul_tiras_mount_idle" }
+        animation = { id = "walk" type = "wwu_anim_npc_kul_tiras_mount_walk" }
+        animation = { id = "attack" type = "wwu_anim_npc_kul_tiras_mount_attack" }
+        animation = { id = "retreat" type = "wwu_anim_npc_kul_tiras_mount_retreat" }
+        animation = { id = "death" type = "wwu_anim_npc_kul_tiras_mount_death" }
+    }
+}

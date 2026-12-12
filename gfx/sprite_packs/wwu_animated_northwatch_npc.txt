@@ -1,0 +1,18 @@
+wwu_northwatch_npc_infantry = {
+    country_trigger = { tag = G06 }
+    sprite_infantry = {
+        0 = wwu_anim_nwg_INFANTRY_1
+        1 = wwu_anim_nwg_INFANTRY_2
+        2 = wwu_anim_nwg_INFANTRY_3
+        3 = wwu_anim_nwg_INFANTRY_4
+    }
+}
+wwu_northwatch_npc_cavalry = {
+    country_trigger = { tag = G06 }
+    sprite_cavalry = {
+        0 = wwu_anim_nwg_CAVALRY_1
+        1 = wwu_anim_nwg_CAVALRY_2
+        2 = wwu_anim_nwg_CAVALRY_3
+        3 = wwu_anim_nwg_CAVALRY_4
+    }
+}

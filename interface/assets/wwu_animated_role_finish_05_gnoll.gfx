@@ -1,0 +1,22 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_rf5_gnoll_artillery"
+        file = "gfx/models/wwu_animated_role_finish_05_gnoll/wwu_anim_rf5_gnoll_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf5_gnoll_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf5_gnoll_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf5_gnoll_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf5_gnoll_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf5_gnoll_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf5_gnoll_cavalry"
+        file = "gfx/models/wwu_animated_role_finish_05_gnoll/wwu_anim_rf5_gnoll_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf5_gnoll_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf5_gnoll_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf5_gnoll_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf5_gnoll_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf5_gnoll_cavalry_death" }
+    }
+}

@@ -1,0 +1,102 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_qji_qirajii"
+        file = "gfx/models/wwu_animated_qiraji_jinyu_illidari/wwu_anim_qji_qirajii/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_qji_qirajii_idle" }
+        animation = { id = "walk" type = "wwu_anim_qji_qirajii_walk" }
+        animation = { id = "attack" type = "wwu_anim_qji_qirajii_attack" }
+        animation = { id = "retreat" type = "wwu_anim_qji_qirajii_retreat" }
+        animation = { id = "death" type = "wwu_anim_qji_qirajii_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_qji_qirajic"
+        file = "gfx/models/wwu_animated_qiraji_jinyu_illidari/wwu_anim_qji_qirajic/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_qji_qirajic_idle" }
+        animation = { id = "walk" type = "wwu_anim_qji_qirajic_walk" }
+        animation = { id = "attack" type = "wwu_anim_qji_qirajic_attack" }
+        animation = { id = "retreat" type = "wwu_anim_qji_qirajic_retreat" }
+        animation = { id = "death" type = "wwu_anim_qji_qirajic_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_qji_qirajia"
+        file = "gfx/models/wwu_animated_qiraji_jinyu_illidari/wwu_anim_qji_qirajia/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_qji_qirajia_idle" }
+        animation = { id = "walk" type = "wwu_anim_qji_qirajia_walk" }
+        animation = { id = "attack" type = "wwu_anim_qji_qirajia_attack" }
+        animation = { id = "retreat" type = "wwu_anim_qji_qirajia_retreat" }
+        animation = { id = "death" type = "wwu_anim_qji_qirajia_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_qji_illidari_infantry"
+        file = "gfx/models/wwu_animated_qiraji_jinyu_illidari/wwu_anim_qji_illidari_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_qji_illidari_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_qji_illidari_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_qji_illidari_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_qji_illidari_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_qji_illidari_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_qji_illidari_cavalry"
+        file = "gfx/models/wwu_animated_qiraji_jinyu_illidari/wwu_anim_qji_illidari_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_qji_illidari_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_qji_illidari_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_qji_illidari_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_qji_illidari_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_qji_illidari_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_qji_illidari_artillery"
+        file = "gfx/models/wwu_animated_qiraji_jinyu_illidari/wwu_anim_qji_illidari_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_qji_illidari_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_qji_illidari_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_qji_illidari_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_qji_illidari_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_qji_illidari_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_qji_jinyui"
+        file = "gfx/models/wwu_animated_qiraji_jinyu_illidari/wwu_anim_qji_jinyui/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_qji_jinyui_idle" }
+        animation = { id = "walk" type = "wwu_anim_qji_jinyui_walk" }
+        animation = { id = "attack" type = "wwu_anim_qji_jinyui_attack" }
+        animation = { id = "retreat" type = "wwu_anim_qji_jinyui_retreat" }
+        animation = { id = "death" type = "wwu_anim_qji_jinyui_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_qji_jinyuc"
+        file = "gfx/models/wwu_animated_qiraji_jinyu_illidari/wwu_anim_qji_jinyuc/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_qji_jinyuc_idle" }
+        animation = { id = "walk" type = "wwu_anim_qji_jinyuc_walk" }
+        animation = { id = "attack" type = "wwu_anim_qji_jinyuc_attack" }
+        animation = { id = "retreat" type = "wwu_anim_qji_jinyuc_retreat" }
+        animation = { id = "death" type = "wwu_anim_qji_jinyuc_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_qji_jinyu_caster"
+        file = "gfx/models/wwu_animated_qiraji_jinyu_illidari/wwu_anim_qji_jinyu_caster/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_qji_jinyu_caster_idle" }
+        animation = { id = "walk" type = "wwu_anim_qji_jinyu_caster_walk" }
+        animation = { id = "attack" type = "wwu_anim_qji_jinyu_caster_attack" }
+        animation = { id = "retreat" type = "wwu_anim_qji_jinyu_caster_retreat" }
+        animation = { id = "death" type = "wwu_anim_qji_jinyu_caster_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_qji_jinyua"
+        file = "gfx/models/wwu_animated_qiraji_jinyu_illidari/wwu_anim_qji_jinyua/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_qji_jinyua_idle" }
+        animation = { id = "walk" type = "wwu_anim_qji_jinyua_walk" }
+        animation = { id = "attack" type = "wwu_anim_qji_jinyua_attack" }
+        animation = { id = "retreat" type = "wwu_anim_qji_jinyua_retreat" }
+        animation = { id = "death" type = "wwu_anim_qji_jinyua_death" }
+    }
+}

@@ -1,0 +1,62 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_rf3_kalimdor_artillery"
+        file = "gfx/models/wwu_animated_role_finish_03_forest_steppe/wwu_anim_rf3_kalimdor_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf3_kalimdor_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf3_kalimdor_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf3_kalimdor_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf3_kalimdor_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf3_kalimdor_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf3_maruuk_artillery"
+        file = "gfx/models/wwu_animated_role_finish_03_forest_steppe/wwu_anim_rf3_maruuk_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf3_maruuk_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf3_maruuk_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf3_maruuk_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf3_maruuk_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf3_maruuk_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf3_haranir_artillery"
+        file = "gfx/models/wwu_animated_role_finish_03_forest_steppe/wwu_anim_rf3_haranir_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf3_haranir_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf3_haranir_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf3_haranir_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf3_haranir_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf3_haranir_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf3_faldorei_artillery"
+        file = "gfx/models/wwu_animated_role_finish_03_forest_steppe/wwu_anim_rf3_faldorei_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf3_faldorei_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf3_faldorei_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf3_faldorei_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf3_faldorei_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf3_faldorei_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf3_hozen_artillery"
+        file = "gfx/models/wwu_animated_role_finish_03_forest_steppe/wwu_anim_rf3_hozen_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf3_hozen_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf3_hozen_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf3_hozen_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf3_hozen_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf3_hozen_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_rf3_jinyu_artillery"
+        file = "gfx/models/wwu_animated_role_finish_03_forest_steppe/wwu_anim_rf3_jinyu_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_rf3_jinyu_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_rf3_jinyu_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_rf3_jinyu_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_rf3_jinyu_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_rf3_jinyu_artillery_death" }
+    }
+}

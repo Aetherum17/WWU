@@ -1,0 +1,92 @@
+objectTypes = {
+    pdxmesh = {
+        name = "wwu_anim_ein_earthen_infantry"
+        file = "gfx/models/wwu_animated_earthen_iron_dwarf_northrend/wwu_anim_ein_earthen_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ein_earthen_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ein_earthen_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ein_earthen_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ein_earthen_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ein_earthen_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ein_earthen_cavalry"
+        file = "gfx/models/wwu_animated_earthen_iron_dwarf_northrend/wwu_anim_ein_earthen_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ein_earthen_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ein_earthen_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ein_earthen_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ein_earthen_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ein_earthen_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ein_earthen_artillery"
+        file = "gfx/models/wwu_animated_earthen_iron_dwarf_northrend/wwu_anim_ein_earthen_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ein_earthen_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_ein_earthen_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_ein_earthen_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ein_earthen_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_ein_earthen_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ein_iron_dwarf_infantry"
+        file = "gfx/models/wwu_animated_earthen_iron_dwarf_northrend/wwu_anim_ein_iron_dwarf_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ein_iron_dwarf_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ein_iron_dwarf_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ein_iron_dwarf_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ein_iron_dwarf_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ein_iron_dwarf_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ein_iron_dwarf_cavalry"
+        file = "gfx/models/wwu_animated_earthen_iron_dwarf_northrend/wwu_anim_ein_iron_dwarf_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ein_iron_dwarf_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ein_iron_dwarf_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ein_iron_dwarf_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ein_iron_dwarf_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ein_iron_dwarf_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ein_iron_dwarf_artillery"
+        file = "gfx/models/wwu_animated_earthen_iron_dwarf_northrend/wwu_anim_ein_iron_dwarf_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ein_iron_dwarf_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_ein_iron_dwarf_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_ein_iron_dwarf_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ein_iron_dwarf_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_ein_iron_dwarf_artillery_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ein_northrend_titan_infantry"
+        file = "gfx/models/wwu_animated_earthen_iron_dwarf_northrend/wwu_anim_ein_northrend_titan_infantry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ein_northrend_titan_infantry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ein_northrend_titan_infantry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ein_northrend_titan_infantry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ein_northrend_titan_infantry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ein_northrend_titan_infantry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ein_northrend_titan_cavalry"
+        file = "gfx/models/wwu_animated_earthen_iron_dwarf_northrend/wwu_anim_ein_northrend_titan_cavalry/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ein_northrend_titan_cavalry_idle" }
+        animation = { id = "walk" type = "wwu_anim_ein_northrend_titan_cavalry_walk" }
+        animation = { id = "attack" type = "wwu_anim_ein_northrend_titan_cavalry_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ein_northrend_titan_cavalry_retreat" }
+        animation = { id = "death" type = "wwu_anim_ein_northrend_titan_cavalry_death" }
+    }
+    pdxmesh = {
+        name = "wwu_anim_ein_northrend_titan_artillery"
+        file = "gfx/models/wwu_animated_earthen_iron_dwarf_northrend/wwu_anim_ein_northrend_titan_artillery/model.mesh"
+        scale = 1.0
+        animation = { id = "idle" type = "wwu_anim_ein_northrend_titan_artillery_idle" }
+        animation = { id = "walk" type = "wwu_anim_ein_northrend_titan_artillery_walk" }
+        animation = { id = "attack" type = "wwu_anim_ein_northrend_titan_artillery_attack" }
+        animation = { id = "retreat" type = "wwu_anim_ein_northrend_titan_artillery_retreat" }
+        animation = { id = "death" type = "wwu_anim_ein_northrend_titan_artillery_death" }
+    }
+}

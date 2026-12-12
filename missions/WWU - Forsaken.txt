@@ -284,7 +284,6 @@ P14_forsaken_column_3 = {
 			army_tradition = 50
 		}
 		effect = { 
-		   custom_tooltip = P14_build_a_military_state_tt
 		   
 		   custom_tooltip = no_tooltip
 		   
@@ -307,7 +306,7 @@ P14_forsaken_column_3 = {
 		required_missions = { P14_build_a_military_state } 
         
 		trigger = {
-			has_reform = the_military_state_forsaken_reform
+			has_reform = the_forsaken_reform
 			army_tradition = 100
 			num_of_carolean = 20
 		}
