@@ -1,0 +1,29 @@
+is_city = no
+capital = "Krol'dok Stronghold"
+base_tax = 1
+base_production = 1
+base_manpower = 1
+culture = culture_gnoll
+religion = earth
+trade_goods = unknown
+native_size = 3
+native_ferocity = 3
+native_hostileness = 3
+hre = no
+
+600.1.1 = {
+    is_city = yes
+    owner = KDK
+    controller = KDK
+    add_core = KDK
+    base_tax = 3
+    base_production = 5
+    base_manpower = 7
+    culture = culture_ogre
+    religion = twilight_cult
+    trade_goods = resource_treasure
+    add_building = wow_fort_1
+    capital = "Krol'dok Stronghold"
+    hre = no
+}
+

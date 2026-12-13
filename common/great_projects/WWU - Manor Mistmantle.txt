@@ -1,0 +1,132 @@
+gp_manor_mistmantle = {
+    type = monument
+    
+	start = 1004
+
+	date = 100.01.01
+	can_be_moved = no
+	move_days_per_unit_distance = 10
+    
+    build_cost = 0
+	time = {
+		months = 0
+	}
+
+	starting_tier = 0
+
+
+	build_trigger = {
+        OR = {
+            has_monument_research_eastern_kingdoms = yes
+            is_available_to_human = yes
+            is_available_to_undead = yes
+            is_available_to_worgen = yes
+        }
+	}
+	on_built = {
+		
+	}
+	on_destroyed = {
+		
+	}
+    
+
+	can_use_modifiers_trigger = {
+		is_state = yes
+		OR = {
+            has_monument_research_eastern_kingdoms = yes
+            is_available_to_human = yes
+            is_available_to_undead = yes
+            is_available_to_worgen = yes
+        }
+	}
+	can_upgrade_trigger = {
+		OR = {
+            has_monument_research_eastern_kingdoms = yes
+            is_available_to_human = yes
+            is_available_to_undead = yes
+            is_available_to_worgen = yes
+        }
+	}
+	keep_trigger = { always = yes }
+
+
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+		cost_to_upgrade = {
+			factor = 0
+		}
+		province_modifiers = {
+            local_monthly_devastation = -0.025
+		}
+		area_modifier = {
+            local_tax_modifier = 0.125
+		}
+		country_modifiers = {
+		}
+		on_upgraded = {
+			owner = { add_prestige = 10 }
+		}
+	}
+	tier_1 = {
+		upgrade_time = {
+			months = 32
+		}
+		cost_to_upgrade = {
+			factor = 300
+		}
+        province_modifiers = {
+            local_monthly_devastation = -0.05
+		}
+		area_modifier = {
+            local_tax_modifier = 0.25
+		}
+		country_modifiers = {
+		}
+		on_upgraded = {
+			owner = { add_prestige = 10 }
+		}
+	}
+	tier_2 = {
+		upgrade_time = {
+			months = 64
+		}
+		cost_to_upgrade = {
+			factor = 600
+		}
+        province_modifiers = {
+            local_monthly_devastation = -0.075
+		}
+		area_modifier = {
+            local_tax_modifier = 0.33
+		}
+		country_modifiers = {
+		}
+		on_upgraded = {
+			owner = { add_prestige = 10 }
+		}
+	}
+	tier_3 = {
+		upgrade_time = {
+			months = 120
+		}
+		cost_to_upgrade = {
+			factor = 1000
+		}
+        province_modifiers = {
+            local_monthly_devastation = -0.1
+		}
+		area_modifier = {
+            local_tax_modifier = 0.5
+		}
+		country_modifiers = {
+            culture_conversion_cost = -0.15
+            global_unrest = -2
+		}
+		on_upgraded = {
+			owner = { add_prestige = 10 }
+		}
+	}
+}

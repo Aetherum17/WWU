@@ -1,0 +1,52 @@
+is_city = no
+capital = "Terral's Watch"
+base_tax = 1
+base_production = 1
+base_manpower = 1
+culture = culture_gnoll
+religion = earth
+trade_goods = unknown
+native_size = 3
+native_ferocity = 3
+native_hostileness = 3
+hre = no
+
+592.1.1 = {
+    is_city = yes
+    owner = STW
+    controller = STW
+    base_tax = 1
+    base_production = 2
+    base_manpower = 3
+    culture = culture_stormwindian
+    religion = holy_light
+    trade_goods = resource_melee_weaponry
+    capital = "Terral's Watch"
+    hre = no
+}
+
+597.1.1 = {
+    is_city = yes
+    owner = STW
+    controller = STW
+    base_tax = 1
+    base_production = 2
+    base_manpower = 3
+    culture = culture_stormwindian
+    religion = holy_light
+    trade_goods = resource_melee_weaponry
+}
+
+600.1.1 = {
+    is_city = yes
+    owner = FHK
+    controller = FHK
+    add_core = FHK
+    base_tax = 1
+    base_production = 2
+    base_manpower = 3
+    culture = culture_stormwindian
+    religion = holy_light
+    trade_goods = resource_melee_weaponry
+}
+

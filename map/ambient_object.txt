@@ -6573,3 +6573,198 @@ type={
 		}
 	}
 }
+
+type={
+    type="riverglades_farholde_keep_entity"
+    use_animation=no
+    scale=1.000000
+    time_duration=300.000000
+    always_visible=yes
+    visible_in_all_map_modes=yes
+    object={
+        name="farholde_keep"
+        hidden_on_start=no
+        position={ 4577.500 0.000 580.500 }
+        rotation={ 0.000 0.000 0.000 }
+    }
+}
+
+type={
+    type="riverglades_kroldok_gate_entity"
+    use_animation=no
+    scale=1.000000
+    time_duration=300.000000
+    always_visible=yes
+    visible_in_all_map_modes=yes
+    object={
+        name="kroldok_stronghold_entrance"
+        hidden_on_start=no
+        position={ 4515.833 0.000 683.235 }
+        rotation={ 0.000 0.000 0.000 }
+    }
+}
+
+type={
+    type="human_house_entity"
+    use_animation=no
+    scale=1.700000
+    time_duration=300.000000
+    always_visible=yes
+    visible_in_all_map_modes=yes
+    object={
+        name="sunnyglade_house_1"
+        hidden_on_start=no
+        position={ 4535.301 0.000 658.906 }
+        rotation={ 0.000 30.000 0.000 }
+    }
+}
+
+type={
+    type="human_house_entity"
+    use_animation=no
+    scale=1.500000
+    time_duration=300.000000
+    always_visible=yes
+    visible_in_all_map_modes=yes
+    object={
+        name="sunnyglade_house_2"
+        hidden_on_start=no
+        position={ 4538.439 0.000 656.679 }
+        rotation={ 0.000 210.000 0.000 }
+    }
+}
+
+type={
+    type="human_house_entity"
+    use_animation=no
+    scale=1.700000
+    time_duration=300.000000
+    always_visible=yes
+    visible_in_all_map_modes=yes
+    object={
+        name="meadowsbrook_house_1"
+        hidden_on_start=no
+        position={ 4533.220 0.000 598.610 }
+        rotation={ 0.000 30.000 0.000 }
+    }
+}
+
+type={
+    type="human_house_entity"
+    use_animation=no
+    scale=1.500000
+    time_duration=300.000000
+    always_visible=yes
+    visible_in_all_map_modes=yes
+    object={
+        name="meadowsbrook_house_2"
+        hidden_on_start=no
+        position={ 4536.359 0.000 596.383 }
+        rotation={ 0.000 210.000 0.000 }
+    }
+}
+
+type={
+    type="human_house_entity"
+    use_animation=no
+    scale=1.700000
+    time_duration=300.000000
+    always_visible=yes
+    visible_in_all_map_modes=yes
+    object={
+        name="wheelers_grange_house_1"
+        hidden_on_start=no
+        position={ 4554.782 0.000 601.179 }
+        rotation={ 0.000 30.000 0.000 }
+    }
+}
+
+type={
+    type="human_house_entity"
+    use_animation=no
+    scale=1.500000
+    time_duration=300.000000
+    always_visible=yes
+    visible_in_all_map_modes=yes
+    object={
+        name="wheelers_grange_house_2"
+        hidden_on_start=no
+        position={ 4557.921 0.000 598.952 }
+        rotation={ 0.000 210.000 0.000 }
+    }
+}
+
+type={
+    type="grain_silo_entity"
+    use_animation=no
+    scale=0.050000
+    time_duration=300.000000
+    always_visible=yes
+    visible_in_all_map_modes=yes
+    object={
+        name="elbrims_farm_silo"
+        hidden_on_start=no
+        position={ 4550.145 0.000 662.233 }
+        rotation={ 0.000 90.000 0.000 }
+    }
+}
+
+type={
+    type="grain_silo_entity"
+    use_animation=no
+    scale=0.045000
+    time_duration=300.000000
+    always_visible=yes
+    visible_in_all_map_modes=yes
+    object={
+        name="wheelers_grange_silo"
+        hidden_on_start=no
+        position={ 4558.135 0.000 599.072 }
+        rotation={ 0.000 10.000 0.000 }
+    }
+}
+
+type={
+    type="human_church_entity"
+    use_animation=no
+    scale=0.025000
+    time_duration=300.000000
+    always_visible=yes
+    visible_in_all_map_modes=yes
+    object={
+        name="sunnyglade_church"
+        hidden_on_start=no
+        position={ 4537.500 0.000 660.500 }
+        rotation={ 0.000 160.000 0.000 }
+    }
+}
+
+type={
+    type="cave_entrance_1_entity"
+    use_animation=no
+    scale=0.060000
+    time_duration=300.000000
+    always_visible=yes
+    visible_in_all_map_modes=yes
+    object={
+        name="choggzacs_cave"
+        hidden_on_start=no
+        position={ 4536.500 0.000 653.500 }
+        rotation={ 0.000 205.000 0.000 }
+    }
+}
+
+type={
+    type="riverglades_terrals_mine_entity"
+    use_animation=no
+    scale=1.000000
+    time_duration=300.000000
+    always_visible=yes
+    visible_in_all_map_modes=yes
+    object={
+        name="terrals_mine"
+        hidden_on_start=no
+        position={ 4573.500 0.000 608.500 }
+        rotation={ 0.000 0.000 0.000 }
+    }
+}

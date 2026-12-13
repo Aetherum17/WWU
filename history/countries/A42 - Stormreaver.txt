@@ -42,6 +42,15 @@ capital = 2154
     }
 }
 
-622.1.1 = { 
+
+# Survivors of the Tomb of Sargeras
+600.1.1 = {
+    set_capital = 6458
     remove_country_modifier = member_of_horde
+    monarch = {
+        name = "Stormreaver Council"
+        adm = 2
+        dip = 1
+        mil = 3
+    }
 }

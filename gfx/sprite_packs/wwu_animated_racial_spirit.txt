@@ -1,0 +1,54 @@
+wwu_racial_spirit_culture_ghost_infantry = {
+    country_trigger = { primary_culture = culture_ghost }
+    sprite_infantry = {
+        0 = wwu_anim_spirit_ghost_INFANTRY_1
+        1 = wwu_anim_spirit_ghost_INFANTRY_2
+        2 = wwu_anim_spirit_ghost_INFANTRY_3
+        3 = wwu_anim_spirit_ghost_INFANTRY_4
+    }
+}
+wwu_racial_spirit_culture_ghost_cavalry = {
+    country_trigger = { primary_culture = culture_ghost }
+    sprite_cavalry = {
+        0 = wwu_anim_spirit_ghost_CAVALRY_1
+        1 = wwu_anim_spirit_ghost_CAVALRY_2
+        2 = wwu_anim_spirit_ghost_CAVALRY_3
+        3 = wwu_anim_spirit_ghost_CAVALRY_4
+    }
+}
+wwu_racial_spirit_culture_ghost_artillery = {
+    country_trigger = { primary_culture = culture_ghost }
+    sprite_artillery = {
+        0 = wwu_anim_spirit_ghost_ARTILLERY_1
+        1 = wwu_anim_spirit_ghost_ARTILLERY_2
+        2 = wwu_anim_spirit_ghost_ARTILLERY_3
+        3 = wwu_anim_spirit_ghost_ARTILLERY_4
+    }
+}
+wwu_racial_spirit_culture_revenant_infantry = {
+    country_trigger = { primary_culture = culture_revenant }
+    sprite_infantry = {
+        0 = wwu_anim_spirit_ghost_INFANTRY_1
+        1 = wwu_anim_spirit_ghost_INFANTRY_2
+        2 = wwu_anim_spirit_ghost_INFANTRY_3
+        3 = wwu_anim_spirit_ghost_INFANTRY_4
+    }
+}
+wwu_racial_spirit_culture_revenant_cavalry = {
+    country_trigger = { primary_culture = culture_revenant }
+    sprite_cavalry = {
+        0 = wwu_anim_spirit_ghost_CAVALRY_1
+        1 = wwu_anim_spirit_ghost_CAVALRY_2
+        2 = wwu_anim_spirit_ghost_CAVALRY_3
+        3 = wwu_anim_spirit_ghost_CAVALRY_4
+    }
+}
+wwu_racial_spirit_culture_revenant_artillery = {
+    country_trigger = { primary_culture = culture_revenant }
+    sprite_artillery = {
+        0 = wwu_anim_spirit_ghost_ARTILLERY_1
+        1 = wwu_anim_spirit_ghost_ARTILLERY_2
+        2 = wwu_anim_spirit_ghost_ARTILLERY_3
+        3 = wwu_anim_spirit_ghost_ARTILLERY_4
+    }
+}

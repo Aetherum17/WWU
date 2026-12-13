@@ -1,0 +1,28 @@
+is_city = yes
+capital = "Northern Eastwind Islands"
+owner = EWM
+controller = EWM
+add_core = EWM
+base_tax = 1
+base_production = 1
+base_manpower = 1
+culture = culture_murloc
+religion = deep_mother
+trade_goods = resource_common_fish
+hre = no
+
+622.1.1 = {
+    is_city = yes
+    capital = "Eastwind Isles"
+    owner = ESP
+    controller = ESP
+    add_core = ESP
+    base_tax = 1
+    base_production = 1
+    base_manpower = 1
+    culture = culture_stormwindian
+    religion = faithless
+    trade_goods = resource_common_fish
+    hre = no
+}
+

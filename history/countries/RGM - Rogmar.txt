@@ -1,0 +1,24 @@
+government = tribal
+add_government_reform = orc_clan_reform
+add_government_reform = wwu_tribal_established_warband_reform
+mercantilism = 10
+technology_group = tech_orc
+religion = shamanism
+primary_culture = culture_orc
+capital = 6458
+
+
+# Bolderok friendship
+622.1.1 = {
+    historical_friend = BOK
+}
+
+# Classic era
+622.1.1 = {
+    monarch = {
+        name = "Krom'rosh"
+        adm = 3
+        dip = 3
+        mil = 4
+    }
+}

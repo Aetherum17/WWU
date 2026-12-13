@@ -1,0 +1,28 @@
+is_city = no
+capital = "Krol'dok Gates"
+base_tax = 1
+base_production = 1
+base_manpower = 1
+culture = culture_gnoll
+religion = earth
+trade_goods = unknown
+native_size = 3
+native_ferocity = 3
+native_hostileness = 3
+hre = no
+
+600.1.1 = {
+    is_city = yes
+    owner = KDK
+    controller = KDK
+    add_core = KDK
+    base_tax = 1
+    base_production = 1
+    base_manpower = 3
+    culture = culture_ogre
+    religion = twilight_cult
+    trade_goods = resource_melee_weaponry
+    capital = "Krol'dok Gates"
+    hre = no
+}
+

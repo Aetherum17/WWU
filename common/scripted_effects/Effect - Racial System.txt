@@ -86,7 +86,7 @@ on_monthly_pulse__racial_system = {
         # Centaur
         if = {
             limit = {
-                technology_group = tech_centaur
+                OR = { technology_group = tech_centaur technology_group = tech_maruuk_centaur }
                 OR = {
                     NOT = { has_country_modifier = centaur_administration }
                     NOT = { has_country_modifier = centaur_military }
@@ -2267,7 +2267,7 @@ on_monthly_pulse__racial_system = {
             }
             OR = {
                 NOT = { has_global_flag = enabled_racial_modifiers }
-                NOT = { technology_group = tech_centaur }
+                NOT = { OR = { technology_group = tech_centaur technology_group = tech_maruuk_centaur } }
             }
         }
 

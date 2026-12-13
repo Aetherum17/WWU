@@ -1,0 +1,19 @@
+government = monarchy
+add_government_reform = feudalism_reform
+mercantilism = 10
+technology_group = tech_human
+religion = holy_light
+primary_culture = culture_stormwindian
+capital = 6467
+
+add_government_reform = wwu_military_knighthood
+
+# Classic era
+622.1.1 = {
+    monarch = {
+        name = "Demar Brant"
+        adm = 3
+        dip = 2
+        mil = 5
+    }
+}

@@ -1,0 +1,51 @@
+is_city = yes
+capital = "Redridge Defile"
+owner = GHR
+controller = GHR
+add_core = GHR
+base_tax = 1
+base_production = 1
+base_manpower = 1
+culture = culture_gnoll
+religion = earth
+trade_goods = resource_common_skins
+hre = no
+
+548.1.1 = {
+    owner = B17
+    controller = B17
+    add_core = B17
+}
+
+598.1.1 = {
+    owner = U03
+    controller = U03
+    add_core = U03
+    culture = culture_fel_orc
+    religion = fel
+}
+
+600.1.1 = {
+    owner = B17
+    controller = B17
+    add_core = B17
+    remove_core = U03
+    culture = culture_gnoll
+    religion = earth
+}
+
+622.1.1 = {
+    is_city = yes
+    capital = "Redridge Defile"
+    owner = B17
+    controller = B17
+    add_core = B17
+    base_tax = 1
+    base_production = 1
+    base_manpower = 1
+    culture = culture_gnoll
+    religion = earth
+    trade_goods = resource_common_skins
+    hre = no
+}
+

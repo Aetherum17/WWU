@@ -1,0 +1,43 @@
+is_city = yes
+capital = "Eastwind Encampment"
+owner = EWM
+controller = EWM
+add_core = EWM
+base_tax = 1
+base_production = 1
+base_manpower = 1
+culture = culture_murloc
+religion = deep_mother
+trade_goods = resource_common_fish
+hre = no
+
+600.1.1 = {
+    is_city = yes
+    capital = "Powderfuse Port"
+    owner = PFP
+    controller = PFP
+    add_core = PFP
+    base_tax = 2
+    base_production = 3
+    base_manpower = 1
+    culture = culture_goblin
+    religion = technomancy
+    trade_goods = resource_devices
+    hre = no
+    center_of_trade = 1
+}
+
+622.1.1 = {
+    is_city = yes
+    owner = PFP
+    controller = PFP
+    add_core = PFP
+    base_tax = 3
+    base_production = 5
+    base_manpower = 2
+    culture = culture_goblin
+    religion = technomancy
+    trade_goods = resource_devices
+    center_of_trade = 1
+}
+

@@ -319,7 +319,6 @@ region_burning_steppes = {
         area_dreadmaul_rock
         area_valley_of_ashes
         area_chiselgrip
-        area_ashen_shore
     }
 }
 
@@ -2014,3 +2013,28 @@ region_khaz_algar_seas = {
 random_new_world_region = {
 
 }
+
+region_riverglades = {
+    areas = {
+        area_riverglades_bolderok
+        area_riverglades_windstead
+        area_riverglades_shroud
+        area_riverglades_sunnyglade
+        area_riverglades_upper_river
+        area_riverglades_bristle_hills
+        area_riverglades_turner_woodlands
+        area_riverglades_terral_basin
+        area_riverglades_meadowsbrook
+        area_riverglades_lower_river
+        area_riverglades_kroldok
+        area_riverglades_farholde
+        area_riverglades_mountains_6468
+        area_riverglades_mountains_6469
+        area_riverglades_mountains_6476
+        area_riverglades_mountains_6482
+        area_riverglades_mountains_6484
+        area_riverglades_mountains_6522
+        area_riverglades_lakes
+    }
+}
+

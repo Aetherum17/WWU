@@ -1,0 +1,21 @@
+alliance = {
+    first = A07
+    second = B15
+    start_date = 617.1.1
+    end_date = 9999.1.1
+}
+
+alliance = {
+    first = A07
+    second = A15
+    start_date = 617.1.1
+    end_date = 9999.1.1
+}
+
+dependency = {
+    subject_type = "vassal"
+    first = A07
+    second = B58
+    start_date = 617.1.1
+    end_date = 9999.1.1
+}

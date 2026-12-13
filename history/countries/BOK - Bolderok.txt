@@ -1,0 +1,30 @@
+government = tribal
+add_government_reform = tribal_despotism_reform
+add_government_reform = wwu_tribal_established_warband_reform
+mercantilism = 10
+technology_group = tech_ogre
+religion = ogre_idolatry
+primary_culture = culture_ogre
+capital = 6451
+
+
+# Twilight influence
+600.1.1 = {
+    religion = twilight_cult
+}
+
+# Bolderok independence
+622.1.1 = {
+    religion = ogre_idolatry
+    historical_friend = RGM
+}
+
+# Classic era
+622.1.1 = {
+    monarch = {
+        name = "Clugfist"
+        adm = 2
+        dip = 2
+        mil = 5
+    }
+}

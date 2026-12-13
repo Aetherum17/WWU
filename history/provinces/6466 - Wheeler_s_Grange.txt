@@ -1,0 +1,52 @@
+is_city = yes
+capital = "Mudfin Encampment"
+owner = MDF
+controller = MDF
+add_core = MDF
+base_tax = 1
+base_production = 1
+base_manpower = 1
+culture = culture_murloc
+religion = deep_mother
+trade_goods = resource_common_fish
+hre = no
+
+592.1.1 = {
+    is_city = yes
+    owner = STW
+    controller = STW
+    base_tax = 2
+    base_production = 4
+    base_manpower = 1
+    culture = culture_stormwindian
+    religion = holy_light
+    trade_goods = resource_food
+    capital = "Wheeler's Grange"
+    hre = no
+}
+
+597.1.1 = {
+    is_city = yes
+    owner = STW
+    controller = STW
+    base_tax = 2
+    base_production = 4
+    base_manpower = 1
+    culture = culture_stormwindian
+    religion = holy_light
+    trade_goods = resource_food
+}
+
+600.1.1 = {
+    is_city = yes
+    owner = FHK
+    controller = FHK
+    add_core = FHK
+    base_tax = 2
+    base_production = 4
+    base_manpower = 1
+    culture = culture_stormwindian
+    religion = holy_light
+    trade_goods = resource_food
+}
+

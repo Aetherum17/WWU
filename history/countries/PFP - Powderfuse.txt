@@ -1,0 +1,18 @@
+government = republic
+add_government_reform = mercantile_republic_reform
+mercantilism = 10
+technology_group = tech_goblin
+religion = technomancy
+primary_culture = culture_goblin
+capital = 6459
+
+
+# Powderfuse Port
+600.1.1 = {
+    monarch = {
+        name = "Melbin Powderfuse"
+        adm = 4
+        dip = 5
+        mil = 2
+    }
+}
