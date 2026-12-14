@@ -1,0 +1,41 @@
+A12_sync_gilneas_scenery = {
+    if = {
+        limit = { 789 = { is_city = yes } }
+        show_ambient_object = gilneas_landmark_greymane_manor
+    }
+    else = { hide_ambient_object = gilneas_landmark_greymane_manor }
+    if = {
+        limit = {
+            914 = {
+                is_city = yes
+                OR = {
+                    has_great_project = { type = gp_greymane_wall tier = 1 }
+                    AND = {
+                        owner = { NOT = { has_dlc = Leviathan } }
+                        OR = {
+                            has_province_flag = A12_gilneas_wall_constructed
+                            is_year = 617
+                        }
+                    }
+                }
+            }
+        }
+        show_ambient_object = greymane_wall
+    }
+    else = { hide_ambient_object = greymane_wall }
+    if = {
+        limit = {
+            686 = {
+                is_city = yes
+                OR = {
+                    has_province_flag = A12_arugal_summoned_worgen
+                    has_province_flag = A12_shadowfang_scenery_established
+                    owned_by = A13
+                }
+            }
+        }
+        686 = { set_province_flag = A12_shadowfang_scenery_established }
+        show_ambient_object = gilneas_landmark_shadowfang_keep
+    }
+    else = { hide_ambient_object = gilneas_landmark_shadowfang_keep }
+}

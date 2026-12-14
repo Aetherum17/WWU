@@ -1,0 +1,197 @@
+A12_is_worgen_province = {
+    OR = {
+        culture = culture_gilnean_worgen
+        culture = culture_stormwindian_worgen
+        culture = culture_arathi_worgen
+        culture = culture_lordaeron_worgen
+        culture = culture_alterac_worgen
+        culture = culture_kul_tiran_worgen
+        culture = culture_dalaran_worgen
+        culture = culture_night_elf_worgen
+    }
+}
+A12_is_susceptible_worgen_province = {
+    OR = {
+        culture = culture_gilnean
+        culture = culture_stormwindian
+        culture = culture_arathi
+        culture = culture_lordaeron
+        culture = culture_alterac
+        culture = culture_kul_tiran
+        culture = culture_dalaran
+        culture = culture_night_elf
+    }
+}
+A12_can_receive_worgen_curse = {
+    NOT = {
+        technology_group = tech_worgen
+    }
+    NOT = {
+        technology_group = tech_undead
+    }
+    NOT = {
+        technology_group = tech_scourge
+    }
+    NOT = {
+        culture_group = culture_group_worgen
+    }
+    OR = {
+        technology_group = tech_human
+        technology_group = tech_night_elf
+    }
+    OR = {
+        primary_culture = culture_gilnean
+        primary_culture = culture_stormwindian
+        primary_culture = culture_arathi
+        primary_culture = culture_lordaeron
+        primary_culture = culture_alterac
+        primary_culture = culture_kul_tiran
+        primary_culture = culture_dalaran
+        primary_culture = culture_night_elf
+    }
+}
+A12_is_contagious_worgen_province = {
+    is_city = yes
+    NOT = {
+        has_province_modifier = A12_worgen_resisted
+    }
+    OR = {
+        owner = {
+            A12_has_worgen_identity = yes
+            has_country_flag = A12_worgen_infectious_policy
+        }
+        AND = {
+            A12_is_worgen_community = yes
+            has_province_modifier = A12_worgen_active_infection
+            owner = {
+                NOT = {
+                    A12_has_worgen_identity = yes
+                }
+            }
+        }
+    }
+}
+A12_has_worgen_remedy = {
+    OR = {
+        has_country_flag = A12_worgen_remedy_developed
+        has_country_flag = A12_gilneas_taldoren_complete
+        has_country_flag = A12_worgen_balance_complete
+        has_country_modifier = A12_gilneas_treatment
+        mission_completed = A12_gilneas_aranas_antidote
+    }
+}
+A12_has_worgen_identity = {
+    OR = {
+        technology_group = tech_worgen
+        culture_group = culture_group_worgen
+    }
+}
+A12_has_worgen_ruler = {
+    OR = {
+        ruler_culture = culture_gilnean_worgen
+        ruler_culture = culture_stormwindian_worgen
+        ruler_culture = culture_arathi_worgen
+        ruler_culture = culture_lordaeron_worgen
+        ruler_culture = culture_alterac_worgen
+        ruler_culture = culture_kul_tiran_worgen
+        ruler_culture = culture_dalaran_worgen
+        ruler_culture = culture_night_elf_worgen
+    }
+}
+A12_is_worgen_community = {
+    OR = {
+        A12_is_worgen_province = yes
+        culture = culture_wolfcult
+    }
+}
+A12_is_infectious_pack = {
+    OR = {
+        tag = F53
+        tag = A13
+        tag = P29
+        tag = X05
+        tag = BOO
+    }
+}
+A12_can_manage_worgen = {
+    OR = {
+        A12_can_receive_worgen_curse = yes
+        A12_has_worgen_identity = yes
+    }
+    OR = {
+        any_owned_province = {
+            A12_is_worgen_community = yes
+        }
+        any_owned_province = {
+            any_neighbor_province = {
+                A12_is_contagious_worgen_province = yes
+            }
+        }
+    }
+}
+A12_arugal_available = {
+    is_year = 610
+    NOT = {
+        is_year = 631
+    }
+    NOT = {
+        exists = A13
+    }
+    NOT = {
+        has_global_flag = A12_gilneas_arugal_fled
+    }
+    NOT = {
+        has_global_flag = A12_arugal_dead
+    }
+    NOT = {
+        has_global_flag = A12_arugal_at_shadowfang
+    }
+    NOT = {
+        has_country_flag = A12_gilneas_arugal_recruited
+    }
+    NOT = {
+        A12_has_worgen_identity = yes
+    }
+    NOT = {
+        has_country_flag = A12_gilneas_arugal_removed
+    }
+    NOT = {
+        has_global_flag = setup_shadowfang
+    }
+    NOT = {
+        has_global_flag = setup_wolf_cult
+    }
+    NOT = {
+        has_global_flag = A12_shadowfang_origin_resolved
+    }
+}
+A12_legacy_shadowfang_setup_available = {
+    NOT = {
+        exists = A13
+    }
+    NOT = {
+        has_global_flag = A12_gilneas_shadowfang_story_claimed
+    }
+    NOT = {
+        has_global_flag = A12_shadowfang_origin_resolved
+    }
+    NOT = {
+        has_global_flag = A12_gilneas_arugal_fled
+    }
+    NOT = {
+        has_global_flag = setup_shadowfang
+    }
+    NOT = {
+        has_global_flag = setup_wolf_cult
+    }
+    NOT = {
+        686 = {
+            has_province_flag = A12_arugal_summoned_worgen
+        }
+    }
+    NOT = {
+        A12 = {
+            has_country_flag = A12_gilneas_story_curse
+        }
+    }
+}

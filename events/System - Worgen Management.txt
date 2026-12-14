@@ -1,0 +1,551 @@
+namespace = wwu_worgen_management
+country_event = {
+    id = wwu_worgen_management.10
+    title = wwu_worgen_management.10.title
+    desc = wwu_worgen_management.10.desc
+    picture = WORGEN_INFILTRATOR_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_worgen_management.10.a
+        ai_chance = {
+            factor = 80
+        }
+        trigger = {
+            is_at_war = no
+            adm_power = 150
+            treasury = 200
+            NOT = {
+                A12_has_worgen_remedy = yes
+            }
+            NOT = {
+                has_country_flag = A12_worgen_research_started
+            }
+        }
+        add_adm_power = -150
+        add_treasury = -200
+        set_country_flag = A12_worgen_research_started
+        add_country_modifier = {
+            name = A12_worgen_remedy_research
+            duration = 365
+        }
+        country_event = {
+            id = wwu_worgen_management.11
+            days = 365
+        }
+    }
+    option = {
+        name = wwu_worgen_management.10.b
+        ai_chance = {
+            factor = 20
+        }
+    }
+}
+country_event = {
+    id = wwu_worgen_management.11
+    title = wwu_worgen_management.11.title
+    desc = wwu_worgen_management.11.desc
+    picture = WORGEN_INFILTRATOR_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_worgen_management.11.a
+        ai_chance = {
+            factor = 80
+        }
+        set_country_flag = A12_worgen_remedy_developed
+        remove_country_modifier = A12_worgen_remedy_research
+        if = {
+            limit = {
+                A12_has_worgen_identity = yes
+            }
+            A12_worgen_stabilize_realm = yes
+        }
+        if = {
+            limit = {
+                has_ruler_modifier = A12_worgen_uncontrolled_ruler
+            }
+            add_ruler_modifier = {
+                name = A12_worgen_uncontrolled_ruler
+                duration = 1
+            }
+        }
+        add_prestige = 5
+    }
+}
+country_event = {
+    id = wwu_worgen_management.12
+    title = wwu_worgen_management.12.title
+    desc = wwu_worgen_management.12.desc
+    picture = GENN_GREYMANE_WORGEN_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_worgen_management.12.a
+        ai_chance = {
+            factor = 80
+        }
+        trigger = {
+            is_at_war = no
+            adm_power = 100
+            dip_power = 100
+            stability = 1
+            NOT = {
+                has_country_flag = A12_worgen_balance_complete
+            }
+            A94 = {
+                exists = yes
+                alliance_with = ROOT
+                has_opinion = {
+                    who = ROOT
+                    value = 125
+                }
+            }
+        }
+        add_adm_power = -100
+        add_dip_power = -100
+        set_country_flag = A12_worgen_balance_complete
+        if = {
+            limit = {
+                A12_has_worgen_identity = yes
+            }
+            A12_worgen_stabilize_realm = yes
+        }
+        if = {
+            limit = {
+                has_ruler_modifier = A12_worgen_uncontrolled_ruler
+            }
+            add_ruler_modifier = {
+                name = A12_worgen_uncontrolled_ruler
+                duration = 1
+            }
+        }
+        add_stability = 1
+    }
+    option = {
+        name = wwu_worgen_management.12.b
+        ai_chance = {
+            factor = 20
+        }
+    }
+}
+country_event = {
+    id = wwu_worgen_management.13
+    title = wwu_worgen_management.13.title
+    desc = wwu_worgen_management.13.desc
+    picture = WORGEN_INFILTRATOR_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_worgen_management.13.a
+        ai_chance = {
+            factor = 80
+        }
+        trigger = {
+            is_at_war = no
+            stability = 1
+            adm_power = 100
+            A12_can_receive_worgen_curse = yes
+        }
+        add_adm_power = -100
+        A12_worgen_embrace_identity = yes
+        add_prestige = 10
+    }
+    option = {
+        name = wwu_worgen_management.13.b
+        ai_chance = {
+            factor = 20
+        }
+    }
+}
+country_event = {
+    id = wwu_worgen_management.20
+    title = wwu_worgen_management.20.title
+    desc = wwu_worgen_management.20.desc
+    picture = WORGEN_INFILTRATOR_eventPicture
+    trigger = {
+        OR = {
+            ruler_culture = culture_gilnean
+            ruler_culture = culture_stormwindian
+            ruler_culture = culture_arathi
+            ruler_culture = culture_lordaeron
+            ruler_culture = culture_alterac
+            ruler_culture = culture_kul_tiran
+            ruler_culture = culture_dalaran
+            ruler_culture = culture_night_elf
+        }
+        NOT = {
+            has_country_flag = A12_gilneas_ruler_exiled
+        }
+        OR = {
+            A12_can_receive_worgen_curse = yes
+            A12_has_worgen_identity = yes
+        }
+        any_owned_province = {
+            A12_is_contagious_worgen_province = yes
+        }
+        has_regency = no
+        NOT = {
+            has_ruler_flag = is_immunize_to_the_worgen_curse
+        }
+    }
+    mean_time_to_happen = {
+        months = 60
+        modifier = {
+            factor = 0.25
+            tag = A12
+        }
+    }
+    option = {
+        name = wwu_worgen_management.20.a
+        ai_chance = {
+            factor = 80
+        }
+        A12_worgen_convert_ruler = yes
+        custom_tooltip = A12_WORGEN_RULER_TT
+    }
+}
+country_event = {
+    id = wwu_worgen_management.21
+    title = wwu_worgen_management.21.title
+    desc = wwu_worgen_management.21.desc
+    picture = WORGEN_INFILTRATOR_eventPicture
+    trigger = {
+        OR = {
+            heir_culture = culture_gilnean
+            heir_culture = culture_stormwindian
+            heir_culture = culture_arathi
+            heir_culture = culture_lordaeron
+            heir_culture = culture_alterac
+            heir_culture = culture_kul_tiran
+            heir_culture = culture_dalaran
+            heir_culture = culture_night_elf
+        }
+        NOT = {
+            has_country_flag = A12_gilneas_ruler_exiled
+        }
+        OR = {
+            A12_can_receive_worgen_curse = yes
+            A12_has_worgen_identity = yes
+        }
+        any_owned_province = {
+            A12_is_contagious_worgen_province = yes
+        }
+        has_heir = yes
+    }
+    mean_time_to_happen = {
+        months = 120
+        modifier = {
+            factor = 0.25
+            tag = A12
+        }
+    }
+    option = {
+        name = wwu_worgen_management.21.a
+        ai_chance = {
+            factor = 80
+        }
+        A12_worgen_convert_heir = yes
+    }
+}
+country_event = {
+    id = wwu_worgen_management.22
+    title = wwu_worgen_management.22.title
+    desc = wwu_worgen_management.22.desc
+    picture = WORGEN_INFILTRATOR_eventPicture
+    trigger = {
+        OR = {
+            consort_culture = culture_gilnean
+            consort_culture = culture_stormwindian
+            consort_culture = culture_arathi
+            consort_culture = culture_lordaeron
+            consort_culture = culture_alterac
+            consort_culture = culture_kul_tiran
+            consort_culture = culture_dalaran
+            consort_culture = culture_night_elf
+        }
+        NOT = {
+            has_country_flag = A12_gilneas_ruler_exiled
+        }
+        OR = {
+            A12_can_receive_worgen_curse = yes
+            A12_has_worgen_identity = yes
+        }
+        any_owned_province = {
+            A12_is_contagious_worgen_province = yes
+        }
+        has_consort = yes
+    }
+    mean_time_to_happen = {
+        months = 120
+        modifier = {
+            factor = 0.25
+            tag = A12
+        }
+    }
+    option = {
+        name = wwu_worgen_management.22.a
+        ai_chance = {
+            factor = 80
+        }
+        A12_worgen_convert_consort = yes
+    }
+}
+country_event = {
+    id = wwu_worgen_management.41
+    title = wwu_worgen_management.41.title
+    desc = wwu_worgen_management.41.desc
+    picture = GILNEAS_CITY_eventPicture
+    hidden = yes
+    trigger = {
+        tag = A12
+        mission_completed = A12_gilneas_taldoren
+        exists = A94
+        NOT = {
+            war_with = A94
+        }
+        NOT = {
+            has_country_flag = A12_gilneas_friendship_A94
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    option = {
+        name = wwu_worgen_management.41.a
+        ai_chance = {
+            factor = 80
+        }
+        add_historical_friend = A94
+        A94 = {
+            add_historical_friend = ROOT
+        }
+        set_country_flag = A12_gilneas_friendship_A94
+    }
+}
+country_event = {
+    id = wwu_worgen_management.42
+    title = wwu_worgen_management.42.title
+    desc = wwu_worgen_management.42.desc
+    picture = GILNEAS_CITY_eventPicture
+    hidden = yes
+    trigger = {
+        tag = A12
+        mission_completed = A12_gilneas_new_identity
+        exists = STW
+        NOT = {
+            war_with = STW
+        }
+        NOT = {
+            has_country_flag = A12_gilneas_friendship_STW
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    option = {
+        name = wwu_worgen_management.42.a
+        ai_chance = {
+            factor = 80
+        }
+        add_historical_friend = STW
+        STW = {
+            add_historical_friend = ROOT
+        }
+        set_country_flag = A12_gilneas_friendship_STW
+    }
+}
+country_event = {
+    id = wwu_worgen_management.30
+    title = wwu_worgen_management.30.title
+    desc = wwu_worgen_management.30.desc
+    picture = WORGEN_INFILTRATOR_eventPicture
+    hidden = yes
+    trigger = {
+        A12_has_worgen_identity = yes
+        A12_has_worgen_remedy = yes
+        OR = {
+            NOT = {
+                has_country_flag = A12_worgen_pack_stabilized
+            }
+            any_owned_province = {
+                has_province_modifier = A12_worgen_active_infection
+            }
+        }
+        NOT = {
+            has_country_flag = A12_worgen_infectious_policy
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    option = {
+        name = wwu_worgen_management.30.a
+        ai_chance = {
+            factor = 80
+        }
+        A12_worgen_stabilize_realm = yes
+    }
+}
+country_event = {
+    id = wwu_worgen_management.31
+    title = wwu_worgen_management.31.title
+    desc = wwu_worgen_management.31.desc
+    picture = WORGEN_INFILTRATOR_eventPicture
+    hidden = yes
+    trigger = {
+        has_regency = no
+        A12_has_worgen_ruler = yes
+        NOT = {
+            A12_has_worgen_remedy = yes
+        }
+        OR = {
+            NOT = {
+                has_country_flag = A12_worgen_ruler_check
+            }
+            had_country_flag = {
+                flag = A12_worgen_ruler_check
+                days = 28
+            }
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    option = {
+        name = wwu_worgen_management.31.a
+        ai_chance = {
+            factor = 80
+        }
+        add_ruler_modifier = {
+            name = A12_worgen_uncontrolled_ruler
+            duration = 32
+        }
+        clr_country_flag = A12_worgen_ruler_check
+        set_country_flag = A12_worgen_ruler_check
+    }
+}
+country_event = {
+    id = wwu_worgen_management.40
+    title = wwu_worgen_management.40.title
+    desc = wwu_worgen_management.40.desc
+    picture = GILNEAS_CITY_eventPicture
+    trigger = {
+        tag = A12
+        mission_completed = A12_gilneas_new_identity
+        A26 = {
+            exists = yes
+            any_owned_province = {
+                region = region_alterac_mountains
+            }
+        }
+        NOT = {
+            has_country_flag = A12_gilneas_syndicate_confronted
+        }
+    }
+    mean_time_to_happen = {
+        days = 7
+    }
+    immediate = {
+        set_country_flag = A12_gilneas_syndicate_confronted
+    }
+    option = {
+        name = wwu_worgen_management.40.a
+        ai_chance = {
+            factor = 80
+        }
+        if = {
+            limit = {
+                exists = A26
+            }
+            add_historical_rival = A26
+            A26 = {
+                add_historical_rival = ROOT
+            }
+            add_rival = A26
+            region_alterac_mountains = {
+                limit = {
+                    owned_by = A26
+                }
+                add_permanent_claim = ROOT
+            }
+        }
+        custom_tooltip = A12_GIL_SYNDICATE_TT
+    }
+}
+province_event = {
+    id = wwu_worgen_management.43
+    title = wwu_gilneas_story.21.title
+    desc = wwu_gilneas_story.21.desc
+    picture = GILNEAS_CITY_eventPicture
+    hidden = yes
+    trigger = {
+        has_province_modifier = A12_gilneas_overseas_community
+        NOT = {
+            has_province_flag = A12_gilneas_community_culture_initialized
+        }
+        NOT = {
+            has_province_modifier = A12_worgen_active_infection
+        }
+        A12 = {
+            exists = yes
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    immediate = {
+        A12_gilneas_set_community_culture = yes
+    }
+    option = {
+        name = wwu_gilneas_story.21.a
+    }
+}
+country_event = {
+    id = wwu_worgen_management.44
+    title = wwu_worgen_management.30.title
+    desc = wwu_worgen_management.30.desc
+    picture = WORGEN_INFILTRATOR_eventPicture
+    hidden = yes
+    trigger = {
+        A12_has_worgen_identity = yes
+        OR = {
+            has_country_modifier = A12_worgen_hunting_policy
+            has_country_modifier = A12_worgen_investigations
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    immediate = {
+        remove_country_modifier = A12_worgen_hunting_policy
+        remove_country_modifier = A12_worgen_investigations
+    }
+    option = {
+        name = wwu_worgen_management.30.a
+    }
+}
+country_event = {
+    id = wwu_worgen_management.45
+    title = wwu_gilneas_rework.50.title
+    desc = wwu_gilneas_rework.50.desc
+    picture = LORD_VINCENT_GODFREY_eventPicture
+    hidden = yes
+    trigger = {
+        tag = X02
+        has_country_modifier = A12_godfrey_war_preparations
+        NOT = {
+            has_country_flag = A12_godfrey_preparations_rebalanced
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    immediate = {
+        set_country_flag = A12_godfrey_preparations_rebalanced
+        remove_country_modifier = A12_godfrey_war_preparations
+        add_country_modifier = {
+            name = A12_godfrey_war_preparations
+            duration = 1095
+        }
+    }
+    option = {
+        name = wwu_gilneas_rework.50.a
+    }
+}

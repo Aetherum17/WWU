@@ -1,0 +1,665 @@
+A12_gilneas_restore_balance = {
+    if = {
+        limit = {
+            NOT = {
+                primary_culture = culture_gilnean_worgen
+            }
+        }
+        change_primary_culture = culture_gilnean_worgen
+    }
+    add_accepted_culture = culture_gilnean
+    change_technology_group = tech_worgen
+    change_unit_type = tech_worgen
+    change_graphical_culture = worgen_gfx
+    if = {
+        limit = {
+            has_ruler = Genn
+            dynasty = "Greymane"
+        }
+        set_ruler_culture = culture_gilnean_worgen
+        clr_ruler_flag = ruler_portrait_genn_graymane
+    }
+    every_owned_province = {
+        limit = {
+            culture = culture_gilnean
+            OR = {
+                region = region_gilneas
+                region = region_silverpine_forest
+            }
+        }
+        change_culture = culture_gilnean_worgen
+    }
+    remove_country_modifier = A12_gilneas_outbreak
+    remove_country_modifier = A12_gilneas_treatment
+    remove_country_modifier = purge_the_worgen
+    remove_country_modifier = tolerate_the_worgen
+    set_country_flag = A12_gilneas_taldoren_complete
+    set_country_flag = worgen_plan_of_action
+    set_country_flag = tolerate_the_worgen
+    if = {
+        limit = {
+            NOT = {
+                has_country_modifier = worgen_fury_gilnean
+            }
+        }
+        add_country_modifier = {
+            name = "worgen_fury_gilnean"
+            duration = -1
+        }
+    }
+    A12_gilneas_on_worgen_transition = yes
+    every_owned_province = {
+        remove_province_modifier = A12_worgen_active_infection
+        remove_province_modifier = A12_worgen_spread_cooldown
+    }
+    A12_worgen_stabilize_realm = yes
+}
+A12_gilneas_seed_silverpine = {
+    if = {
+        limit = {
+            NOT = {
+                has_country_flag = A12_gilneas_silverpine_seeded
+            }
+        }
+        set_country_flag = A12_gilneas_silverpine_seeded
+        A12_gilneas_arugal_flees = yes
+        area_pyrewood = {
+            limit = {
+                is_city = yes
+            }
+            A12_worgen_convert_province = yes
+        }
+        area_shadowfang_keep = {
+            limit = {
+                is_city = yes
+            }
+            A12_worgen_convert_province = yes
+        }
+        if = {
+            limit = {
+                914 = {
+                    owned_by = ROOT
+                }
+            }
+            914 = {
+                A12_worgen_convert_province = yes
+                spawn_rebels = {
+                    type = worgen_rebels
+                    size = 1
+                    culture = culture_gilnean_worgen
+                }
+            }
+        }
+        else = {
+            random_owned_province = {
+                limit = {
+                    region = region_gilneas
+                }
+                A12_worgen_convert_province = yes
+                spawn_rebels = {
+                    type = worgen_rebels
+                    size = 1
+                    culture = culture_gilnean_worgen
+                }
+            }
+        }
+    }
+}
+A12_gilneas_raise_crowley = {
+    if = {
+        limit = {
+            NOT = {
+                has_country_flag = A12_gilneas_crowley_captured
+            }
+            NOT = {
+                has_spawned_rebels = wwu_northgate_rebels
+            }
+        }
+        random_owned_province = {
+            limit = {
+                area = area_northgate
+                controlled_by = ROOT
+            }
+            spawn_rebels = {
+                type = wwu_northgate_rebels
+                size = 1
+                leader = "Darius Crowley"
+                culture = culture_gilnean
+            }
+        }
+    }
+}
+A12_gilneas_begin_northgate = {
+    if = {
+        limit = {
+            NOT = {
+                has_country_flag = A12_gilneas_northgate_registered
+            }
+        }
+        set_country_flag = A12_gilneas_northgate_registered
+        set_country_flag = A12_gilneas_northgate_grievances
+        set_country_flag = A12_gilneas_crowley_active
+        clr_country_flag = A12_darius_crowley_jailed
+        remove_country_modifier = imprisonment_of_crowley
+        add_country_modifier = {
+            name = A12_gilneas_crowley_unrest
+            duration = -1
+        }
+        every_owned_province = {
+            limit = {
+                area = area_northgate
+            }
+            add_province_modifier = {
+                name = A12_gilneas_northgate_grievances
+                duration = -1
+            }
+        }
+        A12_gilneas_raise_crowley = yes
+    }
+}
+on_battle_won_province__gilneas = {
+    if = {
+        limit = {
+            FROM = {
+                tag = REB
+                is_rebel_type = wwu_northgate_rebels
+            }
+            owner = {
+                tag = A12
+                has_country_flag = A12_gilneas_crowley_active
+                NOT = {
+                    has_country_flag = A12_gilneas_crowley_captured
+                }
+            }
+        }
+        owner = {
+            random_list = {
+                35 = {
+                    set_country_flag = A12_gilneas_crowley_captured
+                    clr_country_flag = A12_gilneas_crowley_active
+                    disband_rebels = wwu_northgate_rebels
+                    remove_country_modifier = A12_gilneas_crowley_unrest
+                    country_event = {
+                        id = wwu_gilneas_rework.10
+                        days = 1
+                    }
+                }
+                65 = { }
+            }
+        }
+    }
+}
+A12_gilneas_arugal_flees = {
+    kill_advisor = unique_arugal
+    if = {
+        limit = {
+            NOT = {
+                has_global_flag = A12_gilneas_arugal_fled
+            }
+        }
+        set_global_flag = A12_gilneas_arugal_fled
+        if = {
+            limit = {
+                NOT = {
+                    exists = A13
+                }
+                NOT = {
+                    has_global_flag = setup_shadowfang
+                }
+                NOT = {
+                    has_global_flag = setup_wolf_cult
+                }
+                NOT = {
+                    has_global_flag = A12_shadowfang_origin_resolved
+                }
+                NOT = {
+                    686 = {
+                        owned_by = P29
+                    }
+                }
+            }
+            686 = {
+                cede_province = A13
+                add_core = A13
+                change_controller = A13
+                change_culture = culture_gilnean_worgen
+                change_religion = shadow
+            }
+            A13 = {
+                A12_gilneas_match_root_technology = yes
+                change_government = tribal
+                add_government_reform = worgen_pack_reform
+                change_primary_culture = culture_gilnean_worgen
+                change_technology_group = tech_worgen
+                change_unit_type = tech_worgen
+                change_graphical_culture = worgen_gfx
+                change_religion = shadow
+                set_capital = 686
+                add_treasury = 200
+                add_manpower = 5
+                686 = {
+                    infantry = A13
+                    infantry = A13
+                    infantry = A13
+                    infantry = A13
+                }
+                if = {
+                    limit = {
+                        NOT = {
+                            is_year = 631
+                        }
+                        NOT = {
+                            has_global_flag = A12_arugal_dead
+                        }
+                    }
+                    define_ruler = {
+                        name = "Arugal"
+                        dynasty = "of Dalaran"
+                        adm = 3
+                        dip = 2
+                        mil = 4
+                        age = 45
+                    }
+                    set_ruler_flag = ruler_portrait_arugal
+                    set_ruler_flag = mage_personality
+                    set_global_flag = A12_arugal_at_shadowfang
+                }
+                else = {
+                    define_ruler = {
+                        name = "The Pack Council"
+                        adm = 2
+                        dip = 1
+                        mil = 3
+                    }
+                }
+            }
+        }
+        686 = {
+            change_province_name = "Shadowfang Keep"
+            set_province_flag = A12_arugal_summoned_worgen
+        }
+        set_global_flag = setup_shadowfang
+        set_global_flag = setup_wolf_cult
+    }
+    686 = {
+        if = {
+            limit = {
+                A12_is_worgen_province = yes
+            }
+            add_province_modifier = {
+                name = A12_worgen_active_infection
+                duration = -1
+            }
+            add_province_modifier = {
+                name = A12_worgen_spread_cooldown
+                duration = 183
+            }
+        }
+    }
+    A12_sync_gilneas_scenery = yes
+    set_global_flag = A12_shadowfang_origin_resolved
+}
+on_startup__gilneas_rework = {
+    686 = {
+        if = {
+            limit = {
+                OR = {
+                    has_province_flag = A12_arugal_summoned_worgen
+                    owned_by = A13
+                }
+            }
+            change_province_name = "Shadowfang Keep"
+        }
+        else = {
+            change_province_name = "Silverlaine Keep"
+        }
+    }
+    if = {
+        limit = {
+            tag = A12
+            A13 = {
+                has_ruler = Vincent
+                dynasty = "Godfrey"
+            }
+        }
+        set_country_flag = A12_gilneas_godfrey_resolved
+        set_country_flag = A12_gilneas_godfrey_started
+        set_global_flag = A12_godfrey_raised
+        set_global_flag = A12_godfrey_controls_shadowfang
+        set_global_flag = A12_godfrey_betrayal
+    }
+    if = {
+        limit = {
+            ai = no
+        }
+        A12_sync_gilneas_scenery = yes
+    }
+    A12_gilneas_adopt_legacy_curse = yes
+}
+A12_worgen_convert_province = {
+    if = {
+        limit = {
+            culture = culture_gilnean
+        }
+        change_culture = culture_gilnean_worgen
+        add_province_modifier = {
+            name = A12_worgen_spread_cooldown
+            duration = 183
+        }
+        add_province_modifier = {
+            name = A12_worgen_active_infection
+            duration = -1
+        }
+    }
+    else_if = {
+        limit = {
+            culture = culture_stormwindian
+        }
+        change_culture = culture_stormwindian_worgen
+        add_province_modifier = {
+            name = A12_worgen_spread_cooldown
+            duration = 183
+        }
+        add_province_modifier = {
+            name = A12_worgen_active_infection
+            duration = -1
+        }
+    }
+    else_if = {
+        limit = {
+            culture = culture_arathi
+        }
+        change_culture = culture_arathi_worgen
+        add_province_modifier = {
+            name = A12_worgen_spread_cooldown
+            duration = 183
+        }
+        add_province_modifier = {
+            name = A12_worgen_active_infection
+            duration = -1
+        }
+    }
+    else_if = {
+        limit = {
+            culture = culture_lordaeron
+        }
+        change_culture = culture_lordaeron_worgen
+        add_province_modifier = {
+            name = A12_worgen_spread_cooldown
+            duration = 183
+        }
+        add_province_modifier = {
+            name = A12_worgen_active_infection
+            duration = -1
+        }
+    }
+    else_if = {
+        limit = {
+            culture = culture_alterac
+        }
+        change_culture = culture_alterac_worgen
+        add_province_modifier = {
+            name = A12_worgen_spread_cooldown
+            duration = 183
+        }
+        add_province_modifier = {
+            name = A12_worgen_active_infection
+            duration = -1
+        }
+    }
+    else_if = {
+        limit = {
+            culture = culture_kul_tiran
+        }
+        change_culture = culture_kul_tiran_worgen
+        add_province_modifier = {
+            name = A12_worgen_spread_cooldown
+            duration = 183
+        }
+        add_province_modifier = {
+            name = A12_worgen_active_infection
+            duration = -1
+        }
+    }
+    else_if = {
+        limit = {
+            culture = culture_dalaran
+        }
+        change_culture = culture_dalaran_worgen
+        add_province_modifier = {
+            name = A12_worgen_spread_cooldown
+            duration = 183
+        }
+        add_province_modifier = {
+            name = A12_worgen_active_infection
+            duration = -1
+        }
+    }
+    else_if = {
+        limit = {
+            culture = culture_night_elf
+        }
+        change_culture = culture_night_elf_worgen
+        add_province_modifier = {
+            name = A12_worgen_spread_cooldown
+            duration = 183
+        }
+        add_province_modifier = {
+            name = A12_worgen_active_infection
+            duration = -1
+        }
+    }
+}
+A12_gilneas_on_worgen_transition = {
+    if = {
+        limit = {
+            tag = A12
+        }
+        change_primary_culture = culture_gilnean_worgen
+        add_accepted_culture = culture_gilnean
+        change_technology_group = tech_worgen
+        change_unit_type = tech_worgen
+        change_graphical_culture = worgen_gfx
+        if = {
+            limit = {
+                has_country_flag = A12_gilneas_taldoren_complete
+            }
+            remove_country_modifier = A12_gilneas_worgen_muster
+            if = {
+                limit = {
+                    NOT = {
+                        has_country_flag = A12_gilneas_taldoren_army_granted
+                    }
+                }
+                add_country_modifier = {
+                    name = A12_gilneas_taldoren_army
+                    duration = 7300
+                }
+                set_country_flag = A12_gilneas_taldoren_army_granted
+            }
+        }
+        else_if = {
+            limit = {
+                NOT = {
+                    has_country_flag = A12_gilneas_worgen_muster_granted
+                }
+            }
+            add_country_modifier = {
+                name = A12_gilneas_worgen_muster
+                duration = 3650
+            }
+            set_country_flag = A12_gilneas_worgen_muster_granted
+        }
+        if = {
+            limit = {
+                A12_has_worgen_remedy = yes
+            }
+            A12_worgen_stabilize_realm = yes
+        }
+    }
+}
+A12_godfrey_take_shadowfang = {
+    if = {
+        limit = {
+            NOT = {
+                has_global_flag = A12_godfrey_controls_shadowfang
+            }
+        }
+        set_global_flag = A12_godfrey_controls_shadowfang
+        P14 = {
+            kill_leader = {
+                type = "Vincent Godfrey"
+            }
+            kill_leader = {
+                type = "Baron Ashbury"
+            }
+            kill_leader = {
+                type = "Lord Walden"
+            }
+        }
+        686 = {
+            cede_province = A13
+            add_core = A13
+            change_controller = A13
+            change_province_name = "Shadowfang Keep"
+            change_culture = culture_forsaken
+            change_religion = forgotten_shadow
+            remove_province_modifier = A12_worgen_active_infection
+            remove_province_modifier = A12_worgen_spread_cooldown
+        }
+        A13 = {
+            A12_gilneas_match_root_technology = yes
+            set_capital = 686
+            change_government = monarchy
+            remove_government_reform = worgen_pack_reform
+            change_primary_culture = culture_forsaken
+            change_technology_group = tech_undead
+            change_unit_type = tech_undead
+            change_graphical_culture = undead_gfx
+            change_religion = forgotten_shadow
+            define_ruler = {
+                name = "Vincent"
+                dynasty = "Godfrey"
+                adm = 3
+                dip = 1
+                mil = 4
+                age = 45
+            }
+            set_ruler_flag = ruler_portrait_undead_vincent_godfrey
+            define_general = {
+                name = "Baron Ashbury"
+                fire = 3
+                shock = 3
+                manuever = 2
+                siege = 2
+            }
+            define_general = {
+                name = "Lord Walden"
+                fire = 2
+                shock = 3
+                manuever = 2
+                siege = 3
+            }
+            add_treasury = 150
+            add_manpower = 5
+            686 = {
+                infantry = A13
+                infantry = A13
+                infantry = A13
+                infantry = A13
+                remove_province_modifier = A12_worgen_active_infection
+                remove_province_modifier = A12_worgen_spread_cooldown
+            }
+            add_historical_rival = P14
+            add_historical_rival = A12
+        }
+    }
+}
+A12_gilneas_match_root_technology = {
+    while = {
+        limit = {
+            NOT = {
+                adm_tech = ROOT
+            }
+        }
+        add_adm_tech = 1
+    }
+    while = {
+        limit = {
+            NOT = {
+                dip_tech = ROOT
+            }
+        }
+        add_dip_tech = 1
+    }
+    while = {
+        limit = {
+            NOT = {
+                mil_tech = ROOT
+            }
+        }
+        add_mil_tech = 1
+    }
+}
+A12_gilneas_begin_curse = {
+    if = {
+        limit = {
+            tag = A12
+            NOT = {
+                has_country_flag = A12_gilneas_story_curse
+            }
+        }
+        set_country_flag = A12_gilneas_story_curse
+        set_global_flag = A12_gilneas_shadowfang_story_claimed
+        set_global_flag = enable_worgen
+        set_country_flag = worgen_archmage_offer
+        if = {
+            limit = {
+                NOT = {
+                    technology_group = tech_worgen
+                }
+            }
+            add_mil_power = -75
+            add_stability = -1
+            add_country_modifier = {
+                name = A12_gilneas_outbreak
+                duration = -1
+            }
+            every_owned_province = {
+                limit = {
+                    region = region_silverpine_forest
+                    controller = {
+                        culture_group = culture_group_scourge
+                    }
+                }
+                change_controller = ROOT
+            }
+            A12_gilneas_seed_silverpine = yes
+            if = {
+                limit = {
+                    ai = no
+                    NOT = {
+                        has_disaster = curse_of_the_worgen
+                    }
+                }
+                play_sound = worgen_attack_gilneas
+            }
+        }
+        add_army_tradition = 10
+    }
+}
+A12_gilneas_adopt_legacy_curse = {
+    if = {
+        limit = {
+            tag = A12
+            has_disaster = curse_of_the_worgen
+            NOT = {
+                has_country_flag = A12_gilneas_story_curse
+            }
+        }
+        set_country_flag = A12_gilneas_story_curse
+        set_country_flag = A12_gilneas_silverpine_seeded
+        set_global_flag = A12_gilneas_shadowfang_story_claimed
+        A12_gilneas_arugal_flees = yes
+    }
+}

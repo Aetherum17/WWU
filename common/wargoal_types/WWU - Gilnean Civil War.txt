@@ -1,0 +1,8 @@
+take_capital_gilnean_civil_war = {
+ type = take_capital
+ attacker = { badboy_factor = 1 prestige_factor = 1 peace_cost_factor = 1
+ peace_options = { po_demand_provinces po_become_vassal } country_desc = ALL_COUNTRIES prov_desc = ALL_PROVS }
+ defender = { badboy_factor = 0.5 prestige_factor = 1 peace_cost_factor = 0.5
+ peace_options = { po_demand_provinces po_become_vassal } country_desc = ALL_COUNTRIES prov_desc = ALL_PROVS }
+ war_name = GILNEAN_CIVIL_WAR_NAME
+}

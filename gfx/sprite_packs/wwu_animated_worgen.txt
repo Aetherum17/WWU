@@ -27,7 +27,7 @@ wwu_animated_worgen_BOO_infantry = {
     }
 }
 wwu_animated_worgen_A13_infantry = {
-    country_trigger = { tag = A13 primary_culture = culture_wolfcult }
+    country_trigger = { tag = A13 OR = { primary_culture = culture_wolfcult culture_group = culture_group_worgen } }
     sprite_infantry = {
         0 = wwu_anim_worgen_arugal_INFANTRY_1
         1 = wwu_anim_worgen_arugal_INFANTRY_2
@@ -109,7 +109,7 @@ wwu_animated_worgen_BOO_cavalry = {
     }
 }
 wwu_animated_worgen_A13_cavalry = {
-    country_trigger = { tag = A13 primary_culture = culture_wolfcult }
+    country_trigger = { tag = A13 OR = { primary_culture = culture_wolfcult culture_group = culture_group_worgen } }
     sprite_cavalry = {
         0 = wwu_anim_worgen_arugal_CAVALRY_1
         1 = wwu_anim_worgen_arugal_CAVALRY_2

@@ -1,0 +1,193 @@
+country_decisions = {
+    A12_worgen_enable_hunts = {
+        potential = {
+            A12_can_manage_worgen = yes
+            NOT = {
+                has_country_modifier = A12_worgen_hunting_policy
+            }
+            NOT = {
+                A12_has_worgen_identity = yes
+            }
+        }
+        allow = {
+            mil_power = 25
+        }
+        effect = {
+            add_country_modifier = {
+                name = A12_worgen_hunting_policy
+                duration = -1
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    A12_worgen_disable_hunts = {
+        potential = {
+            has_country_modifier = A12_worgen_hunting_policy
+            NOT = {
+                A12_has_worgen_identity = yes
+            }
+        }
+        allow = {
+            always = yes
+        }
+        effect = {
+            remove_country_modifier = A12_worgen_hunting_policy
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+    A12_worgen_investigate = {
+        potential = {
+            A12_can_receive_worgen_curse = yes
+            A12_can_manage_worgen = yes
+            NOT = {
+                has_country_modifier = A12_worgen_investigations
+            }
+            NOT = {
+                A12_has_worgen_identity = yes
+            }
+        }
+        allow = {
+            adm_power = 50
+        }
+        effect = {
+            add_adm_power = -50
+            add_country_modifier = {
+                name = A12_worgen_investigations
+                duration = 3650
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    A12_worgen_research_remedy = {
+        potential = {
+            NOT = {
+                tag = A12
+            }
+            A12_can_manage_worgen = yes
+            NOT = {
+                A12_has_worgen_remedy = yes
+            }
+            NOT = {
+                has_country_flag = A12_worgen_research_started
+            }
+        }
+        allow = {
+            is_at_war = no
+            adm_power = 150
+            treasury = 200
+        }
+        effect = {
+            country_event = {
+                id = wwu_worgen_management.10
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    A12_worgen_seek_balance = {
+        potential = {
+            NOT = {
+                tag = A12
+            }
+            A12_can_manage_worgen = yes
+            NOT = {
+                has_country_flag = A12_worgen_balance_complete
+            }
+            exists = A94
+        }
+        allow = {
+            is_at_war = no
+            adm_power = 100
+            dip_power = 100
+            stability = 1
+            A94 = {
+                alliance_with = ROOT
+                has_opinion = {
+                    who = ROOT
+                    value = 125
+                }
+            }
+        }
+        effect = {
+            country_event = {
+                id = wwu_worgen_management.12
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    A12_worgen_accept_identity = {
+        potential = {
+            NOT = {
+                tag = A12
+            }
+            A12_can_receive_worgen_curse = yes
+            num_of_owned_provinces_with = {
+                value = 4
+                A12_is_worgen_province = yes
+            }
+        }
+        allow = {
+            is_at_war = no
+            stability = 1
+            adm_power = 100
+        }
+        effect = {
+            country_event = {
+                id = wwu_worgen_management.13
+            }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+    }
+    A12_worgen_spread_curse = {
+        potential = {
+            A12_has_worgen_identity = yes
+            NOT = {
+                has_country_flag = A12_worgen_infectious_policy
+            }
+        }
+        allow = {
+            always = yes
+        }
+        effect = {
+            custom_tooltip = A12_WORGEN_POLICY_ACTIVE_TT
+            A12_worgen_enable_infectious_policy = yes
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
+    A12_worgen_contain_curse = {
+        potential = {
+            A12_has_worgen_identity = yes
+            has_country_flag = A12_worgen_infectious_policy
+        }
+        allow = {
+            always = yes
+        }
+        effect = {
+            custom_tooltip = A12_WORGEN_POLICY_STABLE_TT
+            A12_worgen_disable_infectious_policy = yes
+        }
+        ai_will_do = {
+            factor = 1
+            modifier = {
+                factor = 0
+                A12_is_infectious_pack = yes
+                NOT = {
+                    A12_has_worgen_remedy = yes
+                }
+            }
+        }
+    }
+}

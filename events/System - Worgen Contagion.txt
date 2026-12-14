@@ -1,0 +1,289 @@
+namespace = wwu_worgen_spread
+country_event = {
+    id = wwu_worgen_spread.1
+    title = wwu_worgen_spread.1.title
+    desc = wwu_worgen_spread.1.desc
+    picture = WORGEN_INFILTRATOR_eventPicture
+    trigger = {
+        NOT = {
+            technology_group = tech_worgen
+        }
+        any_owned_province = {
+            A12_is_susceptible_worgen_province = yes
+        }
+        any_neighbor_country = {
+            any_owned_province = {
+                A12_is_contagious_worgen_province = yes
+            }
+        }
+        NOT = {
+            has_country_flag = A12_worgen_border_warning
+        }
+        A12_can_receive_worgen_curse = yes
+    }
+    mean_time_to_happen = {
+        days = 30
+    }
+    immediate = {
+        set_country_flag = A12_worgen_border_warning
+    }
+    option = {
+        name = wwu_worgen_spread.1.a
+        ai_chance = {
+            factor = 80
+        }
+        trigger = {
+            adm_power = 50
+        }
+        custom_tooltip = A12_WORGEN_INVESTIGATE_TT
+        add_adm_power = -50
+        add_country_modifier = {
+            name = A12_worgen_investigations
+            duration = 3650
+        }
+    }
+    option = {
+        name = wwu_worgen_spread.1.b
+        ai_chance = {
+            factor = 20
+        }
+        custom_tooltip = A12_WORGEN_IGNORE_TT
+    }
+}
+province_event = {
+    id = wwu_worgen_spread.2
+    title = wwu_worgen_spread.2.title
+    desc = wwu_worgen_spread.2.desc
+    picture = WORGEN_INFILTRATOR_eventPicture
+    trigger = {
+        is_city = yes
+        A12_is_susceptible_worgen_province = yes
+        any_neighbor_province = {
+            A12_is_contagious_worgen_province = yes
+            NOT = {
+                has_province_modifier = A12_worgen_spread_cooldown
+            }
+        }
+        NOT = {
+            has_province_modifier = A12_worgen_resisted
+        }
+        owner = {
+            A12_can_receive_worgen_curse = yes
+        }
+        NOT = {
+            has_province_modifier = A12_worgen_target_cooldown
+        }
+    }
+    mean_time_to_happen = {
+        months = 18
+        modifier = {
+            factor = 0.35
+            owner = {
+                tag = A12
+            }
+        }
+    }
+    option = {
+        name = wwu_worgen_spread.2.a
+        ai_chance = {
+            factor = 80
+        }
+        custom_tooltip = A12_WORGEN_FIGHT_TT
+        if = {
+            limit = {
+                owner = {
+                    A12_can_receive_worgen_curse = yes
+                }
+            }
+            if = {
+                limit = {
+                    owner = {
+                        has_country_modifier = A12_worgen_investigations
+                    }
+                }
+                random_list = {
+                    90 = {
+                        add_province_modifier = {
+                            name = A12_worgen_resisted
+                            duration = 730
+                        }
+                    }
+                    10 = {
+                        A12_worgen_convert_province = yes
+                    }
+                }
+            }
+            else = {
+                random_list = {
+                    75 = {
+                        add_province_modifier = {
+                            name = A12_worgen_resisted
+                            duration = 730
+                        }
+                    }
+                    25 = {
+                        A12_worgen_convert_province = yes
+                    }
+                }
+            }
+        }
+    }
+    option = {
+        name = wwu_worgen_spread.2.b
+        ai_chance = {
+            factor = 20
+        }
+        custom_tooltip = A12_WORGEN_YIELD_TT
+        if = {
+            limit = {
+                owner = {
+                    A12_can_receive_worgen_curse = yes
+                }
+            }
+            random_list = {
+                90 = {
+                    A12_worgen_convert_province = yes
+                }
+                10 = {
+                    add_province_modifier = {
+                        name = A12_worgen_resisted
+                        duration = 730
+                    }
+                }
+            }
+        }
+    }
+    immediate = {
+        add_province_modifier = {
+            name = A12_worgen_target_cooldown
+            duration = 730
+        }
+        random_neighbor_province = {
+            limit = {
+                A12_is_contagious_worgen_province = yes
+                NOT = {
+                    has_province_modifier = A12_worgen_spread_cooldown
+                }
+            }
+            add_province_modifier = {
+                name = A12_worgen_spread_cooldown
+                duration = 183
+            }
+            save_event_target_as = A12_worgen_exposure_source
+        }
+    }
+    option = {
+        name = wwu_worgen_spread.2.c
+        ai_chance = {
+            factor = 60
+        }
+        owner = {
+            add_mil_power = -40
+            add_treasury = -50
+        }
+        if = {
+            limit = {
+                owner = {
+                    has_country_modifier = A12_worgen_investigations
+                }
+            }
+            random_list = {
+                90 = {
+                    A12_worgen_finish_battue = yes
+                }
+                10 = {
+                    A12_worgen_convert_province = yes
+                    custom_tooltip = A12_WORGEN_BATTUE_FAILURE_TT
+                }
+            }
+        }
+        else = {
+            random_list = {
+                75 = {
+                    A12_worgen_finish_battue = yes
+                }
+                25 = {
+                    A12_worgen_convert_province = yes
+                    custom_tooltip = A12_WORGEN_BATTUE_FAILURE_TT
+                }
+            }
+        }
+        trigger = {
+            owner = {
+                A12_can_receive_worgen_curse = yes
+                has_country_modifier = A12_worgen_hunting_policy
+                mil_power = 40
+                treasury = 50
+                event_target:A12_worgen_exposure_source = {
+                    A12_is_contagious_worgen_province = yes
+                    OR = {
+                        owned_by = PREV
+                        controlled_by = PREV
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = wwu_worgen_spread.3
+    title = wwu_worgen_spread.3.title
+    desc = wwu_worgen_spread.3.desc
+    picture = GENN_GREYMANE_WORGEN_eventPicture
+    trigger = {
+        tag = A12
+        NOT = {
+            technology_group = tech_worgen
+        }
+        NOT = {
+            has_country_flag = A12_gilneas_taldoren_complete
+        }
+        num_of_owned_provinces_with = {
+            value = 4
+            region = region_gilneas
+            A12_is_contagious_worgen_province = yes
+        }
+        A12_can_receive_worgen_curse = yes
+    }
+    mean_time_to_happen = {
+        days = 30
+    }
+    option = {
+        name = wwu_worgen_spread.3.a
+        ai_chance = {
+            factor = 80
+        }
+        custom_tooltip = A12_WORGEN_NATURAL_TT
+        A12_gilneas_on_worgen_transition = yes
+    }
+}
+country_event = {
+    id = wwu_worgen_spread.4
+    title = wwu_worgen_spread.4.title
+    desc = wwu_worgen_spread.4.desc
+    picture = GENN_GREYMANE_WORGEN_eventPicture
+    hidden = yes
+    trigger = {
+        tag = A12
+        OR = {
+            primary_culture = culture_gilnean_worgen
+            technology_group = tech_worgen
+        }
+        NOT = {
+            has_country_flag = A12_gilneas_worgen_muster_granted
+        }
+        NOT = {
+            has_country_flag = A12_gilneas_taldoren_army_granted
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    option = {
+        name = wwu_worgen_spread.4.a
+        ai_chance = {
+            factor = 80
+        }
+        A12_gilneas_on_worgen_transition = yes
+    }
+}

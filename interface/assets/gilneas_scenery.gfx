@@ -1,0 +1,417 @@
+objectTypes = {
+    pdxmesh = {
+        name = "mesh_gilneas_greymane_manor"
+        file = gfx/models/wow/world/gilneas/greymane_manor/greymane_manor.mesh
+        scale = 1
+        meshsettings = {
+            name = "greymane_manor"
+            index = 0
+            texture_diffuse = wwu_greymane_manor_texture_255192.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 1
+            texture_diffuse = wwu_greymane_manor_texture_255197.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 2
+            texture_diffuse = wwu_greymane_manor_texture_255200.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 3
+            texture_diffuse = wwu_greymane_manor_texture_303912.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 4
+            texture_diffuse = wwu_greymane_manor_texture_304496.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 5
+            texture_diffuse = wwu_greymane_manor_texture_304522.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 6
+            texture_diffuse = wwu_greymane_manor_texture_304523.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 7
+            texture_diffuse = wwu_greymane_manor_texture_304525.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 8
+            texture_diffuse = wwu_greymane_manor_texture_304526.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 9
+            texture_diffuse = wwu_greymane_manor_texture_304527.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 10
+            texture_diffuse = wwu_greymane_manor_texture_304529.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 11
+            texture_diffuse = wwu_greymane_manor_texture_305233.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 12
+            texture_diffuse = wwu_greymane_manor_texture_305238.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 13
+            texture_diffuse = wwu_greymane_manor_texture_307553.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshAlphaBlend
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 14
+            texture_diffuse = wwu_greymane_manor_texture_308182.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 15
+            texture_diffuse = wwu_greymane_manor_texture_308183.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 16
+            texture_diffuse = wwu_greymane_manor_texture_308184.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 17
+            texture_diffuse = wwu_greymane_manor_texture_308185.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 18
+            texture_diffuse = wwu_greymane_manor_texture_308189.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 19
+            texture_diffuse = wwu_greymane_manor_texture_308192.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 20
+            texture_diffuse = wwu_greymane_manor_texture_308193.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 21
+            texture_diffuse = wwu_greymane_manor_texture_308737.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 22
+            texture_diffuse = wwu_greymane_manor_texture_308738.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 23
+            texture_diffuse = wwu_greymane_manor_texture_310125.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 24
+            texture_diffuse = wwu_greymane_manor_texture_310508.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 25
+            texture_diffuse = wwu_greymane_manor_texture_310510.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 26
+            texture_diffuse = wwu_greymane_manor_texture_325162.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "greymane_manor"
+            index = 27
+            texture_diffuse = wwu_greymane_manor_texture_358940.dds
+            texture_normal = wwu_greymane_manor_flat_normal.dds
+            texture_specular = wwu_greymane_manor_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+    }
+    pdxmesh = {
+        name = "mesh_gilneas_shadowfang_keep"
+        file = gfx/models/wow/world/gilneas/shadowfang_keep/shadowfang_keep.mesh
+        scale = 1
+        meshsettings = {
+            name = "shadowfang_keep"
+            index = 0
+            texture_diffuse = wwu_shadowfang_keep_texture_127514.dds
+            texture_normal = wwu_shadowfang_keep_flat_normal.dds
+            texture_specular = wwu_shadowfang_keep_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "shadowfang_keep"
+            index = 1
+            texture_diffuse = wwu_shadowfang_keep_texture_127515.dds
+            texture_normal = wwu_shadowfang_keep_flat_normal.dds
+            texture_specular = wwu_shadowfang_keep_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "shadowfang_keep"
+            index = 2
+            texture_diffuse = wwu_shadowfang_keep_texture_127748.dds
+            texture_normal = wwu_shadowfang_keep_flat_normal.dds
+            texture_specular = wwu_shadowfang_keep_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "shadowfang_keep"
+            index = 3
+            texture_diffuse = wwu_shadowfang_keep_texture_127751.dds
+            texture_normal = wwu_shadowfang_keep_flat_normal.dds
+            texture_specular = wwu_shadowfang_keep_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "shadowfang_keep"
+            index = 4
+            texture_diffuse = wwu_shadowfang_keep_texture_127756.dds
+            texture_normal = wwu_shadowfang_keep_flat_normal.dds
+            texture_specular = wwu_shadowfang_keep_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "shadowfang_keep"
+            index = 5
+            texture_diffuse = wwu_shadowfang_keep_texture_127757.dds
+            texture_normal = wwu_shadowfang_keep_flat_normal.dds
+            texture_specular = wwu_shadowfang_keep_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "shadowfang_keep"
+            index = 6
+            texture_diffuse = wwu_shadowfang_keep_texture_128699.dds
+            texture_normal = wwu_shadowfang_keep_flat_normal.dds
+            texture_specular = wwu_shadowfang_keep_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "shadowfang_keep"
+            index = 7
+            texture_diffuse = wwu_shadowfang_keep_texture_129098.dds
+            texture_normal = wwu_shadowfang_keep_flat_normal.dds
+            texture_specular = wwu_shadowfang_keep_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "shadowfang_keep"
+            index = 8
+            texture_diffuse = wwu_shadowfang_keep_texture_129426.dds
+            texture_normal = wwu_shadowfang_keep_flat_normal.dds
+            texture_specular = wwu_shadowfang_keep_flat_spec.dds
+            shader = PdxMeshAlphaBlend
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "shadowfang_keep"
+            index = 9
+            texture_diffuse = wwu_shadowfang_keep_texture_129734.dds
+            texture_normal = wwu_shadowfang_keep_flat_normal.dds
+            texture_specular = wwu_shadowfang_keep_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "shadowfang_keep"
+            index = 10
+            texture_diffuse = wwu_shadowfang_keep_texture_129741.dds
+            texture_normal = wwu_shadowfang_keep_flat_normal.dds
+            texture_specular = wwu_shadowfang_keep_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "shadowfang_keep"
+            index = 11
+            texture_diffuse = wwu_shadowfang_keep_texture_129744.dds
+            texture_normal = wwu_shadowfang_keep_flat_normal.dds
+            texture_specular = wwu_shadowfang_keep_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "shadowfang_keep"
+            index = 12
+            texture_diffuse = wwu_shadowfang_keep_texture_129745.dds
+            texture_normal = wwu_shadowfang_keep_flat_normal.dds
+            texture_specular = wwu_shadowfang_keep_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "shadowfang_keep"
+            index = 13
+            texture_diffuse = wwu_shadowfang_keep_texture_129746.dds
+            texture_normal = wwu_shadowfang_keep_flat_normal.dds
+            texture_specular = wwu_shadowfang_keep_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "shadowfang_keep"
+            index = 14
+            texture_diffuse = wwu_shadowfang_keep_texture_129747.dds
+            texture_normal = wwu_shadowfang_keep_flat_normal.dds
+            texture_specular = wwu_shadowfang_keep_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "shadowfang_keep"
+            index = 15
+            texture_diffuse = wwu_shadowfang_keep_texture_130107.dds
+            texture_normal = wwu_shadowfang_keep_flat_normal.dds
+            texture_specular = wwu_shadowfang_keep_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+        meshsettings = {
+            name = "shadowfang_keep"
+            index = 16
+            texture_diffuse = wwu_shadowfang_keep_texture_130109.dds
+            texture_normal = wwu_shadowfang_keep_flat_normal.dds
+            texture_specular = wwu_shadowfang_keep_flat_spec.dds
+            shader = PdxMeshStandard
+            shader_file = gfx/FX/pdxmesh.shader
+        }
+    }
+}

@@ -7022,7 +7022,7 @@ gp_greymane_wall = {
 	}
 	on_built = {
         change_province_name = "Greymane Wall"
-        show_ambient_object = greymane_wall
+        A12_sync_gilneas_scenery = yes
 	}
 	on_destroyed = {
         hide_ambient_object = greymane_wall
@@ -7161,6 +7161,9 @@ gp_greymane_manor = {
         }
 	}
     
+    on_built = { A12_sync_gilneas_scenery = yes }
+    on_destroyed = { A12_sync_gilneas_scenery = yes }
+
     # Conditions
 	can_use_modifiers_trigger = {
 		is_state = yes

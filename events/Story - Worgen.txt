@@ -1,66 +1,57 @@
 namespace = wwu_worgen
-
-# Archmage's Offer
 country_event = {
-	id = wwu_worgen.1
-	title = wwu_worgen.1.title
-	desc = wwu_worgen.1.desc
-	picture = ANCIENT_MAGE_eventPicture
-    
-	is_triggered_only = yes
-	
-	trigger = {
-        NOT = { has_country_flag = worgen_archmage_offer }
-		tag = A12 # Gilneas
-        
-		any_country = {
-			culture_group = culture_group_scourge
+    id = wwu_worgen.1
+    title = wwu_worgen.1.title
+    desc = wwu_worgen.1.desc
+    picture = ANCIENT_MAGE_eventPicture
+    is_triggered_only = yes
+    trigger = {
+        NOT = {
+            has_country_flag = worgen_archmage_offer
+        }
+        tag = A12
+        any_country = {
+            culture_group = culture_group_scourge
             war_with = ROOT
-		}
-	}
-	
-	mean_time_to_happen = {
-		days = 1
-	}
-	
-    immediate = {
-        hidden_effect = {
-            set_country_flag = worgen_archmage_offer 
+        }
+        is_year = 610
+        mil_power = 75
+        NOT = {
+            A12_has_worgen_identity = yes
+        }
+        NOT = {
+            has_country_flag = A12_gilneas_story_curse
+        }
+        NOT = {
+            has_disaster = curse_of_the_worgen
+        }
+        NOT = {
+            has_global_flag = A12_arugal_dead
+        }
+        NOT = {
+            is_year = 631
         }
     }
-    
-	option = {
-		name = wwu_worgen.1.option.a
-		
-        #custom_tooltip = FERAL_WORGEN_LC_ENABLE
+    mean_time_to_happen = {
+        days = 1
+    }
+    immediate = {
         hidden_effect = {
-            set_global_flag = enable_worgen
+            set_country_flag = worgen_archmage_offer
         }
-        
-        # Change all Scourge controlled provinces in Silverpine back to Gilneas
-        every_owned_province = {
-            limit = {
-                region = region_silverpine_forest
-                controller = {
-                    culture_group = culture_group_scourge
-                }
-            }
-            change_controller = ROOT
-        }
-        
+    }
+    option = {
+        name = wwu_worgen.1.option.a
         ai_chance = {
             factor = 100
         }
-	}
-	
-	option = {
-		name = wwu_worgen.1.option.b
-		
-		add_prestige = 25
-        
+        A12_gilneas_begin_curse = yes
+    }
+    option = {
+        name = wwu_worgen.1.option.b
+        add_prestige = 25
         ai_chance = {
             factor = 0
         }
-	}
+    }
 }
-

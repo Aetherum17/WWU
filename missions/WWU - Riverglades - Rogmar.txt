@@ -1,0 +1,95 @@
+# Riverglades: five personal missions; generic side columns remain available.
+
+RGM_riverglades_column_2 = {
+    slot = 2
+    generic = no
+    ai = yes
+    has_country_shield = yes
+    potential = { tag = RGM has_personal_tab_active = yes }
+
+    RGM_rg_bolderok = {
+        icon = mission_ogre
+        position = 2
+        required_missions = { RGM_rg_gather_clan }
+        trigger = {
+            OR = { alliance_with = BOK 6451 = { country_or_non_sovereign_subject_holds = ROOT } }
+        }
+        effect = {
+            add_dip_power = 50
+            add_prestige = 5
+        }
+    }
+}
+
+RGM_riverglades_column_3 = {
+    slot = 3
+    generic = no
+    ai = yes
+    has_country_shield = yes
+    potential = { tag = RGM has_personal_tab_active = yes }
+
+    RGM_rg_gather_clan = {
+        icon = mission_orc_campfire
+        position = 1
+        required_missions = {  }
+        trigger = {
+            army_size_percentage = 0.75
+            stability = 0
+        }
+        effect = {
+            add_mil_power = 25
+            area_riverglades_upper_river = { add_permanent_claim = ROOT }
+        }
+    }
+
+    RGM_rg_foothold = {
+        icon = mission_orc_rider
+        position = 3
+        required_missions = { RGM_rg_bolderok RGM_rg_forges }
+        trigger = {
+            num_of_owned_provinces = 3
+            6458 = { owned_by = ROOT }
+        }
+        effect = {
+            add_adm_power = 50
+            add_prestige = 10
+        }
+    }
+
+    RGM_rg_enduring_clan = {
+        icon = mission_shaman
+        position = 4
+        required_missions = { RGM_rg_foothold }
+        trigger = {
+            stability = 2
+            is_at_war = no
+            6458 = { owned_by = ROOT development = 15 }
+        }
+        effect = {
+            add_prestige = 15
+            add_country_modifier = { name = wwu_rg_rogmar_bonds duration = 7300 }
+        }
+    }
+}
+
+RGM_riverglades_column_4 = {
+    slot = 4
+    generic = no
+    ai = yes
+    has_country_shield = yes
+    potential = { tag = RGM has_personal_tab_active = yes }
+
+    RGM_rg_forges = {
+        icon = mission_axe_and_sword
+        position = 2
+        required_missions = { RGM_rg_gather_clan }
+        trigger = {
+            6458 = { owned_by = ROOT base_production = 5 has_manpower_building_trigger = yes has_production_building_trigger = yes }
+        }
+        provinces_to_highlight = { province_id = 6458 }
+        effect = {
+            add_mil_power = 50
+            add_years_of_income = 0.5
+        }
+    }
+}

@@ -1,289 +1,337 @@
 namespace = wwu_curse_of_the_worgen
-
-# Curse of the Worgen
 country_event = {
-	id = wwu_curse_of_the_worgen.1
-	title = wwu_curse_of_the_worgen.1.title
-	desc = wwu_curse_of_the_worgen.1.desc
-	picture = WORGEN_INFILTRATOR_eventPicture
-	
-	is_triggered_only = yes
-	
-	mean_time_to_happen = {
-		days = 1
-	}
-
-	option = {
-		name = wwu_curse_of_the_worgen.1.option.a
-        
-		add_stability = -3
-		
-		play_sound = worgen_attack_gilneas
-        
-        random_owned_province = {
-            spawn_rebels = {
-				type = worgen_rebels
-				size = 3
-			}
+    id = wwu_curse_of_the_worgen.1
+    title = wwu_curse_of_the_worgen.1.title
+    desc = wwu_curse_of_the_worgen.1.desc
+    picture = WORGEN_INFILTRATOR_eventPicture
+    is_triggered_only = yes
+    mean_time_to_happen = {
+        days = 1
+    }
+    option = {
+        name = wwu_curse_of_the_worgen.1.option.a
+        if = {
+            limit = {
+                tag = A12
+            }
+            if = {
+                limit = {
+                    NOT = {
+                        has_country_flag = A12_gilneas_story_curse
+                    }
+                }
+                A12_gilneas_begin_curse = yes
+                add_stability = -2
+                clr_country_flag = worgen_plan_of_action
+                play_sound = worgen_attack_gilneas
+            }
         }
-	}
+        else = {
+            add_stability = -3
+            clr_country_flag = worgen_plan_of_action
+            play_sound = worgen_attack_gilneas
+            random_owned_province = {
+                A12_worgen_convert_province = yes
+                add_province_modifier = {
+                    name = A12_worgen_active_infection
+                    duration = -1
+                }
+                add_province_modifier = {
+                    name = A12_worgen_spread_cooldown
+                    duration = 183
+                }
+                spawn_rebels = {
+                    type = worgen_rebels
+                    size = 3
+                    culture = culture_gilnean_worgen
+                }
+            }
+        }
+    }
 }
-
-# Curse of the Worgen
 country_event = {
-	id = wwu_curse_of_the_worgen.100
-	title = wwu_curse_of_the_worgen.100.title
-	desc = wwu_curse_of_the_worgen.100.desc
-	picture = RAGING_WORGEN_eventPicture
-	
-	is_triggered_only = yes
-	
-	mean_time_to_happen = {
-		days = 1
-	}
-	
-	
-	option = {
-		name = wwu_curse_of_the_worgen.100.option.a
-		
-		add_stability = 3
-		
+    id = wwu_curse_of_the_worgen.100
+    title = wwu_curse_of_the_worgen.100.title
+    desc = wwu_curse_of_the_worgen.100.desc
+    picture = RAGING_WORGEN_eventPicture
+    is_triggered_only = yes
+    mean_time_to_happen = {
+        days = 1
+    }
+    option = {
+        name = wwu_curse_of_the_worgen.100.option.a
+        add_stability = 3
         hidden_effect = {
             set_global_flag = curse_of_the_worgen_occurred
         }
-	}
-}
-
-# Worgen Uprising
-country_event = {
-	id = wwu_curse_of_the_worgen.10
-	title = wwu_curse_of_the_worgen.10.title
-	desc = wwu_curse_of_the_worgen.10.desc
-	picture = RAGING_WORGEN_eventPicture
-	
-	trigger = {
-		manpower_percentage = 0.25
-	}
-
-	is_triggered_only = yes
-	
-	mean_time_to_happen = {
-		days = 1
-	}
-
-	option = {
-		name = wwu_curse_of_the_worgen.10.option.a
-		
-		random_owned_province = {
-            spawn_rebels = {
-				type = worgen_rebels
-				size = 1
-			}
+        if = {
+            limit = {
+                A12_has_worgen_identity = yes
+                A12_has_worgen_remedy = yes
+            }
+            A12_worgen_stabilize_realm = yes
         }
-	}
-}
-
-# Plan of Action
-country_event = {
-	id = wwu_curse_of_the_worgen.11
-	title = wwu_curse_of_the_worgen.11.title
-	desc = wwu_curse_of_the_worgen.11.desc
-	picture = ANCIENT_MAGE_eventPicture
-	
-	is_triggered_only = yes
-    
-    trigger = {
-        NOT = { has_country_flag = worgen_plan_of_action }
     }
-	
-	mean_time_to_happen = {
-		days = 1
-	}
-    
+}
+country_event = {
+    id = wwu_curse_of_the_worgen.10
+    title = wwu_curse_of_the_worgen.10.title
+    desc = wwu_curse_of_the_worgen.10.desc
+    picture = RAGING_WORGEN_eventPicture
+    trigger = {
+        A12_can_receive_worgen_curse = yes
+        manpower_percentage = 0.25
+    }
+    is_triggered_only = yes
+    mean_time_to_happen = {
+        days = 1
+    }
+    option = {
+        name = wwu_curse_of_the_worgen.10.option.a
+        random_owned_province = {
+            A12_worgen_convert_province = yes
+            add_province_modifier = {
+                name = A12_worgen_active_infection
+                duration = -1
+            }
+            add_province_modifier = {
+                name = A12_worgen_spread_cooldown
+                duration = 183
+            }
+            spawn_rebels = {
+                type = worgen_rebels
+                size = 1
+                culture = culture_gilnean_worgen
+            }
+        }
+    }
+}
+country_event = {
+    id = wwu_curse_of_the_worgen.11
+    title = wwu_curse_of_the_worgen.11.title
+    desc = wwu_curse_of_the_worgen.11.desc
+    picture = ANCIENT_MAGE_eventPicture
+    is_triggered_only = yes
+    trigger = {
+        A12_can_receive_worgen_curse = yes
+        NOT = {
+            has_country_flag = worgen_plan_of_action
+        }
+        NOT = {
+            has_country_flag = A12_gilneas_story_curse
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
     after = {
         hidden_effect = {
             set_country_flag = worgen_plan_of_action
         }
     }
-
-	option = {
-		name = wwu_curse_of_the_worgen.11.option.a
-		
-		add_country_modifier = {
-            name = purge_the_worgen
+    option = {
+        name = wwu_curse_of_the_worgen.11.option.a
+        add_country_modifier = {
+            name = "purge_the_worgen"
             duration = 3650
         }
-        
         random_owned_province = {
+            A12_worgen_convert_province = yes
+            add_province_modifier = {
+                name = A12_worgen_active_infection
+                duration = -1
+            }
+            add_province_modifier = {
+                name = A12_worgen_spread_cooldown
+                duration = 183
+            }
             spawn_rebels = {
-				type = worgen_rebels
-				size = 2
-			}
-        }
-        random_owned_province = {
-            spawn_rebels = {
-				type = worgen_rebels
-				size = 2
-			}
-        }
-        random_owned_province = {
-            spawn_rebels = {
-				type = worgen_rebels
-				size = 2
-			}
-        }
-        
-        ai_chance = {
-            factor = 10
-            
-            modifier = {
-                factor = 0
-                
-                tag = A12 # Gilneas
+                type = worgen_rebels
+                size = 2
+                culture = culture_gilnean_worgen
             }
         }
-	}
+        random_owned_province = {
+            A12_worgen_convert_province = yes
+            add_province_modifier = {
+                name = A12_worgen_active_infection
+                duration = -1
+            }
+            add_province_modifier = {
+                name = A12_worgen_spread_cooldown
+                duration = 183
+            }
+            spawn_rebels = {
+                type = worgen_rebels
+                size = 2
+                culture = culture_gilnean_worgen
+            }
+        }
+        random_owned_province = {
+            A12_worgen_convert_province = yes
+            add_province_modifier = {
+                name = A12_worgen_active_infection
+                duration = -1
+            }
+            add_province_modifier = {
+                name = A12_worgen_spread_cooldown
+                duration = 183
+            }
+            spawn_rebels = {
+                type = worgen_rebels
+                size = 2
+                culture = culture_gilnean_worgen
+            }
+        }
+        ai_chance = {
+            factor = 10
+            modifier = {
+                factor = 0
+                tag = A12
+            }
+        }
+        trigger = {
+            A12_can_receive_worgen_curse = yes
+            NOT = {
+                has_country_flag = A12_gilneas_story_curse
+            }
+        }
+    }
     option = {
-		name = wwu_curse_of_the_worgen.11.option.b
-		
+        name = wwu_curse_of_the_worgen.11.option.b
         custom_tooltip = TOLERATE_THE_WORGEN_TT
-        
-		add_country_modifier = {
-            name = tolerate_the_worgen
+        add_country_modifier = {
+            name = "tolerate_the_worgen"
             duration = 3650
         }
-        
         hidden_effect = {
             set_country_flag = tolerate_the_worgen
         }
-        
         ai_chance = {
             factor = 10
-            
             modifier = {
                 factor = 0
-                
-                tag = A12 # Gilneas
+                tag = A12
             }
         }
-	}
+        trigger = {
+            A12_can_receive_worgen_curse = yes
+            NOT = {
+                has_country_flag = A12_gilneas_story_curse
+            }
+        }
+    }
     option = {
-		name = wwu_curse_of_the_worgen.11.option.c
-		
-		add_country_modifier = {
-            name = become_the_worgen
+        name = wwu_curse_of_the_worgen.11.option.c
+        add_country_modifier = {
+            name = "become_the_worgen"
             duration = 3650
         }
-        
         change_technology_group = tech_worgen
         change_unit_type = tech_worgen
-        
         if = {
             limit = {
                 primary_culture = culture_gilnean
             }
-            
             change_primary_culture = culture_gilnean_worgen
-            
             add_country_modifier = {
-                name = worgen_fury_gilnean
+                name = "worgen_fury_gilnean"
                 duration = -1
             }
         }
-        
         if = {
             limit = {
                 primary_culture = culture_stormwindian
             }
-            
             change_primary_culture = culture_stormwindian_worgen
-            
             add_country_modifier = {
-                name = worgen_fury_stormwindian
+                name = "worgen_fury_stormwindian"
                 duration = -1
             }
         }
-        
         if = {
             limit = {
                 primary_culture = culture_arathi
             }
-            
             change_primary_culture = culture_arathi_worgen
-            
             add_country_modifier = {
-                name = worgen_fury_arathi
+                name = "worgen_fury_arathi"
                 duration = -1
             }
         }
-        
         if = {
             limit = {
                 primary_culture = culture_lordaeron
             }
-            
             change_primary_culture = culture_lordaeron_worgen
-            
             add_country_modifier = {
-                name = worgen_fury_lordaeron
+                name = "worgen_fury_lordaeron"
                 duration = -1
             }
         }
-        
         if = {
             limit = {
                 primary_culture = culture_alterac
             }
-            
             change_primary_culture = culture_alterac_worgen
-            
             add_country_modifier = {
-                name = worgen_fury_alterac
+                name = "worgen_fury_alterac"
                 duration = -1
             }
         }
-        
         if = {
             limit = {
                 primary_culture = culture_kul_tiran
             }
-            
             change_primary_culture = culture_kul_tiran_worgen
-            
             add_country_modifier = {
-                name = worgen_fury_kul_tiran
+                name = "worgen_fury_kul_tiran"
                 duration = -1
             }
         }
-        
         if = {
             limit = {
                 primary_culture = culture_dalaran
             }
-            
             change_primary_culture = culture_dalaran_worgen
-            
             add_country_modifier = {
-                name = worgen_fury_dalaran
+                name = "worgen_fury_dalaran"
                 duration = -1
             }
         }
-		
         if = {
             limit = {
                 primary_culture = culture_night_elf
             }
-            
             change_primary_culture = culture_night_elf_worgen
-            
             add_country_modifier = {
-                name = worgen_fury_night_elf
+                name = "worgen_fury_night_elf"
                 duration = -1
             }
         }
-        
         ai_chance = {
             factor = 80
         }
-	}
+        A12_worgen_embrace_identity = yes
+        trigger = {
+            A12_can_receive_worgen_curse = yes
+            NOT = {
+                has_country_flag = A12_gilneas_story_curse
+            }
+        }
+    }
+    option = {
+        name = A12_WORGEN_ALREADY_SETTLED_OPTION
+        trigger = {
+            OR = {
+                NOT = {
+                    A12_can_receive_worgen_curse = yes
+                }
+                has_country_flag = A12_gilneas_story_curse
+            }
+        }
+        ai_chance = {
+            factor = 100
+        }
+    }
 }

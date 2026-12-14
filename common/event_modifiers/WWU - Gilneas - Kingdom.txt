@@ -1,0 +1,133 @@
+A12_gilneas_harvests = {
+    local_production_efficiency = 0.1
+}
+A12_gilneas_northern_roads = {
+    trade_efficiency = 0.1
+}
+A12_gilneas_cathedral = {
+    global_unrest = -1
+}
+A12_gilneas_silverlaine_garrison = {
+    local_defensiveness = 0.2
+}
+A12_gilneas_emberstone = {
+    local_production_efficiency = 0.15
+}
+A12_gilneas_ur_research = {
+    stability_cost_modifier = -0.1
+}
+A12_gilneas_prepared_defenses = {
+    defensiveness = 0.1
+}
+A12_gilneas_royal_estate = {
+    legitimacy = 0.5
+}
+A12_gilneas_outbreak = {
+    global_unrest = 3
+    manpower_recovery_speed = -0.1
+}
+A12_gilneas_treatment = {
+    global_unrest = -2
+}
+A12_gilneas_isolation = {
+    trade_efficiency = -0.1
+    defensiveness = 0.1
+}
+A12_gilneas_reconciliation = {
+    global_unrest = -1
+}
+A12_gilneas_crown_authority = {
+    legitimacy = 1
+}
+A12_gilneas_northgate_grievances = {
+    local_unrest = 3
+}
+A12_gilneas_new_identity = {
+    global_unrest = -1
+    manpower_recovery_speed = 0.1
+}
+A12_gilneas_overseas_community = {
+    local_production_efficiency = 0.1
+    local_unrest = -1
+}
+A12_gilneas_hillsbrad_resettlement = {
+    local_unrest = -2
+    local_tax_modifier = 0.1
+}
+A12_gilneas_bloodfang = {
+    land_morale = 0.05
+}
+A12_gilneas_coastal_watch = {
+    naval_morale = 0.1
+}
+A12_gilneas_liberation_veterans = {
+    infantry_power = 0.05
+}
+A12_gilneas_northern_influence = {
+    diplomatic_reputation = 1
+}
+A12_gilneas_northern_settlement = {
+    prestige = 0.5
+    diplomatic_reputation = 1
+}
+A12_gilneas_harvest_witches = {
+    global_tax_modifier = 0.05
+}
+A12_gilneas_workshops = {
+    production_efficiency = 0.1
+}
+A12_gilneas_hounds = {
+    army_tradition_decay = -0.005
+}
+A12_gilneas_crowley_unrest = {
+    global_unrest = 2
+    stability_cost_modifier = 0.1
+}
+A12_gilneas_wall_guard = {
+    defensiveness = 0.15
+    fort_maintenance_modifier = -0.15
+}
+A12_gilneas_ai_support = {
+    manpower_recovery_speed = 0.2
+    land_morale = 0.1
+}
+A12_worgen_resisted = {
+    local_unrest = 1
+}
+A12_worgen_investigations = {
+    stability_cost_modifier = -0.05
+}
+A12_gilneas_worgen_muster = {
+    land_morale = 0.05
+    manpower_recovery_speed = 0.1
+}
+A12_gilneas_taldoren_army = {
+    land_morale = 0.1
+    infantry_power = 0.05
+    manpower_recovery_speed = 0.15
+}
+A12_godfrey_war_preparations = {
+    land_morale = 0.05
+    land_forcelimit = 4
+    land_maintenance_modifier = -0.1
+}
+A12_gilneas_exiled_crown = {
+    global_unrest = 2
+    diplomatic_reputation = -1
+}
+A12_sylvanas_valkyr_sacrifice = {
+    manpower_recovery_speed = -0.1
+}
+A12_gilneas_royal_district = {
+    local_tax_modifier = 0.15
+    local_production_efficiency = 0.05
+}
+A12_gilneas_manor_restored = {
+    local_tax_modifier = 0.1
+    local_manpower_modifier = 0.1
+}
+A12_worgen_spread_cooldown = { }
+A12_worgen_target_cooldown = { }
+A12_worgen_active_infection = {
+    local_unrest = 1
+}

@@ -1,0 +1,1370 @@
+A12_gilneas_column_1 = {
+    slot = 1
+    generic = no
+    ai = yes
+    has_country_shield = yes
+    potential = {
+        tag = A12
+        has_personal_tab_active = yes
+    }
+    A12_gilneas_develop_homeland = {
+        icon = mission_farm_pitchfork
+        position = 2
+        required_missions = {
+            A12_gilneas_develop_capital
+        }
+        provinces_to_highlight = {
+            region = region_gilneas
+            owned_by = ROOT
+            NOT = {
+                has_tax_building_trigger = yes
+            }
+        }
+        effect = {
+            every_owned_province = {
+                limit = {
+                    region = region_gilneas
+                    has_tax_building_trigger = yes
+                }
+                add_province_modifier = {
+                    name = A12_gilneas_harvests
+                    duration = 3650
+                }
+            }
+        }
+        trigger = {
+            if = {
+                limit = {
+                    ai = yes
+                }
+                num_of_owned_provinces_with = {
+                    value = 3
+                    region = region_gilneas
+                    controlled_by = ROOT
+                }
+            }
+            else = {
+                num_of_owned_provinces_with = {
+                    value = 4
+                    region = region_gilneas
+                    has_tax_building_trigger = yes
+                    controlled_by = ROOT
+                }
+            }
+        }
+    }
+    A12_gilneas_lights_dawn = {
+        icon = mission_humancastlewc3r
+        position = 4
+        required_missions = {
+            A12_gilneas_develop_homeland
+        }
+        provinces_to_highlight = {
+            province_id = 927
+        }
+        effect = {
+            add_country_modifier = {
+                name = A12_gilneas_cathedral
+                duration = 3650
+            }
+            add_adm_power = 25
+        }
+        trigger = {
+            if = {
+                limit = {
+                    ai = yes
+                }
+                927 = {
+                    owned_by = ROOT
+                    controlled_by = ROOT
+                }
+                stability = 0
+            }
+            else = {
+                927 = {
+                    owned_by = ROOT
+                    controlled_by = ROOT
+                    has_temple_building_trigger = yes
+                }
+                stability = 1
+            }
+        }
+    }
+    A12_gilneas_talonbranch = {
+        icon = mission_elune_druid
+        position = 11
+        required_missions = {
+            A12_gilneas_new_identity
+        }
+        trigger = {
+            dip_power = 50
+            num_of_ports = 1
+            1319 = {
+                is_city = yes
+                OR = {
+                    country_or_non_sovereign_subject_holds = ROOT
+                    owner = {
+                        NOT = {
+                            war_with = ROOT
+                        }
+                        OR = {
+                            alliance_with = ROOT
+                            has_opinion = {
+                                who = ROOT
+                                value = 100
+                            }
+                        }
+                    }
+                }
+                owner = {
+                    is_at_war = no
+                }
+            }
+            is_at_war = no
+        }
+        provinces_to_highlight = {
+            province_id = 1319
+        }
+        effect = {
+            add_dip_power = -50
+            1319 = {
+                if = {
+                    limit = {
+                        owned_by = ROOT
+                    }
+                    add_province_modifier = {
+                        name = A12_gilneas_overseas_community
+                        duration = 7300
+                    }
+                    A12_gilneas_set_community_culture = yes
+                }
+                else = {
+                    save_event_target_as = gilnean_settlement
+                    owner = {
+                        country_event = {
+                            id = wwu_gilneas_story.20
+                        }
+                    }
+                }
+            }
+            add_prestige = 5
+            custom_tooltip = A12_GIL_COMMUNITY_BRANCHES_TT
+        }
+    }
+}
+A12_gilneas_column_2 = {
+    slot = 2
+    generic = no
+    ai = yes
+    has_country_shield = yes
+    potential = {
+        tag = A12
+        has_personal_tab_active = yes
+    }
+    A12_gilneas_develop_capital = {
+        icon = mission_gilneas_city
+        position = 1
+        required_missions = { }
+        provinces_to_highlight = {
+            province_id = 927
+        }
+        effect = {
+            custom_tooltip = A12_GIL_CAPITAL_GP_TT
+            927 = {
+                add_base_tax = 1
+                add_base_production = 1
+            }
+            add_prestige = 5
+            hidden_effect = {
+                if = {
+                    limit = {
+                        has_dlc = Leviathan
+                    }
+                    927 = {
+                        if = {
+                            limit = {
+                                NOT = {
+                                    has_great_project = {
+                                        type = gp_gilneas_city
+                                    }
+                                }
+                            }
+                            add_great_project = {
+                                type = gp_gilneas_city
+                            }
+                        }
+                        if = {
+                            limit = {
+                                NOT = {
+                                    has_great_project = {
+                                        type = gp_gilneas_city
+                                        tier = 3
+                                    }
+                                }
+                            }
+                            add_great_project_tier = {
+                                type = gp_gilneas_city
+                                tier = 1
+                            }
+                        }
+                    }
+                }
+                else = {
+                    add_adm_power = 50
+                    927 = {
+                        add_province_modifier = {
+                            name = A12_gilneas_royal_district
+                            duration = 7300
+                        }
+                    }
+                }
+            }
+        }
+        trigger = {
+            if = {
+                limit = {
+                    ai = yes
+                }
+                927 = {
+                    owned_by = ROOT
+                    controlled_by = ROOT
+                    development = 16
+                }
+            }
+            else = {
+                927 = {
+                    owned_by = ROOT
+                    controlled_by = ROOT
+                    development = 18
+                    has_courthouse_building_trigger = yes
+                }
+            }
+        }
+    }
+    A12_gilneas_greymane_manor = {
+        icon = mission_greymane_manor
+        position = 3
+        required_missions = {
+            A12_gilneas_develop_silverpine
+            A12_gilneas_develop_homeland
+        }
+        provinces_to_highlight = {
+            province_id = 789
+        }
+        effect = {
+            custom_tooltip = A12_GIL_MANOR_GP_TT
+            country_event = {
+                id = wwu_gilneas_story.1
+            }
+            set_country_flag = can_build_greymane_manor
+            hidden_effect = {
+                if = {
+                    limit = {
+                        has_dlc = Leviathan
+                    }
+                    789 = {
+                        if = {
+                            limit = {
+                                NOT = {
+                                    has_great_project = {
+                                        type = gp_greymane_manor
+                                    }
+                                }
+                            }
+                            add_great_project = {
+                                type = gp_greymane_manor
+                            }
+                        }
+                        if = {
+                            limit = {
+                                NOT = {
+                                    has_great_project = {
+                                        type = gp_greymane_manor
+                                        tier = 3
+                                    }
+                                }
+                            }
+                            add_great_project_tier = {
+                                type = gp_greymane_manor
+                                tier = 1
+                            }
+                        }
+                    }
+                }
+                else = {
+                    789 = {
+                        add_province_modifier = {
+                            name = A12_gilneas_manor_restored
+                            duration = 7300
+                        }
+                    }
+                }
+            }
+        }
+        trigger = {
+            if = {
+                limit = {
+                    ai = yes
+                }
+                789 = {
+                    owned_by = ROOT
+                    controlled_by = ROOT
+                }
+            }
+            else = {
+                789 = {
+                    owned_by = ROOT
+                    controlled_by = ROOT
+                    development = 8
+                    has_tax_building_trigger = yes
+                }
+                legitimacy = 60
+            }
+        }
+    }
+    A12_gilneas_emberstone = {
+        icon = mission_silver_shard_mines
+        position = 4
+        required_missions = {
+            A12_gilneas_greymane_manor
+        }
+        provinces_to_highlight = {
+            province_id = 848
+        }
+        effect = {
+            848 = {
+                add_base_production = 1
+                add_province_modifier = {
+                    name = A12_gilneas_emberstone
+                    duration = 7300
+                }
+            }
+        }
+        trigger = {
+            if = {
+                limit = {
+                    ai = yes
+                }
+                848 = {
+                    owned_by = ROOT
+                    controlled_by = ROOT
+                }
+            }
+            else = {
+                848 = {
+                    owned_by = ROOT
+                    controlled_by = ROOT
+                    base_production = 4
+                    has_production_building_trigger = yes
+                }
+            }
+        }
+    }
+    A12_gilneas_old_alliance = {
+        icon = mission_alliance
+        position = 5
+        trigger = {
+            OR = {
+                has_country_modifier = member_of_alliance
+                is_year = 605
+                any_country = {
+                    has_country_modifier = member_of_alliance
+                    has_opinion = {
+                        who = ROOT
+                        value = 75
+                    }
+                }
+            }
+        }
+        effect = {
+            country_event = {
+                id = wwu_gilneas_story.7
+            }
+        }
+        required_missions = {
+            A12_gilneas_emberstone
+            A12_gilneas_lights_dawn
+        }
+    }
+    A12_gilneas_isolation = {
+        icon = mission_gilneas_flag
+        position = 6
+        required_missions = {
+            A12_gilneas_old_alliance
+        }
+        trigger = {
+            OR = {
+                is_year = 605
+                OR = {
+                    primary_culture = culture_gilnean_worgen
+                    technology_group = tech_worgen
+                }
+            }
+            stability = 0
+        }
+        effect = {
+            country_event = {
+                id = wwu_gilneas_story.8
+            }
+        }
+    }
+    A12_gilneas_greymane_wall = {
+        icon = mission_greymane_wall
+        position = 7
+        required_missions = {
+            A12_gilneas_isolation
+        }
+        provinces_to_highlight = {
+            province_id = 914
+        }
+        effect = {
+            custom_tooltip = A12_GIL_WALL_GP_TT
+            if = {
+                limit = {
+                    NOT = {
+                        has_dlc = Leviathan
+                    }
+                }
+                add_treasury = -150
+            }
+            add_country_modifier = {
+                name = A12_gilneas_wall_guard
+                duration = 7300
+            }
+            add_prestige = 10
+            country_event = {
+                id = wwu_gilneas_story.14
+            }
+            if = {
+                limit = {
+                    ai = yes
+                    has_dlc = Leviathan
+                }
+                914 = {
+                    if = {
+                        limit = {
+                            NOT = {
+                                has_great_project = {
+                                    type = gp_greymane_wall
+                                }
+                            }
+                        }
+                        add_great_project = {
+                            type = gp_greymane_wall
+                        }
+                    }
+                    if = {
+                        limit = {
+                            NOT = {
+                                has_great_project = {
+                                    type = gp_greymane_wall
+                                    tier = 1
+                                }
+                            }
+                        }
+                        add_great_project_tier = {
+                            type = gp_greymane_wall
+                            tier = 1
+                        }
+                    }
+                }
+            }
+            914 = {
+                set_province_flag = A12_gilneas_wall_constructed
+            }
+            A12_sync_gilneas_scenery = yes
+        }
+        trigger = {
+            if = {
+                limit = {
+                    ai = yes
+                }
+                914 = {
+                    owned_by = ROOT
+                    controlled_by = ROOT
+                    has_fort_building_trigger = yes
+                }
+            }
+            else = {
+                914 = {
+                    owned_by = ROOT
+                    controlled_by = ROOT
+                    has_fort_building_trigger = yes
+                }
+                custom_trigger_tooltip = {
+                    tooltip = A12_GIL_WALL_REQUIREMENT_TT
+                    if = {
+                        limit = {
+                            has_dlc = Leviathan
+                        }
+                        914 = {
+                            has_great_project = {
+                                type = gp_greymane_wall
+                                tier = 2
+                            }
+                        }
+                    }
+                    else = {
+                        treasury = 150
+                    }
+                }
+            }
+        }
+    }
+    A12_gilneas_northgate = {
+        icon = mission_rebellion
+        position = 8
+        required_missions = {
+            A12_gilneas_greymane_wall
+        }
+        effect = {
+            custom_tooltip = A12_GIL_NORTHGATE_REWARDS_TT
+            country_event = {
+                id = wwu_gilneas_story.9
+            }
+        }
+        trigger = {
+            has_country_flag = A12_gilneas_crowley_captured
+            has_country_flag = A12_gilneas_crowley_judged
+            stability = 0
+            NOT = {
+                has_spawned_rebels = wwu_northgate_rebels
+            }
+            NOT = {
+                has_spawned_rebels = wwu_mistmantle_rebels
+            }
+            NOT = {
+                has_spawned_rebels = wwu_lorna_rebels
+            }
+            914 = {
+                owned_by = ROOT
+                controlled_by = ROOT
+            }
+        }
+    }
+    A12_gilneas_open_gates = {
+        icon = mission_alliance
+        position = 9
+        required_missions = {
+            A12_gilneas_northgate
+        }
+        trigger = {
+            dip_power = 75
+            stability = 0
+        }
+        effect = {
+            add_dip_power = -75
+            country_event = {
+                id = wwu_gilneas_story.10
+            }
+        }
+    }
+    A12_gilneas_surwich = {
+        icon = mission_town_houses
+        position = 11
+        required_missions = {
+            A12_gilneas_new_identity
+        }
+        trigger = {
+            dip_power = 50
+            num_of_ports = 1
+            2171 = {
+                is_city = yes
+                OR = {
+                    country_or_non_sovereign_subject_holds = ROOT
+                    owner = {
+                        NOT = {
+                            war_with = ROOT
+                        }
+                        OR = {
+                            alliance_with = ROOT
+                            has_opinion = {
+                                who = ROOT
+                                value = 100
+                            }
+                        }
+                    }
+                }
+                owner = {
+                    is_at_war = no
+                }
+            }
+            is_at_war = no
+        }
+        provinces_to_highlight = {
+            province_id = 2171
+        }
+        effect = {
+            add_dip_power = -50
+            2171 = {
+                if = {
+                    limit = {
+                        owned_by = ROOT
+                    }
+                    add_province_modifier = {
+                        name = A12_gilneas_overseas_community
+                        duration = 7300
+                    }
+                    A12_gilneas_set_community_culture = yes
+                }
+                else = {
+                    save_event_target_as = gilnean_settlement
+                    owner = {
+                        country_event = {
+                            id = wwu_gilneas_story.20
+                        }
+                    }
+                }
+            }
+            add_prestige = 5
+            custom_tooltip = A12_GIL_COMMUNITY_BRANCHES_TT
+        }
+    }
+    A12_gilneas_hillsbrad = {
+        icon = mission_worgen
+        position = 12
+        required_missions = {
+            A12_gilneas_talonbranch
+            A12_gilneas_surwich
+            A12_gilneas_silverbrook
+        }
+        trigger = {
+            num_of_owned_provinces_with = {
+                value = 4
+                region = region_hillsbrad_foothills
+                controlled_by = ROOT
+                is_core = ROOT
+            }
+        }
+        provinces_to_highlight = {
+            region = region_hillsbrad_foothills
+            NOT = {
+                country_or_non_sovereign_subject_holds = ROOT
+            }
+        }
+        effect = {
+            every_owned_province = {
+                limit = {
+                    region = region_hillsbrad_foothills
+                    culture_group = culture_group_human
+                }
+                change_culture = culture_gilnean_worgen
+            }
+            every_owned_province = {
+                limit = {
+                    region = region_hillsbrad_foothills
+                }
+                add_province_modifier = {
+                    name = A12_gilneas_hillsbrad_resettlement
+                    duration = 7300
+                }
+            }
+            region_alterac_mountains = {
+                limit = {
+                    NOT = {
+                        owned_by = ROOT
+                    }
+                }
+                add_permanent_claim = ROOT
+            }
+            add_adm_power = 50
+        }
+    }
+    A12_gilneas_kultiran_question = {
+        icon = mission_kultiras_crest
+        position = 13
+        required_missions = {
+            A12_gilneas_hillsbrad
+        }
+        trigger = {
+            navy_size_percentage = 0.8
+            num_of_ports = 2
+            NOT = {
+                war_with = A14
+            }
+            OR = {
+                NOT = {
+                    exists = A14
+                }
+                A14 = {
+                    has_opinion = {
+                        who = ROOT
+                        value = 100
+                    }
+                }
+                num_of_owned_provinces_with = {
+                    value = 3
+                    region = region_tol_barad
+                    controlled_by = ROOT
+                }
+            }
+        }
+        effect = {
+            add_country_modifier = {
+                name = A12_gilneas_coastal_watch
+                duration = 7300
+            }
+            add_navy_tradition = 15
+        }
+    }
+}
+A12_gilneas_column_3 = {
+    slot = 3
+    generic = no
+    ai = yes
+    has_country_shield = yes
+    potential = {
+        tag = A12
+        has_personal_tab_active = yes
+    }
+    A12_gilneas_develop_silverpine = {
+        icon = mission_silverpine_forest
+        position = 2
+        required_missions = {
+            A12_gilneas_develop_capital
+        }
+        provinces_to_highlight = {
+            region = region_silverpine_forest
+            NOT = {
+                country_or_non_sovereign_subject_holds = ROOT
+            }
+        }
+        effect = {
+            add_country_modifier = {
+                name = A12_gilneas_northern_roads
+                duration = 3650
+            }
+            add_adm_power = 50
+        }
+        trigger = {
+            if = {
+                limit = {
+                    ai = yes
+                }
+                num_of_owned_provinces_with = {
+                    value = 1
+                    region = region_silverpine_forest
+                    controlled_by = ROOT
+                }
+            }
+            else = {
+                num_of_owned_provinces_with = {
+                    value = 3
+                    region = region_silverpine_forest
+                    controlled_by = ROOT
+                    development = 6
+                }
+            }
+        }
+    }
+    A12_gilneas_silverlaine_keep = {
+        icon = mission_human_keepwc3r
+        position = 4
+        required_missions = {
+            A12_gilneas_develop_silverpine
+        }
+        provinces_to_highlight = {
+            province_id = 686
+        }
+        effect = {
+            686 = {
+                add_province_modifier = {
+                    name = A12_gilneas_silverlaine_garrison
+                    duration = 7300
+                }
+            }
+            add_army_tradition = 10
+        }
+        trigger = {
+            if = {
+                limit = {
+                    ai = yes
+                }
+                686 = {
+                    owned_by = ROOT
+                    controlled_by = ROOT
+                    has_fort_building_trigger = yes
+                }
+            }
+            else = {
+                686 = {
+                    owned_by = ROOT
+                    controlled_by = ROOT
+                    has_fort_building_trigger = yes
+                }
+                army_size_percentage = 0.6
+            }
+        }
+    }
+    A12_gilneas_new_identity = {
+        icon = mission_worgen
+        position = 10
+        required_missions = {
+            A12_gilneas_open_gates
+            A12_gilneas_taldoren
+        }
+        trigger = {
+            OR = {
+                primary_culture = culture_gilnean_worgen
+                technology_group = tech_worgen
+            }
+            has_country_flag = A12_gilneas_taldoren_complete
+            stability = 1
+            NOT = {
+                num_of_rebel_armies = 1
+            }
+        }
+        effect = {
+            country_event = {
+                id = wwu_gilneas_story.11
+            }
+            1319 = {
+                discover_country = ROOT
+            }
+            2171 = {
+                discover_country = ROOT
+            }
+            967 = {
+                discover_country = ROOT
+            }
+            2646 = {
+                discover_country = ROOT
+            }
+            682 = {
+                discover_country = ROOT
+            }
+        }
+    }
+    A12_gilneas_silverbrook = {
+        icon = mission_silverpine_forest
+        position = 11
+        required_missions = {
+            A12_gilneas_new_identity
+        }
+        trigger = {
+            dip_power = 50
+            num_of_ports = 1
+            967 = {
+                is_city = yes
+                OR = {
+                    country_or_non_sovereign_subject_holds = ROOT
+                    owner = {
+                        NOT = {
+                            war_with = ROOT
+                        }
+                        OR = {
+                            alliance_with = ROOT
+                            has_opinion = {
+                                who = ROOT
+                                value = 100
+                            }
+                        }
+                    }
+                }
+                owner = {
+                    is_at_war = no
+                }
+            }
+            is_at_war = no
+        }
+        provinces_to_highlight = {
+            province_id = 967
+        }
+        effect = {
+            add_dip_power = -50
+            967 = {
+                if = {
+                    limit = {
+                        owned_by = ROOT
+                    }
+                    add_province_modifier = {
+                        name = A12_gilneas_overseas_community
+                        duration = 7300
+                    }
+                    A12_gilneas_set_community_culture = yes
+                }
+                else = {
+                    save_event_target_as = gilnean_settlement
+                    owner = {
+                        country_event = {
+                            id = wwu_gilneas_story.20
+                        }
+                    }
+                }
+            }
+            add_prestige = 5
+            custom_tooltip = A12_GIL_COMMUNITY_BRANCHES_TT
+        }
+    }
+    A12_gilneas_stromgarde_settlement = {
+        icon = mission_humancastlewc3r
+        position = 14
+        required_missions = {
+            A12_gilneas_kultiran_question
+            A12_gilneas_alterac_question
+            A12_gilneas_forsaken_front
+        }
+        trigger = {
+            OR = {
+                area_stromgarde = {
+                    country_or_non_sovereign_subject_holds = ROOT
+                }
+                A16 = {
+                    exists = yes
+                    OR = {
+                        is_subject_of = ROOT
+                        AND = {
+                            alliance_with = ROOT
+                            has_opinion = {
+                                who = ROOT
+                                value = 150
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        provinces_to_highlight = {
+            area = area_stromgarde
+        }
+        effect = {
+            country_event = {
+                id = wwu_gilneas_story.13
+            }
+        }
+    }
+    A12_gilneas_forsaken_front = {
+        icon = mission_forsaken_flag
+        position = 13
+        required_missions = {
+            A12_gilneas_bloodfang
+            A12_gilneas_hillsbrad
+        }
+        trigger = {
+            area_northgate = {
+                country_or_non_sovereign_subject_holds = ROOT
+            }
+            area_pyrewood = {
+                country_or_non_sovereign_subject_holds = ROOT
+            }
+            area_shadowfang_keep = {
+                country_or_non_sovereign_subject_holds = ROOT
+            }
+            NOT = {
+                war_with = P14
+            }
+        }
+        provinces_to_highlight = {
+            OR = {
+                area = area_northgate
+                area = area_pyrewood
+                area = area_shadowfang_keep
+            }
+            NOT = {
+                country_or_non_sovereign_subject_holds = ROOT
+            }
+        }
+        effect = {
+            add_country_modifier = {
+                name = A12_gilneas_liberation_veterans
+                duration = 7300
+            }
+            add_army_tradition = 15
+            add_prestige = 15
+        }
+    }
+}
+A12_gilneas_column_4 = {
+    slot = 4
+    generic = no
+    ai = yes
+    has_country_shield = yes
+    potential = {
+        tag = A12
+        has_personal_tab_active = yes
+    }
+    A12_gilneas_prepare_defenses = {
+        icon = mission_human_barrackswc3r
+        position = 3
+        required_missions = { }
+        effect = {
+            add_country_modifier = {
+                name = A12_gilneas_prepared_defenses
+                duration = 3650
+            }
+            add_mil_power = 50
+        }
+        trigger = {
+            if = {
+                limit = {
+                    ai = yes
+                }
+                army_size_percentage = 0.5
+                manpower_percentage = 0.25
+            }
+            else = {
+                army_size_percentage = 0.8
+                manpower_percentage = 0.5
+                num_of_owned_provinces_with = {
+                    value = 2
+                    OR = {
+                        region = region_gilneas
+                        region = region_silverpine_forest
+                    }
+                    has_fort_building_trigger = yes
+                    controlled_by = ROOT
+                }
+            }
+        }
+    }
+    A12_gilneas_desperate_summoning = {
+        icon = mission_worgen
+        position = 5
+        required_missions = {
+            A12_gilneas_prepare_defenses
+            A12_gilneas_study_ur
+            A12_gilneas_silverlaine_keep
+        }
+        trigger = {
+            OR = {
+                OR = {
+                    primary_culture = culture_gilnean_worgen
+                    technology_group = tech_worgen
+                }
+                AND = {
+                    mil_power = 75
+                    OR = {
+                        is_year = 617
+                        has_global_flag = enable_worgen
+                        any_country = {
+                            culture_group = culture_group_scourge
+                            war_with = ROOT
+                        }
+                    }
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = A12_GIL_MISSION_SUMMON_TT
+            country_event = {
+                id = wwu_gilneas_story.4
+            }
+        }
+    }
+    A12_gilneas_aranas_antidote = {
+        icon = mission_alchemy
+        position = 7
+        required_missions = {
+            A12_gilneas_desperate_summoning
+        }
+        trigger = {
+            OR = {
+                OR = {
+                    primary_culture = culture_gilnean_worgen
+                    technology_group = tech_worgen
+                }
+                AND = {
+                    adm_power = 75
+                    stability = 0
+                }
+            }
+        }
+        effect = {
+            country_event = {
+                id = wwu_gilneas_story.5
+            }
+        }
+    }
+    A12_gilneas_taldoren = {
+        icon = mission_elune_druid
+        position = 9
+        required_missions = {
+            A12_gilneas_aranas_antidote
+        }
+        trigger = {
+            3021 = {
+                owned_by = ROOT
+                controlled_by = ROOT
+            }
+            stability = 0
+            adm_power = 100
+        }
+        provinces_to_highlight = {
+            province_id = 3021
+        }
+        effect = {
+            custom_tooltip = A12_GIL_MISSION_RITUAL_TT
+            add_adm_power = -100
+            country_event = {
+                id = wwu_gilneas_story.6
+            }
+        }
+    }
+    A12_gilneas_bradensbrook = {
+        icon = mission_farm_pitchfork
+        position = 11
+        required_missions = {
+            A12_gilneas_new_identity
+        }
+        trigger = {
+            dip_power = 50
+            num_of_ports = 1
+            2646 = {
+                is_city = yes
+                OR = {
+                    country_or_non_sovereign_subject_holds = ROOT
+                    owner = {
+                        NOT = {
+                            war_with = ROOT
+                        }
+                        OR = {
+                            alliance_with = ROOT
+                            has_opinion = {
+                                who = ROOT
+                                value = 100
+                            }
+                        }
+                    }
+                }
+                owner = {
+                    is_at_war = no
+                }
+            }
+            is_at_war = no
+        }
+        provinces_to_highlight = {
+            province_id = 2646
+        }
+        effect = {
+            add_dip_power = -50
+            2646 = {
+                if = {
+                    limit = {
+                        owned_by = ROOT
+                    }
+                    add_province_modifier = {
+                        name = A12_gilneas_overseas_community
+                        duration = 7300
+                    }
+                    A12_gilneas_set_community_culture = yes
+                }
+                else = {
+                    save_event_target_as = gilnean_settlement
+                    owner = {
+                        country_event = {
+                            id = wwu_gilneas_story.20
+                        }
+                    }
+                }
+            }
+            add_prestige = 5
+            custom_tooltip = A12_GIL_COMMUNITY_BRANCHES_TT
+        }
+    }
+    A12_gilneas_bloodfang = {
+        icon = mission_wolf_face
+        position = 12
+        required_missions = {
+            A12_gilneas_silverbrook
+            A12_gilneas_bradensbrook
+            A12_gilneas_raven_hill
+        }
+        trigger = {
+            army_size_percentage = 0.8
+            OR = {
+                F53 = {
+                    exists = yes
+                    OR = {
+                        is_subject_of = ROOT
+                        alliance_with = ROOT
+                        has_opinion = {
+                            who = ROOT
+                            value = 100
+                        }
+                    }
+                }
+                AND = {
+                    NOT = {
+                        exists = F53
+                    }
+                    num_of_owned_provinces_with = {
+                        value = 2
+                        region = region_silverpine_forest
+                        controlled_by = ROOT
+                    }
+                }
+            }
+        }
+        provinces_to_highlight = {
+            region = region_silverpine_forest
+        }
+        effect = {
+            country_event = {
+                id = wwu_gilneas_story.12
+            }
+        }
+    }
+    A12_gilneas_alterac_question = {
+        icon = mission_human_keepwc3r
+        position = 13
+        trigger = {
+            OR = {
+                A17 = {
+                    exists = yes
+                    OR = {
+                        is_subject_of = ROOT
+                        AND = {
+                            alliance_with = ROOT
+                            has_opinion = {
+                                who = ROOT
+                                value = 125
+                            }
+                        }
+                    }
+                }
+                num_of_owned_provinces_with = {
+                    value = 4
+                    region = region_alterac_mountains
+                    controlled_by = ROOT
+                    is_core = ROOT
+                }
+            }
+            NOT = {
+                any_country = {
+                    tag = A26
+                    any_owned_province = {
+                        region = region_alterac_mountains
+                    }
+                }
+            }
+        }
+        provinces_to_highlight = {
+            region = region_alterac_mountains
+            NOT = {
+                country_or_non_sovereign_subject_holds = ROOT
+            }
+        }
+        effect = {
+            add_country_modifier = {
+                name = A12_gilneas_northern_influence
+                duration = 7300
+            }
+            add_dip_power = 50
+        }
+        required_missions = {
+            A12_gilneas_new_identity
+        }
+    }
+}
+A12_gilneas_column_5 = {
+    slot = 5
+    generic = no
+    ai = yes
+    has_country_shield = yes
+    potential = {
+        tag = A12
+        has_personal_tab_active = yes
+    }
+    A12_gilneas_archmage_arugal = {
+        icon = mission_arcane_book
+        position = 2
+        required_missions = { }
+        trigger = {
+            adm_power = 75
+            OR = {
+                is_year = 610
+                technology_group = tech_worgen
+                has_global_flag = enable_worgen
+            }
+        }
+        effect = {
+            add_adm_power = -75
+            country_event = {
+                id = wwu_gilneas_story.2
+            }
+        }
+    }
+    A12_gilneas_study_ur = {
+        icon = mission_arcane_book
+        position = 4
+        required_missions = {
+            A12_gilneas_archmage_arugal
+        }
+        trigger = {
+            adm_power = 100
+            stability = 0
+        }
+        effect = {
+            add_adm_power = -100
+            set_country_flag = A12_gilneas_ur_studied
+            add_country_modifier = {
+                name = A12_gilneas_ur_research
+                duration = 7300
+            }
+            country_event = {
+                id = wwu_gilneas_story.3
+            }
+        }
+    }
+    A12_gilneas_raven_hill = {
+        icon = mission_worgen
+        position = 11
+        required_missions = {
+            A12_gilneas_new_identity
+        }
+        trigger = {
+            dip_power = 50
+            num_of_ports = 1
+            682 = {
+                is_city = yes
+                OR = {
+                    country_or_non_sovereign_subject_holds = ROOT
+                    owner = {
+                        NOT = {
+                            war_with = ROOT
+                        }
+                        OR = {
+                            alliance_with = ROOT
+                            has_opinion = {
+                                who = ROOT
+                                value = 100
+                            }
+                        }
+                    }
+                }
+                owner = {
+                    is_at_war = no
+                }
+            }
+            is_at_war = no
+        }
+        provinces_to_highlight = {
+            province_id = 682
+        }
+        effect = {
+            add_dip_power = -50
+            682 = {
+                if = {
+                    limit = {
+                        owned_by = ROOT
+                    }
+                    add_province_modifier = {
+                        name = A12_gilneas_overseas_community
+                        duration = 7300
+                    }
+                    A12_gilneas_set_community_culture = yes
+                }
+                else = {
+                    save_event_target_as = gilnean_settlement
+                    owner = {
+                        country_event = {
+                            id = wwu_gilneas_story.20
+                        }
+                    }
+                }
+            }
+            add_prestige = 5
+            custom_tooltip = A12_GIL_COMMUNITY_BRANCHES_TT
+        }
+    }
+}

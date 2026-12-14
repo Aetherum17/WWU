@@ -1,0 +1,92 @@
+wwu_northgate_rebels = {
+    color = { 160 60 60 }
+    area = nation
+    government = any
+    defection = none
+    independence = none
+    gfx_type = culture_province
+    resilient = yes
+    reinforcing = yes
+    general = yes
+    smart = yes
+    unit_transfer = no
+    will_relocate = no
+    infantry = 1.0
+    cavalry = 0.0
+    artillery = 0.0
+    morale = 1.1
+    handle_action_negotiate = no
+    handle_action_stability = no
+    handle_action_build_core = no
+    handle_action_send_missionary = no
+    spawn_chance = { factor = 0 }
+    movement_evaluation = { factor = 1 modifier = { factor = 2 area = area_northgate } }
+    siege_won_trigger = { always = yes }
+    siege_won_effect = { add_devastation = 3 }
+    can_negotiate_trigger = { always = no }
+    can_enforce_trigger = { always = no }
+    demands_description = wwu_northgate_rebels_demand
+    demands_enforced_effect = { add_stability = -1 }
+}
+
+wwu_mistmantle_rebels = {
+    color = { 160 60 60 }
+    area = nation
+    government = any
+    defection = none
+    independence = none
+    gfx_type = culture_province
+    resilient = yes
+    reinforcing = yes
+    general = yes
+    smart = yes
+    unit_transfer = no
+    will_relocate = no
+    infantry = 1.0
+    cavalry = 0.0
+    artillery = 0.0
+    morale = 1.1
+    handle_action_negotiate = no
+    handle_action_stability = no
+    handle_action_build_core = no
+    handle_action_send_missionary = no
+    spawn_chance = { factor = 0 }
+    movement_evaluation = { factor = 1 modifier = { factor = 2 area = area_northgate } }
+    siege_won_trigger = { always = yes }
+    siege_won_effect = { add_devastation = 3 }
+    can_negotiate_trigger = { always = no }
+    can_enforce_trigger = { always = no }
+    demands_description = wwu_northgate_rebels_demand
+    demands_enforced_effect = { add_stability = -1 }
+}
+
+wwu_lorna_rebels = {
+    color = { 160 60 60 }
+    area = nation
+    government = any
+    defection = none
+    independence = none
+    gfx_type = culture_province
+    resilient = yes
+    reinforcing = yes
+    general = yes
+    smart = yes
+    unit_transfer = no
+    will_relocate = no
+    infantry = 1.0
+    cavalry = 0.0
+    artillery = 0.0
+    morale = 1.1
+    handle_action_negotiate = no
+    handle_action_stability = no
+    handle_action_build_core = no
+    handle_action_send_missionary = no
+    spawn_chance = { factor = 0 }
+    movement_evaluation = { factor = 1 modifier = { factor = 2 area = area_northgate } }
+    siege_won_trigger = { always = yes }
+    siege_won_effect = { add_devastation = 3 }
+    can_negotiate_trigger = { always = no }
+    can_enforce_trigger = { always = no }
+    demands_description = wwu_northgate_rebels_demand
+    demands_enforced_effect = { add_stability = -1 }
+}

@@ -1,0 +1,473 @@
+A12_worgen_restore_province = {
+    if = {
+        limit = {
+            culture = culture_gilnean_worgen
+        }
+        change_culture = culture_gilnean
+    }
+    else_if = {
+        limit = {
+            culture = culture_stormwindian_worgen
+        }
+        change_culture = culture_stormwindian
+    }
+    else_if = {
+        limit = {
+            culture = culture_arathi_worgen
+        }
+        change_culture = culture_arathi
+    }
+    else_if = {
+        limit = {
+            culture = culture_lordaeron_worgen
+        }
+        change_culture = culture_lordaeron
+    }
+    else_if = {
+        limit = {
+            culture = culture_alterac_worgen
+        }
+        change_culture = culture_alterac
+    }
+    else_if = {
+        limit = {
+            culture = culture_kul_tiran_worgen
+        }
+        change_culture = culture_kul_tiran
+    }
+    else_if = {
+        limit = {
+            culture = culture_dalaran_worgen
+        }
+        change_culture = culture_dalaran
+    }
+    else_if = {
+        limit = {
+            culture = culture_night_elf_worgen
+        }
+        change_culture = culture_night_elf
+    }
+    else_if = {
+        limit = {
+            culture = culture_wolfcult
+        }
+        change_culture = culture_gilnean
+    }
+    remove_province_modifier = A12_worgen_active_infection
+    remove_province_modifier = A12_worgen_spread_cooldown
+    add_province_modifier = {
+        name = A12_worgen_resisted
+        duration = 730
+    }
+    add_province_modifier = {
+        name = A12_worgen_target_cooldown
+        duration = 730
+    }
+}
+A12_worgen_stabilize_realm = {
+    A12_worgen_disable_infectious_policy = yes
+    set_country_flag = A12_worgen_pack_stabilized
+    every_owned_province = {
+        remove_province_modifier = A12_worgen_active_infection
+        remove_province_modifier = A12_worgen_spread_cooldown
+    }
+    if = {
+        limit = {
+            has_ruler_modifier = A12_worgen_uncontrolled_ruler
+        }
+        add_ruler_modifier = {
+            name = A12_worgen_uncontrolled_ruler
+            duration = 1
+        }
+    }
+    remove_country_modifier = A12_worgen_hunting_policy
+    remove_country_modifier = A12_worgen_investigations
+}
+A12_gilneas_set_community_culture = {
+    if = {
+        limit = {
+            A12 = {
+                A12_has_worgen_identity = yes
+            }
+        }
+        change_culture = culture_gilnean_worgen
+    }
+    else = {
+        change_culture = culture_gilnean
+    }
+    remove_province_modifier = A12_worgen_active_infection
+    remove_province_modifier = A12_worgen_spread_cooldown
+    set_province_flag = A12_gilneas_community_culture_initialized
+}
+A12_worgen_convert_ruler = {
+    if = {
+        limit = {
+            ruler_culture = culture_gilnean
+        }
+        set_ruler_culture = culture_gilnean_worgen
+    }
+    else_if = {
+        limit = {
+            ruler_culture = culture_stormwindian
+        }
+        set_ruler_culture = culture_stormwindian_worgen
+    }
+    else_if = {
+        limit = {
+            ruler_culture = culture_arathi
+        }
+        set_ruler_culture = culture_arathi_worgen
+    }
+    else_if = {
+        limit = {
+            ruler_culture = culture_lordaeron
+        }
+        set_ruler_culture = culture_lordaeron_worgen
+    }
+    else_if = {
+        limit = {
+            ruler_culture = culture_alterac
+        }
+        set_ruler_culture = culture_alterac_worgen
+    }
+    else_if = {
+        limit = {
+            ruler_culture = culture_kul_tiran
+        }
+        set_ruler_culture = culture_kul_tiran_worgen
+    }
+    else_if = {
+        limit = {
+            ruler_culture = culture_dalaran
+        }
+        set_ruler_culture = culture_dalaran_worgen
+    }
+    else_if = {
+        limit = {
+            ruler_culture = culture_night_elf
+        }
+        set_ruler_culture = culture_night_elf_worgen
+    }
+    if = {
+        limit = {
+            A12_has_worgen_ruler = yes
+            NOT = {
+                A12_has_worgen_remedy = yes
+            }
+        }
+        add_ruler_modifier = {
+            name = A12_worgen_uncontrolled_ruler
+            duration = 32
+        }
+    }
+    if = {
+        limit = {
+            tag = A12
+            A12_has_worgen_ruler = yes
+        }
+        clr_ruler_flag = ruler_portrait_genn_graymane
+        set_country_flag = A12_gilneas_godfrey_pending
+    }
+}
+A12_worgen_convert_heir = {
+    if = {
+        limit = {
+            heir_culture = culture_gilnean
+        }
+        set_heir_culture = culture_gilnean_worgen
+    }
+    else_if = {
+        limit = {
+            heir_culture = culture_stormwindian
+        }
+        set_heir_culture = culture_stormwindian_worgen
+    }
+    else_if = {
+        limit = {
+            heir_culture = culture_arathi
+        }
+        set_heir_culture = culture_arathi_worgen
+    }
+    else_if = {
+        limit = {
+            heir_culture = culture_lordaeron
+        }
+        set_heir_culture = culture_lordaeron_worgen
+    }
+    else_if = {
+        limit = {
+            heir_culture = culture_alterac
+        }
+        set_heir_culture = culture_alterac_worgen
+    }
+    else_if = {
+        limit = {
+            heir_culture = culture_kul_tiran
+        }
+        set_heir_culture = culture_kul_tiran_worgen
+    }
+    else_if = {
+        limit = {
+            heir_culture = culture_dalaran
+        }
+        set_heir_culture = culture_dalaran_worgen
+    }
+    else_if = {
+        limit = {
+            heir_culture = culture_night_elf
+        }
+        set_heir_culture = culture_night_elf_worgen
+    }
+}
+A12_worgen_convert_consort = {
+    if = {
+        limit = {
+            consort_culture = culture_gilnean
+        }
+        set_consort_culture = culture_gilnean_worgen
+    }
+    else_if = {
+        limit = {
+            consort_culture = culture_stormwindian
+        }
+        set_consort_culture = culture_stormwindian_worgen
+    }
+    else_if = {
+        limit = {
+            consort_culture = culture_arathi
+        }
+        set_consort_culture = culture_arathi_worgen
+    }
+    else_if = {
+        limit = {
+            consort_culture = culture_lordaeron
+        }
+        set_consort_culture = culture_lordaeron_worgen
+    }
+    else_if = {
+        limit = {
+            consort_culture = culture_alterac
+        }
+        set_consort_culture = culture_alterac_worgen
+    }
+    else_if = {
+        limit = {
+            consort_culture = culture_kul_tiran
+        }
+        set_consort_culture = culture_kul_tiran_worgen
+    }
+    else_if = {
+        limit = {
+            consort_culture = culture_dalaran
+        }
+        set_consort_culture = culture_dalaran_worgen
+    }
+    else_if = {
+        limit = {
+            consort_culture = culture_night_elf
+        }
+        set_consort_culture = culture_night_elf_worgen
+    }
+}
+A12_worgen_embrace_identity = {
+    if = {
+        limit = {
+            primary_culture = culture_gilnean
+        }
+        change_primary_culture = culture_gilnean_worgen
+        add_accepted_culture = culture_gilnean
+    }
+    else_if = {
+        limit = {
+            primary_culture = culture_stormwindian
+        }
+        change_primary_culture = culture_stormwindian_worgen
+        add_accepted_culture = culture_stormwindian
+    }
+    else_if = {
+        limit = {
+            primary_culture = culture_arathi
+        }
+        change_primary_culture = culture_arathi_worgen
+        add_accepted_culture = culture_arathi
+    }
+    else_if = {
+        limit = {
+            primary_culture = culture_lordaeron
+        }
+        change_primary_culture = culture_lordaeron_worgen
+        add_accepted_culture = culture_lordaeron
+    }
+    else_if = {
+        limit = {
+            primary_culture = culture_alterac
+        }
+        change_primary_culture = culture_alterac_worgen
+        add_accepted_culture = culture_alterac
+    }
+    else_if = {
+        limit = {
+            primary_culture = culture_kul_tiran
+        }
+        change_primary_culture = culture_kul_tiran_worgen
+        add_accepted_culture = culture_kul_tiran
+    }
+    else_if = {
+        limit = {
+            primary_culture = culture_dalaran
+        }
+        change_primary_culture = culture_dalaran_worgen
+        add_accepted_culture = culture_dalaran
+    }
+    else_if = {
+        limit = {
+            primary_culture = culture_night_elf
+        }
+        change_primary_culture = culture_night_elf_worgen
+        add_accepted_culture = culture_night_elf
+    }
+    change_technology_group = tech_worgen
+    change_unit_type = tech_worgen
+    change_graphical_culture = worgen_gfx
+    if = {
+        limit = {
+            tag = A12
+        }
+        A12_gilneas_on_worgen_transition = yes
+    }
+    if = {
+        limit = {
+            A12_has_worgen_remedy = yes
+        }
+        A12_worgen_stabilize_realm = yes
+    }
+}
+A12_worgen_finish_battue = {
+    custom_tooltip = A12_WORGEN_BATTUE_SUCCESS_TT
+    A12_worgen_restore_province = yes
+    add_devastation = 10
+    event_target:A12_worgen_exposure_source = {
+        A12_worgen_restore_province = yes
+        add_devastation = 10
+    }
+}
+A12_godfrey_begin_war = {
+    if = {
+        limit = {
+            tag = A12
+            exists = X02
+            has_country_flag = A12_gilneas_ruler_exiled
+            NOT = {
+                war_with = X02
+            }
+            X02 = {
+                NOT = {
+                    is_subject_of = ROOT
+                }
+            }
+        }
+        X02 = {
+            discover_eastern_kingdoms = yes
+        }
+        declare_war_with_cb = {
+            who = X02
+            casus_belli = cb_gilnean_civil_war
+        }
+        set_country_flag = A12_gilneas_civil_war_declared
+    }
+}
+A12_worgen_enable_infectious_policy = {
+    set_country_flag = A12_worgen_policy_initialized
+    set_country_flag = A12_worgen_infectious_policy
+    clr_country_flag = A12_worgen_pack_stabilized
+    add_country_modifier = {
+        name = A12_worgen_infectious_policy
+        duration = -1
+    }
+    every_owned_province = {
+        limit = {
+            is_city = yes
+            NOT = {
+                has_province_modifier = A12_worgen_resisted
+            }
+        }
+        add_province_modifier = {
+            name = A12_worgen_active_infection
+            duration = -1
+        }
+    }
+    every_neighbor_country = {
+        remove_opinion = {
+            who = ROOT
+            modifier = A12_worgen_infectious_neighbor
+        }
+        add_opinion = {
+            who = ROOT
+            modifier = A12_worgen_infectious_neighbor
+        }
+    }
+}
+A12_worgen_disable_infectious_policy = {
+    set_country_flag = A12_worgen_policy_initialized
+    set_country_flag = A12_worgen_pack_stabilized
+    clr_country_flag = A12_worgen_infectious_policy
+    remove_country_modifier = A12_worgen_infectious_policy
+    every_owned_province = {
+        remove_province_modifier = A12_worgen_active_infection
+        remove_province_modifier = A12_worgen_spread_cooldown
+    }
+    every_country = {
+        limit = {
+            has_opinion_modifier = {
+                who = ROOT
+                modifier = A12_worgen_infectious_neighbor
+            }
+        }
+        remove_opinion = {
+            who = ROOT
+            modifier = A12_worgen_infectious_neighbor
+        }
+    }
+}
+on_monthly_pulse__worgen_policy = {
+    if = {
+        limit = {
+            has_country_flag = A12_worgen_infectious_policy
+        }
+        if = {
+            limit = {
+                A12_has_worgen_identity = yes
+            }
+            every_owned_province = {
+                limit = {
+                    is_city = yes
+                }
+                if = {
+                    limit = {
+                        NOT = {
+                            has_province_modifier = A12_worgen_resisted
+                        }
+                    }
+                    add_province_modifier = {
+                        name = A12_worgen_active_infection
+                        duration = -1
+                    }
+                }
+                add_devastation = 0.1
+            }
+            every_neighbor_country = {
+                remove_opinion = {
+                    who = ROOT
+                    modifier = A12_worgen_infectious_neighbor
+                }
+                add_opinion = {
+                    who = ROOT
+                    modifier = A12_worgen_infectious_neighbor
+                }
+            }
+        }
+        else = {
+            A12_worgen_disable_infectious_policy = yes
+        }
+    }
+}

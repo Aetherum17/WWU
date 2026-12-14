@@ -1,0 +1,98 @@
+# Riverglades: five personal missions; generic side columns remain available.
+
+KDK_riverglades_column_2 = {
+    slot = 2
+    generic = no
+    ai = yes
+    has_country_shield = yes
+    potential = { tag = KDK has_personal_tab_active = yes }
+
+    KDK_rg_treasure_vaults = {
+        icon = mission_gold_pile
+        position = 2
+        required_missions = { KDK_rg_warband }
+        trigger = {
+            6452 = { owned_by = ROOT base_production = 7 }
+        }
+        provinces_to_highlight = { province_id = 6452 }
+        effect = {
+            add_dip_power = 50
+            add_years_of_income = 0.25
+        }
+    }
+}
+
+KDK_riverglades_column_3 = {
+    slot = 3
+    generic = no
+    ai = yes
+    has_country_shield = yes
+    potential = { tag = KDK has_personal_tab_active = yes }
+
+    KDK_rg_warband = {
+        icon = mission_ogre
+        position = 1
+        required_missions = {  }
+        trigger = {
+            army_size_percentage = 0.8
+            stability = 0
+        }
+        effect = {
+            add_mil_power = 50
+            area_riverglades_bristle_hills = { add_permanent_claim = ROOT }
+        }
+    }
+
+    KDK_rg_domain = {
+        icon = mission_ogre_king
+        position = 3
+        required_missions = { KDK_rg_treasure_vaults KDK_rg_gates_and_hills }
+        trigger = {
+            num_of_owned_provinces = 6
+            stability = 1
+            6452 = { owned_by = ROOT }
+        }
+        effect = {
+            add_adm_power = 50
+            add_prestige = 10
+        }
+    }
+
+    KDK_rg_stronghold = {
+        icon = mission_force_shield
+        position = 4
+        required_missions = { KDK_rg_domain }
+        trigger = {
+            stability = 2
+            is_at_war = no
+            6452 = { owned_by = ROOT development = 20 }
+        }
+        effect = {
+            add_prestige = 15
+            add_country_modifier = { name = wwu_rg_kroldok_dominion duration = 7300 }
+        }
+    }
+}
+
+KDK_riverglades_column_4 = {
+    slot = 4
+    generic = no
+    ai = yes
+    has_country_shield = yes
+    potential = { tag = KDK has_personal_tab_active = yes }
+
+    KDK_rg_gates_and_hills = {
+        icon = mission_raid
+        position = 2
+        required_missions = { KDK_rg_warband }
+        trigger = {
+            6478 = { owned_by = ROOT has_fort_building_trigger = yes }
+            6461 = { country_or_non_sovereign_subject_holds = ROOT }
+        }
+        provinces_to_highlight = { OR = { province_id = 6478 province_id = 6461 } }
+        effect = {
+            add_mil_power = 50
+            add_prestige = 10
+        }
+    }
+}

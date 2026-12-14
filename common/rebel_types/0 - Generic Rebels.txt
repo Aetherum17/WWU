@@ -669,6 +669,7 @@ pretender_rebels = {
 	handle_action_send_missionary = yes		
 	
 	spawn_chance = {
+        modifier = { factor = 0 owner = { has_country_flag = A12_gilneas_ruler_exiled } }
 		factor = 1
 		modifier = {
 			factor = 0

@@ -1,0 +1,1063 @@
+namespace = wwu_gilneas_court
+country_event = {
+    id = wwu_gilneas_court.1
+    title = wwu_gilneas_court.1.title
+    desc = wwu_gilneas_court.1.desc
+    picture = GILNEAS_CITY_eventPicture
+    trigger = {
+        A12_has_worgen_identity = yes
+        NOT = {
+            has_country_flag = A12_worgen_policy_initialized
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    hidden = yes
+    option = {
+        name = wwu_gilneas_court.1.a
+        ai_chance = {
+            factor = 80
+        }
+        if = {
+            limit = {
+                NOT = {
+                    A12_has_worgen_remedy = yes
+                }
+                OR = {
+                    AND = {
+                        A12_is_infectious_pack = yes
+                        NOT = {
+                            has_country_flag = A12_worgen_pack_stabilized
+                        }
+                    }
+                    any_owned_province = {
+                        has_province_modifier = A12_worgen_active_infection
+                    }
+                }
+            }
+            A12_worgen_enable_infectious_policy = yes
+        }
+        else = {
+            A12_worgen_disable_infectious_policy = yes
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_court.10
+    title = wwu_gilneas_court.10.title
+    desc = wwu_gilneas_court.10.desc
+    picture = LORD_VINCENT_GODFREY_eventPicture
+    is_triggered_only = yes
+    immediate = {
+        set_global_flag = player_prompt_X02
+    }
+    option = {
+        name = wwu_gilneas_court.10.a
+        ai_chance = {
+            factor = 80
+        }
+        set_country_flag = A12_godfrey_play_offer_seen
+    }
+    option = {
+        name = wwu_gilneas_court.10.b
+        ai_chance = {
+            factor = 0
+        }
+        trigger = {
+            ai = no
+            exists = X02
+            X02 = {
+                ai = yes
+            }
+        }
+        set_country_flag = A12_godfrey_play_offer_seen
+        set_global_flag = A12_player_switch_tag_for_godfrey
+        switch_tag = X02
+        convert_nation_boost_to_player = yes
+    }
+}
+country_event = {
+    id = wwu_gilneas_court.11
+    title = wwu_gilneas_court.11.title
+    desc = wwu_gilneas_court.11.desc
+    picture = GILNEAS_CITY_eventPicture
+    trigger = {
+        tag = A12
+        ai = no
+        has_country_flag = A12_gilneas_ruler_exiled
+        exists = X02
+        NOT = {
+            has_country_flag = A12_godfrey_play_offer_seen
+        }
+        NOT = {
+            has_country_flag = A12_godfrey_play_offer_queued
+        }
+    }
+    mean_time_to_happen = {
+        days = 3
+    }
+    immediate = {
+        set_country_flag = A12_godfrey_play_offer_queued
+    }
+    hidden = yes
+    option = {
+        name = wwu_gilneas_court.11.a
+        ai_chance = {
+            factor = 80
+        }
+        country_event = {
+            id = wwu_gilneas_court.10
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_court.20
+    title = wwu_gilneas_court.20.title
+    desc = wwu_gilneas_court.20.desc
+    picture = GILNEAS_CITY_eventPicture
+    trigger = {
+        tag = A12
+        war_with = P14
+        has_heir = yes
+        heir_age = 15
+        NOT = {
+            has_country_flag = A12_gilneas_ruler_exiled
+        }
+        NOT = {
+            has_country_flag = A12_gilneas_heir_forsaken_roll
+        }
+    }
+    mean_time_to_happen = {
+        days = 90
+    }
+    hidden = yes
+    option = {
+        name = wwu_gilneas_court.20.a
+        ai_chance = {
+            factor = 80
+        }
+        set_country_flag = A12_gilneas_heir_forsaken_roll
+        random_list = {
+            30 = {
+                set_heir_flag = A12_gilneas_heir_at_front
+                country_event = {
+                    id = wwu_gilneas_court.21
+                    days = 1
+                }
+            }
+            70 = { }
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_court.21
+    title = wwu_gilneas_court.21.title
+    desc = wwu_gilneas_court.21.desc
+    picture = DARIUS_CROWLEY_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_gilneas_court.21.a
+        ai_chance = {
+            factor = 80
+        }
+        trigger = {
+            war_with = P14
+            has_heir = yes
+            has_heir_flag = A12_gilneas_heir_at_front
+            NOT = {
+                has_country_flag = A12_gilneas_heir_slain_by_forsaken
+            }
+        }
+        kill_heir = { }
+        set_country_flag = A12_gilneas_heir_slain_by_forsaken
+        add_country_modifier = {
+            name = A12_gilneas_vengeance
+            duration = 3650
+        }
+        add_army_tradition = 10
+        add_historical_rival = P14
+        P14 = {
+            add_historical_rival = ROOT
+        }
+        add_opinion = {
+            who = P14
+            modifier = A12_gilneas_forsaken_blood_feud
+        }
+    }
+    option = {
+        name = wwu_gilneas_court.21.b
+        ai_chance = {
+            factor = 0
+        }
+        trigger = {
+            OR = {
+                NOT = {
+                    has_heir = yes
+                }
+                NOT = {
+                    has_heir_flag = A12_gilneas_heir_at_front
+                }
+                NOT = {
+                    war_with = P14
+                }
+                has_country_flag = A12_gilneas_heir_slain_by_forsaken
+            }
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_court.30
+    title = wwu_gilneas_court.30.title
+    desc = wwu_gilneas_court.30.desc
+    picture = SILVERPINE_FOREST_eventPicture
+    trigger = {
+        tag = A12
+        NOT = {
+            has_country_flag = A12_gilneas_old_ways_remembered
+        }
+    }
+    mean_time_to_happen = {
+        months = 48
+    }
+    immediate = {
+        set_country_flag = A12_gilneas_old_ways_remembered
+    }
+    option = {
+        name = wwu_gilneas_court.30.a
+        ai_chance = {
+            factor = 80
+        }
+        trigger = {
+            adm_power = 25
+        }
+        add_adm_power = -25
+        add_country_modifier = {
+            name = A12_gilneas_harvest_witches
+            duration = 3650
+        }
+        if = {
+            limit = {
+                OR = {
+                    has_ruler_flag = training_as_druid
+                    has_ruler_flag = druid_personality
+                }
+            }
+            custom_tooltip = A12_GIL_OLD_WAYS_DRUID_TT
+            change_variable = {
+                which = institutional_knowledge__druid
+                value = 20
+            }
+            if = {
+                limit = {
+                    has_ruler_flag = training_as_druid
+                }
+                change_variable = {
+                    which = class_study_progress
+                    value = 10
+                }
+                if = {
+                    limit = {
+                        check_variable = {
+                            which = class_study_progress
+                            value = 100
+                        }
+                    }
+                    set_variable = {
+                        which = class_study_progress
+                        value = 100
+                    }
+                }
+            }
+        }
+        else = {
+            add_adm_power = 25
+        }
+    }
+    option = {
+        name = wwu_gilneas_court.30.b
+        ai_chance = {
+            factor = 20
+        }
+        add_prestige = 5
+    }
+}
+country_event = {
+    id = wwu_gilneas_court.31
+    title = wwu_gilneas_court.31.title
+    desc = wwu_gilneas_court.31.desc
+    picture = GILNEAS_CITY_eventPicture
+    trigger = {
+        tag = A13
+        has_ruler = Arugal
+        NOT = {
+            has_global_flag = A12_arugal_at_shadowfang
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    hidden = yes
+    option = {
+        name = wwu_gilneas_court.31.a
+        ai_chance = {
+            factor = 80
+        }
+        set_global_flag = A12_arugal_at_shadowfang
+        A12 = {
+            kill_advisor = unique_arugal
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_court.32
+    title = wwu_gilneas_court.32.title
+    desc = wwu_gilneas_court.32.desc
+    picture = GILNEAS_CITY_eventPicture
+    trigger = {
+        has_global_flag = A12_arugal_at_shadowfang
+        NOT = {
+            has_global_flag = A12_arugal_dead
+        }
+        tag = A12
+        NOT = {
+            A13 = {
+                exists = yes
+                has_ruler = Arugal
+            }
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    hidden = yes
+    option = {
+        name = wwu_gilneas_court.32.a
+        ai_chance = {
+            factor = 80
+        }
+        set_global_flag = A12_arugal_dead
+        A12 = {
+            kill_advisor = unique_arugal
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_court.40
+    title = wwu_gilneas_court.40.title
+    desc = wwu_gilneas_court.40.desc
+    picture = LORD_VINCENT_GODFREY_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_gilneas_court.40.a
+        ai_chance = {
+            factor = 80
+        }
+        if = {
+            limit = {
+                ai = no
+                has_country_flag = A12_gilneas_assassinate_ashbury_retry
+            }
+            custom_tooltip = A12_GIL_ASSASSINATION_FOLLOWUP_TT
+        }
+        trigger = {
+            war_with = X02
+            treasury = 75
+            mil_power = 50
+            has_spy_network_in = {
+                who = X02
+                value = 15
+            }
+            X02 = {
+                exists = yes
+                has_leader = "Baron Ashbury"
+            }
+            NOT = {
+                has_global_flag = A12_godfrey_ashbury_slain
+            }
+            OR = {
+                NOT = {
+                    has_country_flag = A12_gilneas_assassinate_ashbury_timer
+                }
+                had_country_flag = {
+                    flag = A12_gilneas_assassinate_ashbury_timer
+                    days = 183
+                }
+            }
+        }
+        add_treasury = -75
+        add_mil_power = -50
+        add_spy_network_in = {
+            who = X02
+            value = -15
+        }
+        clr_country_flag = A12_gilneas_assassinate_ashbury_timer
+        set_country_flag = A12_gilneas_assassinate_ashbury_timer
+        if = {
+            limit = {
+                ai = no
+            }
+            if = {
+                limit = {
+                    has_country_flag = A12_gilneas_assassinate_ashbury_retry
+                }
+                set_global_flag = A12_godfrey_ashbury_slain
+                X02 = {
+                    kill_leader = {
+                        type = "Baron Ashbury"
+                    }
+                    add_country_modifier = {
+                        name = A12_godfrey_ashbury_lost
+                        duration = 3650
+                    }
+                    country_event = {
+                        id = wwu_gilneas_court.44
+                    }
+                    country_event = {
+                        id = wwu_gilneas_court.46
+                        days = 30
+                        random = 60
+                    }
+                }
+                country_event = {
+                    id = wwu_gilneas_court.42
+                }
+                clr_country_flag = A12_gilneas_assassinate_ashbury_retry
+            }
+            else = {
+                if = {
+                    limit = {
+                        X02 = {
+                            has_country_modifier = X02_godfrey_propaganda_modifier
+                        }
+                    }
+                    random_list = {
+                        85 = {
+                            set_global_flag = A12_godfrey_ashbury_slain
+                            X02 = {
+                                kill_leader = {
+                                    type = "Baron Ashbury"
+                                }
+                                add_country_modifier = {
+                                    name = A12_godfrey_ashbury_lost
+                                    duration = 3650
+                                }
+                                country_event = {
+                                    id = wwu_gilneas_court.44
+                                }
+                                country_event = {
+                                    id = wwu_gilneas_court.46
+                                    days = 30
+                                    random = 60
+                                }
+                            }
+                            country_event = {
+                                id = wwu_gilneas_court.42
+                            }
+                        }
+                        15 = {
+                            country_event = {
+                                id = wwu_gilneas_court.43
+                            }
+                            set_country_flag = A12_gilneas_assassinate_ashbury_retry
+                            add_treasury = 35
+                            add_mil_power = 25
+                            add_spy_network_in = {
+                                who = X02
+                                value = 10
+                            }
+                        }
+                    }
+                }
+                else = {
+                    random_list = {
+                        90 = {
+                            set_global_flag = A12_godfrey_ashbury_slain
+                            X02 = {
+                                kill_leader = {
+                                    type = "Baron Ashbury"
+                                }
+                                add_country_modifier = {
+                                    name = A12_godfrey_ashbury_lost
+                                    duration = 3650
+                                }
+                                country_event = {
+                                    id = wwu_gilneas_court.44
+                                }
+                                country_event = {
+                                    id = wwu_gilneas_court.46
+                                    days = 30
+                                    random = 60
+                                }
+                            }
+                            country_event = {
+                                id = wwu_gilneas_court.42
+                            }
+                        }
+                        10 = {
+                            country_event = {
+                                id = wwu_gilneas_court.43
+                            }
+                            set_country_flag = A12_gilneas_assassinate_ashbury_retry
+                            add_treasury = 35
+                            add_mil_power = 25
+                            add_spy_network_in = {
+                                who = X02
+                                value = 10
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        else = {
+            if = {
+                limit = {
+                    X02 = {
+                        has_country_modifier = X02_godfrey_propaganda_modifier
+                    }
+                }
+                random_list = {
+                    35 = {
+                        set_global_flag = A12_godfrey_ashbury_slain
+                        X02 = {
+                            kill_leader = {
+                                type = "Baron Ashbury"
+                            }
+                            add_country_modifier = {
+                                name = A12_godfrey_ashbury_lost
+                                duration = 3650
+                            }
+                            country_event = {
+                                id = wwu_gilneas_court.44
+                            }
+                            country_event = {
+                                id = wwu_gilneas_court.46
+                                days = 30
+                                random = 60
+                            }
+                        }
+                        country_event = {
+                            id = wwu_gilneas_court.42
+                        }
+                    }
+                    65 = {
+                        country_event = {
+                            id = wwu_gilneas_court.43
+                        }
+                        add_treasury = 35
+                        add_mil_power = 25
+                        add_spy_network_in = {
+                            who = X02
+                            value = 10
+                        }
+                    }
+                }
+            }
+            else = {
+                random_list = {
+                    55 = {
+                        set_global_flag = A12_godfrey_ashbury_slain
+                        X02 = {
+                            kill_leader = {
+                                type = "Baron Ashbury"
+                            }
+                            add_country_modifier = {
+                                name = A12_godfrey_ashbury_lost
+                                duration = 3650
+                            }
+                            country_event = {
+                                id = wwu_gilneas_court.44
+                            }
+                            country_event = {
+                                id = wwu_gilneas_court.46
+                                days = 30
+                                random = 60
+                            }
+                        }
+                        country_event = {
+                            id = wwu_gilneas_court.42
+                        }
+                    }
+                    45 = {
+                        country_event = {
+                            id = wwu_gilneas_court.43
+                        }
+                        add_treasury = 35
+                        add_mil_power = 25
+                        add_spy_network_in = {
+                            who = X02
+                            value = 10
+                        }
+                    }
+                }
+            }
+        }
+    }
+    option = {
+        name = wwu_gilneas_court.40.b
+        ai_chance = {
+            factor = 20
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_court.44
+    title = wwu_gilneas_court.44.title
+    desc = wwu_gilneas_court.44.desc
+    picture = LORD_VINCENT_GODFREY_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_gilneas_court.44.a
+        ai_chance = {
+            factor = 80
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_court.41
+    title = wwu_gilneas_court.41.title
+    desc = wwu_gilneas_court.41.desc
+    picture = LORD_VINCENT_GODFREY_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_gilneas_court.41.a
+        ai_chance = {
+            factor = 80
+        }
+        if = {
+            limit = {
+                ai = no
+                has_country_flag = A12_gilneas_assassinate_walden_retry
+            }
+            custom_tooltip = A12_GIL_ASSASSINATION_FOLLOWUP_TT
+        }
+        trigger = {
+            war_with = X02
+            treasury = 75
+            mil_power = 50
+            has_spy_network_in = {
+                who = X02
+                value = 15
+            }
+            X02 = {
+                exists = yes
+                has_leader = "Lord Walden"
+            }
+            NOT = {
+                has_global_flag = A12_godfrey_walden_slain
+            }
+            OR = {
+                NOT = {
+                    has_country_flag = A12_gilneas_assassinate_walden_timer
+                }
+                had_country_flag = {
+                    flag = A12_gilneas_assassinate_walden_timer
+                    days = 183
+                }
+            }
+        }
+        add_treasury = -75
+        add_mil_power = -50
+        add_spy_network_in = {
+            who = X02
+            value = -15
+        }
+        clr_country_flag = A12_gilneas_assassinate_walden_timer
+        set_country_flag = A12_gilneas_assassinate_walden_timer
+        if = {
+            limit = {
+                ai = no
+            }
+            if = {
+                limit = {
+                    has_country_flag = A12_gilneas_assassinate_walden_retry
+                }
+                set_global_flag = A12_godfrey_walden_slain
+                X02 = {
+                    kill_leader = {
+                        type = "Lord Walden"
+                    }
+                    add_country_modifier = {
+                        name = A12_godfrey_walden_lost
+                        duration = 3650
+                    }
+                    country_event = {
+                        id = wwu_gilneas_court.45
+                    }
+                    country_event = {
+                        id = wwu_gilneas_court.46
+                        days = 30
+                        random = 60
+                    }
+                }
+                country_event = {
+                    id = wwu_gilneas_court.42
+                }
+                clr_country_flag = A12_gilneas_assassinate_walden_retry
+            }
+            else = {
+                if = {
+                    limit = {
+                        X02 = {
+                            has_country_modifier = X02_godfrey_propaganda_modifier
+                        }
+                    }
+                    random_list = {
+                        85 = {
+                            set_global_flag = A12_godfrey_walden_slain
+                            X02 = {
+                                kill_leader = {
+                                    type = "Lord Walden"
+                                }
+                                add_country_modifier = {
+                                    name = A12_godfrey_walden_lost
+                                    duration = 3650
+                                }
+                                country_event = {
+                                    id = wwu_gilneas_court.45
+                                }
+                                country_event = {
+                                    id = wwu_gilneas_court.46
+                                    days = 30
+                                    random = 60
+                                }
+                            }
+                            country_event = {
+                                id = wwu_gilneas_court.42
+                            }
+                        }
+                        15 = {
+                            country_event = {
+                                id = wwu_gilneas_court.43
+                            }
+                            set_country_flag = A12_gilneas_assassinate_walden_retry
+                            add_treasury = 35
+                            add_mil_power = 25
+                            add_spy_network_in = {
+                                who = X02
+                                value = 10
+                            }
+                        }
+                    }
+                }
+                else = {
+                    random_list = {
+                        90 = {
+                            set_global_flag = A12_godfrey_walden_slain
+                            X02 = {
+                                kill_leader = {
+                                    type = "Lord Walden"
+                                }
+                                add_country_modifier = {
+                                    name = A12_godfrey_walden_lost
+                                    duration = 3650
+                                }
+                                country_event = {
+                                    id = wwu_gilneas_court.45
+                                }
+                                country_event = {
+                                    id = wwu_gilneas_court.46
+                                    days = 30
+                                    random = 60
+                                }
+                            }
+                            country_event = {
+                                id = wwu_gilneas_court.42
+                            }
+                        }
+                        10 = {
+                            country_event = {
+                                id = wwu_gilneas_court.43
+                            }
+                            set_country_flag = A12_gilneas_assassinate_walden_retry
+                            add_treasury = 35
+                            add_mil_power = 25
+                            add_spy_network_in = {
+                                who = X02
+                                value = 10
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        else = {
+            if = {
+                limit = {
+                    X02 = {
+                        has_country_modifier = X02_godfrey_propaganda_modifier
+                    }
+                }
+                random_list = {
+                    35 = {
+                        set_global_flag = A12_godfrey_walden_slain
+                        X02 = {
+                            kill_leader = {
+                                type = "Lord Walden"
+                            }
+                            add_country_modifier = {
+                                name = A12_godfrey_walden_lost
+                                duration = 3650
+                            }
+                            country_event = {
+                                id = wwu_gilneas_court.45
+                            }
+                            country_event = {
+                                id = wwu_gilneas_court.46
+                                days = 30
+                                random = 60
+                            }
+                        }
+                        country_event = {
+                            id = wwu_gilneas_court.42
+                        }
+                    }
+                    65 = {
+                        country_event = {
+                            id = wwu_gilneas_court.43
+                        }
+                        add_treasury = 35
+                        add_mil_power = 25
+                        add_spy_network_in = {
+                            who = X02
+                            value = 10
+                        }
+                    }
+                }
+            }
+            else = {
+                random_list = {
+                    55 = {
+                        set_global_flag = A12_godfrey_walden_slain
+                        X02 = {
+                            kill_leader = {
+                                type = "Lord Walden"
+                            }
+                            add_country_modifier = {
+                                name = A12_godfrey_walden_lost
+                                duration = 3650
+                            }
+                            country_event = {
+                                id = wwu_gilneas_court.45
+                            }
+                            country_event = {
+                                id = wwu_gilneas_court.46
+                                days = 30
+                                random = 60
+                            }
+                        }
+                        country_event = {
+                            id = wwu_gilneas_court.42
+                        }
+                    }
+                    45 = {
+                        country_event = {
+                            id = wwu_gilneas_court.43
+                        }
+                        add_treasury = 35
+                        add_mil_power = 25
+                        add_spy_network_in = {
+                            who = X02
+                            value = 10
+                        }
+                    }
+                }
+            }
+        }
+    }
+    option = {
+        name = wwu_gilneas_court.41.b
+        ai_chance = {
+            factor = 20
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_court.45
+    title = wwu_gilneas_court.45.title
+    desc = wwu_gilneas_court.45.desc
+    picture = LORD_VINCENT_GODFREY_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_gilneas_court.45.a
+        ai_chance = {
+            factor = 80
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_court.42
+    title = wwu_gilneas_court.42.title
+    desc = wwu_gilneas_court.42.desc
+    picture = GILNEAS_CITY_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_gilneas_court.42.a
+        ai_chance = {
+            factor = 80
+        }
+        add_prestige = 5
+    }
+}
+country_event = {
+    id = wwu_gilneas_court.43
+    title = wwu_gilneas_court.43.title
+    desc = wwu_gilneas_court.43.desc
+    picture = GILNEAS_CITY_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_gilneas_court.43.a
+        ai_chance = {
+            factor = 80
+        }
+        add_prestige = -2
+    }
+}
+country_event = {
+    id = wwu_gilneas_court.46
+    title = wwu_gilneas_court.46.title
+    desc = wwu_gilneas_court.46.desc
+    picture = LORD_VINCENT_GODFREY_eventPicture
+    trigger = {
+        tag = X02
+        has_ruler = Vincent
+        dynasty = "Godfrey"
+        has_global_flag = A12_godfrey_ashbury_slain
+        has_global_flag = A12_godfrey_walden_slain
+        NOT = {
+            has_global_flag = A12_godfrey_despair_rolled
+        }
+    }
+    mean_time_to_happen = {
+        days = 30
+    }
+    hidden = yes
+    option = {
+        name = wwu_gilneas_court.46.a
+        ai_chance = {
+            factor = 80
+        }
+        set_global_flag = A12_godfrey_despair_rolled
+        random_list = {
+            40 = {
+                country_event = {
+                    id = wwu_gilneas_court.47
+                }
+            }
+            60 = {
+                country_event = {
+                    id = wwu_gilneas_court.48
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_court.47
+    title = wwu_gilneas_court.47.title
+    desc = wwu_gilneas_court.47.desc
+    picture = LORD_VINCENT_GODFREY_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_gilneas_court.47.a
+        ai_chance = {
+            factor = 80
+        }
+        trigger = {
+            has_ruler = Vincent
+            dynasty = "Godfrey"
+        }
+        kill_ruler = yes
+        kill_leader = {
+            type = "Vincent Godfrey"
+        }
+        set_global_flag = A12_godfrey_died
+        add_stability = -2
+        add_country_modifier = {
+            name = A12_godfrey_leaderless
+            duration = 1825
+        }
+        A12 = {
+            country_event = {
+                id = wwu_gilneas_court.49
+            }
+        }
+    }
+    option = {
+        name = wwu_gilneas_court.47.b
+        ai_chance = {
+            factor = 0
+        }
+        trigger = {
+            NOT = {
+                AND = {
+                    has_ruler = Vincent
+                    dynasty = "Godfrey"
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_court.48
+    title = wwu_gilneas_court.48.title
+    desc = wwu_gilneas_court.48.desc
+    picture = LORD_VINCENT_GODFREY_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_gilneas_court.48.a
+        ai_chance = {
+            factor = 80
+        }
+        add_country_modifier = {
+            name = A12_godfrey_isolated
+            duration = 1825
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_court.49
+    title = wwu_gilneas_court.49.title
+    desc = wwu_gilneas_court.49.desc
+    picture = GILNEAS_CITY_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_gilneas_court.49.a
+        ai_chance = {
+            factor = 80
+        }
+        add_army_tradition = 10
+    }
+}
+country_event = {
+    id = wwu_gilneas_court.33
+    title = wwu_gilneas_court.31.title
+    desc = wwu_gilneas_court.31.desc
+    picture = ANCIENT_MAGE_eventPicture
+    hidden = yes
+    trigger = {
+        tag = A12
+        has_country_flag = A12_gilneas_arugal_recruited
+        NOT = {
+            has_country_flag = A12_gilneas_arugal_removed
+        }
+        OR = {
+            exists = A13
+            is_year = 631
+            has_global_flag = A12_arugal_dead
+            has_global_flag = A12_gilneas_arugal_fled
+            has_global_flag = A12_arugal_at_shadowfang
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    immediate = {
+        kill_advisor = unique_arugal
+        set_country_flag = A12_gilneas_arugal_removed
+    }
+    option = {
+        name = wwu_gilneas_court.31.a
+    }
+}

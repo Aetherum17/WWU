@@ -2,96 +2,78 @@ country_decisions = {
     # Release Greymane
     release_greymane = {
         major = yes
-        
         potential = {
             has_country_flag = display_major_decisions
-            
             has_country_modifier = imprisonment_of_greymane
-            
-            # Block for the immediate years after the disaster
             had_country_flag = {
                 flag = imprisonment_timer
                 days = 3650
             }
-            
-            # End after 100 years since they will have died from old age by then
             NOT = {
                 had_country_flag = {
                     flag = imprisonment_timer
                     days = 36500
                 }
             }
+            NOT = {
+                has_country_flag = A12_gilneas_ruler_exiled
+            }
         }
-        
-		allow = {
+        allow = {
             stability = 1
-		}
-        
-		effect = {
+        }
+        effect = {
             remove_country_modifier = imprisonment_of_greymane
-            
             add_dip_power = 300
             add_stability = 1
-            
-            # This prevents the normal succession event from occuring
             hidden_effect = {
                 set_country_flag = skip_next_succession_event
             }
-            
             define_ruler = {
-                name = "Genn" 
-                dynasty = "Graymane"	
+                name = "Genn"
+                dynasty = "Graymane"
                 adm = 3
                 dip = 2
                 mil = 4
                 min_age = 40
                 max_age = 80
             }
-		}		
-        
-		ai_will_do = {
-			factor = 0
-		}
+        }
+        ai_will_do = {
+            factor = 0
+        }
     }
     
     # Release Crownley
     release_crowley = {
         major = yes
-        
         potential = {
             has_country_flag = display_major_decisions
-            
             has_country_modifier = imprisonment_of_crowley
-            
-            # Block for the immediate years after the disaster
             had_country_flag = {
                 flag = imprisonment_timer
                 days = 3650
             }
-            
-            # End after 100 years since they will have died from old age by then
             NOT = {
                 had_country_flag = {
                     flag = imprisonment_timer
                     days = 36500
                 }
             }
+            NOT = {
+                has_country_flag = A12_gilneas_northgate_registered
+            }
         }
-        
-		allow = {
+        allow = {
             is_at_war = yes
-		}
-        
-		effect = {
+        }
+        effect = {
             remove_country_modifier = imprisonment_of_crowley
-            
             custom_tooltip = TOLERATE_THE_WORGEN_TT
             hidden_effect = {
                 set_country_flag = tolerate_the_worgen
             }
-            
             add_mil_power = 300
-            
             capital_scope = {
                 infantry = ROOT
                 infantry = ROOT
@@ -99,47 +81,38 @@ country_decisions = {
                 infantry = ROOT
                 infantry = ROOT
             }
-		}		
-        
-		ai_will_do = {
-			factor = 0
-		}
+        }
+        ai_will_do = {
+            factor = 0
+        }
     }
     
     # End Gilnean Isolation
     end_gilnean_isolation = {
         major = yes
-        
         potential = {
             has_country_flag = display_major_decisions
-            
             has_country_modifier = gilnean_isolation
-            
-            # Block for the immediate years after the disaster
             had_country_flag = {
                 flag = imprisonment_timer
                 days = 3650
             }
         }
-        
-		allow = {
+        allow = {
             has_country_modifier = gilnean_isolation
             has_country_modifier = member_of_alliance
             adm_power = 250
-		}
-        
-		effect = {
+        }
+        effect = {
             add_adm_power = -250
             remove_country_modifier = gilnean_isolation
-		}		
-        
-		ai_will_do = {
-			factor = 1
-            
-            # AI should only do it after 50 years
+            remove_country_modifier = A12_gilneas_isolation
+            set_country_flag = A12_gilneas_gates_open
+        }
+        ai_will_do = {
+            factor = 1
             modifier = {
                 factor = 0
-                
                 NOT = {
                     had_country_flag = {
                         flag = imprisonment_timer
@@ -147,85 +120,88 @@ country_decisions = {
                     }
                 }
             }
-		}
+        }
     }
-	launch_assasination_attempt_against_ashbury_walden = {
-		potential = {
+    launch_assasination_attempt_against_ashbury_walden = {
+        potential = {
             has_country_flag = display_minor_decisions
-            
-			tag = A12
-			
-			OR = {
-				X02 = {
-					exists = yes
-				}
-
-				has_country_flag = A12_godfrey_rebellion
-			}
-		
-			NOT = {	has_country_flag = launch_assasination_attempt_against_ashbury_walden_done }
-			NOT = { has_global_flag = X02_disable_decision_assassinate_flag }
-		}
-		
-		allow = {
-			mil_power = 100
-			legitimacy = 20
-			
-			has_spy_network_in = {
-				who = X02
-				value = 10
-			}
-		}
-		
-		effect = {
-			#country_event = { id = wwu_gilneas.14 }
-			
-			add_mil_power = -100
-			add_legitimacy = -20
-			
-			set_country_flag = launch_assasination_attempt_against_ashbury_walden_done
-		}
-		
-		ai_will_do = {
-			factor = 100
-		}
-	}
+            tag = A12
+            OR = {
+                X02 = {
+                    exists = yes
+                }
+                has_country_flag = A12_godfrey_rebellion
+            }
+            NOT = {
+                has_country_flag = launch_assasination_attempt_against_ashbury_walden_done
+            }
+            NOT = {
+                has_global_flag = X02_disable_decision_assassinate_flag
+            }
+            NOT = {
+                has_country_flag = A12_gilneas_godfrey_started
+            }
+        }
+        allow = {
+            mil_power = 100
+            legitimacy = 20
+            has_spy_network_in = {
+                who = X02
+                value = 10
+            }
+        }
+        effect = {
+            add_mil_power = -100
+            add_legitimacy = -20
+            set_country_flag = launch_assasination_attempt_against_ashbury_walden_done
+        }
+        ai_will_do = {
+            factor = 100
+        }
+    }
 	
-	find_the_body_of_godfrey = { #For the Forsaken
-		potential = {
+    find_the_body_of_godfrey = {
+        potential = {
             has_country_flag = display_minor_decisions
-            
-			tag = P14
-			has_global_flag = A12_godfrey_died
-			
-			NOT = { has_country_flag = body_of_godfrey_finded }
-		}
-		
-		allow = {
-			dip_power = 100
-			
-			has_spy_network_in = {
-				who = A12
-				value = 20
-			}
-		}
-		
-		effect = {
-			#country_event = { id = wwu_gilneas.12 }
-			
-			add_dip_power = -100
-			add_spy_network_in = {
-				who = A12
-				value = -20
-			}
-			
-			set_country_flag = body_of_godfrey_finded
-		}
-		
-		ai_will_do = {
-			factor = 100
-		}
-	}
+            tag = P14
+            has_global_flag = A12_godfrey_died
+            NOT = {
+                has_country_flag = body_of_godfrey_finded
+            }
+            NOT = {
+                has_global_flag = A12_godfrey_raised
+            }
+            NOT = {
+                has_global_flag = A12_godfrey_buried
+            }
+        }
+        allow = {
+            dip_power = 100
+            has_spy_network_in = {
+                who = A12
+                value = 20
+            }
+            has_global_flag = A12_godfrey_remains_available
+            had_global_flag = {
+                flag = A12_godfrey_remains_available
+                days = 180
+            }
+        }
+        effect = {
+            add_dip_power = -100
+            add_spy_network_in = {
+                who = A12
+                value = -20
+            }
+            set_country_flag = body_of_godfrey_finded
+            country_event = {
+                id = wwu_gilneas_rework.52
+            }
+        }
+        ai_will_do = {
+            factor = 100
+        }
+    }
 	
 	remake_lordaeron = { # A12_unlock_decision_reborn_lordaeron 
         major = yes

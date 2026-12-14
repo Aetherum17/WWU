@@ -1,0 +1,349 @@
+wwu_rg_prepare_settlement = {
+    if = {
+        limit = { is_empty = yes }
+        create_colony = 1000
+        change_trade_goods = $GOODS$
+    }
+    if = { limit = { is_city = no } add_colonysize = 1000 }
+    if = { limit = { trade_goods = unknown } change_trade_goods = $GOODS$ }
+    remove_core = STW
+}
+
+wwu_rg_establish_fhk = {
+    if = {
+        limit = { NOT = { exists = FHK } 6467 = { OR = { is_empty = yes owned_by = ROOT } } }
+        6467 = {
+            if = {
+                limit = { OR = { is_empty = yes owned_by = ROOT } }
+                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_ground_mounts }
+                cede_province = FHK
+                change_controller = FHK
+                discover_country = FHK
+                add_core = FHK
+                change_culture = culture_stormwindian
+                change_religion = holy_light
+            }
+        }
+        6518 = {
+            if = {
+                limit = { OR = { is_empty = yes owned_by = ROOT } }
+                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_common_cloth }
+                cede_province = FHK
+                change_controller = FHK
+                discover_country = FHK
+                add_core = FHK
+                change_culture = culture_stormwindian
+                change_religion = holy_light
+            }
+        }
+        6454 = {
+            if = {
+                limit = { OR = { is_empty = yes owned_by = ROOT } }
+                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_common_wood }
+                cede_province = FHK
+                change_controller = FHK
+                discover_country = FHK
+                add_core = FHK
+                change_culture = culture_stormwindian
+                change_religion = holy_light
+            }
+        }
+        6504 = {
+            if = {
+                limit = { OR = { is_empty = yes owned_by = ROOT } }
+                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_common_fish }
+                cede_province = FHK
+                change_controller = FHK
+                discover_country = FHK
+                add_core = FHK
+                change_culture = culture_stormwindian
+                change_religion = holy_light
+            }
+        }
+        6456 = {
+            if = {
+                limit = { OR = { is_empty = yes owned_by = ROOT } }
+                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_artifacts }
+                cede_province = FHK
+                change_controller = FHK
+                discover_country = FHK
+                add_core = FHK
+                change_culture = culture_stormwindian
+                change_religion = holy_light
+            }
+        }
+        6509 = {
+            if = {
+                limit = { OR = { is_empty = yes owned_by = ROOT } }
+                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_common_herbs }
+                cede_province = FHK
+                change_controller = FHK
+                discover_country = FHK
+                add_core = FHK
+                change_culture = culture_stormwindian
+                change_religion = holy_light
+            }
+        }
+        6457 = {
+            if = {
+                limit = { OR = { is_empty = yes owned_by = ROOT } }
+                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_food }
+                cede_province = FHK
+                change_controller = FHK
+                discover_country = FHK
+                add_core = FHK
+                change_culture = culture_stormwindian
+                change_religion = holy_light
+            }
+        }
+        6462 = {
+            if = {
+                limit = { OR = { is_empty = yes owned_by = ROOT } }
+                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_common_wood }
+                cede_province = FHK
+                change_controller = FHK
+                discover_country = FHK
+                add_core = FHK
+                change_culture = culture_stormwindian
+                change_religion = holy_light
+            }
+        }
+        6463 = {
+            if = {
+                limit = { OR = { is_empty = yes owned_by = ROOT } }
+                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_melee_weaponry }
+                cede_province = FHK
+                change_controller = FHK
+                discover_country = FHK
+                add_core = FHK
+                change_culture = culture_stormwindian
+                change_religion = holy_light
+            }
+        }
+        6514 = {
+            if = {
+                limit = { OR = { is_empty = yes owned_by = ROOT } }
+                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_rare_ores }
+                cede_province = FHK
+                change_controller = FHK
+                discover_country = FHK
+                add_core = FHK
+                change_culture = culture_stormwindian
+                change_religion = holy_light
+            }
+        }
+        6464 = {
+            if = {
+                limit = { OR = { is_empty = yes owned_by = ROOT } }
+                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_common_skins }
+                cede_province = FHK
+                change_controller = FHK
+                discover_country = FHK
+                add_core = FHK
+                change_culture = culture_stormwindian
+                change_religion = holy_light
+            }
+        }
+        6465 = {
+            if = {
+                limit = { OR = { is_empty = yes owned_by = ROOT } }
+                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_food }
+                cede_province = FHK
+                change_controller = FHK
+                discover_country = FHK
+                add_core = FHK
+                change_culture = culture_stormwindian
+                change_religion = holy_light
+            }
+        }
+        6516 = {
+            if = {
+                limit = { OR = { is_empty = yes owned_by = ROOT } }
+                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_food }
+                cede_province = FHK
+                change_controller = FHK
+                discover_country = FHK
+                add_core = FHK
+                change_culture = culture_stormwindian
+                change_religion = holy_light
+            }
+        }
+        6466 = {
+            if = {
+                limit = { OR = { is_empty = yes owned_by = ROOT } }
+                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_food }
+                cede_province = FHK
+                change_controller = FHK
+                discover_country = FHK
+                add_core = FHK
+                change_culture = culture_stormwindian
+                change_religion = holy_light
+            }
+        }
+        6517 = {
+            if = {
+                limit = { OR = { is_empty = yes owned_by = ROOT } }
+                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_common_fish }
+                cede_province = FHK
+                change_controller = FHK
+                discover_country = FHK
+                add_core = FHK
+                change_culture = culture_stormwindian
+                change_religion = holy_light
+            }
+        }
+        FHK = {
+            set_country_flag = wwu_rg_initialized
+            set_global_flag = wwu_rg_fhk_emergence_resolved
+            set_capital = 6467
+            change_primary_culture = culture_stormwindian
+            change_religion = holy_light
+            change_technology_group = tech_human
+            change_unit_type = tech_human
+            change_government = monarchy
+            add_government_reform = feudalism_reform
+            add_government_reform = wwu_military_knighthood
+
+            add_treasury = 60
+            add_manpower = 1
+            add_stability = 1
+            capital_scope = {
+                if = { limit = { NOT = { base_tax = 4 } } set_base_tax = 4 }
+                if = { limit = { NOT = { base_production = 3 } } set_base_production = 3 }
+                if = { limit = { NOT = { base_manpower = 4 } } set_base_manpower = 4 }
+                if = { limit = { NOT = { has_fort_building_trigger = yes } } add_building = wow_fort_1 }
+                infantry = FHK
+                infantry = FHK
+                infantry = FHK
+                cavalry = FHK
+            }
+            swap_non_generic_missions = yes
+        }
+    }
+}
+
+wwu_rg_establish_kdk = {
+    if = {
+        limit = { NOT = { exists = KDK } 6452 = { OR = { is_empty = yes owned_by = ROOT } } }
+        6452 = {
+            if = {
+                limit = { OR = { is_empty = yes owned_by = ROOT } }
+                wwu_rg_prepare_settlement = { TAG = KDK GOODS = resource_treasure }
+                cede_province = KDK
+                change_controller = KDK
+                discover_country = KDK
+                add_core = KDK
+                change_culture = culture_ogre
+                change_religion = twilight_cult
+            }
+        }
+        6478 = {
+            if = {
+                limit = { OR = { is_empty = yes owned_by = ROOT } }
+                wwu_rg_prepare_settlement = { TAG = KDK GOODS = resource_melee_weaponry }
+                cede_province = KDK
+                change_controller = KDK
+                discover_country = KDK
+                add_core = KDK
+                change_culture = culture_ogre
+                change_religion = twilight_cult
+            }
+        }
+        6479 = {
+            if = {
+                limit = { OR = { is_empty = yes owned_by = ROOT } }
+                wwu_rg_prepare_settlement = { TAG = KDK GOODS = resource_common_ores }
+                cede_province = KDK
+                change_controller = KDK
+                discover_country = KDK
+                add_core = KDK
+                change_culture = culture_ogre
+                change_religion = twilight_cult
+            }
+        }
+        6480 = {
+            if = {
+                limit = { OR = { is_empty = yes owned_by = ROOT } }
+                wwu_rg_prepare_settlement = { TAG = KDK GOODS = resource_slaves }
+                cede_province = KDK
+                change_controller = KDK
+                discover_country = KDK
+                add_core = KDK
+                change_culture = culture_ogre
+                change_religion = twilight_cult
+            }
+        }
+        KDK = {
+            set_country_flag = wwu_rg_initialized
+            set_global_flag = wwu_rg_kdk_emergence_resolved
+            set_capital = 6452
+            change_primary_culture = culture_ogre
+            change_religion = twilight_cult
+            change_technology_group = tech_ogre
+            change_unit_type = tech_ogre
+            if = { limit = { exists = A43 NOT = { war_with = A43 } } create_alliance = A43 }
+            change_government = tribal
+            add_government_reform = tribal_despotism_reform
+            add_government_reform = wwu_tribal_established_warband_reform
+
+            add_treasury = 60
+            add_manpower = 1
+            add_stability = 1
+            capital_scope = {
+                if = { limit = { NOT = { base_tax = 3 } } set_base_tax = 3 }
+                if = { limit = { NOT = { base_production = 5 } } set_base_production = 5 }
+                if = { limit = { NOT = { base_manpower = 7 } } set_base_manpower = 7 }
+                if = { limit = { NOT = { has_fort_building_trigger = yes } } add_building = wow_fort_1 }
+                infantry = KDK
+                infantry = KDK
+                infantry = KDK
+                infantry = KDK
+            }
+            swap_non_generic_missions = yes
+        }
+    }
+}
+
+wwu_rg_establish_rgm = {
+    if = {
+        limit = { NOT = { exists = RGM } 6458 = { OR = { is_empty = yes owned_by = ROOT } } }
+        6458 = {
+            if = {
+                limit = { OR = { is_empty = yes owned_by = ROOT } }
+                wwu_rg_prepare_settlement = { TAG = RGM GOODS = resource_melee_weaponry }
+                cede_province = RGM
+                change_controller = RGM
+                discover_country = RGM
+                add_core = RGM
+                change_culture = culture_orc
+                change_religion = shamanism
+            }
+        }
+        RGM = {
+            set_country_flag = wwu_rg_initialized
+            set_global_flag = wwu_rg_rgm_emergence_resolved
+            set_capital = 6458
+            change_primary_culture = culture_orc
+            change_religion = shamanism
+            change_technology_group = tech_orc
+            change_unit_type = tech_orc
+            if = { limit = { exists = BOK NOT = { war_with = BOK } } create_alliance = BOK }
+            change_government = tribal
+            add_government_reform = orc_clan_reform
+            add_government_reform = wwu_tribal_established_warband_reform
+
+            add_treasury = 60
+            add_manpower = 1
+            add_stability = 1
+            capital_scope = {
+                if = { limit = { NOT = { base_tax = 3 } } set_base_tax = 3 }
+                if = { limit = { NOT = { base_production = 3 } } set_base_production = 3 }
+                if = { limit = { NOT = { base_manpower = 4 } } set_base_manpower = 4 }
+                infantry = RGM
+                infantry = RGM
+                infantry = RGM
+            }
+            swap_non_generic_missions = yes
+        }
+    }
+}

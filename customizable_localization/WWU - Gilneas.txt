@@ -1,0 +1,64 @@
+defined_text = {
+    name = "A12GilneasCapitalReward"
+    text = {
+        trigger = {
+            has_dlc = Leviathan
+            927 = {
+                NOT = {
+                    has_great_project = {
+                        type = gp_gilneas_city
+                        tier = 3
+                    }
+                }
+            }
+        }
+        localisation_key = A12_GIL_CITY_LEVEL_TT
+    }
+    text = {
+        trigger = {
+            has_dlc = Leviathan
+        }
+        localisation_key = A12_GIL_CITY_RESTORED_TT
+    }
+    text = {
+        localisation_key = A12_GIL_CITY_ADMIN_TT
+    }
+}
+defined_text = {
+    name = "A12GilneasManorReward"
+    text = {
+        trigger = {
+            has_dlc = Leviathan
+            789 = {
+                NOT = {
+                    has_great_project = {
+                        type = gp_greymane_manor
+                        tier = 3
+                    }
+                }
+            }
+        }
+        localisation_key = A12_GIL_MANOR_LEVEL_TT
+    }
+    text = {
+        trigger = {
+            has_dlc = Leviathan
+        }
+        localisation_key = A12_GIL_MANOR_RESTORED_TT
+    }
+    text = {
+        localisation_key = A12_GIL_MANOR_ESTATE_TT
+    }
+}
+defined_text = {
+    name = "A12GilneasWallRequirement"
+    text = {
+        trigger = {
+            has_dlc = Leviathan
+        }
+        localisation_key = A12_GIL_WALL_MONUMENT_REQ
+    }
+    text = {
+        localisation_key = A12_GIL_WALL_TREASURY_REQ
+    }
+}

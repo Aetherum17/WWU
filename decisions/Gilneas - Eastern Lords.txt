@@ -1,0 +1,78 @@
+country_decisions = {
+    A12_gilneas_assassinate_ashbury = {
+        potential = {
+            tag = A12
+            exists = X02
+            X02 = {
+                has_leader = "Baron Ashbury"
+            }
+            NOT = {
+                has_global_flag = A12_godfrey_ashbury_slain
+            }
+            OR = {
+                NOT = {
+                    has_country_flag = A12_gilneas_assassinate_ashbury_timer
+                }
+                had_country_flag = {
+                    flag = A12_gilneas_assassinate_ashbury_timer
+                    days = 183
+                }
+            }
+        }
+        allow = {
+            war_with = X02
+            treasury = 75
+            mil_power = 50
+            has_spy_network_in = {
+                who = X02
+                value = 15
+            }
+        }
+        effect = {
+            country_event = {
+                id = wwu_gilneas_court.40
+            }
+        }
+        ai_will_do = {
+            factor = 0.2
+        }
+    }
+    A12_gilneas_assassinate_walden = {
+        potential = {
+            tag = A12
+            exists = X02
+            X02 = {
+                has_leader = "Lord Walden"
+            }
+            NOT = {
+                has_global_flag = A12_godfrey_walden_slain
+            }
+            OR = {
+                NOT = {
+                    has_country_flag = A12_gilneas_assassinate_walden_timer
+                }
+                had_country_flag = {
+                    flag = A12_gilneas_assassinate_walden_timer
+                    days = 183
+                }
+            }
+        }
+        allow = {
+            war_with = X02
+            treasury = 75
+            mil_power = 50
+            has_spy_network_in = {
+                who = X02
+                value = 15
+            }
+        }
+        effect = {
+            country_event = {
+                id = wwu_gilneas_court.41
+            }
+        }
+        ai_will_do = {
+            factor = 0.2
+        }
+    }
+}

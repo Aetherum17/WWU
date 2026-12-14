@@ -440,79 +440,67 @@ gnoll_rebels = {
 # Worgen
 #-------------------------------------------------
 worgen_rebels = {
-
-	color = { 50 85 210 }
-
-	area = nation 					# Stays within the nation
-	government = any	
-	defection = none				# Does not defect
-	independence = none				# Does not strive for independence
-	gfx_type = culture_province
-	
-	resilient = yes
-	reinforcing = yes
-	general = yes
-	smart = yes
-	unit_transfer = no
-	will_relocate = no
-	
-	infantry = 1.0
-	cavalry = 0.0
-	artillery = 0.0
-	
-	morale = 1.5
-	
-	# Possible handle actions
-	handle_action_negotiate = no
-	handle_action_stability = no
-	handle_action_build_core = no
-	handle_action_send_missionary = no
-	
-	# The rebel type with the highest modifier for this province gets picked
-	spawn_chance = {
-		factor = 0
-        
-        # Event only
-	}
- 
- 	# This is checked for EACH province in the Area of Operations
-	movement_evaluation = {
-		factor = 1
-		modifier = {
-			factor = 0.1
-			units_in_province = 1
-		}
-		modifier = {
-			factor = 0.001
-			controlled_by = REB
-		}
-		modifier = {
-			factor = 10
-			is_capital = yes
-		}
-		modifier = {
-			factor = 1.5
-			unrest = 2
-		}
-		modifier = {
-			factor = 1.5
-			unrest = 4
-		}
-		modifier = {
-			factor = 1.5
-			unrest = 6
-		}
-	}
- 
- 	# Province Scope
- 	siege_won_trigger = {
-		always = yes
- 	}
-	siege_won_effect = {
-		hidden_effect = { 
+    color = {
+        50
+        85
+        210
+    }
+    area = nation
+    government = any
+    defection = none
+    independence = none
+    gfx_type = culture_province
+    resilient = yes
+    reinforcing = yes
+    general = yes
+    smart = yes
+    unit_transfer = no
+    will_relocate = no
+    infantry = 1.0
+    cavalry = 0.0
+    artillery = 0.0
+    morale = 1.5
+    handle_action_negotiate = no
+    handle_action_stability = no
+    handle_action_build_core = no
+    handle_action_send_missionary = no
+    spawn_chance = {
+        factor = 0
+    }
+    movement_evaluation = {
+        factor = 1
+        modifier = {
+            factor = 0.1
+            units_in_province = 1
+        }
+        modifier = {
+            factor = 0.001
+            controlled_by = REB
+        }
+        modifier = {
+            factor = 10
+            is_capital = yes
+        }
+        modifier = {
+            factor = 1.5
+            unrest = 2
+        }
+        modifier = {
+            factor = 1.5
+            unrest = 4
+        }
+        modifier = {
+            factor = 1.5
+            unrest = 6
+        }
+    }
+    siege_won_trigger = {
+        always = yes
+    }
+    siege_won_effect = {
+        hidden_effect = {
             add_devastation = 15
         }
-        
         if = {
             limit = {
                 culture = culture_stormwindian
@@ -561,38 +549,40 @@ worgen_rebels = {
             }
             change_culture = culture_night_elf_worgen
         }
-        
-		add_permanent_province_modifier = {
-			name = devasted_province
-			duration = 1095
-		}
-	}
-	
-	# Country scope
-	can_negotiate_trigger = {
-		always = no
-	}
-	
-	# Country scope
-	can_enforce_trigger = {
-		always = yes
-	}
-	
-	# Localisation for their demands
-	demands_description = "worgen_rebels_demand"
-	
-	# Country Scope	
-	demands_enforced_effect = {
-		hidden_effect = {
-			add_country_modifier = {
-				name = just_lost_to_rebels
-				duration = 10
-				hidden = yes
-			}
-			
-			remove_country_modifier = A12_terror_in_gilneas_city #in developpment for Gilneas 
-		}
-        
+        add_permanent_province_modifier = {
+            name = "devasted_province"
+            duration = 1095
+        }
+        if = {
+            limit = {
+                A12_is_worgen_province = yes
+            }
+            add_province_modifier = {
+                name = A12_worgen_active_infection
+                duration = -1
+            }
+            add_province_modifier = {
+                name = A12_worgen_spread_cooldown
+                duration = 183
+            }
+        }
+    }
+    can_negotiate_trigger = {
+        always = no
+    }
+    can_enforce_trigger = {
+        always = yes
+    }
+    demands_description = worgen_rebels_demand
+    demands_enforced_effect = {
+        hidden_effect = {
+            add_country_modifier = {
+                name = "just_lost_to_rebels"
+                duration = 10
+                hidden = yes
+            }
+            remove_country_modifier = A12_terror_in_gilneas_city
+        }
         if = {
             limit = {
                 primary_culture = culture_stormwindian
@@ -641,9 +631,14 @@ worgen_rebels = {
             }
             change_primary_culture = culture_night_elf_worgen
         }
-        
-		add_years_of_income = -5
-		add_stability = -1
-	}
+        add_years_of_income = -5
+        add_stability = -1
+        if = {
+            limit = {
+                tag = A12
+            }
+            A12_gilneas_on_worgen_transition = yes
+        }
+    }
 }
 

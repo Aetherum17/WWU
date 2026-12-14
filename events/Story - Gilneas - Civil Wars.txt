@@ -1,0 +1,1082 @@
+namespace = wwu_gilneas_rework
+country_event = {
+    id = wwu_gilneas_rework.10
+    title = wwu_gilneas_rework.10.title
+    desc = wwu_gilneas_rework.10.desc
+    picture = DARIUS_CROWLEY_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_gilneas_rework.10.a
+        ai_chance = {
+            factor = 80
+        }
+        set_country_flag = A12_darius_crowley_jailed
+        country_event = {
+            id = wwu_gilneas_rework.11
+            days = 30
+            random = 90
+        }
+    }
+    trigger = {
+        has_country_flag = A12_gilneas_crowley_captured
+        NOT = {
+            has_country_flag = A12_gilneas_crowley_trial_notified
+        }
+    }
+    immediate = {
+        set_country_flag = A12_gilneas_crowley_trial_notified
+    }
+}
+country_event = {
+    id = wwu_gilneas_rework.11
+    title = wwu_gilneas_rework.11.title
+    desc = wwu_gilneas_rework.11.desc
+    picture = DARIUS_CROWLEY_eventPicture
+    is_triggered_only = yes
+    immediate = {
+        set_country_flag = A12_gilneas_crowley_captured
+    }
+    option = {
+        name = wwu_gilneas_rework.11.a
+        ai_chance = {
+            factor = 80
+        }
+        custom_tooltip = A12_GIL_CROWLEY_PARDON_TT
+        add_legitimacy = -15
+        add_prestige = -10
+        clr_country_flag = A12_darius_crowley_jailed
+        set_country_flag = A12_gilneas_crowley_pardoned
+        set_country_flag = A12_gilneas_crowley_judged
+        define_general = {
+            name = "Darius Crowley"
+            fire = 4
+            shock = 6
+            manuever = 4
+            siege = 2
+        }
+        every_owned_province = {
+            remove_province_modifier = A12_gilneas_northgate_grievances
+        }
+    }
+    option = {
+        name = wwu_gilneas_rework.11.b
+        ai_chance = {
+            factor = 20
+        }
+        custom_tooltip = A12_GIL_CROWLEY_EXECUTE_TT
+        add_legitimacy = 10
+        add_prestige = 15
+        add_mil_power = 50
+        set_country_flag = A12_gilneas_crowley_executed
+        set_country_flag = A12_gilneas_crowley_judged
+        clr_country_flag = A12_darius_crowley_jailed
+        random_owned_province = {
+            limit = {
+                area = area_northgate
+            }
+            spawn_rebels = {
+                type = wwu_mistmantle_rebels
+                size = 1
+                leader = "Tobias Mistmantle"
+            }
+        }
+        random_owned_province = {
+            limit = {
+                region = region_gilneas
+            }
+            spawn_rebels = {
+                type = wwu_lorna_rebels
+                size = 1
+                leader = "Lorna Crowley"
+                female = yes
+            }
+        }
+    }
+    trigger = {
+        has_country_flag = A12_gilneas_crowley_captured
+        NOT = {
+            has_country_flag = A12_gilneas_crowley_judged
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_rework.12
+    title = wwu_gilneas_rework.12.title
+    desc = wwu_gilneas_rework.12.desc
+    picture = DARIUS_CROWLEY_eventPicture
+    trigger = {
+        tag = A12
+        has_country_flag = A12_gilneas_crowley_active
+        NOT = {
+            has_country_flag = A12_gilneas_crowley_captured
+        }
+        NOT = {
+            has_spawned_rebels = wwu_northgate_rebels
+        }
+        any_owned_province = {
+            area = area_northgate
+            controlled_by = ROOT
+        }
+    }
+    mean_time_to_happen = {
+        days = 90
+    }
+    option = {
+        name = wwu_gilneas_rework.12.a
+        ai_chance = {
+            factor = 80
+        }
+        A12_gilneas_raise_crowley = yes
+    }
+}
+country_event = {
+    id = wwu_gilneas_rework.13
+    title = wwu_gilneas_rework.13.title
+    desc = wwu_gilneas_rework.13.desc
+    picture = DARIUS_CROWLEY_eventPicture
+    trigger = {
+        tag = A12
+        mission_completed = A12_gilneas_greymane_wall
+        NOT = {
+            mission_completed = A12_gilneas_northgate
+        }
+        NOT = {
+            has_country_flag = A12_gilneas_northgate_registered
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    option = {
+        name = wwu_gilneas_rework.13.a
+        ai_chance = {
+            factor = 80
+        }
+        A12_gilneas_begin_northgate = yes
+    }
+}
+country_event = {
+    id = wwu_gilneas_rework.70
+    title = wwu_gilneas_rework.70.title
+    desc = wwu_gilneas_rework.70.desc
+    picture = GILNEAS_CITY_eventPicture
+    hidden = yes
+    trigger = {
+        tag = A12
+        ai = yes
+        OR = {
+            NOT = {
+                has_country_flag = A12_gilneas_ai_help_timer
+            }
+            had_country_flag = {
+                flag = A12_gilneas_ai_help_timer
+                days = 365
+            }
+        }
+    }
+    mean_time_to_happen = {
+        days = 30
+    }
+    option = {
+        name = wwu_gilneas_rework.70.a
+        ai_chance = {
+            factor = 80
+        }
+        clr_country_flag = A12_gilneas_ai_help_timer
+        set_country_flag = A12_gilneas_ai_help_timer
+        if = {
+            limit = {
+                NOT = {
+                    adm_power = 150
+                }
+            }
+            add_adm_power = 40
+        }
+        if = {
+            limit = {
+                NOT = {
+                    dip_power = 150
+                }
+            }
+            add_dip_power = 40
+        }
+        if = {
+            limit = {
+                NOT = {
+                    mil_power = 150
+                }
+            }
+            add_mil_power = 40
+        }
+        if = {
+            limit = {
+                NOT = {
+                    treasury = 200
+                }
+            }
+            add_treasury = 75
+        }
+        if = {
+            limit = {
+                has_country_flag = A12_gilneas_crowley_active
+            }
+            add_manpower = 2
+            add_country_modifier = {
+                name = A12_gilneas_ai_support
+                duration = 365
+            }
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_rework.80
+    title = wwu_gilneas_rework.80.title
+    desc = wwu_gilneas_rework.80.desc
+    picture = GILNEAS_CITY_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_gilneas_rework.80.a
+        ai_chance = {
+            factor = 20
+        }
+        trigger = {
+            event_target:gilnean_transfer_province = {
+                owned_by = ROOT
+                is_capital = no
+            }
+            NOT = {
+                war_with = A12
+            }
+            is_at_war = no
+            A12 = {
+                is_at_war = no
+            }
+        }
+        custom_tooltip = A12_GIL_HOST_TRANSFER_TT
+        save_event_target_as = gilnean_transfer_host
+        A12 = {
+            country_event = {
+                id = wwu_gilneas_rework.81
+            }
+        }
+    }
+    option = {
+        name = wwu_gilneas_rework.80.b
+        ai_chance = {
+            factor = 80
+        }
+        A12 = {
+            country_event = {
+                id = wwu_gilneas_rework.82
+            }
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_rework.81
+    title = wwu_gilneas_rework.81.title
+    desc = wwu_gilneas_rework.81.desc
+    picture = GILNEAS_CITY_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_gilneas_rework.81.a
+        ai_chance = {
+            factor = 80
+        }
+        trigger = {
+            treasury = 1000
+            dip_power = 200
+            NOT = {
+                is_at_war = yes
+            }
+            event_target:gilnean_transfer_province = {
+                owned_by = event_target:gilnean_transfer_host
+                is_capital = no
+            }
+            event_target:gilnean_transfer_host = {
+                NOT = {
+                    war_with = A12
+                }
+            }
+            is_at_war = no
+            A12 = {
+                is_at_war = no
+            }
+            event_target:gilnean_transfer_host = {
+                is_at_war = no
+            }
+        }
+        custom_tooltip = A12_GIL_CONFIRM_TRANSFER_TT
+        add_treasury = -1000
+        add_dip_power = -200
+        event_target:gilnean_transfer_host = {
+            add_treasury = 1000
+        }
+        event_target:gilnean_transfer_province = {
+            cede_province = A12
+            add_core = A12
+            change_controller = A12
+            change_religion = ROOT
+            A12_gilneas_set_community_culture = yes
+        }
+    }
+    option = {
+        name = wwu_gilneas_rework.81.b
+        ai_chance = {
+            factor = 20
+        }
+        custom_tooltip = A12_GIL_KEEP_COMMUNITY_TT
+    }
+}
+country_event = {
+    id = wwu_gilneas_rework.82
+    title = wwu_gilneas_rework.82.title
+    desc = wwu_gilneas_rework.82.desc
+    picture = GILNEAS_CITY_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_gilneas_rework.82.a
+        ai_chance = {
+            factor = 80
+        }
+        add_prestige = -2
+    }
+}
+country_event = {
+    id = wwu_gilneas_rework.50
+    title = wwu_gilneas_rework.50.title
+    desc = wwu_gilneas_rework.50.desc
+    picture = LORD_VINCENT_GODFREY_eventPicture
+    trigger = {
+        tag = A12
+        NOT = {
+            has_country_flag = A12_gilneas_godfrey_started
+        }
+        NOT = {
+            has_country_flag = A12_gilneas_godfrey_resolved
+        }
+        NOT = {
+            exists = X02
+        }
+        OR = {
+            owns = 890
+            owns = 908
+            owns = 858
+        }
+        any_owned_province = {
+            NOT = {
+                province_id = 890
+            }
+            NOT = {
+                province_id = 908
+            }
+            NOT = {
+                province_id = 858
+            }
+        }
+        A12_has_worgen_ruler = yes
+    }
+    mean_time_to_happen = {
+        days = 60
+    }
+    option = {
+        name = wwu_gilneas_rework.50.a
+        ai_chance = {
+            factor = 80
+        }
+        custom_tooltip = A12_GIL_GODFREY_REBELLION_TT
+        hidden_effect = {
+            set_country_flag = A12_gilneas_godfrey_started
+            set_country_flag = A12_gilneas_ruler_exiled
+            set_global_flag = A12_X02_spawned
+            set_country_flag = skip_next_succession_event
+            if = {
+                limit = {
+                    has_heir = yes
+                }
+                exile_heir_as = A12_gilneas_sheltered_heir
+                set_country_flag = A12_gilneas_heir_sheltered
+            }
+            if = {
+                limit = {
+                    has_consort = yes
+                }
+                exile_consort_as = A12_gilneas_sheltered_consort
+                set_country_flag = A12_gilneas_consort_sheltered
+            }
+            exile_ruler_as = {
+                name = A12_gilneas_exiled_ruler
+            }
+            define_ruler = {
+                name = "The Royal Council"
+                regency = yes
+                adm = 3
+                dip = 3
+                mil = 3
+            }
+            add_country_modifier = {
+                name = A12_gilneas_exiled_crown
+                duration = -1
+            }
+            if = {
+                limit = {
+                    OR = {
+                        capital = 890
+                        capital = 908
+                        capital = 858
+                    }
+                }
+                random_owned_province = {
+                    limit = {
+                        NOT = {
+                            province_id = 890
+                        }
+                        NOT = {
+                            province_id = 908
+                        }
+                        NOT = {
+                            province_id = 858
+                        }
+                    }
+                    owner = {
+                        set_capital = PREV
+                    }
+                }
+            }
+            890 = {
+                if = {
+                    limit = {
+                        owned_by = A12
+                    }
+                    add_core = A12
+                    set_province_flag = A12_godfrey_rebel_land
+                    cede_province = X02
+                    add_core = X02
+                    change_controller = X02
+                }
+            }
+            908 = {
+                if = {
+                    limit = {
+                        owned_by = A12
+                    }
+                    add_core = A12
+                    set_province_flag = A12_godfrey_rebel_land
+                    cede_province = X02
+                    add_core = X02
+                    change_controller = X02
+                }
+            }
+            858 = {
+                if = {
+                    limit = {
+                        owned_by = A12
+                    }
+                    add_core = A12
+                    set_province_flag = A12_godfrey_rebel_land
+                    cede_province = X02
+                    add_core = X02
+                    change_controller = X02
+                }
+            }
+            X02 = {
+                A12_gilneas_match_root_technology = yes
+                change_government = monarchy
+                change_primary_culture = culture_gilnean
+                change_technology_group = tech_human
+                change_unit_type = tech_human
+                change_graphical_culture = gilneas_gfx
+                change_religion = holy_light
+                define_ruler = {
+                    name = "Vincent"
+                    dynasty = "Godfrey"
+                    adm = 3
+                    dip = 1
+                    mil = 4
+                    age = 45
+                }
+                add_country_modifier = {
+                    name = A12_godfrey_war_preparations
+                    duration = 1095
+                }
+                capital_scope = {
+                    infantry = X02
+                    infantry = X02
+                    infantry = X02
+                    infantry = X02
+                    infantry = X02
+                    infantry = X02
+                    cavalry = X02
+                    artillery = X02
+                }
+                add_historical_rival = A12
+                discover_eastern_kingdoms = yes
+                add_treasury = 250
+                add_manpower = 6
+                if = {
+                    limit = {
+                        NOT = {
+                            has_leader = "Vincent Godfrey"
+                        }
+                    }
+                    define_ruler_to_general = {
+                        fire = 3
+                        shock = 4
+                        manuever = 2
+                        siege = 1
+                    }
+                }
+                if = {
+                    limit = {
+                        NOT = {
+                            has_leader = "Baron Ashbury"
+                        }
+                    }
+                    define_general = {
+                        name = "Baron Ashbury"
+                        fire = 3
+                        shock = 3
+                        manuever = 2
+                        siege = 2
+                    }
+                }
+                if = {
+                    limit = {
+                        NOT = {
+                            has_leader = "Lord Walden"
+                        }
+                    }
+                    define_general = {
+                        name = "Lord Walden"
+                        fire = 2
+                        shock = 3
+                        manuever = 2
+                        siege = 3
+                    }
+                }
+            }
+            add_historical_rival = X02
+            capital_scope = {
+                add_claim = X02
+            }
+            disband_rebels = pretender_rebels
+            country_event = {
+                id = wwu_gilneas_rework.94
+                days = 60
+                random = 30
+            }
+            set_country_flag = A12_godfrey_play_offer_queued
+            if = {
+                limit = {
+                    ai = no
+                }
+                country_event = {
+                    id = wwu_gilneas_court.10
+                    days = 1
+                }
+            }
+            every_country = {
+                limit = {
+                    ai = no
+                    NOT = {
+                        tag = A12
+                    }
+                    has_global_flag = enabled_player_switch_events
+                }
+                country_event = {
+                    id = wwu_player_switch.114
+                    days = 1
+                }
+            }
+            set_country_flag = A12_gilneas_war_preparations_started
+            set_country_flag = A12_gilneas_civil_war_queued
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_rework.51
+    title = wwu_gilneas_rework.51.title
+    desc = wwu_gilneas_rework.51.desc
+    picture = GENN_GREYMANE_WORGEN_eventPicture
+    trigger = {
+        tag = A12
+        has_country_flag = A12_gilneas_ruler_exiled
+        NOT = {
+            war_with = X02
+        }
+        OR = {
+            NOT = {
+                exists = X02
+            }
+            X02 = {
+                is_subject_of = ROOT
+            }
+        }
+        any_owned_province = {
+            has_province_flag = A12_godfrey_rebel_land
+        }
+    }
+    mean_time_to_happen = {
+        days = 7
+    }
+    option = {
+        name = wwu_gilneas_rework.51.a
+        ai_chance = {
+            factor = 80
+        }
+        custom_tooltip = A12_GIL_CROWN_RETURN_TT
+        set_country_flag = skip_next_succession_event
+        set_ruler = A12_gilneas_exiled_ruler
+        if = {
+            limit = {
+                has_country_flag = A12_gilneas_heir_sheltered
+            }
+            set_heir = A12_gilneas_sheltered_heir
+            clr_country_flag = A12_gilneas_heir_sheltered
+        }
+        if = {
+            limit = {
+                has_country_flag = A12_gilneas_consort_sheltered
+            }
+            set_consort = A12_gilneas_sheltered_consort
+            clr_country_flag = A12_gilneas_consort_sheltered
+        }
+        remove_country_modifier = A12_gilneas_exiled_crown
+        clr_country_flag = A12_gilneas_ruler_exiled
+        clr_country_flag = A12_gilneas_godfrey_pending
+        set_country_flag = A12_gilneas_godfrey_resolved
+        set_global_flag = A12_godfrey_died
+        set_global_flag = A12_godfrey_remains_available
+        if = {
+            limit = {
+                exists = X02
+            }
+            X02 = {
+                kill_ruler = yes
+                kill_leader = {
+                    type = "Baron Ashbury"
+                }
+                kill_leader = {
+                    type = "Lord Walden"
+                }
+            }
+        }
+        add_prestige = 15
+        add_legitimacy = 10
+    }
+}
+country_event = {
+    id = wwu_gilneas_rework.52
+    title = wwu_gilneas_rework.52.title
+    desc = wwu_gilneas_rework.52.desc
+    picture = LORD_VINCENT_GODFREY_eventPicture
+    trigger = {
+        tag = P14
+        has_global_flag = A12_godfrey_remains_available
+        had_global_flag = {
+            flag = A12_godfrey_remains_available
+            days = 180
+        }
+        NOT = {
+            has_global_flag = A12_godfrey_raised
+        }
+        NOT = {
+            has_global_flag = A12_godfrey_buried
+        }
+    }
+    mean_time_to_happen = {
+        days = 90
+    }
+    option = {
+        name = wwu_gilneas_rework.52.a
+        ai_chance = {
+            factor = 80
+        }
+        custom_tooltip = A12_GIL_RAISE_GODFREY_TT
+        set_global_flag = A12_godfrey_raised
+        define_general = {
+            name = "Vincent Godfrey"
+            fire = 4
+            shock = 4
+            manuever = 2
+            siege = 1
+        }
+        define_general = {
+            name = "Baron Ashbury"
+            fire = 3
+            shock = 3
+            manuever = 2
+            siege = 2
+        }
+        define_general = {
+            name = "Lord Walden"
+            fire = 2
+            shock = 3
+            manuever = 2
+            siege = 3
+        }
+    }
+    option = {
+        name = wwu_gilneas_rework.52.b
+        ai_chance = {
+            factor = 20
+        }
+        set_global_flag = A12_godfrey_buried
+        add_prestige = 5
+    }
+}
+country_event = {
+    id = wwu_gilneas_rework.53
+    title = wwu_gilneas_rework.53.title
+    desc = wwu_gilneas_rework.53.desc
+    picture = SYLVANAS_WINDRUNNER_eventPicture
+    trigger = {
+        tag = P14
+        has_global_flag = A12_godfrey_raised
+        has_ruler = Sylvanas
+        NOT = {
+            has_global_flag = A12_godfrey_betrayal
+        }
+        NOT = {
+            has_country_flag = A12_godfrey_sylvanas_waiting
+        }
+        had_global_flag = {
+            flag = A12_godfrey_raised
+            days = 180
+        }
+    }
+    mean_time_to_happen = {
+        days = 180
+    }
+    immediate = {
+        set_global_flag = A12_godfrey_betrayal
+    }
+    option = {
+        name = wwu_gilneas_rework.53.a
+        ai_chance = {
+            factor = 80
+        }
+        custom_tooltip = A12_GIL_SYLVANAS_RETURN_TT
+        set_country_flag = skip_next_succession_event
+        exile_ruler_as = {
+            name = A12_godfrey_slain_sylvanas
+        }
+        define_ruler = {
+            name = "Cromush"
+            regency = yes
+            adm = 2
+            dip = 2
+            mil = 4
+        }
+        set_country_flag = A12_godfrey_sylvanas_waiting
+        country_event = {
+            id = wwu_gilneas_rework.55
+            days = 7
+        }
+        A12_godfrey_take_shadowfang = yes
+    }
+    option = {
+        name = wwu_gilneas_rework.53.b
+        ai_chance = {
+            factor = 5
+        }
+        custom_tooltip = A12_GIL_SYLVANAS_DIES_TT
+        kill_ruler = yes
+        add_stability = -2
+        A12_godfrey_take_shadowfang = yes
+    }
+}
+country_event = {
+    id = wwu_gilneas_rework.54
+    title = wwu_gilneas_rework.54.title
+    desc = wwu_gilneas_rework.54.desc
+    picture = LORD_VINCENT_GODFREY_eventPicture
+    trigger = {
+        tag = P14
+        has_global_flag = A12_godfrey_raised
+        NOT = {
+            has_ruler = Sylvanas
+        }
+        NOT = {
+            has_global_flag = A12_godfrey_betrayal
+        }
+        had_global_flag = {
+            flag = A12_godfrey_raised
+            days = 180
+        }
+    }
+    mean_time_to_happen = {
+        days = 180
+    }
+    immediate = {
+        set_global_flag = A12_godfrey_betrayal
+    }
+    option = {
+        name = wwu_gilneas_rework.54.a
+        ai_chance = {
+            factor = 80
+        }
+        custom_tooltip = A12_GIL_OTHER_RULER_TT
+        A12_godfrey_take_shadowfang = yes
+    }
+}
+country_event = {
+    id = wwu_gilneas_rework.55
+    title = wwu_gilneas_rework.55.title
+    desc = wwu_gilneas_rework.55.desc
+    picture = SYLVANAS_WINDRUNNER_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_gilneas_rework.55.a
+        ai_chance = {
+            factor = 80
+        }
+        set_country_flag = skip_next_succession_event
+        set_ruler = A12_godfrey_slain_sylvanas
+        clr_country_flag = A12_godfrey_sylvanas_waiting
+        set_country_flag = A12_godfrey_three_valkyr_spent
+        add_country_modifier = {
+            name = A12_sylvanas_valkyr_sacrifice
+            duration = 1825
+        }
+        add_historical_rival = A13
+    }
+    trigger = {
+        has_country_flag = A12_godfrey_sylvanas_waiting
+    }
+}
+country_event = {
+    id = wwu_gilneas_rework.71
+    title = wwu_gilneas_rework.71.title
+    desc = wwu_gilneas_rework.71.desc
+    picture = GILNEAS_CITY_eventPicture
+    hidden = yes
+    trigger = {
+        tag = A12
+        ai = yes
+        has_country_flag = A12_gilneas_ruler_exiled
+        war_with = X02
+        NOT = {
+            has_country_flag = A12_gilneas_ai_godfrey_mobilized
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    option = {
+        name = wwu_gilneas_rework.71.a
+        ai_chance = {
+            factor = 80
+        }
+        set_country_flag = A12_gilneas_ai_godfrey_mobilized
+        add_treasury = 200
+        add_manpower = 10
+        capital_scope = {
+            infantry = ROOT
+            infantry = ROOT
+            infantry = ROOT
+            infantry = ROOT
+            infantry = ROOT
+            infantry = ROOT
+            infantry = ROOT
+            infantry = ROOT
+            cavalry = ROOT
+            cavalry = ROOT
+        }
+        add_country_modifier = {
+            name = A12_gilneas_ai_support
+            duration = 730
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_rework.91
+    title = wwu_gilneas_story.4.title
+    desc = wwu_gilneas_story.4.desc
+    picture = RAGING_WORGEN_eventPicture
+    hidden = yes
+    trigger = {
+        tag = A13
+        technology_group = tech_worgen
+        OR = {
+            primary_culture = culture_wolfcult
+            culture_group = culture_group_worgen
+        }
+        NOT = {
+            has_country_flag = A13_gilneas_worgen_visuals_fixed
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    immediate = {
+        change_graphical_culture = worgen_gfx
+        change_unit_type = tech_worgen
+        set_country_flag = A13_gilneas_worgen_visuals_fixed
+    }
+    option = {
+        name = wwu_gilneas_story.4.a
+        ai_chance = {
+            factor = 100
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_rework.92
+    title = wwu_gilneas_story.4.title
+    desc = wwu_gilneas_story.4.desc
+    picture = RAGING_WORGEN_eventPicture
+    hidden = yes
+    trigger = {
+        tag = A12
+        has_country_modifier = A12_gilneas_outbreak
+        A12_can_receive_worgen_curse = yes
+        NOT = {
+            has_country_flag = A12_gilneas_taldoren_complete
+        }
+        NOT = {
+            has_country_flag = A12_gilneas_active_sources_registered
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    immediate = {
+        set_country_flag = A12_gilneas_active_sources_registered
+        every_owned_province = {
+            limit = {
+                A12_is_worgen_province = yes
+                OR = {
+                    region = region_gilneas
+                    region = region_silverpine_forest
+                }
+            }
+            add_province_modifier = {
+                name = A12_worgen_active_infection
+                duration = -1
+            }
+        }
+    }
+    option = {
+        name = wwu_gilneas_story.4.a
+        ai_chance = {
+            factor = 100
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_rework.94
+    picture = LORD_VINCENT_GODFREY_eventPicture
+    is_triggered_only = yes
+    trigger = {
+        tag = A12
+        has_country_flag = A12_gilneas_ruler_exiled
+        exists = X02
+        NOT = {
+            has_country_flag = A12_gilneas_godfrey_resolved
+        }
+        NOT = {
+            has_country_flag = A12_gilneas_civil_war_declared
+        }
+    }
+    option = {
+        name = wwu_gilneas_rework.94.a
+        disband_rebels = pretender_rebels
+        A12_godfrey_begin_war = yes
+        set_country_flag = A12_gilneas_godfrey_war_repaired
+        clr_country_flag = A12_gilneas_civil_war_queued
+    }
+    title = wwu_gilneas_rework.94.title
+    desc = wwu_gilneas_rework.94.desc
+    immediate = { }
+}
+country_event = {
+    id = wwu_gilneas_rework.95
+    title = wwu_gilneas_rework.50.title
+    desc = wwu_gilneas_rework.50.desc
+    picture = LORD_VINCENT_GODFREY_eventPicture
+    hidden = yes
+    trigger = {
+        tag = A12
+        has_country_flag = A12_gilneas_ruler_exiled
+        exists = X02
+        NOT = {
+            war_with = X02
+        }
+        X02 = {
+            NOT = {
+                is_subject_of = ROOT
+            }
+        }
+        NOT = {
+            has_country_flag = A12_gilneas_godfrey_war_repaired
+        }
+        NOT = {
+            has_country_flag = A12_gilneas_civil_war_queued
+        }
+        NOT = {
+            has_country_flag = A12_gilneas_civil_war_declared
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    option = {
+        name = wwu_gilneas_rework.50.a
+    }
+    immediate = {
+        set_country_flag = A12_gilneas_civil_war_queued
+        country_event = {
+            id = wwu_gilneas_rework.94
+            days = 60
+            random = 30
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_rework.96
+    title = wwu_gilneas_rework.50.title
+    desc = wwu_gilneas_rework.50.desc
+    picture = LORD_VINCENT_GODFREY_eventPicture
+    hidden = yes
+    trigger = {
+        tag = X02
+        has_global_flag = A12_X02_spawned
+        NOT = {
+            has_country_flag = A12_godfrey_local_map_known
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    immediate = {
+        discover_eastern_kingdoms = yes
+        set_country_flag = A12_godfrey_local_map_known
+    }
+    option = {
+        name = wwu_gilneas_rework.50.a
+    }
+}
+country_event = {
+    id = wwu_gilneas_rework.97
+    title = wwu_gilneas_story.4.title
+    desc = wwu_gilneas_story.4.desc
+    picture = RAGING_WORGEN_eventPicture
+    hidden = yes
+    trigger = {
+        tag = A12
+        has_disaster = curse_of_the_worgen
+        NOT = {
+            has_country_flag = A12_gilneas_story_curse
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    immediate = {
+        A12_gilneas_adopt_legacy_curse = yes
+    }
+    option = {
+        name = wwu_gilneas_story.4.a
+    }
+}

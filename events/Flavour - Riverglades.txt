@@ -1,0 +1,213 @@
+namespace = wwu_riverglades_flavour
+
+country_event = {
+    id = wwu_riverglades_flavour.1
+    title = wwu_riverglades_flavour.1.t
+    desc = wwu_riverglades_flavour.1.d
+    picture = QUESTING_ADVENTURER_eventPicture
+    trigger = {
+        tag = FHK
+        is_at_war = no
+        owns = 6467
+        OR = { NOT = { has_country_flag = wwu_rg_recent_flavour } had_country_flag = { flag = wwu_rg_recent_flavour days = 1825 } }
+        OR = { NOT = { has_country_flag = wwu_rg_flavour_1 } had_country_flag = { flag = wwu_rg_flavour_1 days = 5475 } }
+    }
+    mean_time_to_happen = { months = 120 }
+    immediate = {
+        clr_country_flag = wwu_rg_recent_flavour
+        set_country_flag = wwu_rg_recent_flavour
+        clr_country_flag = wwu_rg_flavour_1
+        set_country_flag = wwu_rg_flavour_1
+    }
+    option = {
+        name = wwu_riverglades_flavour.1.a
+        ai_chance = { factor = 50 }
+        trigger = { treasury = 20 }
+        add_treasury = -20
+        add_country_modifier = { name = wwu_rg_river_trade duration = 1825 }
+    }
+    option = {
+        name = wwu_riverglades_flavour.1.b
+        ai_chance = { factor = 50 }
+        add_treasury = 25
+        add_country_modifier = { name = wwu_rg_harsh_tolls duration = 1095 }
+    }
+}
+
+country_event = {
+    id = wwu_riverglades_flavour.2
+    title = wwu_riverglades_flavour.2.t
+    desc = wwu_riverglades_flavour.2.d
+    picture = BOULDERFIST_OGRE_eventPicture
+    trigger = {
+        tag = KDK
+        owns = 6452
+        OR = { NOT = { has_country_flag = wwu_rg_recent_flavour } had_country_flag = { flag = wwu_rg_recent_flavour days = 1825 } }
+        OR = { NOT = { has_country_flag = wwu_rg_flavour_2 } had_country_flag = { flag = wwu_rg_flavour_2 days = 5475 } }
+    }
+    mean_time_to_happen = { months = 120 }
+    immediate = {
+        clr_country_flag = wwu_rg_recent_flavour
+        set_country_flag = wwu_rg_recent_flavour
+        clr_country_flag = wwu_rg_flavour_2
+        set_country_flag = wwu_rg_flavour_2
+    }
+    option = {
+        name = wwu_riverglades_flavour.2.a
+        ai_chance = { factor = 50 }
+        trigger = { treasury = 20 }
+        add_treasury = -20
+        add_country_modifier = { name = wwu_rg_ordered_stores duration = 1825 }
+    }
+    option = {
+        name = wwu_riverglades_flavour.2.b
+        ai_chance = { factor = 50 }
+        add_army_tradition = 5
+        add_prestige = -3
+    }
+}
+
+country_event = {
+    id = wwu_riverglades_flavour.3
+    title = wwu_riverglades_flavour.3.t
+    desc = wwu_riverglades_flavour.3.d
+    picture = QUESTING_ADVENTURER_eventPicture
+    trigger = {
+        tag = RGM
+        is_at_war = no
+        owns = 6458
+        OR = { NOT = { has_country_flag = wwu_rg_recent_flavour } had_country_flag = { flag = wwu_rg_recent_flavour days = 1825 } }
+        OR = { NOT = { has_country_flag = wwu_rg_flavour_3 } had_country_flag = { flag = wwu_rg_flavour_3 days = 5475 } }
+    }
+    mean_time_to_happen = { months = 120 }
+    immediate = {
+        clr_country_flag = wwu_rg_recent_flavour
+        set_country_flag = wwu_rg_recent_flavour
+        clr_country_flag = wwu_rg_flavour_3
+        set_country_flag = wwu_rg_flavour_3
+    }
+    option = {
+        name = wwu_riverglades_flavour.3.a
+        ai_chance = { factor = 50 }
+        trigger = { treasury = 20 }
+        add_treasury = -20
+        add_country_modifier = { name = wwu_rg_safe_roads duration = 1825 }
+    }
+    option = {
+        name = wwu_riverglades_flavour.3.b
+        ai_chance = { factor = 50 }
+        add_army_tradition = 5
+        add_prestige = -3
+    }
+}
+
+country_event = {
+    id = wwu_riverglades_flavour.4
+    title = wwu_riverglades_flavour.4.t
+    desc = wwu_riverglades_flavour.4.d
+    picture = QUESTING_ADVENTURER_eventPicture
+    trigger = {
+        is_at_war = no
+        any_owned_province = { region = region_riverglades }
+        OR = { NOT = { has_country_flag = wwu_rg_recent_flavour } had_country_flag = { flag = wwu_rg_recent_flavour days = 1825 } }
+        OR = { NOT = { has_country_flag = wwu_rg_flavour_4 } had_country_flag = { flag = wwu_rg_flavour_4 days = 5475 } }
+    }
+    mean_time_to_happen = { months = 120 }
+    immediate = {
+        clr_country_flag = wwu_rg_recent_flavour
+        set_country_flag = wwu_rg_recent_flavour
+        clr_country_flag = wwu_rg_flavour_4
+        set_country_flag = wwu_rg_flavour_4
+    }
+    option = {
+        name = wwu_riverglades_flavour.4.a
+        ai_chance = { factor = 50 }
+        trigger = { treasury = 20 }
+        add_treasury = -20
+        add_country_modifier = { name = wwu_rg_river_trade duration = 1825 }
+    }
+    option = {
+        name = wwu_riverglades_flavour.4.b
+        ai_chance = { factor = 50 }
+        add_treasury = 20
+        add_country_modifier = { name = wwu_rg_harsh_tolls duration = 1095 }
+    }
+}
+
+country_event = {
+    id = wwu_riverglades_flavour.5
+    title = wwu_riverglades_flavour.5.t
+    desc = wwu_riverglades_flavour.5.d
+    picture = QUESTING_ADVENTURER_eventPicture
+    trigger = {
+        is_at_war = no
+        any_owned_province = { region = region_riverglades }
+        OR = { NOT = { has_country_flag = wwu_rg_recent_flavour } had_country_flag = { flag = wwu_rg_recent_flavour days = 1825 } }
+        OR = { NOT = { has_country_flag = wwu_rg_flavour_5 } had_country_flag = { flag = wwu_rg_flavour_5 days = 5475 } }
+    }
+    mean_time_to_happen = { months = 120 }
+    immediate = {
+        clr_country_flag = wwu_rg_recent_flavour
+        set_country_flag = wwu_rg_recent_flavour
+        clr_country_flag = wwu_rg_flavour_5
+        set_country_flag = wwu_rg_flavour_5
+    }
+    option = {
+        name = wwu_riverglades_flavour.5.a
+        ai_chance = { factor = 50 }
+        trigger = { treasury = 25 }
+        add_treasury = -25
+        add_country_modifier = { name = wwu_rg_safe_roads duration = 1825 }
+    }
+    option = {
+        name = wwu_riverglades_flavour.5.b
+        ai_chance = { factor = 50 }
+        add_prestige = -3
+    }
+}
+
+country_event = {
+    id = wwu_riverglades_flavour.6
+    title = wwu_riverglades_flavour.6.t
+    desc = wwu_riverglades_flavour.6.d
+    picture = QUESTING_ADVENTURER_eventPicture
+    trigger = {
+        is_at_war = no
+        any_owned_province = { region = region_riverglades }
+        any_neighbor_country = { NOT = { war_with = ROOT } any_owned_province = { region = region_riverglades } }
+        OR = { NOT = { has_country_flag = wwu_rg_recent_flavour } had_country_flag = { flag = wwu_rg_recent_flavour days = 1825 } }
+        OR = { NOT = { has_country_flag = wwu_rg_flavour_6 } had_country_flag = { flag = wwu_rg_flavour_6 days = 5475 } }
+    }
+    mean_time_to_happen = { months = 120 }
+    immediate = {
+        random_neighbor_country = {
+            limit = { NOT = { war_with = ROOT } any_owned_province = { region = region_riverglades } }
+            save_event_target_as = wwu_rg_border_neighbor
+        }
+        clr_country_flag = wwu_rg_recent_flavour
+        set_country_flag = wwu_rg_recent_flavour
+        clr_country_flag = wwu_rg_flavour_6
+        set_country_flag = wwu_rg_flavour_6
+    }
+    option = {
+        name = wwu_riverglades_flavour.6.a
+        ai_chance = { factor = 50 }
+        add_prestige = -5
+        add_country_modifier = { name = wwu_rg_border_compromise duration = 1825 }
+        if = {
+            limit = { exists = event_target:wwu_rg_border_neighbor }
+            add_opinion = { who = event_target:wwu_rg_border_neighbor modifier = wwu_rg_border_settlement }
+            event_target:wwu_rg_border_neighbor = { add_opinion = { who = ROOT modifier = wwu_rg_border_settlement } }
+        }
+    }
+    option = {
+        name = wwu_riverglades_flavour.6.b
+        ai_chance = { factor = 50 }
+        add_army_tradition = 5
+        add_country_modifier = { name = wwu_rg_harsh_tolls duration = 1095 }
+        if = {
+            limit = { exists = event_target:wwu_rg_border_neighbor }
+            event_target:wwu_rg_border_neighbor = { add_opinion = { who = ROOT modifier = wwu_rg_border_patrol } }
+        }
+    }
+}

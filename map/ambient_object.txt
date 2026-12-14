@@ -6768,3 +6768,35 @@ type={
         rotation={ 0.000 0.000 0.000 }
     }
 }
+
+
+
+type={
+    type="gilneas_greymane_manor_entity"
+    use_animation=no
+    scale=1.000000
+    time_duration=300.000000
+    always_visible=yes
+    visible_in_all_map_modes=yes
+    object={
+        name="gilneas_landmark_greymane_manor"
+        hidden_on_start=no
+        position={ 4126.000 0.000 1055.000 }
+        rotation={ 0.000 0.000 0.000 }
+    }
+}
+
+type={
+    type="gilneas_shadowfang_keep_entity"
+    use_animation=no
+    scale=1.000000
+    time_duration=300.000000
+    always_visible=yes
+    visible_in_all_map_modes=yes
+    object={
+        name="gilneas_landmark_shadowfang_keep"
+        hidden_on_start=yes
+        position={ 4183.000 0.000 1140.000 }
+        rotation={ 0.000 0.000 0.000 }
+    }
+}

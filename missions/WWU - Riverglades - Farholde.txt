@@ -1,0 +1,100 @@
+# Riverglades: five personal missions; generic side columns remain available.
+
+FHK_riverglades_column_2 = {
+    slot = 2
+    generic = no
+    ai = yes
+    has_country_shield = yes
+    potential = { tag = FHK has_personal_tab_active = yes }
+
+    FHK_rg_keep_and_town = {
+        icon = mission_blueprint
+        position = 2
+        required_missions = { FHK_rg_rally_knights }
+        trigger = {
+            6467 = { owned_by = ROOT development = 14 }
+            6518 = { owned_by = ROOT development = 8 }
+        }
+        provinces_to_highlight = { OR = { province_id = 6467 province_id = 6518 } }
+        effect = {
+            add_adm_power = 75
+            add_years_of_income = 0.25
+        }
+    }
+}
+
+FHK_riverglades_column_3 = {
+    slot = 3
+    generic = no
+    ai = yes
+    has_country_shield = yes
+    potential = { tag = FHK has_personal_tab_active = yes }
+
+    FHK_rg_rally_knights = {
+        icon = mission_paladin
+        position = 1
+        required_missions = {  }
+        trigger = {
+            stability = 1
+            army_size_percentage = 0.75
+        }
+        effect = {
+            add_mil_power = 50
+            6456 = { add_permanent_claim = ROOT }
+            6509 = { add_permanent_claim = ROOT }
+        }
+    }
+
+    FHK_rg_southern_watch = {
+        icon = mission_barracks
+        position = 3
+        required_missions = { FHK_rg_keep_and_town FHK_rg_reclaim_sunnyglade }
+        trigger = {
+            6464 = { owned_by = ROOT has_fort_building_trigger = yes }
+        }
+        provinces_to_highlight = { province_id = 6464 }
+        effect = {
+            add_mil_power = 50
+            add_army_tradition = 5
+        }
+    }
+
+    FHK_rg_guardians = {
+        icon = mission_humancastlewc3r
+        position = 4
+        required_missions = { FHK_rg_southern_watch }
+        trigger = {
+            stability = 2
+            is_at_war = no
+            6467 = { owned_by = ROOT }
+            6518 = { owned_by = ROOT }
+        }
+        effect = {
+            add_prestige = 15
+            add_country_modifier = { name = wwu_rg_farholde_guardians duration = 7300 }
+        }
+    }
+}
+
+FHK_riverglades_column_4 = {
+    slot = 4
+    generic = no
+    ai = yes
+    has_country_shield = yes
+    potential = { tag = FHK has_personal_tab_active = yes }
+
+    FHK_rg_reclaim_sunnyglade = {
+        icon = mission_alliance_mission
+        position = 2
+        required_missions = { FHK_rg_rally_knights }
+        trigger = {
+            6456 = { country_or_non_sovereign_subject_holds = ROOT }
+            6509 = { country_or_non_sovereign_subject_holds = ROOT }
+        }
+        provinces_to_highlight = { OR = { province_id = 6456 province_id = 6509 } }
+        effect = {
+            add_mil_power = 50
+            add_prestige = 10
+        }
+    }
+}

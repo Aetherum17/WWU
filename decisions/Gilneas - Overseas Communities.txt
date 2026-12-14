@@ -1,0 +1,307 @@
+country_decisions = {
+    A12_gilneas_acquire_talonbranch = {
+        potential = {
+            tag = A12
+            mission_completed = A12_gilneas_talonbranch
+            NOT = {
+                owns = 1319
+            }
+            1319 = {
+                is_city = yes
+            }
+        }
+        allow = {
+            is_at_war = no
+            stability = 2
+            prestige = 50
+            treasury = 1000
+            dip_power = 225
+            OR = {
+                NOT = {
+                    has_country_flag = A12_gilneas_acquire_talonbranch_timer
+                }
+                had_country_flag = {
+                    flag = A12_gilneas_acquire_talonbranch_timer
+                    days = 1825
+                }
+            }
+            1319 = {
+                is_capital = no
+                has_province_modifier = A12_gilneas_overseas_community
+                owner = {
+                    is_at_war = no
+                    alliance_with = ROOT
+                    has_opinion = {
+                        who = ROOT
+                        value = 175
+                    }
+                    trust = {
+                        who = ROOT
+                        value = 75
+                    }
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = A12_GIL_ACQUISITION_TT
+            add_dip_power = -25
+            clr_country_flag = A12_gilneas_acquire_talonbranch_timer
+            set_country_flag = A12_gilneas_acquire_talonbranch_timer
+            1319 = {
+                save_event_target_as = gilnean_transfer_province
+                owner = {
+                    country_event = {
+                        id = wwu_gilneas_rework.80
+                    }
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 0.1
+        }
+    }
+    A12_gilneas_acquire_surwich = {
+        potential = {
+            tag = A12
+            mission_completed = A12_gilneas_surwich
+            NOT = {
+                owns = 2171
+            }
+            2171 = {
+                is_city = yes
+            }
+        }
+        allow = {
+            is_at_war = no
+            stability = 2
+            prestige = 50
+            treasury = 1000
+            dip_power = 225
+            OR = {
+                NOT = {
+                    has_country_flag = A12_gilneas_acquire_surwich_timer
+                }
+                had_country_flag = {
+                    flag = A12_gilneas_acquire_surwich_timer
+                    days = 1825
+                }
+            }
+            2171 = {
+                is_capital = no
+                has_province_modifier = A12_gilneas_overseas_community
+                owner = {
+                    is_at_war = no
+                    alliance_with = ROOT
+                    has_opinion = {
+                        who = ROOT
+                        value = 175
+                    }
+                    trust = {
+                        who = ROOT
+                        value = 75
+                    }
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = A12_GIL_ACQUISITION_TT
+            add_dip_power = -25
+            clr_country_flag = A12_gilneas_acquire_surwich_timer
+            set_country_flag = A12_gilneas_acquire_surwich_timer
+            2171 = {
+                save_event_target_as = gilnean_transfer_province
+                owner = {
+                    country_event = {
+                        id = wwu_gilneas_rework.80
+                    }
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 0.1
+        }
+    }
+    A12_gilneas_acquire_silverbrook = {
+        potential = {
+            tag = A12
+            mission_completed = A12_gilneas_silverbrook
+            NOT = {
+                owns = 967
+            }
+            967 = {
+                is_city = yes
+            }
+        }
+        allow = {
+            is_at_war = no
+            stability = 2
+            prestige = 50
+            treasury = 1000
+            dip_power = 225
+            OR = {
+                NOT = {
+                    has_country_flag = A12_gilneas_acquire_silverbrook_timer
+                }
+                had_country_flag = {
+                    flag = A12_gilneas_acquire_silverbrook_timer
+                    days = 1825
+                }
+            }
+            967 = {
+                is_capital = no
+                has_province_modifier = A12_gilneas_overseas_community
+                owner = {
+                    is_at_war = no
+                    alliance_with = ROOT
+                    has_opinion = {
+                        who = ROOT
+                        value = 175
+                    }
+                    trust = {
+                        who = ROOT
+                        value = 75
+                    }
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = A12_GIL_ACQUISITION_TT
+            add_dip_power = -25
+            clr_country_flag = A12_gilneas_acquire_silverbrook_timer
+            set_country_flag = A12_gilneas_acquire_silverbrook_timer
+            967 = {
+                save_event_target_as = gilnean_transfer_province
+                owner = {
+                    country_event = {
+                        id = wwu_gilneas_rework.80
+                    }
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 0.1
+        }
+    }
+    A12_gilneas_acquire_bradensbrook = {
+        potential = {
+            tag = A12
+            mission_completed = A12_gilneas_bradensbrook
+            NOT = {
+                owns = 2646
+            }
+            2646 = {
+                is_city = yes
+            }
+        }
+        allow = {
+            is_at_war = no
+            stability = 2
+            prestige = 50
+            treasury = 1000
+            dip_power = 225
+            OR = {
+                NOT = {
+                    has_country_flag = A12_gilneas_acquire_bradensbrook_timer
+                }
+                had_country_flag = {
+                    flag = A12_gilneas_acquire_bradensbrook_timer
+                    days = 1825
+                }
+            }
+            2646 = {
+                is_capital = no
+                has_province_modifier = A12_gilneas_overseas_community
+                owner = {
+                    is_at_war = no
+                    alliance_with = ROOT
+                    has_opinion = {
+                        who = ROOT
+                        value = 175
+                    }
+                    trust = {
+                        who = ROOT
+                        value = 75
+                    }
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = A12_GIL_ACQUISITION_TT
+            add_dip_power = -25
+            clr_country_flag = A12_gilneas_acquire_bradensbrook_timer
+            set_country_flag = A12_gilneas_acquire_bradensbrook_timer
+            2646 = {
+                save_event_target_as = gilnean_transfer_province
+                owner = {
+                    country_event = {
+                        id = wwu_gilneas_rework.80
+                    }
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 0.1
+        }
+    }
+    A12_gilneas_acquire_raven_hill = {
+        potential = {
+            tag = A12
+            mission_completed = A12_gilneas_raven_hill
+            NOT = {
+                owns = 682
+            }
+            682 = {
+                is_city = yes
+            }
+        }
+        allow = {
+            is_at_war = no
+            stability = 2
+            prestige = 50
+            treasury = 1000
+            dip_power = 225
+            OR = {
+                NOT = {
+                    has_country_flag = A12_gilneas_acquire_raven_hill_timer
+                }
+                had_country_flag = {
+                    flag = A12_gilneas_acquire_raven_hill_timer
+                    days = 1825
+                }
+            }
+            682 = {
+                is_capital = no
+                has_province_modifier = A12_gilneas_overseas_community
+                owner = {
+                    is_at_war = no
+                    alliance_with = ROOT
+                    has_opinion = {
+                        who = ROOT
+                        value = 175
+                    }
+                    trust = {
+                        who = ROOT
+                        value = 75
+                    }
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = A12_GIL_ACQUISITION_TT
+            add_dip_power = -25
+            clr_country_flag = A12_gilneas_acquire_raven_hill_timer
+            set_country_flag = A12_gilneas_acquire_raven_hill_timer
+            682 = {
+                save_event_target_as = gilnean_transfer_province
+                owner = {
+                    country_event = {
+                        id = wwu_gilneas_rework.80
+                    }
+                }
+            }
+        }
+        ai_will_do = {
+            factor = 0.1
+        }
+    }
+}

@@ -1,0 +1,10 @@
+A12_worgen_infectious_policy = { }
+A12_gilneas_vengeance = { land_morale = 0.15 discipline = 0.05 manpower_recovery_speed = 0.2 }
+A12_godfrey_ashbury_lost = { land_morale = -0.1 defensiveness = -0.1 }
+A12_godfrey_walden_lost = { discipline = -0.05 reinforce_speed = -0.2 }
+A12_godfrey_leaderless = { land_morale = -0.15 global_unrest = 3 }
+A12_godfrey_isolated = { land_morale = -0.05 }
+X02_northern_support = { manpower_recovery_speed = 0.1 }
+X02_southern_support = { global_regiment_recruit_speed = -0.15 }
+X02_noble_support = { land_maintenance_modifier = -0.1 }
+X02_merchant_support = { trade_efficiency = 0.15 }

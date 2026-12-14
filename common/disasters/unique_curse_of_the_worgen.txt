@@ -10,11 +10,14 @@ curse_of_the_worgen = {
             primary_culture = culture_dalaran
             primary_culture = culture_night_elf
         }
-        NOT = { has_global_flag = curse_of_the_worgen_occurred }
+
 		NOT = { technology_group = tech_worgen }
 	}
 
 	can_start = {
+        any_owned_province = { A12_is_contagious_worgen_province = yes }
+        A12_can_receive_worgen_curse = yes
+        NOT = { has_country_flag = A12_gilneas_story_curse }
         has_any_disaster = no
         if = {
             limit = {
@@ -354,116 +357,139 @@ curse_of_the_worgen = {
 		}
 	}
 	
-	can_stop = {
-        if = {
-            limit = {
-                primary_culture = culture_gilnean
-            }
+    can_stop = {
+        OR = {
             NOT = {
-                num_of_owned_provinces_with = {
-                    value = 1
-                    culture = culture_gilnean_worgen
+                any_owned_province = {
+                    A12_is_contagious_worgen_province = yes
+                }
+            }
+            AND = {
+                if = {
+                    limit = {
+                        primary_culture = culture_gilnean
+                    }
+                    NOT = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture = culture_gilnean_worgen
+                        }
+                    }
+                }
+                else_if = {
+                    limit = {
+                        primary_culture = culture_stormwindian
+                    }
+                    NOT = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture = culture_stormwindian_worgen
+                        }
+                    }
+                }
+                else_if = {
+                    limit = {
+                        primary_culture = culture_arathi
+                    }
+                    NOT = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture = culture_arathi_worgen
+                        }
+                    }
+                }
+                else_if = {
+                    limit = {
+                        primary_culture = culture_stormwindian
+                    }
+                    NOT = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture = culture_stormwindian_worgen
+                        }
+                    }
+                }
+                else_if = {
+                    limit = {
+                        primary_culture = culture_lordaeron
+                    }
+                    NOT = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture = culture_lordaeron_worgen
+                        }
+                    }
+                }
+                else_if = {
+                    limit = {
+                        primary_culture = culture_alterac
+                    }
+                    NOT = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture = culture_alterac_worgen
+                        }
+                    }
+                }
+                else_if = {
+                    limit = {
+                        primary_culture = culture_kul_tiran
+                    }
+                    NOT = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture = culture_kul_tiran_worgen
+                        }
+                    }
+                }
+                else_if = {
+                    limit = {
+                        primary_culture = culture_dalaran
+                    }
+                    NOT = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture = culture_dalaran_worgen
+                        }
+                    }
+                }
+                else_if = {
+                    limit = {
+                        primary_culture = culture_night_elf
+                    }
+                    NOT = {
+                        num_of_owned_provinces_with = {
+                            value = 1
+                            culture = culture_night_elf_worgen
+                        }
+                    }
                 }
             }
         }
-        else_if = {
-            limit = {
-                primary_culture = culture_stormwindian
+    }
+
+    can_end = {
+        OR = {
+            NOT = {
+                any_owned_province = {
+                    A12_is_contagious_worgen_province = yes
+                }
             }
             NOT = {
-                num_of_owned_provinces_with = {
-                    value = 1
-                    culture = culture_stormwindian_worgen
+                A12_can_receive_worgen_curse = yes
+            }
+            AND = {
+                NOT = {
+                    num_of_rebel_armies = 1
+                }
+                OR = {
+                    has_country_flag = worgen_plan_of_action
+                    technology_group = tech_worgen
                 }
             }
         }
-        else_if = {
-            limit = {
-                primary_culture = culture_arathi
-            }
-            NOT = {
-                num_of_owned_provinces_with = {
-                    value = 1
-                    culture = culture_arathi_worgen
-                }
-            }
-        }
-        else_if = {
-            limit = {
-                primary_culture = culture_stormwindian
-            }
-            NOT = {
-                num_of_owned_provinces_with = {
-                    value = 1
-                    culture = culture_stormwindian_worgen
-                }
-            }
-        }
-        else_if = {
-            limit = {
-                primary_culture = culture_lordaeron
-            }
-            NOT = {
-                num_of_owned_provinces_with = {
-                    value = 1
-                    culture = culture_lordaeron_worgen
-                }
-            }
-        }
-        else_if = {
-            limit = {
-                primary_culture = culture_alterac
-            }
-            NOT = {
-                num_of_owned_provinces_with = {
-                    value = 1
-                    culture = culture_alterac_worgen
-                }
-            }
-        }
-        else_if = {
-            limit = {
-                primary_culture = culture_kul_tiran
-            }
-            NOT = {
-                num_of_owned_provinces_with = {
-                    value = 1
-                    culture = culture_kul_tiran_worgen
-                }
-            }
-        }
-        else_if = {
-            limit = {
-                primary_culture = culture_dalaran
-            }
-            NOT = {
-                num_of_owned_provinces_with = {
-                    value = 1
-                    culture = culture_dalaran_worgen
-                }
-            }
-        }
-        else_if = {
-            limit = {
-                primary_culture = culture_night_elf
-            }
-            NOT = {
-                num_of_owned_provinces_with = {
-                    value = 1
-                    culture = culture_night_elf_worgen
-                }
-            }
-        }
-	}
-	
-	can_end = {
-        NOT = { num_of_rebel_armies = 1 }
-		OR = {
-			has_country_flag = worgen_plan_of_action
-			technology_group = tech_worgen
-		}
-	}
-	
+    }
+
 	modifier = {
         stability_cost_modifier = 1.0
 	}

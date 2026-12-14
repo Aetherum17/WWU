@@ -1,0 +1,12 @@
+namespace = wwu_player_switch
+country_event = {
+ id = wwu_player_switch.114 title = wwu_player_switch.114.title desc = wwu_player_switch.114.desc picture = LORD_VINCENT_GODFREY_eventPicture
+ is_triggered_only = yes
+ trigger = { has_global_flag = enabled_player_switch_events has_global_flag = A12_X02_spawned
+ exists = X02 ai = no X02 = { ai = yes } NOT = { has_country_flag = A12_godfrey_play_offer_queued }
+ NOT = { has_global_flag = player_prompt_X02 } }
+ immediate = { set_global_flag = player_prompt_X02 }
+ option = { name = wwu_player_switch.114.a trigger = { exists = X02 X02 = { ai = yes } }
+ switch_tag = X02 convert_nation_boost_to_player = yes }
+ option = { name = wwu_player_switch.114.b }
+}

@@ -1,24 +1,23 @@
 namespace = wwu_setup_worgen
-
-# Wolf Cult
 country_event = {
-	id = wwu_setup_worgen.1
-	title = wwu_setup_worgen.1.title
-	desc = wwu_setup_worgen.1.desc
-	picture = RAGING_WORGEN_eventPicture
+    id = wwu_setup_worgen.1
+    title = wwu_setup_worgen.1.title
+    desc = wwu_setup_worgen.1.desc
+    picture = RAGING_WORGEN_eventPicture
     goto = 686
-    
-	is_triggered_only = yes
-    
-	trigger = {
+    is_triggered_only = yes
+    trigger = {
         has_global_flag = enable_worgen
-        
-        NOT = { exists = P29 } # Wolfcult
-        NOT = { exists = A13 } # Shadowfang
-        NOT = { has_global_flag = setup_wolf_cult }
-        is_at_war = no # Prevent the event if it might mess up a ongoing war
-        
-        # If the player and AI own part of the area, only allow the event to fire for the player.
+        NOT = {
+            exists = P29
+        }
+        NOT = {
+            exists = A13
+        }
+        NOT = {
+            has_global_flag = setup_wolf_cult
+        }
+        is_at_war = no
         if = {
             limit = {
                 area_shadowfang_keep = {
@@ -32,89 +31,120 @@ country_event = {
                     }
                 }
             }
-            
             ai = no
         }
-        
         area_shadowfang_keep = {
             owned_by = ROOT
         }
+        A12_legacy_shadowfang_setup_available = yes
+        NOT = {
+            tag = A12
+        }
     }
-    
-    immediate = {
+    mean_time_to_happen = {
+        days = 1
+    }
+    option = {
+        name = wwu_setup_worgen.1.option.a
+        custom_tooltip = P29_FULL_SETUP_TT
         hidden_effect = {
-            set_global_flag = setup_wolf_cult
-            P29 = {
-                # save_event_target_as = spawned_nation - Not Used Anywhere
+            spawn_nation_by_area = {
+                area = area_shadowfang_keep
+                tag = P29
+                culture = culture_wolfcult
+                religion = shadow
             }
         }
+        trigger = {
+            A12_legacy_shadowfang_setup_available = yes
+        }
+        set_global_flag = setup_wolf_cult
+        set_global_flag = A12_shadowfang_origin_resolved
+        set_country_flag = A12_legacy_shadowfang_applied_1
     }
-    
-    mean_time_to_happen = {
-		days = 1
-	}
-
-	option = {
-		name = wwu_setup_worgen.1.option.a
-        
-        custom_tooltip = P29_FULL_SETUP_TT
-        
-        hidden_effect = {
-            spawn_nation_by_area = { area = area_shadowfang_keep tag = P29 culture = culture_wolfcult religion = shadow }
-        }
-	}
     option = {
-		name = wwu_setup_worgen.1.option.b
-        
+        name = wwu_setup_worgen.1.option.b
         add_dip_power = -100
-        
         custom_tooltip = P29_PARTIAL_SETUP_TT
-        
         hidden_effect = {
-            spawn_nation_by_area_conditional = { area = area_shadowfang_keep tag = P29 culture = culture_wolfcult religion = shadow }
+            spawn_nation_by_area_conditional = {
+                area = area_shadowfang_keep
+                tag = P29
+                culture = culture_wolfcult
+                religion = shadow
+            }
         }
-	}
+        trigger = {
+            A12_legacy_shadowfang_setup_available = yes
+        }
+        set_global_flag = setup_wolf_cult
+        set_global_flag = A12_shadowfang_origin_resolved
+        set_country_flag = A12_legacy_shadowfang_applied_1
+    }
     option = {
-		name = wwu_setup_worgen.1.option.c
-        
+        name = wwu_setup_worgen.1.option.c
         add_mil_power = -250
-        
-        spawn_nation_by_area_core_only = { area = area_shadowfang_keep tag = P29 }
-	}
-    
-    after = {
-        P29 = {
-            country_event = { id = wwu_general_nation_setup.1 days = 7 }
+        spawn_nation_by_area_core_only = {
+            area = area_shadowfang_keep
+            tag = P29
         }
+        trigger = {
+            A12_legacy_shadowfang_setup_available = yes
+        }
+        set_global_flag = setup_wolf_cult
+        set_global_flag = A12_shadowfang_origin_resolved
+        set_country_flag = A12_legacy_shadowfang_applied_1
+    }
+    immediate = { }
+    option = {
+        name = A12_SHADOWFANG_ALREADY_SETTLED_OPTION
+        trigger = {
+            NOT = {
+                A12_legacy_shadowfang_setup_available = yes
+            }
+        }
+        ai_chance = {
+            factor = 100
+        }
+    }
+    after = {
+        if = {
+            limit = {
+                has_country_flag = A12_legacy_shadowfang_applied_1
+                exists = P29
+            }
+            P29 = {
+                country_event = {
+                    id = wwu_general_nation_setup.1
+                    days = 7
+                }
+            }
+        }
+        clr_country_flag = A12_legacy_shadowfang_applied_1
+        A12_sync_gilneas_scenery = yes
     }
 }
-
-# Shadowfang Keep
 country_event = {
-	id = wwu_setup_worgen.2
-	title = wwu_setup_worgen.2.title
-	desc = wwu_setup_worgen.2.desc
-	picture = RAGING_WORGEN_eventPicture
+    id = wwu_setup_worgen.2
+    title = wwu_setup_worgen.2.title
+    desc = wwu_setup_worgen.2.desc
+    picture = RAGING_WORGEN_eventPicture
     goto = 686
-    
-	is_triggered_only = yes
-    
-	trigger = {
+    is_triggered_only = yes
+    trigger = {
         has_global_flag = enable_worgen
-        
-        tag = P11 # Scourge
-        
-        # Eye of Sargeras used
+        tag = P11
         OR = {
             has_global_flag = eye_of_sargeras_disrupted
             has_global_flag = eye_of_sargeras_worked
         }
-        
-        NOT = { exists = A13 } # Shadowfang
-        NOT = { has_global_flag = setup_shadowfang }
-        is_at_war = no # Prevent the event if it might mess up a ongoing war
-        
-        # If the player and AI own part of the area, only allow the event to fire for the player.
+        NOT = {
+            exists = A13
+        }
+        NOT = {
+            has_global_flag = setup_shadowfang
+        }
+        is_at_war = no
         if = {
             limit = {
                 area_shadowfang_keep = {
@@ -128,84 +158,115 @@ country_event = {
                     }
                 }
             }
-            
             ai = no
         }
-        
         area_shadowfang_keep = {
             owned_by = ROOT
         }
+        A12_legacy_shadowfang_setup_available = yes
     }
-    
-    immediate = {
+    mean_time_to_happen = {
+        days = 1
+    }
+    option = {
+        name = wwu_setup_worgen.2.option.a
+        custom_tooltip = A13_FULL_SETUP_TT
         hidden_effect = {
-            set_global_flag = setup_shadowfang
-            A13 = {
-                # save_event_target_as = spawned_nation - Not Used Anywhere
+            spawn_nation_by_area = {
+                area = area_shadowfang_keep
+                tag = A13
+                culture = culture_gilnean_worgen
+                religion = shadow
             }
         }
+        trigger = {
+            A12_legacy_shadowfang_setup_available = yes
+        }
+        set_global_flag = setup_shadowfang
+        set_global_flag = A12_shadowfang_origin_resolved
+        set_country_flag = A12_legacy_shadowfang_applied_2
     }
-    
-    mean_time_to_happen = {
-		days = 1
-	}
-
-	option = {
-		name = wwu_setup_worgen.2.option.a
-        
-        custom_tooltip = A13_FULL_SETUP_TT
-        
-        hidden_effect = {
-            spawn_nation_by_area = { area = area_shadowfang_keep tag = A13 culture = culture_gilnean_worgen religion = shadow }
-        }
-	}
     option = {
-		name = wwu_setup_worgen.2.option.b
-        
+        name = wwu_setup_worgen.2.option.b
         add_dip_power = -100
-        
         custom_tooltip = A13_PARTIAL_SETUP_TT
-        
         hidden_effect = {
-            spawn_nation_by_area_conditional = { area = area_shadowfang_keep tag = A13 culture = culture_gilnean_worgen religion = shadow }
+            spawn_nation_by_area_conditional = {
+                area = area_shadowfang_keep
+                tag = A13
+                culture = culture_gilnean_worgen
+                religion = shadow
+            }
         }
-	}
+        trigger = {
+            A12_legacy_shadowfang_setup_available = yes
+        }
+        set_global_flag = setup_shadowfang
+        set_global_flag = A12_shadowfang_origin_resolved
+        set_country_flag = A12_legacy_shadowfang_applied_2
+    }
     option = {
-		name = wwu_setup_worgen.2.option.c
-        
+        name = wwu_setup_worgen.2.option.c
         add_mil_power = -250
-        
-        spawn_nation_by_area_core_only = { area = area_shadowfang_keep tag = A13 }
-	}
-    
-    after = {
-        P29 = {
-            country_event = { id = wwu_general_nation_setup.1 days = 7 }
+        spawn_nation_by_area_core_only = {
+            area = area_shadowfang_keep
+            tag = A13
         }
+        trigger = {
+            A12_legacy_shadowfang_setup_available = yes
+        }
+        set_global_flag = setup_shadowfang
+        set_global_flag = A12_shadowfang_origin_resolved
+        set_country_flag = A12_legacy_shadowfang_applied_2
+    }
+    immediate = { }
+    option = {
+        name = A12_SHADOWFANG_ALREADY_SETTLED_OPTION
+        trigger = {
+            NOT = {
+                A12_legacy_shadowfang_setup_available = yes
+            }
+        }
+        ai_chance = {
+            factor = 100
+        }
+    }
+    after = {
+        if = {
+            limit = {
+                has_country_flag = A12_legacy_shadowfang_applied_2
+                exists = A13
+            }
+            A13 = {
+                country_event = {
+                    id = wwu_general_nation_setup.1
+                    days = 7
+                }
+            }
+        }
+        clr_country_flag = A12_legacy_shadowfang_applied_2
+        A12_sync_gilneas_scenery = yes
     }
 }
-
-# Nightbane
 country_event = {
-	id = wwu_setup_worgen.3
-	title = wwu_setup_worgen.3.title
-	desc = wwu_setup_worgen.3.desc
-	picture = RAGING_WORGEN_eventPicture
+    id = wwu_setup_worgen.3
+    title = wwu_setup_worgen.3.title
+    desc = wwu_setup_worgen.3.desc
+    picture = RAGING_WORGEN_eventPicture
     goto = 1057
-    
-	is_triggered_only = yes
-    
-	trigger = {
+    is_triggered_only = yes
+    trigger = {
         had_global_flag = {
             flag = enable_worgen
             days = 18250
         }
-        
-        NOT = { exists = P31 }
-        NOT = { has_global_flag = setup_nightbane }
-        is_at_war = no # Prevent the event if it might mess up a ongoing war
-        
-        # If the player and AI own part of the area, only allow the event to fire for the player.
+        NOT = {
+            exists = P31
+        }
+        NOT = {
+            has_global_flag = setup_nightbane
+        }
+        is_at_war = no
         if = {
             limit = {
                 OR = {
@@ -268,68 +329,94 @@ country_event = {
                     }
                 }
             }
-            
             ai = no
         }
-        
         OR = {
             owns = 1057
             owns = 970
             owns = 586
         }
     }
-    
     immediate = {
         hidden_effect = {
             set_global_flag = setup_nightbane
-            P31 = {
-                # save_event_target_as = spawned_nation - Not Used Anywhere
+            P31 = { }
+        }
+    }
+    mean_time_to_happen = {
+        days = 1
+    }
+    option = {
+        name = wwu_setup_worgen.3.option.a
+        custom_tooltip = P31_FULL_SETUP_TT
+        hidden_effect = {
+            spawn_nation_by_province = {
+                province = 1057
+                tag = P31
+                culture = culture_wolfcult
+                religion = shadow
+            }
+            spawn_nation_by_province = {
+                province = 970
+                tag = P31
+                culture = culture_wolfcult
+                religion = shadow
+            }
+            spawn_nation_by_province = {
+                province = 586
+                tag = P31
+                culture = culture_wolfcult
+                religion = shadow
             }
         }
     }
-    
-    mean_time_to_happen = {
-		days = 1
-	}
-
-	option = {
-		name = wwu_setup_worgen.3.option.a
-        
-        custom_tooltip = P31_FULL_SETUP_TT
-        
-        hidden_effect = {
-            spawn_nation_by_province = { province = 1057 tag = P31 culture = culture_wolfcult religion = shadow }
-            spawn_nation_by_province = { province = 970 tag = P31 culture = culture_wolfcult religion = shadow }
-            spawn_nation_by_province = { province = 586 tag = P31 culture = culture_wolfcult religion = shadow }
-        }
-	}
     option = {
-		name = wwu_setup_worgen.3.option.b
-        
+        name = wwu_setup_worgen.3.option.b
         add_dip_power = -100
-        
         custom_tooltip = P31_PARTIAL_SETUP_TT
-        
         hidden_effect = {
-            spawn_nation_by_province_conditional = { province = 1057 tag = P31 culture = culture_wolfcult religion = shadow }
-            spawn_nation_by_province_conditional = { province = 970 tag = P31 culture = culture_wolfcult religion = shadow }
-            spawn_nation_by_province_conditional = { province = 586 tag = P31 culture = culture_wolfcult religion = shadow }
+            spawn_nation_by_province_conditional = {
+                province = 1057
+                tag = P31
+                culture = culture_wolfcult
+                religion = shadow
+            }
+            spawn_nation_by_province_conditional = {
+                province = 970
+                tag = P31
+                culture = culture_wolfcult
+                religion = shadow
+            }
+            spawn_nation_by_province_conditional = {
+                province = 586
+                tag = P31
+                culture = culture_wolfcult
+                religion = shadow
+            }
         }
-	}
+    }
     option = {
-		name = wwu_setup_worgen.3.option.c
-        
+        name = wwu_setup_worgen.3.option.c
         add_mil_power = -250
-        
-        spawn_nation_by_province_core_only = { province = 1057 tag = P31 }
-        spawn_nation_by_province_core_only = { province = 970 tag = P31 }
-        spawn_nation_by_province_core_only = { province = 586 tag = P31 }
-	}
-    
+        spawn_nation_by_province_core_only = {
+            province = 1057
+            tag = P31
+        }
+        spawn_nation_by_province_core_only = {
+            province = 970
+            tag = P31
+        }
+        spawn_nation_by_province_core_only = {
+            province = 586
+            tag = P31
+        }
+    }
     after = {
         P31 = {
-            country_event = { id = wwu_general_nation_setup.1 days = 7 }
+            country_event = {
+                id = wwu_general_nation_setup.1
+                days = 7
+            }
         }
     }
 }
-

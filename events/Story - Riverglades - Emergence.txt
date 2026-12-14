@@ -1,0 +1,150 @@
+namespace = wwu_riverglades_births
+
+# Historical appearance from 600; refusal also resolves this event permanently.
+country_event = {
+    id = wwu_riverglades_births.1
+    title = wwu_riverglades_births.1.t
+    desc = wwu_riverglades_births.1.d
+    picture = QUESTING_ADVENTURER_eventPicture
+    fire_only_once = yes
+    trigger = {
+        is_at_war = no
+        is_year = 600
+        NOT = { exists = FHK }
+        NOT = { has_global_flag = wwu_rg_fhk_emergence_resolved }
+        OR = {
+            6467 = { owned_by = ROOT }
+            
+            AND = { 6467 = { is_empty = yes } tag = STW }
+        }
+    }
+    mean_time_to_happen = { days = 30 }
+    immediate = { set_global_flag = wwu_rg_fhk_emergence_resolved }
+    option = {
+        name = wwu_riverglades_births.1.a
+        # A player may only stay with the old country if at least one province remains.
+
+        trigger = { NOT = { exists = FHK } 6467 = { OR = { is_empty = yes owned_by = ROOT } } any_owned_province = { NOT = { OR = { province_id = 6467 province_id = 6518 province_id = 6454 province_id = 6504 province_id = 6456 province_id = 6509 province_id = 6457 province_id = 6462 province_id = 6463 province_id = 6514 province_id = 6464 province_id = 6465 province_id = 6516 province_id = 6466 province_id = 6517 } } } }
+        ai_chance = { factor = 100 }
+        wwu_rg_establish_fhk = yes
+    }
+    option = {
+        name = wwu_riverglades_births.1.b
+        trigger = { NOT = { exists = FHK } 6467 = { OR = { is_empty = yes owned_by = ROOT } } OR = { ai = no NOT = { any_owned_province = { NOT = { OR = { province_id = 6467 province_id = 6518 province_id = 6454 province_id = 6504 province_id = 6456 province_id = 6509 province_id = 6457 province_id = 6462 province_id = 6463 province_id = 6514 province_id = 6464 province_id = 6465 province_id = 6516 province_id = 6466 province_id = 6517 } } } } } }
+        ai_chance = { factor = 100 }
+        wwu_rg_establish_fhk = yes
+        if = { limit = { ai = no exists = FHK FHK = { ai = yes } } switch_tag = FHK }
+    }
+    option = {
+        name = wwu_riverglades_births.1.c
+        ai_chance = { factor = 0 }
+        add_prestige = -5
+    }
+}
+
+# Historical appearance from 600; refusal also resolves this event permanently.
+country_event = {
+    id = wwu_riverglades_births.2
+    title = wwu_riverglades_births.2.t
+    desc = wwu_riverglades_births.2.d
+    picture = BOULDERFIST_OGRE_eventPicture
+    fire_only_once = yes
+    trigger = {
+        is_at_war = no
+        is_year = 600
+        NOT = { exists = KDK }
+        NOT = { has_global_flag = wwu_rg_kdk_emergence_resolved }
+        OR = {
+            6452 = { owned_by = ROOT }
+            AND = { 6452 = { is_empty = yes } 6467 = { owned_by = ROOT } }
+            AND = { 6452 = { is_empty = yes } 6467 = { is_empty = yes } tag = STW }
+        }
+    }
+    mean_time_to_happen = { days = 30 }
+    immediate = { set_global_flag = wwu_rg_kdk_emergence_resolved }
+    option = {
+        name = wwu_riverglades_births.2.a
+        # A player may only stay with the old country if at least one province remains.
+
+        trigger = { NOT = { exists = KDK } 6452 = { OR = { is_empty = yes owned_by = ROOT } } any_owned_province = { NOT = { OR = { province_id = 6452 province_id = 6478 province_id = 6479 province_id = 6480 } } } }
+        ai_chance = { factor = 100 }
+        wwu_rg_establish_kdk = yes
+    }
+    option = {
+        name = wwu_riverglades_births.2.b
+        trigger = { NOT = { exists = KDK } 6452 = { OR = { is_empty = yes owned_by = ROOT } } OR = { ai = no NOT = { any_owned_province = { NOT = { OR = { province_id = 6452 province_id = 6478 province_id = 6479 province_id = 6480 } } } } } }
+        ai_chance = { factor = 100 }
+        wwu_rg_establish_kdk = yes
+        if = { limit = { ai = no exists = KDK KDK = { ai = yes } } switch_tag = KDK }
+    }
+    option = {
+        name = wwu_riverglades_births.2.c
+        ai_chance = { factor = 0 }
+        add_prestige = -5
+    }
+}
+
+# Historical appearance from 622; refusal also resolves this event permanently.
+country_event = {
+    id = wwu_riverglades_births.3
+    title = wwu_riverglades_births.3.t
+    desc = wwu_riverglades_births.3.d
+    picture = QUESTING_ADVENTURER_eventPicture
+    fire_only_once = yes
+    trigger = {
+        is_at_war = no
+        is_year = 622
+        NOT = { exists = RGM }
+        NOT = { has_global_flag = wwu_rg_rgm_emergence_resolved }
+        OR = {
+            6458 = { owned_by = ROOT }
+            AND = { 6458 = { is_empty = yes } 6467 = { owned_by = ROOT } }
+            AND = { 6458 = { is_empty = yes } 6467 = { is_empty = yes } tag = STW }
+        }
+    }
+    mean_time_to_happen = { days = 30 }
+    immediate = { set_global_flag = wwu_rg_rgm_emergence_resolved }
+    option = {
+        name = wwu_riverglades_births.3.a
+        # A player may only stay with the old country if at least one province remains.
+
+        trigger = { NOT = { exists = RGM } 6458 = { OR = { is_empty = yes owned_by = ROOT } } any_owned_province = { NOT = { OR = { province_id = 6458 } } } }
+        ai_chance = { factor = 100 }
+        wwu_rg_establish_rgm = yes
+    }
+    option = {
+        name = wwu_riverglades_births.3.b
+        trigger = { NOT = { exists = RGM } 6458 = { OR = { is_empty = yes owned_by = ROOT } } OR = { ai = no NOT = { any_owned_province = { NOT = { OR = { province_id = 6458 } } } } } }
+        ai_chance = { factor = 100 }
+        wwu_rg_establish_rgm = yes
+        if = { limit = { ai = no exists = RGM RGM = { ai = yes } } switch_tag = RGM }
+    }
+    option = {
+        name = wwu_riverglades_births.3.c
+        ai_chance = { factor = 0 }
+        add_prestige = -5
+    }
+}
+
+country_event = {
+    id = wwu_riverglades_births.100
+    hidden = yes
+    trigger = {
+        OR = { tag = FHK tag = KDK tag = RGM }
+        OR = {
+        AND = { exists = FHK NOT = { has_global_flag = wwu_rg_fhk_emergence_resolved } }
+        AND = { exists = KDK NOT = { has_global_flag = wwu_rg_kdk_emergence_resolved } }
+        AND = { exists = RGM NOT = { has_global_flag = wwu_rg_rgm_emergence_resolved } }
+    } }
+    mean_time_to_happen = { days = 1 }
+    immediate = {
+        if = { limit = { exists = FHK } set_global_flag = wwu_rg_fhk_emergence_resolved }
+        if = { limit = { exists = KDK } set_global_flag = wwu_rg_kdk_emergence_resolved }
+        if = { limit = { exists = RGM } set_global_flag = wwu_rg_rgm_emergence_resolved }
+    }
+
+    option = {
+        name = wwu_riverglades_births.100.a
+        ai_chance = { factor = 100 }
+    }
+}

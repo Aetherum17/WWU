@@ -1,0 +1,197 @@
+namespace = wwu_gilneas_story
+country_event = {
+    id = wwu_gilneas_story.30
+    title = wwu_gilneas_story.30.title
+    desc = wwu_gilneas_story.30.desc
+    picture = SILVERPINE_FOREST_eventPicture
+    trigger = {
+        tag = A12
+        mission_completed = A12_gilneas_develop_homeland
+        NOT = {
+            has_country_flag = A12_gilneas_flavour_30
+        }
+    }
+    mean_time_to_happen = {
+        months = 60
+    }
+    immediate = {
+        set_country_flag = A12_gilneas_flavour_30
+    }
+    option = {
+        name = wwu_gilneas_story.30.a
+        ai_chance = {
+            factor = 80
+        }
+        add_country_modifier = {
+            name = A12_gilneas_harvest_witches
+            duration = 3650
+        }
+    }
+    option = {
+        name = wwu_gilneas_story.30.b
+        ai_chance = {
+            factor = 20
+        }
+        add_adm_power = 30
+    }
+}
+country_event = {
+    id = wwu_gilneas_story.31
+    title = wwu_gilneas_story.31.title
+    desc = wwu_gilneas_story.31.desc
+    picture = GILNEAS_CITY_eventPicture
+    trigger = {
+        tag = A12
+        mission_completed = A12_gilneas_emberstone
+        NOT = {
+            has_country_flag = A12_gilneas_flavour_31
+        }
+    }
+    mean_time_to_happen = {
+        months = 60
+    }
+    immediate = {
+        set_country_flag = A12_gilneas_flavour_31
+    }
+    option = {
+        name = wwu_gilneas_story.31.a
+        ai_chance = {
+            factor = 80
+        }
+        add_country_modifier = {
+            name = A12_gilneas_workshops
+            duration = 3650
+        }
+    }
+    option = {
+        name = wwu_gilneas_story.31.b
+        ai_chance = {
+            factor = 20
+        }
+        add_mil_power = 40
+    }
+}
+country_event = {
+    id = wwu_gilneas_story.32
+    title = wwu_gilneas_story.32.title
+    desc = wwu_gilneas_story.32.desc
+    picture = GENN_GREYMANE_WORGEN_eventPicture
+    trigger = {
+        tag = A12
+        mission_completed = A12_gilneas_new_identity
+        NOT = {
+            has_country_flag = A12_gilneas_flavour_32
+        }
+    }
+    mean_time_to_happen = {
+        months = 60
+    }
+    immediate = {
+        set_country_flag = A12_gilneas_flavour_32
+    }
+    option = {
+        name = wwu_gilneas_story.32.a
+        ai_chance = {
+            factor = 80
+        }
+        add_stability = 1
+    }
+    option = {
+        name = wwu_gilneas_story.32.b
+        ai_chance = {
+            factor = 20
+        }
+        add_prestige = 10
+    }
+}
+country_event = {
+    id = wwu_gilneas_story.33
+    title = wwu_gilneas_story.33.title
+    desc = wwu_gilneas_story.33.desc
+    picture = SILVERPINE_FOREST_eventPicture
+    trigger = {
+        tag = A12
+        mission_completed = A12_gilneas_greymane_manor
+        NOT = {
+            has_country_flag = A12_gilneas_flavour_33
+        }
+    }
+    mean_time_to_happen = {
+        months = 60
+    }
+    immediate = {
+        set_country_flag = A12_gilneas_flavour_33
+    }
+    option = {
+        name = wwu_gilneas_story.33.a
+        ai_chance = {
+            factor = 80
+        }
+        add_country_modifier = {
+            name = A12_gilneas_hounds
+            duration = 3650
+        }
+    }
+    option = {
+        name = wwu_gilneas_story.33.b
+        ai_chance = {
+            factor = 20
+        }
+        add_army_tradition = 10
+    }
+}
+country_event = {
+    id = wwu_gilneas_story.34
+    title = wwu_gilneas_story.34.title
+    desc = wwu_gilneas_story.34.desc
+    picture = ANCIENT_MAGE_eventPicture
+    trigger = {
+        tag = A12
+        mission_completed = A12_gilneas_archmage_arugal
+        is_year = 617
+        NOT = {
+            is_year = 625
+        }
+        NOT = {
+            technology_group = tech_worgen
+        }
+        NOT = {
+            has_country_flag = A12_gilneas_arugal_recruited
+        }
+        NOT = {
+            has_global_flag = A12_gilneas_arugal_fled
+        }
+        A12_arugal_available = yes
+        NOT = {
+            has_country_flag = A12_gilneas_arugal_offer_declined
+        }
+    }
+    mean_time_to_happen = {
+        months = 12
+    }
+    option = {
+        name = wwu_gilneas_story.34.a
+        ai_chance = {
+            factor = 80
+        }
+        define_advisor = {
+            type = unique_arugal
+            skill = 2
+            name = "Archmage Arugal"
+            discount = yes
+        }
+        trigger = {
+            A12_arugal_available = yes
+        }
+        set_country_flag = A12_gilneas_arugal_recruited
+    }
+    option = {
+        name = wwu_gilneas_story.34.b
+        ai_chance = {
+            factor = 20
+        }
+        add_adm_power = 25
+        set_country_flag = A12_gilneas_arugal_offer_declined
+    }
+    immediate = { }
+}
