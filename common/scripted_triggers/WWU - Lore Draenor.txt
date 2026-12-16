@@ -1,0 +1,1034 @@
+# Draenor and Outland share the existing succession and mortality hooks.
+
+lore_key_ruler_d_nerzhul = {
+    OR = { tag = A34 tag = P11 }
+    OR = { has_ruler_flag = lore_character_d_nerzhul AND = { OR = { has_ruler = "Ner'zhul" } OR = { dynasty = "Shadowmoon" } } }
+}
+
+lore_key_heir_d_nerzhul = {
+    OR = { tag = A34 tag = P11 }
+    OR = { has_heir_flag = lore_character_d_nerzhul AND = { OR = { has_heir = "Ner'zhul" } } }
+}
+
+lore_key_ruler_d_terongor = {
+    OR = { tag = A34 }
+    OR = { has_ruler_flag = lore_character_d_terongor AND = { OR = { has_ruler = "Teron'gor" } OR = { dynasty = "Shadowmoon" dynasty = "the Death Knight" } } }
+}
+
+lore_key_heir_d_terongor = {
+    OR = { tag = A34 }
+    OR = { has_heir_flag = lore_character_d_terongor AND = { OR = { has_heir = "Teron'gor" } } }
+}
+
+lore_key_ruler_d_orbarokh = {
+    OR = { tag = A34 }
+    OR = { has_ruler_flag = lore_character_d_orbarokh AND = { OR = { has_ruler = "Or'barokh" } OR = { dynasty = "Shadowmoon" } } }
+}
+
+lore_key_heir_d_orbarokh = {
+    OR = { tag = A34 }
+    OR = { has_heir_flag = lore_character_d_orbarokh AND = { OR = { has_heir = "Or'barokh" } } }
+}
+
+lore_key_ruler_d_kargath = {
+    OR = { tag = A36 tag = B89 }
+    OR = { has_ruler_flag = lore_character_d_kargath AND = { OR = { has_ruler = "Kargath" } OR = { dynasty = "Bladefist" } } }
+}
+
+lore_key_heir_d_kargath = {
+    OR = { tag = A36 tag = B89 }
+    OR = { has_heir_flag = lore_character_d_kargath AND = { OR = { has_heir = "Kargath" } } }
+}
+
+lore_key_ruler_d_fenris = {
+    OR = { tag = A37 }
+    OR = { has_ruler_flag = lore_character_d_fenris AND = { OR = { has_ruler = "Fenris" } OR = { dynasty = "Wolfbrother" } } }
+}
+
+lore_key_heir_d_fenris = {
+    OR = { tag = A37 }
+    OR = { has_heir_flag = lore_character_d_fenris AND = { OR = { has_heir = "Fenris" } } }
+}
+
+lore_key_ruler_d_garm = {
+    OR = { tag = A37 }
+    OR = { has_ruler_flag = lore_character_d_garm AND = { OR = { has_ruler = "Garm" } OR = { dynasty = "Wolfbrother" } } }
+}
+
+lore_key_heir_d_garm = {
+    OR = { tag = A37 }
+    OR = { has_heir_flag = lore_character_d_garm AND = { OR = { has_heir = "Garm" } } }
+}
+
+lore_key_ruler_d_mogor = {
+    OR = { tag = A38 }
+    OR = { has_ruler_flag = lore_character_d_mogor AND = { OR = { has_ruler = "Mogor" } OR = { dynasty = "the Ogre" } } }
+}
+
+lore_key_heir_d_mogor = {
+    OR = { tag = A38 }
+    OR = { has_heir_flag = lore_character_d_mogor AND = { OR = { has_heir = "Mogor" } } }
+}
+
+lore_key_ruler_d_hurkan = {
+    OR = { tag = A39 }
+    OR = { has_ruler_flag = lore_character_d_hurkan AND = { OR = { has_ruler = "Hurkan" } OR = { dynasty = "Skullsplinter" } } }
+}
+
+lore_key_heir_d_hurkan = {
+    OR = { tag = A39 }
+    OR = { has_heir_flag = lore_character_d_hurkan AND = { OR = { has_heir = "Hurkan" } } }
+}
+
+lore_key_ruler_d_tagar = {
+    OR = { tag = A39 }
+    OR = { has_ruler_flag = lore_character_d_tagar AND = { OR = { has_ruler = "Tagar" } OR = { dynasty = "Spinebreaker" } } }
+}
+
+lore_key_heir_d_tagar = {
+    OR = { tag = A39 }
+    OR = { has_heir_flag = lore_character_d_tagar AND = { OR = { has_heir = "Tagar" } } }
+}
+
+lore_key_ruler_d_kilrogg = {
+    OR = { tag = A40 }
+    OR = { has_ruler_flag = lore_character_d_kilrogg AND = { OR = { has_ruler = "Kilrogg" } OR = { dynasty = "Deadeye" } } }
+}
+
+lore_key_heir_d_kilrogg = {
+    OR = { tag = A40 }
+    OR = { has_heir_flag = lore_character_d_kilrogg AND = { OR = { has_heir = "Kilrogg" } } }
+}
+
+lore_key_ruler_d_grillok = {
+    OR = { tag = A40 }
+    OR = { has_ruler_flag = lore_character_d_grillok AND = { OR = { has_ruler = "Grillok" } OR = { dynasty = "Darkeye" } } }
+}
+
+lore_key_heir_d_grillok = {
+    OR = { tag = A40 }
+    OR = { has_heir_flag = lore_character_d_grillok AND = { OR = { has_heir = "Grillok" } } }
+}
+
+lore_key_ruler_d_blackhand = {
+    OR = { tag = A41 tag = U03 }
+    OR = { has_ruler_flag = lore_character_d_blackhand AND = { OR = { has_ruler = "Blackhand" } OR = { dynasty = "the Destroyer" } } }
+}
+
+lore_key_heir_d_blackhand = {
+    OR = { tag = A41 tag = U03 }
+    OR = { has_heir_flag = lore_character_d_blackhand AND = { OR = { has_heir = "Blackhand" } } }
+}
+
+lore_key_ruler_d_orgrim = {
+    OR = { tag = A41 tag = U03 }
+    OR = { has_ruler_flag = lore_character_d_orgrim AND = { OR = { has_ruler = "Orgrim" } OR = { dynasty = "Doomhammer" } } }
+}
+
+lore_key_heir_d_orgrim = {
+    OR = { tag = A41 tag = U03 }
+    OR = { has_heir_flag = lore_character_d_orgrim AND = { OR = { has_heir = "Orgrim" } } }
+}
+
+lore_key_ruler_d_rend = {
+    OR = { tag = A41 tag = P98 }
+    OR = { has_ruler_flag = lore_character_d_rend AND = { OR = { has_ruler = "Rend" } OR = { dynasty = "Blackhand" } } }
+}
+
+lore_key_heir_d_rend = {
+    OR = { tag = A41 tag = P98 }
+    OR = { has_heir_flag = lore_character_d_rend AND = { OR = { has_heir = "Rend" } } }
+}
+
+lore_key_ruler_d_guldan = {
+    OR = { tag = B88 tag = A42 }
+    OR = { has_ruler_flag = lore_character_d_guldan AND = { OR = { has_ruler = "Gul'dan" } OR = { dynasty = "Shadowmoon" } } }
+}
+
+lore_key_heir_d_guldan = {
+    OR = { tag = B88 tag = A42 }
+    OR = { has_heir_flag = lore_character_d_guldan AND = { OR = { has_heir = "Gul'dan" } } }
+}
+
+lore_key_ruler_d_feldan = {
+    OR = { tag = B88 }
+    OR = { has_ruler_flag = lore_character_d_feldan AND = { OR = { has_ruler = "Fel'dan" } OR = { dynasty = "Thunderlord" } } }
+}
+
+lore_key_heir_d_feldan = {
+    OR = { tag = B88 }
+    OR = { has_heir_flag = lore_character_d_feldan AND = { OR = { has_heir = "Fel'dan" } } }
+}
+
+lore_key_ruler_d_chogall = {
+    OR = { tag = A43 }
+    OR = { has_ruler_flag = lore_character_d_chogall AND = { OR = { has_ruler = "Cho'gall" } OR = { dynasty = "of Highmaul" } } }
+}
+
+lore_key_heir_d_chogall = {
+    OR = { tag = A43 }
+    OR = { has_heir_flag = lore_character_d_chogall AND = { OR = { has_heir = "Cho'gall" } } }
+}
+
+lore_key_ruler_d_dharl = {
+    OR = { tag = A44 }
+    OR = { has_ruler_flag = lore_character_d_dharl AND = { OR = { has_ruler = "Dharl" } OR = { dynasty = "Bladefury" } } }
+}
+
+lore_key_heir_d_dharl = {
+    OR = { tag = A44 }
+    OR = { has_heir_flag = lore_character_d_dharl AND = { OR = { has_heir = "Dharl" } } }
+}
+
+lore_key_ruler_d_zuluhed = {
+    OR = { tag = A45 tag = F48 }
+    OR = { has_ruler_flag = lore_character_d_zuluhed AND = { OR = { has_ruler = "Zuluhed" } OR = { dynasty = "the Whacked" } } }
+}
+
+lore_key_heir_d_zuluhed = {
+    OR = { tag = A45 tag = F48 }
+    OR = { has_heir_flag = lore_character_d_zuluhed AND = { OR = { has_heir = "Zuluhed" } } }
+}
+
+lore_key_ruler_d_nekrosh = {
+    OR = { tag = A45 }
+    OR = { has_ruler_flag = lore_character_d_nekrosh AND = { OR = { has_ruler = "Nek'Rosh" } OR = { dynasty = "Skullcrusher" } } }
+}
+
+lore_key_heir_d_nekrosh = {
+    OR = { tag = A45 }
+    OR = { has_heir_flag = lore_character_d_nekrosh AND = { OR = { has_heir = "Nek'Rosh" } } }
+}
+
+lore_key_ruler_d_morghor = {
+    OR = { tag = A45 }
+    OR = { has_ruler_flag = lore_character_d_morghor AND = { OR = { has_ruler = "Mor'ghor" } OR = { dynasty = "the Fel" } } }
+}
+
+lore_key_heir_d_morghor = {
+    OR = { tag = A45 }
+    OR = { has_heir_flag = lore_character_d_morghor AND = { OR = { has_heir = "Mor'ghor" } } }
+}
+
+lore_key_ruler_d_zaela = {
+    OR = { tag = A45 }
+    OR = { has_ruler_flag = lore_character_d_zaela AND = { OR = { has_ruler = "Zaela" } OR = { dynasty = "Dragonmaw" } } }
+}
+
+lore_key_heir_d_zaela = {
+    OR = { tag = A45 }
+    OR = { has_heir_flag = lore_character_d_zaela AND = { OR = { has_heir = "Zaela" } } }
+}
+
+lore_key_ruler_d_gorfax = {
+    OR = { tag = A45 }
+    OR = { has_ruler_flag = lore_character_d_gorfax AND = { OR = { has_ruler = "Gorfax" } OR = { dynasty = "Angerfang" } } }
+}
+
+lore_key_heir_d_gorfax = {
+    OR = { tag = A45 }
+    OR = { has_heir_flag = lore_character_d_gorfax AND = { OR = { has_heir = "Gorfax" } } }
+}
+
+lore_key_ruler_d_leoroxx = {
+    OR = { tag = A47 }
+    OR = { has_ruler_flag = lore_character_d_leoroxx AND = { OR = { has_ruler = "Leoroxx" } OR = { dynasty = "Mok'Nathal" } } }
+}
+
+lore_key_heir_d_leoroxx = {
+    OR = { tag = A47 }
+    OR = { has_heir_flag = lore_character_d_leoroxx AND = { OR = { has_heir = "Leoroxx" } } }
+}
+
+lore_key_ruler_d_gorrdim = {
+    OR = { tag = A49 }
+    OR = { has_ruler_flag = lore_character_d_gorrdim AND = { OR = { has_ruler = "Gorr'Dim" } OR = { dynasty = "the Brutal" } } }
+}
+
+lore_key_heir_d_gorrdim = {
+    OR = { tag = A49 }
+    OR = { has_heir_flag = lore_character_d_gorrdim AND = { OR = { has_heir = "Gorr'Dim" } } }
+}
+
+lore_key_ruler_d_maulgar = {
+    OR = { tag = A49 }
+    OR = { has_ruler_flag = lore_character_d_maulgar AND = { OR = { has_ruler = "Maulgar" } OR = { dynasty = "the Tyrant" } } }
+}
+
+lore_key_heir_d_maulgar = {
+    OR = { tag = A49 }
+    OR = { has_heir_flag = lore_character_d_maulgar AND = { OR = { has_heir = "Maulgar" } } }
+}
+
+lore_key_ruler_d_nazgrel = {
+    OR = { tag = A50 }
+    OR = { has_ruler_flag = lore_character_d_nazgrel AND = { OR = { has_ruler = "Nazgrel" } OR = { dynasty = "Frostwolf" } } }
+}
+
+lore_key_heir_d_nazgrel = {
+    OR = { tag = A50 }
+    OR = { has_heir_flag = lore_character_d_nazgrel AND = { OR = { has_heir = "Nazgrel" } } }
+}
+
+lore_key_ruler_d_ishanah = {
+    OR = { tag = A54 tag = ALD }
+    OR = { has_ruler_flag = lore_character_d_ishanah AND = { OR = { has_ruler = "Ishanah" } OR = { dynasty = "the Aldor" dynasty = "the High Priestess" } } }
+}
+
+lore_key_heir_d_ishanah = {
+    OR = { tag = A54 tag = ALD }
+    OR = { has_heir_flag = lore_character_d_ishanah AND = { OR = { has_heir = "Ishanah" } } }
+}
+
+lore_key_ruler_d_adal = {
+    OR = { tag = A54 }
+    OR = { has_ruler_flag = lore_character_d_adal AND = { OR = { has_ruler = "A'dal" } OR = { dynasty = "Sha'tar" } } }
+}
+
+lore_key_heir_d_adal = {
+    OR = { tag = A54 }
+    OR = { has_heir_flag = lore_character_d_adal AND = { OR = { has_heir = "A'dal" } } }
+}
+
+lore_key_ruler_d_remnobu = {
+    OR = { tag = A55 }
+    OR = { has_ruler_flag = lore_character_d_remnobu AND = { OR = { has_ruler = "Remnobu" } OR = { dynasty = "Spiritwhisper" } } }
+}
+
+lore_key_heir_d_remnobu = {
+    OR = { tag = A55 }
+    OR = { has_heir_flag = lore_character_d_remnobu AND = { OR = { has_heir = "Remnobu" } } }
+}
+
+lore_key_ruler_d_pezakkum = {
+    OR = { tag = B77 }
+    OR = { has_ruler_flag = lore_character_d_pezakkum AND = { OR = { has_ruler = "Pezakkum" } OR = { dynasty = "Bloodcaw" } } }
+}
+
+lore_key_heir_d_pezakkum = {
+    OR = { tag = B77 }
+    OR = { has_heir_flag = lore_character_d_pezakkum AND = { OR = { has_heir = "Pezakkum" } } }
+}
+
+lore_key_ruler_d_shohhazgrash = {
+    OR = { tag = B77 }
+    OR = { has_ruler_flag = lore_character_d_shohhazgrash AND = { OR = { has_ruler = "Shohhazgrash" } OR = { dynasty = "Bloodcaw" } } }
+}
+
+lore_key_heir_d_shohhazgrash = {
+    OR = { tag = B77 }
+    OR = { has_heir_flag = lore_character_d_shohhazgrash AND = { OR = { has_heir = "Shohhazgrash" } } }
+}
+
+lore_key_ruler_d_illidan = {
+    OR = { tag = B87 }
+    OR = { has_ruler_flag = lore_character_d_illidan AND = { OR = { has_ruler = "Illidan" } OR = { dynasty = "Stormrage" } } }
+}
+
+lore_key_heir_d_illidan = {
+    OR = { tag = B87 }
+    OR = { has_heir_flag = lore_character_d_illidan AND = { OR = { has_heir = "Illidan" } } }
+}
+
+lore_key_ruler_d_ruusk = {
+    OR = { tag = B87 }
+    OR = { has_ruler_flag = lore_character_d_ruusk AND = { OR = { has_ruler = "Ruusk" } OR = { dynasty = "Eclipsion" } } }
+}
+
+lore_key_heir_d_ruusk = {
+    OR = { tag = B87 }
+    OR = { has_heir_flag = lore_character_d_ruusk AND = { OR = { has_heir = "Ruusk" } } }
+}
+
+lore_key_ruler_d_magtheridon = {
+    OR = { tag = B89 }
+    OR = { has_ruler_flag = lore_character_d_magtheridon AND = { OR = { has_ruler = "Magtheridon" } OR = { dynasty = "the Annihilan" } } }
+}
+
+lore_key_heir_d_magtheridon = {
+    OR = { tag = B89 }
+    OR = { has_heir_flag = lore_character_d_magtheridon AND = { OR = { has_heir = "Magtheridon" } } }
+}
+
+lore_key_ruler_d_maladaar = {
+    OR = { tag = F49 }
+    OR = { has_ruler_flag = lore_character_d_maladaar AND = { OR = { has_ruler = "Maladaar" } OR = { dynasty = "of Argus" } } }
+}
+
+lore_key_heir_d_maladaar = {
+    OR = { tag = F49 }
+    OR = { has_heir_flag = lore_character_d_maladaar AND = { OR = { has_heir = "Maladaar" } } }
+}
+
+lore_key_ruler_d_raahazkeem = {
+    OR = { tag = AKO }
+    OR = { has_ruler_flag = lore_character_d_raahazkeem AND = { OR = { has_ruler = "Raahazkeem" } OR = { dynasty = "the Wise" } } }
+}
+
+lore_key_heir_d_raahazkeem = {
+    OR = { tag = AKO }
+    OR = { has_heir_flag = lore_character_d_raahazkeem AND = { OR = { has_heir = "Raahazkeem" } } }
+}
+
+lore_key_ruler_d_vorenthal = {
+    OR = { tag = SCR }
+    OR = { has_ruler_flag = lore_character_d_vorenthal AND = { OR = { has_ruler = "Vorenthal" } OR = { dynasty = "the Seer" } } }
+}
+
+lore_key_heir_d_vorenthal = {
+    OR = { tag = SCR }
+    OR = { has_heir_flag = lore_character_d_vorenthal AND = { OR = { has_heir = "Vorenthal" } } }
+}
+
+lore_key_ruler_d_geyah = {
+    OR = { tag = F72 }
+    OR = { has_ruler_flag = lore_character_d_geyah AND = { OR = { has_ruler = "Geyah" } OR = { dynasty = "Frostwolf" } } }
+}
+
+lore_key_heir_d_geyah = {
+    OR = { tag = F72 }
+    OR = { has_heir_flag = lore_character_d_geyah AND = { OR = { has_heir = "Geyah" } } }
+}
+
+lore_key_ruler_d_margok = {
+    OR = { tag = OGR }
+    OR = { has_ruler_flag = lore_character_d_margok AND = { OR = { has_ruler = "Mar'gok" } OR = { dynasty = "the Imperator" } } }
+}
+
+lore_key_heir_d_margok = {
+    OR = { tag = OGR }
+    OR = { has_heir_flag = lore_character_d_margok AND = { OR = { has_heir = "Mar'gok" } } }
+}
+
+lore_key_ruler_d_sethik = {
+    OR = { tag = STK }
+    OR = { has_ruler_flag = lore_character_d_sethik AND = { OR = { has_ruler = "Sethik" } OR = { dynasty = "the Bloodthirsty" } } }
+}
+
+lore_key_heir_d_sethik = {
+    OR = { tag = STK }
+    OR = { has_heir_flag = lore_character_d_sethik AND = { OR = { has_heir = "Sethik" } } }
+}
+
+lore_key_eligible_a34_d_orbarokh_ruler = {
+    lore_key_can_guide = yes
+    tag = A34
+    is_date = 600.1.1
+    NOT = { has_global_flag = lore_d_orbarokh_dead }
+    OR = { NOT = { has_global_flag = lore_d_orbarokh_unavailable } has_global_flag = lore_key_saved_d_orbarokh }
+    NOT = { has_country_flag = lore_key_declined_a34_d_orbarokh_ruler }
+    NOT = { lore_key_ruler_d_orbarokh = yes }
+    NOT = { has_country_flag = lore_key_served_d_orbarokh }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = A34 }
+            OR = { lore_key_ruler_d_orbarokh = yes lore_key_heir_d_orbarokh = yes }
+        }
+    }
+}
+
+lore_key_eligible_a37_d_garm_ruler = {
+    lore_key_can_guide = yes
+    tag = A37
+    is_date = 617.1.1
+    NOT = { has_global_flag = lore_d_garm_dead }
+    OR = { NOT = { has_global_flag = lore_d_garm_unavailable } has_global_flag = lore_key_saved_d_garm }
+    NOT = { has_country_flag = lore_key_declined_a37_d_garm_ruler }
+    NOT = { lore_key_ruler_d_garm = yes }
+    NOT = { has_country_flag = lore_key_served_d_garm }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = A37 }
+            OR = { lore_key_ruler_d_garm = yes lore_key_heir_d_garm = yes }
+        }
+    }
+}
+
+lore_key_eligible_a39_d_tagar_ruler = {
+    lore_key_can_guide = yes
+    tag = A39
+    is_date = 592.1.1
+    NOT = { has_global_flag = lore_d_tagar_dead }
+    OR = { NOT = { has_global_flag = lore_d_tagar_unavailable } has_global_flag = lore_key_saved_d_tagar }
+    NOT = { has_country_flag = lore_key_declined_a39_d_tagar_ruler }
+    NOT = { is_date = 626.1.1 }
+    NOT = { lore_key_ruler_d_tagar = yes }
+    NOT = { has_country_flag = lore_key_served_d_tagar }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = A39 }
+            OR = { lore_key_ruler_d_tagar = yes lore_key_heir_d_tagar = yes }
+        }
+    }
+}
+
+lore_key_eligible_a40_d_grillok_ruler = {
+    lore_key_can_guide = yes
+    tag = A40
+    is_date = 617.1.1
+    NOT = { has_global_flag = lore_d_grillok_dead }
+    OR = { NOT = { has_global_flag = lore_d_grillok_unavailable } has_global_flag = lore_key_saved_d_grillok }
+    NOT = { has_country_flag = lore_key_declined_a40_d_grillok_ruler }
+    NOT = { is_date = 626.1.1 }
+    NOT = { lore_key_ruler_d_grillok = yes }
+    NOT = { has_country_flag = lore_key_served_d_grillok }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = A40 }
+            OR = { lore_key_ruler_d_grillok = yes lore_key_heir_d_grillok = yes }
+        }
+    }
+}
+
+lore_key_eligible_a41_d_orgrim_ruler = {
+    lore_key_can_guide = yes
+    tag = A41
+    is_date = 597.1.1
+    NOT = { has_global_flag = lore_d_orgrim_dead }
+    OR = { NOT = { has_global_flag = lore_d_orgrim_unavailable } has_global_flag = lore_key_saved_d_orgrim }
+    NOT = { has_country_flag = lore_key_declined_a41_d_orgrim_ruler }
+    NOT = { is_date = 600.1.1 }
+    NOT = { lore_key_ruler_d_orgrim = yes }
+    NOT = { has_country_flag = lore_key_served_d_orgrim }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = A41 }
+            OR = { lore_key_ruler_d_orgrim = yes lore_key_heir_d_orgrim = yes }
+        }
+    }
+}
+
+lore_key_eligible_a41_d_rend_ruler = {
+    lore_key_can_guide = yes
+    tag = A41
+    is_date = 600.1.1
+    NOT = { has_global_flag = lore_d_rend_dead }
+    OR = { NOT = { has_global_flag = lore_d_rend_unavailable } has_global_flag = lore_key_saved_d_rend }
+    NOT = { has_country_flag = lore_key_declined_a41_d_rend_ruler }
+    NOT = { is_date = 626.1.1 }
+    NOT = { lore_key_ruler_d_rend = yes }
+    NOT = { has_country_flag = lore_key_served_d_rend }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = A41 }
+            OR = { lore_key_ruler_d_rend = yes lore_key_heir_d_rend = yes }
+        }
+    }
+}
+
+lore_key_eligible_a42_d_guldan_ruler = {
+    lore_key_can_guide = yes
+    tag = A42
+    is_date = 597.1.1
+    NOT = { has_global_flag = lore_d_guldan_dead }
+    OR = { NOT = { has_global_flag = lore_d_guldan_unavailable } has_global_flag = lore_key_saved_d_guldan }
+    NOT = { has_country_flag = lore_key_declined_a42_d_guldan_ruler }
+    NOT = { is_date = 600.1.1 }
+    NOT = { lore_key_ruler_d_guldan = yes }
+    NOT = { has_country_flag = lore_key_served_d_guldan }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = A42 } NOT = { tag = B88 }
+            OR = { lore_key_ruler_d_guldan = yes lore_key_heir_d_guldan = yes }
+        }
+    }
+    NOT = { B88 = { exists = yes ai = no OR = { lore_key_ruler_d_guldan = yes lore_key_heir_d_guldan = yes } } }
+}
+
+lore_key_eligible_b88_d_feldan_ruler = {
+    lore_key_can_guide = yes
+    tag = B88
+    is_date = 598.1.1
+    NOT = { has_global_flag = lore_d_feldan_dead }
+    OR = { NOT = { has_global_flag = lore_d_feldan_unavailable } has_global_flag = lore_key_saved_d_feldan }
+    NOT = { has_country_flag = lore_key_declined_b88_d_feldan_ruler }
+    NOT = { is_date = 626.1.1 }
+    NOT = { lore_key_ruler_d_feldan = yes }
+    NOT = { has_country_flag = lore_key_served_d_feldan }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = B88 }
+            OR = { lore_key_ruler_d_feldan = yes lore_key_heir_d_feldan = yes }
+        }
+    }
+}
+
+lore_key_eligible_u03_d_blackhand_ruler = {
+    lore_key_can_guide = yes
+    tag = U03
+    is_date = 560.1.1
+    NOT = { has_global_flag = lore_d_blackhand_dead }
+    OR = { NOT = { has_global_flag = lore_d_blackhand_unavailable } has_global_flag = lore_key_saved_d_blackhand }
+    NOT = { has_country_flag = lore_key_declined_u03_d_blackhand_ruler }
+    NOT = { is_date = 597.1.1 }
+    NOT = { lore_key_ruler_d_blackhand = yes }
+    NOT = { has_country_flag = lore_key_served_d_blackhand }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = U03 } NOT = { tag = A41 }
+            OR = { lore_key_ruler_d_blackhand = yes lore_key_heir_d_blackhand = yes }
+        }
+    }
+    NOT = { A41 = { exists = yes ai = no OR = { lore_key_ruler_d_blackhand = yes lore_key_heir_d_blackhand = yes } } }
+}
+
+lore_key_eligible_u03_d_orgrim_ruler = {
+    lore_key_can_guide = yes
+    tag = U03
+    is_date = 597.1.1
+    NOT = { has_global_flag = lore_d_orgrim_dead }
+    OR = { NOT = { has_global_flag = lore_d_orgrim_unavailable } has_global_flag = lore_key_saved_d_orgrim }
+    NOT = { has_country_flag = lore_key_declined_u03_d_orgrim_ruler }
+    NOT = { is_date = 600.1.1 }
+    NOT = { lore_key_ruler_d_orgrim = yes }
+    NOT = { has_country_flag = lore_key_served_d_orgrim }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = U03 } NOT = { tag = A41 }
+            OR = { lore_key_ruler_d_orgrim = yes lore_key_heir_d_orgrim = yes }
+        }
+    }
+    NOT = { A41 = { exists = yes ai = no OR = { lore_key_ruler_d_orgrim = yes lore_key_heir_d_orgrim = yes } } }
+}
+
+lore_key_eligible_a45_d_nekrosh_ruler = {
+    lore_key_can_guide = yes
+    tag = A45
+    is_date = 600.1.1
+    NOT = { has_global_flag = lore_d_nekrosh_dead }
+    OR = { NOT = { has_global_flag = lore_d_nekrosh_unavailable } has_global_flag = lore_key_saved_d_nekrosh }
+    NOT = { has_country_flag = lore_key_declined_a45_d_nekrosh_ruler }
+    NOT = { is_date = 626.1.1 }
+    NOT = { lore_key_ruler_d_nekrosh = yes }
+    NOT = { has_country_flag = lore_key_served_d_nekrosh }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = A45 }
+            OR = { lore_key_ruler_d_nekrosh = yes lore_key_heir_d_nekrosh = yes }
+        }
+    }
+}
+
+lore_key_eligible_a45_d_morghor_ruler = {
+    lore_key_can_guide = yes
+    tag = A45
+    is_date = 626.1.1
+    NOT = { has_global_flag = lore_d_morghor_dead }
+    OR = { NOT = { has_global_flag = lore_d_morghor_unavailable } has_global_flag = lore_key_saved_d_morghor }
+    NOT = { has_country_flag = lore_key_declined_a45_d_morghor_ruler }
+    NOT = { is_date = 631.1.1 }
+    NOT = { lore_key_ruler_d_morghor = yes }
+    NOT = { has_country_flag = lore_key_served_d_morghor }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = A45 }
+            OR = { lore_key_ruler_d_morghor = yes lore_key_heir_d_morghor = yes }
+        }
+    }
+}
+
+lore_key_eligible_a45_d_zaela_ruler = {
+    lore_key_can_guide = yes
+    tag = A45
+    is_date = 631.1.1
+    NOT = { has_global_flag = lore_d_zaela_dead }
+    OR = { NOT = { has_global_flag = lore_d_zaela_unavailable } has_global_flag = lore_key_saved_d_zaela }
+    NOT = { has_country_flag = lore_key_declined_a45_d_zaela_ruler }
+    NOT = { is_date = 633.1.1 }
+    NOT = { lore_key_ruler_d_zaela = yes }
+    NOT = { has_country_flag = lore_key_served_d_zaela }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = A45 }
+            OR = { lore_key_ruler_d_zaela = yes lore_key_heir_d_zaela = yes }
+        }
+    }
+}
+
+lore_key_eligible_a45_d_gorfax_ruler = {
+    lore_key_can_guide = yes
+    tag = A45
+    is_date = 633.1.1
+    NOT = { has_global_flag = lore_d_gorfax_dead }
+    OR = { NOT = { has_global_flag = lore_d_gorfax_unavailable } has_global_flag = lore_key_saved_d_gorfax }
+    NOT = { has_country_flag = lore_key_declined_a45_d_gorfax_ruler }
+    NOT = { lore_key_ruler_d_gorfax = yes }
+    NOT = { has_country_flag = lore_key_served_d_gorfax }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = A45 }
+            OR = { lore_key_ruler_d_gorfax = yes lore_key_heir_d_gorfax = yes }
+        }
+    }
+}
+
+lore_key_eligible_f48_d_zuluhed_ruler = {
+    lore_key_can_guide = yes
+    tag = F48
+    is_date = 601.1.1
+    NOT = { has_global_flag = lore_d_zuluhed_dead }
+    OR = { NOT = { has_global_flag = lore_d_zuluhed_unavailable } has_global_flag = lore_key_saved_d_zuluhed }
+    NOT = { has_country_flag = lore_key_declined_f48_d_zuluhed_ruler }
+    NOT = { is_date = 626.1.1 }
+    NOT = { lore_key_ruler_d_zuluhed = yes }
+    NOT = { has_country_flag = lore_key_served_d_zuluhed }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = F48 } NOT = { tag = A45 }
+            OR = { lore_key_ruler_d_zuluhed = yes lore_key_heir_d_zuluhed = yes }
+        }
+    }
+    NOT = { A45 = { exists = yes ai = no OR = { lore_key_ruler_d_zuluhed = yes lore_key_heir_d_zuluhed = yes } } }
+}
+
+lore_key_eligible_b89_d_magtheridon_ruler = {
+    lore_key_can_guide = yes
+    tag = B89
+    is_date = 605.1.1
+    NOT = { has_global_flag = lore_d_magtheridon_dead }
+    OR = { NOT = { has_global_flag = lore_d_magtheridon_unavailable } has_global_flag = lore_key_saved_d_magtheridon }
+    NOT = { has_country_flag = lore_key_declined_b89_d_magtheridon_ruler }
+    NOT = { is_date = 622.1.1 }
+    NOT = { lore_key_ruler_d_magtheridon = yes }
+    NOT = { has_country_flag = lore_key_served_d_magtheridon }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = B89 }
+            OR = { lore_key_ruler_d_magtheridon = yes lore_key_heir_d_magtheridon = yes }
+        }
+    }
+}
+
+lore_key_eligible_b89_d_kargath_ruler = {
+    lore_key_can_guide = yes
+    tag = B89
+    is_date = 622.1.1
+    NOT = { has_global_flag = lore_d_kargath_dead }
+    OR = { NOT = { has_global_flag = lore_d_kargath_unavailable } has_global_flag = lore_key_saved_d_kargath }
+    NOT = { has_country_flag = lore_key_declined_b89_d_kargath_ruler }
+    NOT = { is_date = 626.1.1 }
+    NOT = { lore_key_ruler_d_kargath = yes }
+    NOT = { has_country_flag = lore_key_served_d_kargath }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = B89 } NOT = { tag = A36 }
+            OR = { lore_key_ruler_d_kargath = yes lore_key_heir_d_kargath = yes }
+        }
+    }
+    NOT = { A36 = { exists = yes ai = no OR = { lore_key_ruler_d_kargath = yes lore_key_heir_d_kargath = yes } } }
+}
+
+lore_key_eligible_b87_d_ruusk_ruler = {
+    lore_key_can_guide = yes
+    tag = B87
+    is_date = 626.1.1
+    NOT = { has_global_flag = lore_d_ruusk_dead }
+    OR = { NOT = { has_global_flag = lore_d_ruusk_unavailable } has_global_flag = lore_key_saved_d_ruusk }
+    NOT = { has_country_flag = lore_key_declined_b87_d_ruusk_ruler }
+    NOT = { lore_key_ruler_d_ruusk = yes }
+    NOT = { has_country_flag = lore_key_served_d_ruusk }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = B87 }
+            OR = { lore_key_ruler_d_ruusk = yes lore_key_heir_d_ruusk = yes }
+        }
+    }
+}
+
+lore_key_eligible_a54_d_ishanah_ruler = {
+    lore_key_can_guide = yes
+    tag = A54
+    is_date = 592.1.1
+    NOT = { has_global_flag = lore_d_ishanah_dead }
+    OR = { NOT = { has_global_flag = lore_d_ishanah_unavailable } has_global_flag = lore_key_saved_d_ishanah }
+    NOT = { has_country_flag = lore_key_declined_a54_d_ishanah_ruler }
+    NOT = { is_date = 625.1.1 }
+    NOT = { lore_key_ruler_d_ishanah = yes }
+    NOT = { has_country_flag = lore_key_served_d_ishanah }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = A54 }
+            OR = { lore_key_ruler_d_ishanah = yes lore_key_heir_d_ishanah = yes }
+        }
+    }
+}
+
+lore_key_eligible_a54_d_adal_ruler = {
+    lore_key_can_guide = yes
+    tag = A54
+    is_date = 625.1.1
+    NOT = { has_global_flag = lore_d_adal_dead }
+    OR = { NOT = { has_global_flag = lore_d_adal_unavailable } has_global_flag = lore_key_saved_d_adal }
+    NOT = { has_country_flag = lore_key_declined_a54_d_adal_ruler }
+    NOT = { lore_key_ruler_d_adal = yes }
+    NOT = { has_country_flag = lore_key_served_d_adal }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = A54 }
+            OR = { lore_key_ruler_d_adal = yes lore_key_heir_d_adal = yes }
+        }
+    }
+}
+
+lore_key_eligible_ald_d_ishanah_ruler = {
+    lore_key_can_guide = yes
+    tag = ALD
+    is_date = 625.1.1
+    NOT = { has_global_flag = lore_d_ishanah_dead }
+    OR = { NOT = { has_global_flag = lore_d_ishanah_unavailable } has_global_flag = lore_key_saved_d_ishanah }
+    NOT = { has_country_flag = lore_key_declined_ald_d_ishanah_ruler }
+    NOT = { lore_key_ruler_d_ishanah = yes }
+    NOT = { has_country_flag = lore_key_served_d_ishanah }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = ALD } NOT = { tag = A54 }
+            OR = { lore_key_ruler_d_ishanah = yes lore_key_heir_d_ishanah = yes }
+        }
+    }
+    NOT = { A54 = { exists = yes ai = no OR = { lore_key_ruler_d_ishanah = yes lore_key_heir_d_ishanah = yes } } }
+}
+
+lore_key_eligible_a49_d_maulgar_ruler = {
+    lore_key_can_guide = yes
+    tag = A49
+    is_date = 600.1.1
+    NOT = { has_global_flag = lore_d_maulgar_dead }
+    OR = { NOT = { has_global_flag = lore_d_maulgar_unavailable } has_global_flag = lore_key_saved_d_maulgar }
+    NOT = { has_country_flag = lore_key_declined_a49_d_maulgar_ruler }
+    NOT = { is_date = 626.1.1 }
+    NOT = { lore_key_ruler_d_maulgar = yes }
+    NOT = { has_country_flag = lore_key_served_d_maulgar }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = A49 }
+            OR = { lore_key_ruler_d_maulgar = yes lore_key_heir_d_maulgar = yes }
+        }
+    }
+}
+
+lore_key_eligible_b77_d_shohhazgrash_ruler = {
+    lore_key_can_guide = yes
+    tag = B77
+    is_date = 590.1.1
+    NOT = { has_global_flag = lore_d_shohhazgrash_dead }
+    OR = { NOT = { has_global_flag = lore_d_shohhazgrash_unavailable } has_global_flag = lore_key_saved_d_shohhazgrash }
+    NOT = { has_country_flag = lore_key_declined_b77_d_shohhazgrash_ruler }
+    NOT = { lore_key_ruler_d_shohhazgrash = yes }
+    NOT = { has_country_flag = lore_key_served_d_shohhazgrash }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = B77 }
+            OR = { lore_key_ruler_d_shohhazgrash = yes lore_key_heir_d_shohhazgrash = yes }
+        }
+    }
+}
+
+lore_draenor_can_seat_u03_d_blackhand = {
+    has_global_flag = enabled_lore_successions
+    tag = U03
+    NOT = { has_global_flag = lore_d_blackhand_dead }
+    OR = { NOT = { has_global_flag = lore_d_blackhand_unavailable } has_global_flag = lore_key_saved_d_blackhand }
+    NOT = { A41 = { exists = yes ai = no OR = { lore_key_ruler_d_blackhand = yes lore_key_heir_d_blackhand = yes } } }
+}
+
+lore_draenor_can_seat_a41_d_orgrim = {
+    has_global_flag = enabled_lore_successions
+    tag = A41
+    NOT = { has_global_flag = lore_d_orgrim_dead }
+    OR = { NOT = { has_global_flag = lore_d_orgrim_unavailable } has_global_flag = lore_key_saved_d_orgrim }
+    NOT = { U03 = { exists = yes ai = no OR = { lore_key_ruler_d_orgrim = yes lore_key_heir_d_orgrim = yes } } }
+}
+
+lore_draenor_can_seat_b88_d_guldan = {
+    has_global_flag = enabled_lore_successions
+    tag = B88
+    NOT = { has_global_flag = lore_d_guldan_dead }
+    OR = { NOT = { has_global_flag = lore_d_guldan_unavailable } has_global_flag = lore_key_saved_d_guldan }
+    NOT = { A42 = { exists = yes ai = no OR = { lore_key_ruler_d_guldan = yes lore_key_heir_d_guldan = yes } } }
+}
+
+lore_draenor_can_seat_a42_d_guldan = {
+    has_global_flag = enabled_lore_successions
+    tag = A42
+    NOT = { has_global_flag = lore_d_guldan_dead }
+    OR = { NOT = { has_global_flag = lore_d_guldan_unavailable } has_global_flag = lore_key_saved_d_guldan }
+    NOT = { B88 = { exists = yes ai = no OR = { lore_key_ruler_d_guldan = yes lore_key_heir_d_guldan = yes } } }
+}
+
+lore_draenor_can_seat_a34_d_terongor = {
+    has_global_flag = enabled_lore_successions
+    tag = A34
+    NOT = { has_global_flag = lore_d_terongor_dead }
+    OR = { NOT = { has_global_flag = lore_d_terongor_unavailable } has_global_flag = lore_key_saved_d_terongor }
+}
+
+lore_draenor_can_seat_b87_d_illidan = {
+    has_global_flag = enabled_lore_successions
+    tag = B87
+    NOT = { has_global_flag = lore_d_illidan_dead }
+    OR = { NOT = { has_global_flag = lore_d_illidan_unavailable } has_global_flag = lore_key_saved_d_illidan }
+}
+
+lore_draenor_can_seat_b89_d_magtheridon = {
+    has_global_flag = enabled_lore_successions
+    tag = B89
+    NOT = { has_global_flag = lore_d_magtheridon_dead }
+    OR = { NOT = { has_global_flag = lore_d_magtheridon_unavailable } has_global_flag = lore_key_saved_d_magtheridon }
+}
+
+lore_draenor_can_seat_a43_d_chogall = {
+    has_global_flag = enabled_lore_successions
+    tag = A43
+    NOT = { has_global_flag = lore_d_chogall_dead }
+    OR = { NOT = { has_global_flag = lore_d_chogall_unavailable } has_global_flag = lore_key_saved_d_chogall }
+}
+
+lore_draenor_can_seat_a56_k_velen = {
+    has_global_flag = enabled_lore_successions
+    tag = A56
+    NOT = { has_global_flag = lore_k_velen_dead }
+    OR = { NOT = { has_global_flag = lore_k_velen_unavailable } has_global_flag = lore_key_saved_k_velen }
+    NOT = { A54 = { exists = yes ai = no OR = { lore_key_ruler_k_velen = yes lore_key_heir_k_velen = yes } } }
+}
+
+lore_draenor_can_seat_p98_d_rend = {
+    has_global_flag = enabled_lore_successions
+    tag = P98
+    NOT = { has_global_flag = lore_d_rend_dead }
+    OR = { NOT = { has_global_flag = lore_d_rend_unavailable } has_global_flag = lore_key_saved_d_rend }
+    NOT = { A41 = { exists = yes ai = no OR = { lore_key_ruler_d_rend = yes lore_key_heir_d_rend = yes } } }
+}
+
+lore_draenor_can_seat_a45_d_zuluhed = {
+    has_global_flag = enabled_lore_successions
+    tag = A45
+    NOT = { has_global_flag = lore_d_zuluhed_dead }
+    OR = { NOT = { has_global_flag = lore_d_zuluhed_unavailable } has_global_flag = lore_key_saved_d_zuluhed }
+    NOT = { F48 = { exists = yes ai = no OR = { lore_key_ruler_d_zuluhed = yes lore_key_heir_d_zuluhed = yes } } }
+}
+
+lore_draenor_can_seat_ald_d_ishanah = {
+    has_global_flag = enabled_lore_successions
+    tag = ALD
+    NOT = { has_global_flag = lore_d_ishanah_dead }
+    OR = { NOT = { has_global_flag = lore_d_ishanah_unavailable } has_global_flag = lore_key_saved_d_ishanah }
+    NOT = { A54 = { exists = yes ai = no OR = { lore_key_ruler_d_ishanah = yes lore_key_heir_d_ishanah = yes } } }
+}
+
+lore_draenor_can_seat_scr_d_vorenthal = {
+    has_global_flag = enabled_lore_successions
+    tag = SCR
+    NOT = { has_global_flag = lore_d_vorenthal_dead }
+    OR = { NOT = { has_global_flag = lore_d_vorenthal_unavailable } has_global_flag = lore_key_saved_d_vorenthal }
+}
+
+lore_draenor_can_seat_a35_k_grommash = {
+    has_global_flag = enabled_lore_successions
+    tag = A35
+    NOT = { has_global_flag = lore_k_grommash_dead }
+    OR = { NOT = { has_global_flag = lore_k_grommash_unavailable } has_global_flag = lore_key_saved_k_grommash }
+}
+
+lore_draenor_can_seat_b89_d_kargath = {
+    has_global_flag = enabled_lore_successions
+    tag = B89
+    NOT = { has_global_flag = lore_d_kargath_dead }
+    OR = { NOT = { has_global_flag = lore_d_kargath_unavailable } has_global_flag = lore_key_saved_d_kargath }
+    NOT = { A36 = { exists = yes ai = no OR = { lore_key_ruler_d_kargath = yes lore_key_heir_d_kargath = yes } } }
+}
+
+lore_draenor_can_seat_f48_d_zuluhed = {
+    has_global_flag = enabled_lore_successions
+    tag = F48
+    NOT = { has_global_flag = lore_d_zuluhed_dead }
+    OR = { NOT = { has_global_flag = lore_d_zuluhed_unavailable } has_global_flag = lore_key_saved_d_zuluhed }
+    NOT = { A45 = { exists = yes ai = no OR = { lore_key_ruler_d_zuluhed = yes lore_key_heir_d_zuluhed = yes } } }
+}
+
+lore_draenor_can_seat_u03_d_orgrim = {
+    has_global_flag = enabled_lore_successions
+    tag = U03
+    NOT = { has_global_flag = lore_d_orgrim_dead }
+    OR = { NOT = { has_global_flag = lore_d_orgrim_unavailable } has_global_flag = lore_key_saved_d_orgrim }
+    NOT = { A41 = { exists = yes ai = no OR = { lore_key_ruler_d_orgrim = yes lore_key_heir_d_orgrim = yes } } }
+}
+
+
+lore_key_ruler_d_stormreaver_council = {
+    OR = { tag = A42 }
+    OR = { has_ruler_flag = lore_character_d_stormreaver_council AND = { OR = { has_ruler = "Stormreaver Council" } } }
+}
+
+lore_key_heir_d_stormreaver_council = {
+    OR = { tag = A42 }
+    OR = { has_heir_flag = lore_character_d_stormreaver_council AND = { OR = { has_heir = "Stormreaver Council" } } }
+}
+
+lore_key_ruler_d_twilight_council = {
+    OR = { tag = A43 }
+    OR = { has_ruler_flag = lore_character_d_twilight_council AND = { OR = { has_ruler = "Twilight Council" } } }
+}
+
+lore_key_heir_d_twilight_council = {
+    OR = { tag = A43 }
+    OR = { has_heir_flag = lore_character_d_twilight_council AND = { OR = { has_heir = "Twilight Council" } } }
+}
+
+lore_key_eligible_a42_d_stormreaver_council_ruler = {
+    lore_key_can_guide = yes
+    tag = A42
+    is_date = 600.1.1
+    NOT = { has_global_flag = lore_d_stormreaver_council_dead }
+    OR = { NOT = { has_global_flag = lore_d_stormreaver_council_unavailable } has_global_flag = lore_key_saved_d_stormreaver_council }
+    NOT = { has_country_flag = lore_key_declined_a42_d_stormreaver_council_ruler }
+    NOT = { lore_key_ruler_d_stormreaver_council = yes }
+    NOT = { has_country_flag = lore_key_served_d_stormreaver_council }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = A42 }
+            OR = { lore_key_ruler_d_stormreaver_council = yes lore_key_heir_d_stormreaver_council = yes }
+        }
+    }
+}
+
+lore_key_eligible_a43_d_twilight_council_ruler = {
+    lore_key_can_guide = yes
+    tag = A43
+    is_date = 632.1.1
+    NOT = { has_global_flag = lore_d_twilight_council_dead }
+    OR = { NOT = { has_global_flag = lore_d_twilight_council_unavailable } has_global_flag = lore_key_saved_d_twilight_council }
+    NOT = { has_country_flag = lore_key_declined_a43_d_twilight_council_ruler }
+    NOT = { lore_key_ruler_d_twilight_council = yes }
+    NOT = { has_country_flag = lore_key_served_d_twilight_council }
+    NOT = {
+        any_country = {
+            exists = yes
+            NOT = { tag = A43 }
+            OR = { lore_key_ruler_d_twilight_council = yes lore_key_heir_d_twilight_council = yes }
+        }
+    }
+}

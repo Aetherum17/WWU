@@ -1907,7 +1907,7 @@ country_event = {
 	option = {
 		name = wwu_zandalar.51.op1
 		
-		kill_ruler = yes
+		lore_succession_scripted_ruler_death = yes
 		
         if = {
             limit = {

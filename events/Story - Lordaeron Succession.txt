@@ -8,50 +8,76 @@ country_event = {
 	picture = THRONE_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_lordaeron_succession.1.option.a
-		
+
+        set_country_flag = lore_succession_house_fallen
+        if = {
+            limit = { has_ruler_flag = lore_character_terenas_ii }
+            set_global_flag = lore_terenas_ii_dead
+        }
         change_tag = A25 # Lordaeron Remnants
-        
+
         # This prevents the normal succession event from occuring
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
-        
-        define_ruler = {
-            name = "Othmar"
-            dynasty = "Garithos"
-            age = 40
-            claim = 100
-            adm = 3
-            dip = 0
-            mil = 5
+
+        if = {
+            limit = { NOT = { has_global_flag = enabled_lore_successions } }
+            define_ruler = {
+                name = "Othmar"
+                dynasty = "Garithos"
+                age = 40
+                claim = 100
+                adm = 3
+                dip = 0
+                mil = 5
+            }
+            set_ruler_flag = warrior_personality
+            add_ruler_personality = babbling_buffoon_personality
+            add_ruler_personality = strict_personality
+            add_ruler_personality = midas_touched_personality
         }
-        set_ruler_flag = warrior_personality
-        add_ruler_personality = babbling_buffoon_personality
-        add_ruler_personality = strict_personality
-        add_ruler_personality = midas_touched_personality
-        
+        else_if = {
+            limit = { lore_azeroth_can_seat_a25_a_othmar_garithos = yes }
+            lore_azeroth_seat_a25_a_othmar_garithos = yes
+
+            set_ruler_flag = warrior_personality
+            add_ruler_personality = babbling_buffoon_personality
+            add_ruler_personality = strict_personality
+            add_ruler_personality = midas_touched_personality
+        }
+        else_if = {
+            limit = { has_global_flag = enabled_lore_successions lore_key_ruler_a_othmar_garithos = yes }
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+        }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
+
         add_government_reform = autocracy_reform
-                
+
         remove_heir = { }
-        
+
         release_all_subjects = yes
         release = A17 # Alterac
         release = A09 # Hearthglen
         release = A27 # Ravenholdt
         release = F52 # Pyrewood
         release = A11 # Hillsbrad
-        
+
         add_stability = -6
         add_inflation = 50
         add_war_exhaustion = 5
-        
+
         # Capital City
         543 = {
             set_base_tax = 3

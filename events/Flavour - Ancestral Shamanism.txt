@@ -10,6 +10,9 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { has_country_flag = lore_military_rescue_pending }
+        NOT = { has_country_flag = lore_military_restoring }
+
 		is_great_leader = yes
 		OR = {  
             religion = tauren_shamanism

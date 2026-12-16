@@ -974,7 +974,7 @@ troll_kingdom_reform = {
 	}
     
 	potential = {
-        locked_government_type = yes
+        has_government_attribute = locked_government_type
         have_had_reform = troll_kingdom_reform
         OR = {
             NOT = { tag = FNG }

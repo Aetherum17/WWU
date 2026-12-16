@@ -10,6 +10,9 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+        NOT = { lore_succession_protects_ruler = yes }
+
 		has_reform = orc_clan_reform
 		NOT = { has_country_flag = no_new_succession_crisis_if_pretender_rebels }
 		num_of_cities = 4
@@ -84,10 +87,10 @@ country_event = {
             set_country_flag = skip_next_succession_event
         }
         
-		define_ruler = {
+		if = { limit = { NOT = { lore_succession_protects_ruler = yes } } define_ruler = {
 			dynasty = ROOT #Uncles, or other relatives were by far the most likely coup-makers
-		}
-		kill_heir = { }
+		} }
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } kill_heir = { } }
 		add_horde_unity = -25
 	}
 }

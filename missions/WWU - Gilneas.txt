@@ -33,22 +33,30 @@ A12_gilneas_column_1 = {
             }
         }
         trigger = {
-            if = {
-                limit = {
-                    ai = yes
+            OR = {
+                AND = {
+                    num_of_owned_provinces_with = {
+                        value = 4
+                        region = region_gilneas
+                        has_tax_building_trigger = yes
+                        controlled_by = ROOT
+                    }
                 }
-                num_of_owned_provinces_with = {
-                    value = 3
-                    region = region_gilneas
-                    controlled_by = ROOT
-                }
-            }
-            else = {
-                num_of_owned_provinces_with = {
-                    value = 4
-                    region = region_gilneas
-                    has_tax_building_trigger = yes
-                    controlled_by = ROOT
+                AND = {
+                    A12_gilneas_ai_help_allowed = yes
+                    is_year = 555
+                    num_of_owned_provinces_with = {
+                        value = 4
+                        region = region_gilneas
+                        controlled_by = ROOT
+                    }
+                    num_of_owned_provinces_with = {
+                        value = 2
+                        region = region_gilneas
+                        controlled_by = ROOT
+                        has_tax_building_trigger = yes
+                    }
+                    stability = 0
                 }
             }
         }
@@ -70,23 +78,25 @@ A12_gilneas_column_1 = {
             add_adm_power = 25
         }
         trigger = {
-            if = {
-                limit = {
-                    ai = yes
+            OR = {
+                AND = {
+                    927 = {
+                        owned_by = ROOT
+                        controlled_by = ROOT
+                        has_temple_building_trigger = yes
+                    }
+                    stability = 1
                 }
-                927 = {
-                    owned_by = ROOT
-                    controlled_by = ROOT
+                AND = {
+                    A12_gilneas_ai_help_allowed = yes
+                    is_year = 590
+                    927 = {
+                        owned_by = ROOT
+                        controlled_by = ROOT
+                    }
+                    stability = 1
+                    treasury = 100
                 }
-                stability = 0
-            }
-            else = {
-                927 = {
-                    owned_by = ROOT
-                    controlled_by = ROOT
-                    has_temple_building_trigger = yes
-                }
-                stability = 1
             }
         }
     }
@@ -221,22 +231,25 @@ A12_gilneas_column_2 = {
             }
         }
         trigger = {
-            if = {
-                limit = {
-                    ai = yes
+            OR = {
+                AND = {
+                    927 = {
+                        owned_by = ROOT
+                        controlled_by = ROOT
+                        development = 18
+                        has_courthouse_building_trigger = yes
+                    }
                 }
-                927 = {
-                    owned_by = ROOT
-                    controlled_by = ROOT
-                    development = 16
-                }
-            }
-            else = {
-                927 = {
-                    owned_by = ROOT
-                    controlled_by = ROOT
-                    development = 18
-                    has_courthouse_building_trigger = yes
+                AND = {
+                    A12_gilneas_ai_help_allowed = yes
+                    is_year = 550
+                    927 = {
+                        owned_by = ROOT
+                        controlled_by = ROOT
+                        development = 16
+                    }
+                    stability = 0
+                    treasury = 75
                 }
             }
         }
@@ -302,23 +315,27 @@ A12_gilneas_column_2 = {
             }
         }
         trigger = {
-            if = {
-                limit = {
-                    ai = yes
+            OR = {
+                AND = {
+                    789 = {
+                        owned_by = ROOT
+                        controlled_by = ROOT
+                        development = 8
+                        has_tax_building_trigger = yes
+                    }
+                    legitimacy = 60
                 }
-                789 = {
-                    owned_by = ROOT
-                    controlled_by = ROOT
+                AND = {
+                    A12_gilneas_ai_help_allowed = yes
+                    is_year = 580
+                    789 = {
+                        owned_by = ROOT
+                        controlled_by = ROOT
+                        development = 8
+                    }
+                    legitimacy = 50
+                    stability = 0
                 }
-            }
-            else = {
-                789 = {
-                    owned_by = ROOT
-                    controlled_by = ROOT
-                    development = 8
-                    has_tax_building_trigger = yes
-                }
-                legitimacy = 60
             }
         }
     }
@@ -341,21 +358,24 @@ A12_gilneas_column_2 = {
             }
         }
         trigger = {
-            if = {
-                limit = {
-                    ai = yes
+            OR = {
+                AND = {
+                    848 = {
+                        owned_by = ROOT
+                        controlled_by = ROOT
+                        base_production = 4
+                        has_production_building_trigger = yes
+                    }
                 }
-                848 = {
-                    owned_by = ROOT
-                    controlled_by = ROOT
-                }
-            }
-            else = {
-                848 = {
-                    owned_by = ROOT
-                    controlled_by = ROOT
-                    base_production = 4
-                    has_production_building_trigger = yes
+                AND = {
+                    A12_gilneas_ai_help_allowed = yes
+                    is_year = 585
+                    848 = {
+                        owned_by = ROOT
+                        controlled_by = ROOT
+                        base_production = 4
+                    }
+                    treasury = 75
                 }
             }
         }
@@ -437,7 +457,7 @@ A12_gilneas_column_2 = {
             }
             if = {
                 limit = {
-                    ai = yes
+                    A12_gilneas_ai_help_allowed = yes
                     has_dlc = Leviathan
                 }
                 914 = {
@@ -475,38 +495,41 @@ A12_gilneas_column_2 = {
             A12_sync_gilneas_scenery = yes
         }
         trigger = {
-            if = {
-                limit = {
-                    ai = yes
-                }
-                914 = {
-                    owned_by = ROOT
-                    controlled_by = ROOT
-                    has_fort_building_trigger = yes
-                }
-            }
-            else = {
-                914 = {
-                    owned_by = ROOT
-                    controlled_by = ROOT
-                    has_fort_building_trigger = yes
-                }
-                custom_trigger_tooltip = {
-                    tooltip = A12_GIL_WALL_REQUIREMENT_TT
-                    if = {
-                        limit = {
-                            has_dlc = Leviathan
-                        }
-                        914 = {
-                            has_great_project = {
-                                type = gp_greymane_wall
-                                tier = 2
+            OR = {
+                AND = {
+                    914 = {
+                        owned_by = ROOT
+                        controlled_by = ROOT
+                        has_fort_building_trigger = yes
+                    }
+                    custom_trigger_tooltip = {
+                        tooltip = A12_GIL_WALL_REQUIREMENT_TT
+                        if = {
+                            limit = {
+                                has_dlc = Leviathan
+                            }
+                            914 = {
+                                has_great_project = {
+                                    type = gp_greymane_wall
+                                    tier = 2
+                                }
                             }
                         }
+                        else = {
+                            treasury = 150
+                        }
                     }
-                    else = {
-                        treasury = 150
+                }
+                AND = {
+                    A12_gilneas_ai_help_allowed = yes
+                    is_year = 605
+                    914 = {
+                        owned_by = ROOT
+                        controlled_by = ROOT
+                        has_fort_building_trigger = yes
                     }
+                    stability = 0
+                    treasury = 150
                 }
             }
         }
@@ -737,22 +760,25 @@ A12_gilneas_column_3 = {
             add_adm_power = 50
         }
         trigger = {
-            if = {
-                limit = {
-                    ai = yes
+            OR = {
+                AND = {
+                    num_of_owned_provinces_with = {
+                        value = 3
+                        region = region_silverpine_forest
+                        controlled_by = ROOT
+                        development = 6
+                    }
                 }
-                num_of_owned_provinces_with = {
-                    value = 1
-                    region = region_silverpine_forest
-                    controlled_by = ROOT
-                }
-            }
-            else = {
-                num_of_owned_provinces_with = {
-                    value = 3
-                    region = region_silverpine_forest
-                    controlled_by = ROOT
-                    development = 6
+                AND = {
+                    A12_gilneas_ai_help_allowed = yes
+                    is_year = 560
+                    num_of_owned_provinces_with = {
+                        value = 2
+                        region = region_silverpine_forest
+                        controlled_by = ROOT
+                        development = 6
+                    }
+                    stability = 0
                 }
             }
         }
@@ -776,23 +802,25 @@ A12_gilneas_column_3 = {
             add_army_tradition = 10
         }
         trigger = {
-            if = {
-                limit = {
-                    ai = yes
+            OR = {
+                AND = {
+                    686 = {
+                        owned_by = ROOT
+                        controlled_by = ROOT
+                        has_fort_building_trigger = yes
+                    }
+                    army_size_percentage = 0.6
                 }
-                686 = {
-                    owned_by = ROOT
-                    controlled_by = ROOT
-                    has_fort_building_trigger = yes
+                AND = {
+                    A12_gilneas_ai_help_allowed = yes
+                    is_year = 600
+                    686 = {
+                        owned_by = ROOT
+                        controlled_by = ROOT
+                        has_fort_building_trigger = yes
+                    }
+                    army_size_percentage = 0.4
                 }
-            }
-            else = {
-                686 = {
-                    owned_by = ROOT
-                    controlled_by = ROOT
-                    has_fort_building_trigger = yes
-                }
-                army_size_percentage = 0.6
             }
         }
     }
@@ -995,24 +1023,34 @@ A12_gilneas_column_4 = {
             add_mil_power = 50
         }
         trigger = {
-            if = {
-                limit = {
-                    ai = yes
-                }
-                army_size_percentage = 0.5
-                manpower_percentage = 0.25
-            }
-            else = {
-                army_size_percentage = 0.8
-                manpower_percentage = 0.5
-                num_of_owned_provinces_with = {
-                    value = 2
-                    OR = {
-                        region = region_gilneas
-                        region = region_silverpine_forest
+            OR = {
+                AND = {
+                    army_size_percentage = 0.8
+                    manpower_percentage = 0.5
+                    num_of_owned_provinces_with = {
+                        value = 2
+                        OR = {
+                            region = region_gilneas
+                            region = region_silverpine_forest
+                        }
+                        has_fort_building_trigger = yes
+                        controlled_by = ROOT
                     }
-                    has_fort_building_trigger = yes
-                    controlled_by = ROOT
+                }
+                AND = {
+                    A12_gilneas_ai_help_allowed = yes
+                    is_year = 610
+                    army_size_percentage = 0.6
+                    manpower_percentage = 0.35
+                    num_of_owned_provinces_with = {
+                        value = 1
+                        controlled_by = ROOT
+                        has_fort_building_trigger = yes
+                        OR = {
+                            region = region_gilneas
+                            region = region_silverpine_forest
+                        }
+                    }
                 }
             }
         }

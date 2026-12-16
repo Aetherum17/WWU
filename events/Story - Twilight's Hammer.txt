@@ -9,60 +9,60 @@ country_event = {
 
     major = yes
     is_triggered_only = yes
-    
-	trigger = { 
+
+	trigger = {
         NOT = { has_global_flag = twilight_infilitration_silithus }
-        
+
         area_hive_ash = {
             owned_by = ROOT
         }
-        
+
         # 50 years after Orcish invasion
         had_global_flag = {
             flag = orcish_horde_established
             days = 18250
         }
 	}
-	
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
     immediate = {
         hidden_effect = {
-            set_global_flag = twilight_infilitration_silithus 
+            set_global_flag = twilight_infilitration_silithus
         }
     }
-    
+
 	option = {
-		name = wwu_twilight_hammer.1.option.a    
-        
+		name = wwu_twilight_hammer.1.option.a
+
         spawn_nation_by_area = { area = area_hive_ash tag = A43 culture = culture_twilight_cultist religion = twilight_cult }
-        
+
         ai_chance = {
             factor = 100
         }
     }
 	option = {
 		name = wwu_twilight_hammer.1.option.b
-        
+
         add_dip_power = -100
-        
+
         custom_tooltip = PARTIAL_SETUP_TT
-        
+
         spawn_nation_by_area_conditional = { area = area_hive_ash tag = A43 culture = culture_twilight_cultist religion = twilight_cult }
-        
+
         ai_chance = {
             factor = 0
         }
     }
 	option = {
 		name = wwu_twilight_hammer.1.option.c
-        
+
         add_mil_power = -250
-        
+
         spawn_nation_by_area_core_only = { area = area_hive_ash tag = A43 }
-        
+
         ai_chance = {
             factor = 0
         }
@@ -78,60 +78,60 @@ country_event = {
 
     major = yes
     is_triggered_only = yes
-    
-	trigger = {     
+
+	trigger = {
         NOT = { has_global_flag = twilight_infilitration_blackfathom }
-        
+
         area_blackfathom_deep = {
             owned_by = ROOT
         }
-        
+
         # 50 years after Orcish invasion
         had_global_flag = {
             flag = orcish_horde_established
             days = 18250
         }
 	}
-	
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
     immediate = {
         hidden_effect = {
-            set_global_flag = twilight_infilitration_blackfathom 
+            set_global_flag = twilight_infilitration_blackfathom
         }
     }
-    
+
     option = {
-		name = wwu_twilight_hammer.2.option.a    
-        
+		name = wwu_twilight_hammer.2.option.a
+
         spawn_nation_by_area = { area = area_blackfathom_deep tag = A43 culture = culture_twilight_cultist religion = twilight_cult }
-        
+
         ai_chance = {
             factor = 100
         }
     }
 	option = {
 		name = wwu_twilight_hammer.2.option.b
-        
+
         add_dip_power = -100
-        
+
         custom_tooltip = PARTIAL_SETUP_TT
-        
+
         spawn_nation_by_area_conditional = { area = area_blackfathom_deep tag = A43 culture = culture_twilight_cultist religion = twilight_cult }
-        
+
         ai_chance = {
             factor = 0
         }
     }
 	option = {
 		name = wwu_twilight_hammer.2.option.c
-        
+
         add_mil_power = -250
-        
+
         spawn_nation_by_area_core_only = { area = area_blackfathom_deep tag = A43 }
-        
+
         ai_chance = {
             factor = 0
         }
@@ -147,60 +147,60 @@ country_event = {
 
     major = yes
     is_triggered_only = yes
-    
-	trigger = { 
+
+	trigger = {
         NOT = { has_global_flag = twilight_infilitration_azshara }
-        
+
         area_the_shattered_strand = {
             owned_by = ROOT
         }
-        
+
         # 50 years after Orcish invasion
         had_global_flag = {
             flag = orcish_horde_established
             days = 18250
         }
 	}
-	
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
     immediate = {
         hidden_effect = {
-            set_global_flag = twilight_infilitration_azshara 
+            set_global_flag = twilight_infilitration_azshara
         }
     }
-    
+
     option = {
-		name = wwu_twilight_hammer.3.option.a    
-        
+		name = wwu_twilight_hammer.3.option.a
+
         spawn_nation_by_area = { area = area_the_shattered_strand tag = A43 culture = culture_twilight_cultist religion = twilight_cult }
-        
+
         ai_chance = {
             factor = 100
         }
     }
 	option = {
 		name = wwu_twilight_hammer.3.option.b
-        
+
         add_dip_power = -100
-        
+
         custom_tooltip = PARTIAL_SETUP_TT
-        
+
         spawn_nation_by_area_conditional = { area = area_the_shattered_strand tag = A43 culture = culture_twilight_cultist religion = twilight_cult }
-        
+
         ai_chance = {
             factor = 0
         }
     }
 	option = {
 		name = wwu_twilight_hammer.3.option.c
-        
+
         add_mil_power = -250
-        
+
         spawn_nation_by_area_core_only = { area = area_the_shattered_strand tag = A43 }
-        
+
         ai_chance = {
             factor = 0
         }
@@ -216,65 +216,65 @@ country_event = {
 
     major = yes
     is_triggered_only = yes
-    
-	trigger = { 
+
+	trigger = {
         NOT = { has_global_flag = twilight_infilitration_bastion }
-        
+
         area_bastion_of_twilight = {
             owned_by = ROOT
         }
-        
+
         # 100 years after Orcish invasion
         had_global_flag = {
             flag = orcish_horde_established
             days = 36500
         }
 	}
-	
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
     immediate = {
         hidden_effect = {
             set_global_flag = twilight_infilitration_bastion
         }
     }
-    
+
     option = {
-		name = wwu_twilight_hammer.3.option.a    
-        
+		name = wwu_twilight_hammer.3.option.a
+
         spawn_nation_by_area = { area = area_bastion_of_twilight tag = A43 culture = culture_twilight_cultist religion = twilight_cult }
-        
+
         ai_chance = {
             factor = 100
         }
     }
 	option = {
 		name = wwu_twilight_hammer.3.option.b
-        
+
         add_dip_power = -100
-        
+
         custom_tooltip = PARTIAL_SETUP_TT
-        
+
         spawn_nation_by_area_conditional = { area = area_bastion_of_twilight tag = A43 culture = culture_twilight_cultist religion = twilight_cult }
-        
+
         ai_chance = {
             factor = 0
         }
     }
 	option = {
 		name = wwu_twilight_hammer.3.option.c
-        
+
         add_mil_power = -250
-        
+
         spawn_nation_by_area_core_only = { area = area_bastion_of_twilight tag = A43 }
-        
+
         ai_chance = {
             factor = 0
         }
     }
-    
+
     after = {
         if = {
             limit = {
@@ -296,66 +296,99 @@ country_event = {
 
 	is_triggered_only = yes
 	hidden = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
-		name = wwu_twilight_hammer.11.option.a    
-        
+		name = wwu_twilight_hammer.11.option.a
+
         if = {
             limit = {
                 ai = no
             }
-            
+
             set_capital = 710
         }
-        
+
         if = {
             limit = {
                 NOT = { religion = twilight_cult }
             }
-            
+
             change_religion = twilight_cult
         }
-        
+
         if = {
             limit = {
                 NOT = { primary_culture = culture_twilight_cultist }
             }
-            
+
             change_primary_culture = culture_twilight_cultist
         }
-        
+
         change_government = theocracy
         add_government_reform = theocracy_reform
-    
+
         # This prevents the normal succession event from occuring
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
-        
-        define_ruler = {
-            name = "Cho'gall" 
-            dynasty = "of Highmaul" 
-            adm = 6
-            dip = 6
-            mil = 6
-            min_age = 100
-            max_age = 200
+
+        if = {
+            limit = { NOT = { has_global_flag = enabled_lore_successions } }
+            define_ruler = {
+                name = "Cho'gall"
+                dynasty = "of Highmaul"
+                adm = 6
+                dip = 6
+                mil = 6
+                min_age = 100
+                max_age = 200
+            }
+
+            set_ruler_flag = is_immortal
+            set_ruler_flag = mage_personality
+            set_ruler_flag = ruler_portrait_chogall
+
+            setup_spellcaster_history = {
+                APTITUDE = 4
+                FINESSE = 4
+                CONCENTRATION = 4
+                MANA = 5
+                shadow = yes
+            }
         }
-        
-        set_ruler_flag = is_immortal
-        set_ruler_flag = mage_personality
-        set_ruler_flag = ruler_portrait_chogall
-        
-        setup_spellcaster_history = {
-            APTITUDE = 4
-            FINESSE = 4
-            CONCENTRATION = 4
-            MANA = 5
-            shadow = yes
+        else_if = {
+            limit = { lore_draenor_can_seat_a43_d_chogall = yes }
+
+            lore_draenor_seat_a43_d_chogall = yes
+
+
+            set_ruler_flag = is_immortal
+            set_ruler_flag = mage_personality
+            set_ruler_flag = ruler_portrait_chogall
+
+            setup_spellcaster_history = {
+                APTITUDE = 4
+                FINESSE = 4
+                CONCENTRATION = 4
+                MANA = 5
+                shadow = yes
+            }
+        }
+        else_if = {
+            limit = { has_global_flag = enabled_lore_successions lore_key_ruler_d_chogall = yes }
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+        }
+        if = {
+            limit = { has_global_flag = enabled_lore_successions }
+            clr_country_flag = skip_next_succession_event
         }
     }
 }
@@ -369,25 +402,25 @@ country_event = {
 
     hidden = yes
     is_triggered_only = yes
-    
-	trigger = { 
+
+	trigger = {
         tag = A43
         religion = twilight_cult
-        
+
         # 50 years after Orcish invasion
         had_global_flag = {
             flag = orcish_horde_established
             days = 18250
         }
 	}
-	
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
-		name = wwu_twilight_hammer.20.option.a    
-        
+		name = wwu_twilight_hammer.20.option.a
+
         random_province = {
             limit = {
                 is_azeroth_province = yes
@@ -401,7 +434,7 @@ country_event = {
                     NOT = { religion = twilight_cult }
                 }
             }
-            
+
             province_event = { id = wwu_twilight_hammer.21 }
         }
     }
@@ -416,27 +449,27 @@ province_event = {
 
     hidden = yes
     is_triggered_only = yes
-	
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
-		name = wwu_twilight_hammer.21.option.a    
-        
+		name = wwu_twilight_hammer.21.option.a
+
         owner = { add_mil_power = -100 }
-        
+
         ai_chance = {
             factor = 0
         }
     }
     option = {
 		name = wwu_twilight_hammer.21.option.b
-        
+
         add_core = A43
         change_culture = culture_twilight_cultist
         change_religion = twilight_cult
-        
+
         ai_chance = {
             factor = 100
         }

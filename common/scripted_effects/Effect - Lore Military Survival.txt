@@ -1,0 +1,223 @@
+# Non-destructive native snapshot. kill_monarch = no is also used by
+# vanilla special_regency_events.3. Never cycle the ruler out and back to
+# take a snapshot: doing that would promote heirs and fire succession.
+lore_military_save_commander = {
+    if = {
+        limit = {
+            lore_succession_protects_ruler = yes
+            has_regency = no
+            NOT = { has_country_flag = lore_military_rescue_pending }
+            NOT = { has_country_flag = lore_military_restoring }
+            NOT = { has_country_flag = lore_family_scripted_absence }
+            NOT = { has_country_flag = A12_gilneas_ruler_exiled }
+            NOT = { has_country_flag = missing_ruler_search }
+            NOT = { has_country_flag = lore_stormwind_ruler_missing }
+        }
+        if = {
+            limit = { is_monarch_leader = yes }
+            exile_ruler_as = { name = lore_military_ruler_@ROOT kill_monarch = no }
+            lore_key_military_remember = yes
+            set_country_flag = lore_military_commander_saved
+            clr_country_flag = lore_military_saved_barathen
+            if = {
+                limit = { has_ruler_flag = lore_character_barathen }
+                set_country_flag = lore_military_saved_barathen
+            }
+            clr_country_flag = lore_military_saved_llane
+            if = {
+                limit = { has_ruler_flag = lore_character_llane }
+                set_country_flag = lore_military_saved_llane
+            }
+            clr_country_flag = lore_military_saved_varian
+            if = {
+                limit = { has_ruler_flag = lore_character_varian }
+                set_country_flag = lore_military_saved_varian
+            }
+            clr_country_flag = lore_military_saved_anduin
+            if = {
+                limit = { has_ruler_flag = lore_character_anduin }
+                set_country_flag = lore_military_saved_anduin
+            }
+            clr_country_flag = lore_military_saved_archibald
+            if = {
+                limit = { has_ruler_flag = lore_character_archibald }
+                set_country_flag = lore_military_saved_archibald
+            }
+            clr_country_flag = lore_military_saved_genn
+            if = {
+                limit = { has_ruler_flag = lore_character_genn }
+                set_country_flag = lore_military_saved_genn
+            }
+            clr_country_flag = lore_military_saved_liam
+            if = {
+                limit = { has_ruler_flag = lore_character_liam }
+                set_country_flag = lore_military_saved_liam
+            }
+            clr_country_flag = lore_military_saved_tess
+            if = {
+                limit = { has_ruler_flag = lore_character_tess }
+                set_country_flag = lore_military_saved_tess
+            }
+            clr_country_flag = lore_military_saved_terenas_i
+            if = {
+                limit = { has_ruler_flag = lore_character_terenas_i }
+                set_country_flag = lore_military_saved_terenas_i
+            }
+            clr_country_flag = lore_military_saved_terenas_ii
+            if = {
+                limit = { has_ruler_flag = lore_character_terenas_ii }
+                set_country_flag = lore_military_saved_terenas_ii
+            }
+            clr_country_flag = lore_military_saved_arthas
+            if = {
+                limit = { has_ruler_flag = lore_character_arthas }
+                set_country_flag = lore_military_saved_arthas
+            }
+            clr_country_flag = lore_military_saved_calia
+            if = {
+                limit = { has_ruler_flag = lore_character_calia }
+                set_country_flag = lore_military_saved_calia
+            }
+        }
+        else = {
+            clr_country_flag = lore_military_commander_saved
+        }
+    }
+    else_if = {
+        limit = { NOT = { has_country_flag = lore_military_rescue_pending } }
+        clr_country_flag = lore_military_commander_saved
+    }
+}
+
+# Scripted executions, sacrifices and story deaths are authoritative even
+# when the victim happens to be a general. This wrapper keeps the original
+# kill effect and opts out only while that synchronous effect executes.
+lore_succession_scripted_ruler_death = {
+    set_country_flag = lore_military_scripted_death
+    # A same-day story death supersedes a queued military recovery. Restore
+    # the sheltered household first so the real heir can inherit normally.
+    if = {
+        limit = { has_country_flag = lore_military_rescue_pending }
+        lore_military_restore_family = yes
+    }
+    kill_ruler = yes
+    clr_country_flag = lore_military_scripted_death
+    clr_country_flag = lore_military_commander_saved
+}
+
+# Called BEFORE the normal death hooks and before native heir promotion.
+# Save the dying character again when the native object is still exposed,
+# so an infection, education or personality gained that day is retained.
+lore_military_on_monarch_death = {
+    if = {
+        limit = {
+            NOT = { has_country_flag = lore_military_scripted_death }
+            NOT = { has_country_flag = lore_family_scripted_absence }
+            NOT = { has_country_flag = skip_next_succession_event }
+            lore_succession_protects_ruler = yes
+            is_monarch_leader = yes
+        }
+        lore_military_save_commander = yes
+    }
+    if = {
+        limit = { lore_military_death_can_be_intercepted = yes }
+        set_country_flag = lore_military_rescue_pending
+        set_country_flag = lore_family_scripted_absence
+        if = {
+            limit = { has_heir = yes }
+            exile_heir_as = lore_military_heir_@ROOT
+            set_country_flag = lore_military_heir_saved
+        }
+        if = {
+            limit = { has_consort = yes }
+            exile_consort_as = lore_military_consort_@ROOT
+            set_country_flag = lore_military_consort_saved
+        }
+        clr_country_flag = lore_family_scripted_absence
+        country_event = { id = wwu_lore_successions.2 days = 1 }
+    }
+}
+
+lore_military_restore_family = {
+    set_country_flag = lore_military_restoring
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    # Discard only an engine-generated temporary heir, never our saved heir.
+    if = {
+        limit = { has_heir = yes }
+        remove_heir = { }
+    }
+    if = {
+        limit = { has_consort = yes }
+        exile_consort_as = lore_military_discarded_consort_@ROOT
+    }
+    # Retire only the saved sovereign's own leader; never a random general.
+    if = {
+        limit = { has_country_flag = lore_military_saved_barathen }
+        kill_leader = { type = "Barathen Wrynn" }
+    }
+    if = {
+        limit = { has_country_flag = lore_military_saved_llane }
+        kill_leader = { type = "Llane Wrynn" }
+    }
+    if = {
+        limit = { has_country_flag = lore_military_saved_varian }
+        kill_leader = { type = "Varian Wrynn" }
+    }
+    if = {
+        limit = { has_country_flag = lore_military_saved_anduin }
+        kill_leader = { type = "Anduin Wrynn" }
+    }
+    if = {
+        limit = { has_country_flag = lore_military_saved_archibald }
+        kill_leader = { type = "Archibald Greymane" }
+    }
+    if = {
+        limit = { has_country_flag = lore_military_saved_genn }
+        kill_leader = { type = "Genn Greymane" }
+    }
+    if = {
+        limit = { has_country_flag = lore_military_saved_liam }
+        kill_leader = { type = "Liam Greymane" }
+    }
+    if = {
+        limit = { has_country_flag = lore_military_saved_tess }
+        kill_leader = { type = "Tess Greymane" }
+    }
+    if = {
+        limit = { has_country_flag = lore_military_saved_terenas_i }
+        kill_leader = { type = "Terenas I Menethil" }
+    }
+    if = {
+        limit = { has_country_flag = lore_military_saved_terenas_ii }
+        kill_leader = { type = "Terenas II Menethil" }
+    }
+    if = {
+        limit = { has_country_flag = lore_military_saved_arthas }
+        kill_leader = { type = "Arthas Menethil" }
+    }
+    if = {
+        limit = { has_country_flag = lore_military_saved_calia }
+        kill_leader = { type = "Calia Menethil" }
+    }
+    lore_key_military_retire = yes
+    set_ruler = lore_military_ruler_@ROOT
+    if = {
+        limit = { has_country_flag = lore_military_heir_saved }
+        set_heir = lore_military_heir_@ROOT
+        clr_country_flag = lore_military_heir_saved
+    }
+    if = {
+        limit = { has_country_flag = lore_military_consort_saved }
+        set_consort = lore_military_consort_@ROOT
+        clr_country_flag = lore_military_consort_saved
+    }
+    add_ruler_modifier = { name = lore_military_convalescence duration = 730 }
+    # The old command has been retired. No new general is created here.
+    clr_country_flag = lore_military_commander_saved
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    clr_country_flag = lore_military_restoring
+    clr_country_flag = lore_military_rescue_pending
+    lore_succession_observe = yes
+}

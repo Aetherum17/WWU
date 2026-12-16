@@ -149,6 +149,8 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_ruler = yes }
+
 	    NOT = { is_immortal_lifespan = yes }
         has_regency = no
 	}
@@ -676,7 +678,7 @@ country_event = {
 	option = {
 		name = wwu_ruler.20.option.b
         
-        kill_ruler = yes
+        if = { limit = { NOT = { lore_succession_protects_ruler = yes } } lore_succession_scripted_ruler_death = yes }
 	}
 }
 
@@ -690,6 +692,8 @@ country_event = {
     is_triggered_only = yes
    
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+
 	    NOT = { is_immortal_lifespan = yes }
         has_heir = yes
 	}
@@ -1213,6 +1217,6 @@ country_event = {
 	option = {
 		name = wwu_ruler.21.option.b
         
-        kill_heir = { }
+        if = { limit = { NOT = { lore_succession_protects_heir = yes } } kill_heir = { } }
 	}
 }

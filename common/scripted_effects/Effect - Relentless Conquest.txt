@@ -15,6 +15,14 @@ on_siege_lost_province__relentless_conquest = {
         if = {
             limit = {
                 NOT = { is_capital = yes }
+                # Preserve siege warscore and the Nerubian relief window.
+                NOT = {
+                    AND = {
+                        owned_by = P74
+                        wwu_spider_war_active = yes
+                        FROM = { OR = { tag = P11 is_subject_of = P11 } }
+                    }
+                }
                 owner = {
                     war_with = FROM
                 }

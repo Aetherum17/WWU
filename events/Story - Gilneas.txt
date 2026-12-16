@@ -427,6 +427,7 @@ country_event = {
         ai_chance = {
             factor = 80
         }
+        A12_gilneas_grant_final_reward = yes
         add_country_modifier = {
             name = A12_gilneas_northern_settlement
             duration = -1
@@ -438,10 +439,9 @@ country_event = {
         ai_chance = {
             factor = 20
         }
-        add_country_modifier = {
-            name = A12_gilneas_liberation_veterans
-            duration = -1
-        }
+        A12_gilneas_grant_final_reward = yes
+        add_mil_power = 100
+        add_army_tradition = 20
         add_legitimacy = 10
     }
 }

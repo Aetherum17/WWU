@@ -10,6 +10,9 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+        NOT = { lore_succession_protects_ruler = yes }
+
         is_high_cultured = yes
 		has_heir = yes
 		heir_age = 15
@@ -34,7 +37,7 @@ country_event = {
 	option = {
 		name = wwu_dynastic.2.option.a
         
-		kill_ruler_or_debuff_immortal_ruler = yes
+		if = { limit = { NOT = { lore_succession_protects_ruler = yes } } kill_ruler_or_debuff_immortal_ruler = yes }
 		add_country_modifier = {
 			name = "illegitimate_ruler"
 			duration = 1825
@@ -44,7 +47,7 @@ country_event = {
 	option = {
 		name = wwu_dynastic.2.option.b
         
-		kill_heir = { }
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } kill_heir = { } }
 	}
 }
 
@@ -101,6 +104,9 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_consort = yes }
+        NOT = { lore_succession_protects_heir = yes }
+
         is_high_cultured = yes
 		government = monarchy
 		is_month = 3
@@ -146,10 +152,10 @@ country_event = {
 	
 	option = {
 		name = wwu_dynastic.4.option.a
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			dynasty = ROOT
 			claim = 30
-		}
+		} }
 	}
 	option = {
 		name = wwu_dynastic.4.option.b
@@ -170,11 +176,11 @@ country_event = {
 			limit = {
 				has_dlc = "Rights of Man"
 			}
-			define_consort = {
+			if = { limit = { NOT = { lore_succession_protects_consort = yes } } define_consort = {
 				country_of_origin = event_target:bargaining_chip_country
 				culture = event_target:bargaining_chip_country
 				religion = event_target:bargaining_chip_country
-			}
+			} }
 		}
 	}
 }
@@ -189,6 +195,8 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+
         is_high_cultured = yes
 		has_heir = no
 		is_lesser_in_union = no
@@ -217,10 +225,10 @@ country_event = {
 		trigger = {
 			is_female = no
 		}
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			dynasty = ROOT
 			claim = 30
-		}
+		} }
 		add_prestige = -10
 	}
 	option = {
@@ -228,10 +236,10 @@ country_event = {
 		trigger = {
 			is_female = yes
 		}
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			dynasty = ROOT
 			claim = 30
-		}
+		} }
 		add_prestige = -10
 	}
 	option = {
@@ -282,6 +290,8 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+
 		has_heir = yes
 		has_regency = no
 		is_lesser_in_union = no
@@ -294,7 +304,7 @@ country_event = {
 		name = wwu_dynastic.6.option.a
 		add_years_of_income = -0.2
 		random_list = {
-			50 = { kill_heir = { } }
+			50 = { if = { limit = { NOT = { lore_succession_protects_heir = yes } } kill_heir = { } } }
 			50 = {
 				add_legitimacy = 5
                 add_republican_tradition = 5
@@ -308,7 +318,7 @@ country_event = {
 	option = {
 		name = wwu_dynastic.6.option.b
 		random_list = {
-			75 = { kill_heir = { }}
+			75 = { if = { limit = { NOT = { lore_succession_protects_heir = yes } } kill_heir = { } }}
 			25 = {
 				add_legitimacy = 30
                 add_republican_tradition = 30
@@ -330,6 +340,8 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+
         is_high_cultured = yes
 		has_heir = no
 		is_lesser_in_union = no
@@ -349,7 +361,7 @@ country_event = {
 	
 	option = {
 		name = wwu_dynastic.7.option.a
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			claim = 50
 			dynasty = ROOT
 			adm = 4
@@ -357,7 +369,7 @@ country_event = {
 			mil = 4
 			male = yes
 			no_consort_with_heir = yes
-		}
+		} }
 		add_prestige = -5
 		add_country_modifier = {
 			name = adopted_heir
@@ -380,6 +392,8 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+
         is_high_cultured = yes
 		has_heir = yes
 		heir_age = 15
@@ -401,7 +415,7 @@ country_event = {
 		random_list = {
 			50 = { add_years_of_income = 0.05 }
 			45 = { add_legitimacy = 20}
-			5 = { kill_heir = { }}
+			5 = { if = { limit = { NOT = { lore_succession_protects_heir = yes } } kill_heir = { } }}
 		}
 	}
 	
@@ -427,6 +441,8 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+
 		has_heir = yes
 		heir_age = 15
 		is_lesser_in_union = no
@@ -438,12 +454,12 @@ country_event = {
     
 	option = {
 		name = wwu_dynastic.9.option.a
-		kill_heir = { }
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } kill_heir = { } }
 		add_stability = -1
 	}
 	option = {
 		name = wwu_dynastic.9.option.b
-		kill_heir = { }
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } kill_heir = { } }
 		add_prestige = -10
 	}
 }
@@ -549,6 +565,9 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+        NOT = { lore_succession_protects_ruler = yes }
+
         is_high_cultured = yes
 		NOT = { stability = -1 }
 		is_lesser_in_union = no
@@ -565,14 +584,14 @@ country_event = {
 	
 	option = {
 		name = wwu_dynastic.12.option.a
-		kill_heir = { }
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } kill_heir = { } }
         
         # This prevents the normal succession event from occuring
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
         
-		define_ruler = { }
+		if = { limit = { NOT = { lore_succession_protects_ruler = yes } } define_ruler = { } }
         
 		if = {
 			limit = {
@@ -599,6 +618,8 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+
         culture_group = culture_group_human
 		is_lesser_in_union = no
 		has_heir = no
@@ -616,33 +637,33 @@ country_event = {
 	
 	option = {
 		name = wwu_dynastic.13.option.a
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			male = yes
 			dynasty = ROOT
 			name = "Varian"
 			claim = 100
 			mil = 6
-		}
+		} }
 	}
     option = {
 		name = wwu_dynastic.13.option.b
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			male = yes
 			dynasty = ROOT
 			name = "Llane"
 			claim = 100
 			adm = 6
-		}
+		} }
 	}
     option = {
 		name = wwu_dynastic.13.option.c
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			male = yes
 			dynasty = ROOT
 			name = "Anduin"
 			claim = 100
 			dip = 6
-		}
+		} }
 	}
 }
 
@@ -686,6 +707,10 @@ country_event = {
 
 # The Family Opt 2
 country_event = {
+    trigger = {
+        NOT = { lore_succession_protects_ruler = yes }
+    }
+
 	id = wwu_dynastic.15
 	title = wwu_dynastic.15.title
 	desc = wwu_dynastic.15.desc
@@ -700,7 +725,7 @@ country_event = {
 				add_stability_or_adm_power = yes
 			}
 			10 = {
-                kill_ruler_or_debuff_immortal_ruler = yes
+                if = { limit = { NOT = { lore_succession_protects_ruler = yes } } kill_ruler_or_debuff_immortal_ruler = yes }
 			}
 			10 = {
 				add_stability = -2
@@ -719,6 +744,7 @@ province_event = {
 	trigger = {
 		is_capital = yes
 		owner = {
+            NOT = { lore_succession_protects_heir = yes }
             is_high_cultured = yes
 			has_regency = no
 			has_heir = yes
@@ -741,7 +767,7 @@ province_event = {
 		name = wwu_dynastic.16.option.a
         
 		owner = {
-			kill_heir = { }
+			if = { limit = { NOT = { lore_succession_protects_heir = yes } } kill_heir = { } }
 			set_country_flag = murdering_bastard
 		}
 	}
@@ -765,6 +791,8 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_ruler = yes }
+
 		has_country_flag = murdering_bastard
 		NOT = { has_country_flag = contained_insanity }
 		has_regency = no
@@ -777,7 +805,7 @@ country_event = {
 	
 	option = {
 		name = wwu_dynastic.17.option.a
-		kill_ruler_or_debuff_immortal_ruler = yes
+		if = { limit = { NOT = { lore_succession_protects_ruler = yes } } kill_ruler_or_debuff_immortal_ruler = yes }
 		clr_country_flag = murdering_bastard
 	}
 	
@@ -799,6 +827,8 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_ruler = yes }
+
 		has_country_flag = contained_insanity
 		has_regency = no
 		is_lesser_in_union = no
@@ -817,7 +847,7 @@ country_event = {
 	
 	option = {
 		name = wwu_dynastic.18.option.b
-		kill_ruler_or_debuff_immortal_ruler = yes
+		if = { limit = { NOT = { lore_succession_protects_ruler = yes } } kill_ruler_or_debuff_immortal_ruler = yes }
 		add_country_modifier = {
 			name = "relief_from"
 			duration = 3650
@@ -834,6 +864,12 @@ country_event = {
 	picture = DIVINE_STRENGTH_eventPicture
 	
 	trigger = {
+        NOT = { has_country_flag = lore_family_scripted_absence }
+        NOT = { has_country_flag = lore_family_update_in_progress }
+
+        NOT = { has_country_flag = lore_military_rescue_pending }
+        NOT = { has_country_flag = lore_military_restoring }
+
 		OR = {
 			has_country_flag = contained_insanity
 			has_country_flag = murdering_bastard
@@ -973,6 +1009,10 @@ country_event = {
 
 # Wedding bells
 country_event = {
+    trigger = {
+        NOT = { lore_succession_protects_consort = yes }
+    }
+
 	id = wwu_dynastic.22
 	title = wwu_dynastic.22.title
 	desc = wwu_dynastic.22.desc
@@ -986,11 +1026,11 @@ country_event = {
 			limit = {
 				has_dlc = "Rights of Man"
 			}
-			define_consort = {
+			if = { limit = { NOT = { lore_succession_protects_consort = yes } } define_consort = {
 				country_of_origin = FROM
 				culture = FROM
 				religion = FROM
-			}
+			} }
 		}
 		create_marriage = FROM
 		add_opinion = { who = FROM modifier = opinion_marriage_offer }
@@ -1005,6 +1045,10 @@ country_event = {
 
 # Wedding bells
 country_event = {
+    trigger = {
+        NOT = { lore_succession_protects_consort = yes }
+    }
+
 	id = wwu_dynastic.23
 	title = wwu_dynastic.23.title
 	desc = wwu_dynastic.23.desc
@@ -1018,11 +1062,11 @@ country_event = {
 			limit = {
 				has_dlc = "Rights of Man"
 			}
-			define_consort = {
+			if = { limit = { NOT = { lore_succession_protects_consort = yes } } define_consort = {
 				country_of_origin = FROM
 				culture = FROM
 				religion = FROM
-			}
+			} }
 		}
 		create_marriage = FROM
 		add_opinion = { who = FROM modifier = opinion_united_dynasties }
@@ -1045,6 +1089,9 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+        NOT = { lore_succession_protects_ruler = yes }
+
 		government = monarchy
 		has_heir = yes
 		is_heir_leader = yes
@@ -1063,14 +1110,14 @@ country_event = {
 	
 	option = {
 		name = wwu_dynastic.24.option.a
-		kill_ruler_or_debuff_immortal_ruler = yes
+		if = { limit = { NOT = { lore_succession_protects_ruler = yes } } kill_ruler_or_debuff_immortal_ruler = yes }
 		add_war_exhaustion = -4
 		add_stability_or_adm_power = yes
 	}
 	
 	option = {
 		name = wwu_dynastic.24.option.b
-		kill_heir = { }
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } kill_heir = { } }
 		add_war_exhaustion = -2
 	}
 }
@@ -1115,6 +1162,8 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+
         is_high_cultured = yes
 		is_lesser_in_union = no
 		government = monarchy
@@ -1140,9 +1189,9 @@ country_event = {
 	
 	option = {
 		name = wwu_dynastic.26.option.a
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			dynasty = ROOT
-		}
+		} }
 	}
 	
 	option = {
@@ -1165,6 +1214,8 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+
         is_high_cultured = yes
 		has_heir = no
 		ruler_age = 40
@@ -1200,7 +1251,7 @@ country_event = {
 	
 	option = {
 		name = wwu_dynastic.27.option.a
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			name = "Elisabeth"
 			dynasty = ROOT
 			claim = 50
@@ -1208,12 +1259,12 @@ country_event = {
 			adm = 4
 			dip = 3
 			mil = 3
-		}
+		} }
 	}
 	
 	option = {
 		name = wwu_dynastic.27.option.b
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			dynasty = ROOT
 			name = "Caterine"
 			claim = 50
@@ -1221,22 +1272,22 @@ country_event = {
 			dip = 3
 			mil = 4
 			female = yes
-		}
+		} }
 	}
 	option = {
 		name = wwu_dynastic.27.option.c
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			dynasty = ROOT
 			claim = 50
 			adm = 3
 			dip = 4
 			mil = 3
 			female = yes
-		}
+		} }
 	}
 	option = {
 		name = wwu_dynastic.27.option.d
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			dynasty = ROOT
 			name = "Sara"
 			claim = 50
@@ -1244,7 +1295,7 @@ country_event = {
 			dip = 3
 			mil = 4
 			female = yes
-		}
+		} }
 	}
 }
 
@@ -1258,6 +1309,8 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+
         is_high_cultured = yes
 		has_heir = no
 		ruler_age = 20
@@ -1278,11 +1331,11 @@ country_event = {
 		add_horde_unity = 10
 		add_legitimacy = -10
 
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			dynasty = ROOT
 			female = yes
 			claim = 50
-		}
+		} }
 	}
 	
 	option = {
@@ -1304,7 +1357,9 @@ country_event = {
 	
     is_triggered_only = yes
     
-	trigger = { 
+	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+
         is_high_cultured = yes
 		has_heir = no
 		ruler_age = 40
@@ -1349,7 +1404,7 @@ country_event = {
 		add_horde_unity = -10
 		add_legitimacy = -10
 
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			dynasty = ROOT
 			age = 13
 			adm = 3
@@ -1358,7 +1413,7 @@ country_event = {
 			claim = 50
 			female = yes
 			no_consort_with_heir = yes
-		}
+		} }
 	}
 	
 	option = {
@@ -1386,6 +1441,14 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
+        NOT = { has_country_flag = lore_family_scripted_absence }
+        NOT = { has_country_flag = lore_family_update_in_progress }
+
+        NOT = { has_country_flag = lore_military_rescue_pending }
+        NOT = { has_country_flag = lore_military_restoring }
+
+        NOT = { lore_succession_protects_ruler = yes }
+
         is_high_cultured = yes
 		has_heir = no
 		num_of_cities = 2
@@ -1438,7 +1501,7 @@ country_event = {
             set_country_flag = skip_next_succession_event
         }
         
-		define_ruler = {
+		if = { limit = { NOT = { lore_succession_protects_ruler = yes } } define_ruler = {
 			dynasty = ROOT
 			age = 20
 			adm = 3
@@ -1446,7 +1509,7 @@ country_event = {
 			mil = 3
 			claim = 50
 			female = yes
-		}
+		} }
 		if = {
 			limit = {
 				has_states_general_mechanic = yes
@@ -1487,10 +1550,10 @@ country_event = {
                     set_country_flag = skip_next_succession_event
                 }
         
-				define_ruler = {
+				if = { limit = { NOT = { lore_succession_protects_ruler = yes } } define_ruler = {
 					dynasty = PREV
 					age = 20
-				}
+				} }
 				if = {
 					limit = {
 						has_states_general_mechanic = yes

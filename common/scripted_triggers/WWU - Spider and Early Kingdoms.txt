@@ -1,0 +1,59 @@
+# Country scope throughout.
+wwu_spider_war_active = {
+    P74 = {
+        exists = yes
+        is_in_war = { casus_belli = cb_war_of_the_spider attackers = P11 defenders = P74 }
+    }
+}
+wwu_kaheti_appeal_open = {
+    wwu_spider_war_active = yes
+    AKT = { exists = yes is_subject = no NOT = { war_with = P74 } NOT = { war_with = P11 } }
+    NOT = { has_global_flag = wwu_kaheti_tunnels_sealed }
+}
+wwu_spider_emergency = {
+    tag = P74
+    wwu_kaheti_appeal_open = yes
+    NOT = { has_country_flag = wwu_spider_appeal_seen }
+    # Score is checked from the opposing leader: +60 for P11 is -60 for P74.
+    P11 = { war_score_against = { who = P74 value = 60 } }
+}
+wwu_eastern_lord = {
+    ai = yes
+    OR = { tag = A10 tag = LDN tag = LDD tag = GRE tag = BLC tag = CRC tag = LDC }
+    exists = yes
+    is_subject = no
+    is_at_war = no
+    religion = holy_light
+    OR = { primary_culture = culture_lordaeron primary_culture = culture_high_elf }
+    NOT = { is_rival = A08 }
+}
+wwu_early_lordaeron = {
+    tag = A08
+    ai = yes
+    wwu_player_in_northern_eastern_kingdoms = no
+    started_in = 546.1.1
+    NOT = { is_date = 592.1.1 }
+    primary_culture = culture_lordaeron
+    religion = holy_light
+    is_subject = no
+    NOT = { has_country_flag = lore_succession_house_fallen }
+}
+
+# A human presence means owning any province, regardless of capital location.
+wwu_player_in_northern_eastern_kingdoms = {
+    any_country = {
+        ai = no
+        any_owned_province = { superregion = ek_lordaeron_superregion }
+    }
+}
+wwu_player_in_southern_eastern_kingdoms = {
+    any_country = {
+        ai = no
+        any_owned_province = {
+            OR = {
+                superregion = ek_khaz_modan_superregion
+                superregion = ek_azeroth_superregion
+            }
+        }
+    }
+}

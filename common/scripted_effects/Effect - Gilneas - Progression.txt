@@ -1,0 +1,57 @@
+A12_gilneas_upgrade_army = {
+    remove_country_modifier = A12_gilneas_worgen_muster
+    if = {
+        limit = { has_country_flag = A12_gilneas_final_reward_granted }
+        remove_country_modifier = A12_gilneas_taldoren_army
+    }
+    else_if = {
+        limit = { NOT = { has_country_flag = A12_gilneas_taldoren_army_permanent } }
+        remove_country_modifier = A12_gilneas_taldoren_army
+        add_country_modifier = { name = A12_gilneas_taldoren_army duration = -1 }
+        set_country_flag = A12_gilneas_taldoren_army_granted
+        set_country_flag = A12_gilneas_taldoren_army_permanent
+    }
+}
+A12_gilneas_rebuild_after_civil_war = {
+    if = {
+        limit = { NOT = { has_country_flag = A12_gilneas_reconstruction_granted } }
+        set_country_flag = A12_gilneas_reconstruction_granted
+        add_years_of_income = 1
+        add_yearly_manpower = 1
+        add_country_modifier = { name = A12_gilneas_reconstruction duration = 1825 }
+        every_owned_province = {
+            limit = {
+                controlled_by = ROOT
+                OR = { region = region_gilneas region = region_silverpine_forest }
+            }
+            add_devastation = -15
+        }
+    }
+}
+A12_gilneas_grant_final_reward = {
+    if = {
+        limit = { NOT = { has_country_flag = A12_gilneas_final_reward_granted } }
+        set_country_flag = A12_gilneas_final_reward_granted
+        remove_country_modifier = A12_gilneas_taldoren_army
+        remove_country_modifier = A12_gilneas_worgen_muster
+        remove_country_modifier = A12_gilneas_liberation_veterans
+        add_country_modifier = { name = A12_gilneas_renewed_kingdom duration = -1 }
+    }
+}
+on_pulse__gilneas_progression = {
+    if = {
+        limit = { tag = A12 }
+        if = {
+            limit = { mission_completed = A12_gilneas_stromgarde_settlement }
+            A12_gilneas_grant_final_reward = yes
+        }
+        if = {
+            limit = { has_country_flag = A12_gilneas_taldoren_complete }
+            A12_gilneas_upgrade_army = yes
+        }
+        if = {
+            limit = { has_country_modifier = A12_gilneas_ai_support A12_gilneas_ai_help_allowed = no }
+            remove_country_modifier = A12_gilneas_ai_support
+        }
+    }
+}

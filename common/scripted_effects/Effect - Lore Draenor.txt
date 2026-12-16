@@ -1,0 +1,2759 @@
+# Named characters use the shared native-character registry.
+
+lore_key_create_d_nerzhul = {
+    define_ruler = {
+        name = "Ner'zhul"
+        dynasty = "Shadowmoon"
+        adm = 4
+        dip = 5
+        mil = 4
+        age = 41
+    }
+    set_ruler_flag = is_long_lived
+    set_ruler_flag = ruler_portrait_nerzhul
+    set_ruler_flag = shaman_personality
+    set_ruler_flag = lore_character_d_nerzhul
+}
+
+lore_key_create_d_terongor = {
+    define_ruler = {
+        name = "Teron'gor"
+        dynasty = "Shadowmoon"
+        adm = 6
+        dip = 4
+        mil = 6
+        age = 60
+    }
+    set_ruler_flag = ruler_portrait_terongor
+    set_ruler_flag = warlock_personality
+    set_ruler_flag = lore_character_d_terongor
+}
+
+lore_key_create_d_orbarokh = {
+    define_ruler = {
+        name = "Or'barokh"
+        dynasty = "Shadowmoon"
+        adm = 3
+        dip = 3
+        mil = 4
+        age = 50
+    }
+    set_ruler_flag = shaman_personality
+    set_ruler_flag = lore_character_d_orbarokh
+}
+
+lore_key_create_d_kargath = {
+    define_ruler = {
+        name = "Kargath"
+        dynasty = "Bladefist"
+        adm = 3
+        dip = 4
+        mil = 4
+        age = 26
+    }
+    set_ruler_flag = is_long_lived
+    set_ruler_flag = ruler_portrait_kargath
+    set_ruler_flag = warrior_personality
+    set_ruler_flag = lore_character_d_kargath
+}
+
+lore_key_create_d_fenris = {
+    define_ruler = {
+        name = "Fenris"
+        dynasty = "Wolfbrother"
+        adm = 3
+        dip = 2
+        mil = 5
+        age = 21
+    }
+    set_ruler_flag = is_long_lived
+    set_ruler_flag = warrior_personality
+    set_ruler_flag = lore_character_d_fenris
+}
+
+lore_key_create_d_garm = {
+    define_ruler = {
+        name = "Garm"
+        dynasty = "Wolfbrother"
+        adm = 3
+        dip = 3
+        mil = 3
+        age = 42
+    }
+    set_ruler_flag = lore_character_d_garm
+}
+
+lore_key_create_d_mogor = {
+    define_ruler = {
+        name = "Mogor"
+        dynasty = "the Ogre"
+        adm = 2
+        dip = 3
+        mil = 2
+        age = 76
+    }
+    set_ruler_flag = lore_character_d_mogor
+}
+
+lore_key_create_d_hurkan = {
+    define_ruler = {
+        name = "Hurkan"
+        dynasty = "Skullsplinter"
+        adm = 2
+        dip = 3
+        mil = 3
+        age = 31
+    }
+    set_ruler_flag = is_long_lived
+    set_ruler_flag = warrior_personality
+    set_ruler_flag = lore_character_d_hurkan
+}
+
+lore_key_create_d_tagar = {
+    define_ruler = {
+        name = "Tagar"
+        dynasty = "Spinebreaker"
+        adm = 3
+        dip = 3
+        mil = 4
+        age = 62
+    }
+    set_ruler_flag = lore_character_d_tagar
+}
+
+lore_key_create_d_kilrogg = {
+    define_ruler = {
+        name = "Kilrogg"
+        dynasty = "Deadeye"
+        adm = 4
+        dip = 4
+        mil = 6
+        age = 26
+    }
+    set_ruler_flag = is_long_lived
+    set_ruler_flag = ruler_portrait_kilrogg
+    set_ruler_flag = warrior_personality
+    set_ruler_flag = lore_character_d_kilrogg
+}
+
+lore_key_create_d_grillok = {
+    define_ruler = {
+        name = "Grillok"
+        dynasty = "Darkeye"
+        adm = 3
+        dip = 3
+        mil = 3
+        age = 42
+    }
+    set_ruler_flag = lore_character_d_grillok
+}
+
+lore_key_create_d_blackhand = {
+    define_ruler = {
+        name = "Blackhand"
+        dynasty = "the Destroyer"
+        adm = 4
+        dip = 3
+        mil = 6
+        age = 26
+    }
+    set_ruler_flag = is_long_lived
+    set_ruler_flag = ruler_portrait_blackhand
+    set_ruler_flag = warrior_personality
+    set_ruler_flag = lore_character_d_blackhand
+}
+
+lore_key_create_d_orgrim = {
+    define_ruler = {
+        name = "Orgrim"
+        dynasty = "Doomhammer"
+        adm = 4
+        dip = 6
+        mil = 6
+        age = 47
+    }
+    set_ruler_flag = ruler_portrait_orgrim
+    set_ruler_flag = warrior_personality
+    set_ruler_flag = lore_character_d_orgrim
+}
+
+lore_key_create_d_rend = {
+    define_ruler = {
+        name = "Rend"
+        dynasty = "Blackhand"
+        adm = 3
+        dip = 3
+        mil = 4
+        age = 40
+    }
+    set_ruler_flag = ruler_portrait_rend
+    set_ruler_flag = warrior_personality
+    set_ruler_flag = lore_character_d_rend
+}
+
+lore_key_create_d_guldan = {
+    define_ruler = {
+        name = "Gul'dan"
+        dynasty = "Shadowmoon"
+        adm = 5
+        dip = 5
+        mil = 3
+        age = 56
+    }
+    set_ruler_flag = ruler_portrait_guldan
+    set_ruler_flag = warlock_personality
+    set_ruler_flag = lore_character_d_guldan
+}
+
+lore_key_create_d_feldan = {
+    define_ruler = {
+        name = "Fel'dan"
+        dynasty = "Thunderlord"
+        adm = 3
+        dip = 3
+        mil = 4
+        age = 38
+    }
+    set_ruler_flag = warlock_personality
+    set_ruler_flag = lore_character_d_feldan
+}
+
+lore_key_create_d_chogall = {
+    define_ruler = {
+        name = "Cho'gall"
+        dynasty = "of Highmaul"
+        adm = 6
+        dip = 6
+        mil = 6
+        age = 46
+    }
+    set_ruler_flag = is_immortal
+    set_ruler_flag = mage_personality
+    set_ruler_flag = ruler_portrait_chogall
+    set_ruler_flag = lore_character_d_chogall
+}
+
+lore_key_create_d_dharl = {
+    define_ruler = {
+        name = "Dharl"
+        dynasty = "Bladefury"
+        adm = 2
+        dip = 2
+        mil = 6
+        age = 26
+    }
+    set_ruler_flag = is_long_lived
+    set_ruler_flag = ruler_portrait_dharl
+    set_ruler_flag = warrior_personality
+    set_ruler_flag = lore_character_d_dharl
+}
+
+lore_key_create_d_zuluhed = {
+    define_ruler = {
+        name = "Zuluhed"
+        dynasty = "the Whacked"
+        adm = 4
+        dip = 3
+        mil = 3
+        age = 35
+    }
+    set_ruler_flag = is_long_lived
+    set_ruler_flag = shaman_personality
+    set_ruler_flag = lore_character_d_zuluhed
+}
+
+lore_key_create_d_nekrosh = {
+    define_ruler = {
+        name = "Nek'Rosh"
+        dynasty = "Skullcrusher"
+        adm = 3
+        dip = 4
+        mil = 3
+        age = 40
+    }
+    set_ruler_flag = lore_character_d_nekrosh
+}
+
+lore_key_create_d_morghor = {
+    define_ruler = {
+        name = "Mor'ghor"
+        dynasty = "the Fel"
+        adm = 3
+        dip = 3
+        mil = 4
+        age = 46
+    }
+    set_ruler_flag = lore_character_d_morghor
+}
+
+lore_key_create_d_zaela = {
+    define_ruler = {
+        name = "Zaela"
+        dynasty = "Dragonmaw"
+        adm = 3
+        dip = 4
+        mil = 4
+        female = yes
+        age = 61
+    }
+    set_ruler_flag = lore_character_d_zaela
+}
+
+lore_key_create_d_gorfax = {
+    define_ruler = {
+        name = "Gorfax"
+        dynasty = "Angerfang"
+        adm = 3
+        dip = 3
+        mil = 4
+        age = 48
+    }
+    set_ruler_flag = lore_character_d_gorfax
+}
+
+lore_key_create_d_leoroxx = {
+    define_ruler = {
+        name = "Leoroxx"
+        dynasty = "Mok'Nathal"
+        adm = 3
+        dip = 4
+        mil = 5
+        age = 51
+    }
+    set_ruler_flag = lore_character_d_leoroxx
+}
+
+lore_key_create_d_gorrdim = {
+    define_ruler = {
+        name = "Gorr'Dim"
+        dynasty = "the Brutal"
+        adm = 2
+        dip = 3
+        mil = 6
+        age = 86
+    }
+    set_ruler_flag = lore_character_d_gorrdim
+}
+
+lore_key_create_d_maulgar = {
+    define_ruler = {
+        name = "Maulgar"
+        dynasty = "the Tyrant"
+        adm = 3
+        dip = 4
+        mil = 7
+        age = 50
+    }
+    set_ruler_flag = lore_character_d_maulgar
+}
+
+lore_key_create_d_nazgrel = {
+    define_ruler = {
+        name = "Nazgrel"
+        dynasty = "Frostwolf"
+        adm = 2
+        dip = 2
+        mil = 4
+        age = 55
+    }
+    set_ruler_flag = lore_character_d_nazgrel
+}
+
+lore_key_create_d_ishanah = {
+    define_ruler = {
+        name = "Ishanah"
+        dynasty = "the Aldor"
+        adm = 3
+        dip = 3
+        mil = 4
+        age = 382
+    }
+    set_ruler_flag = is_immortal
+    set_ruler_flag = priest_personality
+    set_ruler_flag = lore_character_d_ishanah
+}
+
+lore_key_create_d_adal = {
+    define_ruler = {
+        name = "A'dal"
+        dynasty = "Sha'tar"
+        adm = 4
+        dip = 5
+        mil = 3
+        age = 275
+    }
+    set_ruler_flag = is_immortal
+    set_ruler_flag = priest_personality
+    set_ruler_flag = lore_character_d_adal
+}
+
+lore_key_create_d_remnobu = {
+    define_ruler = {
+        name = "Remnobu"
+        dynasty = "Spiritwhisper"
+        adm = 4
+        dip = 5
+        mil = 4
+        age = 346
+    }
+    set_ruler_flag = lore_character_d_remnobu
+}
+
+lore_key_create_d_pezakkum = {
+    define_ruler = {
+        name = "Pezakkum"
+        dynasty = "Bloodcaw"
+        age = 38
+        adm = 5
+        dip = 0
+        mil = 0
+    }
+    set_ruler_flag = lore_character_d_pezakkum
+}
+
+lore_key_create_d_shohhazgrash = {
+    define_ruler = {
+        name = "Shohhazgrash"
+        dynasty = "Bloodcaw"
+        age = 45
+        adm = 3
+        dip = 2
+        mil = 5
+    }
+    set_ruler_flag = lore_character_d_shohhazgrash
+}
+
+lore_key_create_d_illidan = {
+    define_ruler = {
+        name = "Illidan"
+        dynasty = "Stormrage"
+        adm = 6
+        dip = 5
+        mil = 7
+        age = 518
+    }
+    set_ruler_flag = demon_hunter_personality
+    set_ruler_flag = is_immortal
+    set_ruler_flag = lore_character_d_illidan
+}
+
+lore_key_create_d_ruusk = {
+    define_ruler = {
+        name = "Ruusk"
+        dynasty = "Eclipsion"
+        adm = 4
+        dip = 4
+        mil = 5
+        age = 226
+    }
+    set_ruler_flag = lore_character_d_ruusk
+}
+
+lore_key_create_d_magtheridon = {
+    define_ruler = {
+        name = "Magtheridon"
+        dynasty = "the Annihilan"
+        adm = 5
+        dip = 4
+        mil = 6
+        age = 505
+    }
+    set_ruler_flag = is_immortal
+    set_ruler_flag = warrior_personality
+    set_ruler_flag = lore_character_d_magtheridon
+}
+
+lore_key_create_d_maladaar = {
+    define_ruler = {
+        name = "Maladaar"
+        dynasty = "of Argus"
+        adm = 3
+        dip = 5
+        mil = 2
+        age = 296
+    }
+    set_ruler_flag = is_immortal
+    set_ruler_flag = lore_character_d_maladaar
+}
+
+lore_key_create_d_raahazkeem = {
+    define_ruler = {
+        name = "Raahazkeem"
+        dynasty = "the Wise"
+        adm = 5
+        dip = 4
+        mil = 1
+        age = 96
+    }
+    set_ruler_flag = lore_character_d_raahazkeem
+}
+
+lore_key_create_d_vorenthal = {
+    define_ruler = {
+        name = "Vorenthal"
+        dynasty = "the Seer"
+        adm = 3
+        dip = 5
+        mil = 4
+        age = 40
+    }
+    set_ruler_flag = mage_personality
+    set_ruler_flag = lore_character_d_vorenthal
+}
+
+lore_key_create_d_geyah = {
+    define_ruler = {
+        name = "Geyah"
+        dynasty = "Frostwolf"
+        adm = 4
+        dip = 4
+        mil = 3
+        female = yes
+        age = 32
+    }
+    set_ruler_flag = lore_character_d_geyah
+}
+
+lore_key_create_d_margok = {
+    define_ruler = {
+        name = "Mar'gok"
+        dynasty = "the Imperator"
+        adm = 4
+        dip = 4
+        mil = 5
+        age = 40
+    }
+    set_ruler_flag = mage_personality
+    set_ruler_flag = ruler_portrait_margok
+    set_ruler_flag = lore_character_d_margok
+}
+
+lore_key_create_d_sethik = {
+    define_ruler = {
+        name = "Sethik"
+        dynasty = "the Bloodthirsty"
+        adm = 2
+        dip = 4
+        mil = 4
+        age = 40
+    }
+    set_ruler_flag = lore_character_d_sethik
+}
+
+lore_key_install_a34_d_orbarokh_ruler = {
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_orbarokh } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_orbarokh } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_orbarokh }
+            set_ruler = lore_key_actor_d_orbarokh
+        }
+        else = { lore_key_create_d_orbarokh = yes }
+    }
+    set_ruler_flag = lore_character_d_orbarokh
+    set_global_flag = lore_d_orbarokh_introduced
+    set_country_flag = lore_key_served_d_orbarokh
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_a37_d_garm_ruler = {
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_garm } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_garm } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_garm }
+            set_ruler = lore_key_actor_d_garm
+        }
+        else = { lore_key_create_d_garm = yes }
+    }
+    set_ruler_flag = lore_character_d_garm
+    set_global_flag = lore_d_garm_introduced
+    set_country_flag = lore_key_served_d_garm
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_a39_d_tagar_ruler = {
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_tagar } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_tagar } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_tagar }
+            set_ruler = lore_key_actor_d_tagar
+        }
+        else = { lore_key_create_d_tagar = yes }
+    }
+    set_ruler_flag = lore_character_d_tagar
+    set_global_flag = lore_d_tagar_introduced
+    set_country_flag = lore_key_served_d_tagar
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_a40_d_grillok_ruler = {
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_grillok } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_grillok } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_grillok }
+            set_ruler = lore_key_actor_d_grillok
+        }
+        else = { lore_key_create_d_grillok = yes }
+    }
+    set_ruler_flag = lore_character_d_grillok
+    set_global_flag = lore_d_grillok_introduced
+    set_country_flag = lore_key_served_d_grillok
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_a41_d_orgrim_ruler = {
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_orgrim } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_orgrim } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_orgrim }
+            set_ruler = lore_key_actor_d_orgrim
+        }
+        else = { lore_key_create_d_orgrim = yes }
+    }
+    set_ruler_flag = lore_character_d_orgrim
+    set_global_flag = lore_d_orgrim_introduced
+    set_country_flag = lore_key_served_d_orgrim
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_a41_d_rend_ruler = {
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_rend } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_rend } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_rend }
+            set_ruler = lore_key_actor_d_rend
+        }
+        else = { lore_key_create_d_rend = yes }
+    }
+    set_ruler_flag = lore_character_d_rend
+    set_global_flag = lore_d_rend_introduced
+    set_country_flag = lore_key_served_d_rend
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_a42_d_guldan_ruler = {
+    B88 = {
+        if = {
+            limit = { exists = yes ai = yes lore_key_heir_d_guldan = yes NOT = { lore_key_ruler_d_guldan = yes } }
+            set_country_flag = lore_family_scripted_absence
+            exile_heir_as = lore_key_actor_d_guldan
+            set_global_flag = lore_key_saved_d_guldan
+            clr_country_flag = lore_family_scripted_absence
+        }
+    }
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_guldan } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    if = {
+        limit = { B88 = { exists = yes lore_key_ruler_d_guldan = yes } }
+        B88 = {
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            exile_ruler_as = { name = lore_key_actor_d_guldan }
+            set_global_flag = lore_key_saved_d_guldan
+            lore_draenor_fallback_d_feldan = yes
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+            lore_key_observe = yes
+        }
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_guldan } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_guldan }
+            set_ruler = lore_key_actor_d_guldan
+        }
+        else = { lore_key_create_d_guldan = yes }
+    }
+    set_ruler_flag = lore_character_d_guldan
+    set_global_flag = lore_d_guldan_introduced
+    set_country_flag = lore_key_served_d_guldan
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_b88_d_feldan_ruler = {
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_feldan } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_feldan } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_feldan }
+            set_ruler = lore_key_actor_d_feldan
+        }
+        else = { lore_key_create_d_feldan = yes }
+    }
+    set_ruler_flag = lore_character_d_feldan
+    set_global_flag = lore_d_feldan_introduced
+    set_country_flag = lore_key_served_d_feldan
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_u03_d_blackhand_ruler = {
+    A41 = {
+        if = {
+            limit = { exists = yes ai = yes lore_key_heir_d_blackhand = yes NOT = { lore_key_ruler_d_blackhand = yes } }
+            set_country_flag = lore_family_scripted_absence
+            exile_heir_as = lore_key_actor_d_blackhand
+            set_global_flag = lore_key_saved_d_blackhand
+            clr_country_flag = lore_family_scripted_absence
+        }
+    }
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_blackhand } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    if = {
+        limit = { A41 = { exists = yes lore_key_ruler_d_blackhand = yes } }
+        A41 = {
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            exile_ruler_as = { name = lore_key_actor_d_blackhand }
+            set_global_flag = lore_key_saved_d_blackhand
+            lore_draenor_fallback_d_orgrim = yes
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+            lore_key_observe = yes
+        }
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_blackhand } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_blackhand }
+            set_ruler = lore_key_actor_d_blackhand
+        }
+        else = { lore_key_create_d_blackhand = yes }
+    }
+    set_ruler_flag = lore_character_d_blackhand
+    set_global_flag = lore_d_blackhand_introduced
+    set_country_flag = lore_key_served_d_blackhand
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_u03_d_orgrim_ruler = {
+    A41 = {
+        if = {
+            limit = { exists = yes ai = yes lore_key_heir_d_orgrim = yes NOT = { lore_key_ruler_d_orgrim = yes } }
+            set_country_flag = lore_family_scripted_absence
+            exile_heir_as = lore_key_actor_d_orgrim
+            set_global_flag = lore_key_saved_d_orgrim
+            clr_country_flag = lore_family_scripted_absence
+        }
+    }
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_orgrim } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    if = {
+        limit = { A41 = { exists = yes lore_key_ruler_d_orgrim = yes } }
+        A41 = {
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            exile_ruler_as = { name = lore_key_actor_d_orgrim }
+            set_global_flag = lore_key_saved_d_orgrim
+            lore_draenor_fallback_d_rend = yes
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+            lore_key_observe = yes
+        }
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_orgrim } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_orgrim }
+            set_ruler = lore_key_actor_d_orgrim
+        }
+        else = { lore_key_create_d_orgrim = yes }
+    }
+    set_ruler_flag = lore_character_d_orgrim
+    set_global_flag = lore_d_orgrim_introduced
+    set_country_flag = lore_key_served_d_orgrim
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_a45_d_nekrosh_ruler = {
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_nekrosh } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_nekrosh } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_nekrosh }
+            set_ruler = lore_key_actor_d_nekrosh
+        }
+        else = { lore_key_create_d_nekrosh = yes }
+    }
+    set_ruler_flag = lore_character_d_nekrosh
+    set_global_flag = lore_d_nekrosh_introduced
+    set_country_flag = lore_key_served_d_nekrosh
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_a45_d_morghor_ruler = {
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_morghor } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_morghor } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_morghor }
+            set_ruler = lore_key_actor_d_morghor
+        }
+        else = { lore_key_create_d_morghor = yes }
+    }
+    set_ruler_flag = lore_character_d_morghor
+    set_global_flag = lore_d_morghor_introduced
+    set_country_flag = lore_key_served_d_morghor
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_a45_d_zaela_ruler = {
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_zaela } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_zaela } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_zaela }
+            set_ruler = lore_key_actor_d_zaela
+        }
+        else = { lore_key_create_d_zaela = yes }
+    }
+    set_ruler_flag = lore_character_d_zaela
+    set_global_flag = lore_d_zaela_introduced
+    set_country_flag = lore_key_served_d_zaela
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_a45_d_gorfax_ruler = {
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_gorfax } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_gorfax } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_gorfax }
+            set_ruler = lore_key_actor_d_gorfax
+        }
+        else = { lore_key_create_d_gorfax = yes }
+    }
+    set_ruler_flag = lore_character_d_gorfax
+    set_global_flag = lore_d_gorfax_introduced
+    set_country_flag = lore_key_served_d_gorfax
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_f48_d_zuluhed_ruler = {
+    A45 = {
+        if = {
+            limit = { exists = yes ai = yes lore_key_heir_d_zuluhed = yes NOT = { lore_key_ruler_d_zuluhed = yes } }
+            set_country_flag = lore_family_scripted_absence
+            exile_heir_as = lore_key_actor_d_zuluhed
+            set_global_flag = lore_key_saved_d_zuluhed
+            clr_country_flag = lore_family_scripted_absence
+        }
+    }
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_zuluhed } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    if = {
+        limit = { A45 = { exists = yes lore_key_ruler_d_zuluhed = yes } }
+        A45 = {
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            exile_ruler_as = { name = lore_key_actor_d_zuluhed }
+            set_global_flag = lore_key_saved_d_zuluhed
+            lore_draenor_fallback_d_nekrosh = yes
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+            lore_key_observe = yes
+        }
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_zuluhed } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_zuluhed }
+            set_ruler = lore_key_actor_d_zuluhed
+        }
+        else = { lore_key_create_d_zuluhed = yes }
+    }
+    set_ruler_flag = lore_character_d_zuluhed
+    set_global_flag = lore_d_zuluhed_introduced
+    set_country_flag = lore_key_served_d_zuluhed
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_b89_d_magtheridon_ruler = {
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_magtheridon } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_magtheridon } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_magtheridon }
+            set_ruler = lore_key_actor_d_magtheridon
+        }
+        else = { lore_key_create_d_magtheridon = yes }
+    }
+    set_ruler_flag = lore_character_d_magtheridon
+    set_global_flag = lore_d_magtheridon_introduced
+    set_country_flag = lore_key_served_d_magtheridon
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_b89_d_kargath_ruler = {
+    A36 = {
+        if = {
+            limit = { exists = yes ai = yes lore_key_heir_d_kargath = yes NOT = { lore_key_ruler_d_kargath = yes } }
+            set_country_flag = lore_family_scripted_absence
+            exile_heir_as = lore_key_actor_d_kargath
+            set_global_flag = lore_key_saved_d_kargath
+            clr_country_flag = lore_family_scripted_absence
+        }
+    }
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_kargath } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    if = {
+        limit = { A36 = { exists = yes lore_key_ruler_d_kargath = yes } }
+        A36 = {
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            exile_ruler_as = { name = lore_key_actor_d_kargath }
+            set_global_flag = lore_key_saved_d_kargath
+            define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+            lore_key_observe = yes
+        }
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_kargath } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_kargath }
+            set_ruler = lore_key_actor_d_kargath
+        }
+        else = { lore_key_create_d_kargath = yes }
+    }
+    set_ruler_flag = lore_character_d_kargath
+    set_global_flag = lore_d_kargath_introduced
+    set_country_flag = lore_key_served_d_kargath
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_b87_d_ruusk_ruler = {
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_ruusk } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_ruusk } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_ruusk }
+            set_ruler = lore_key_actor_d_ruusk
+        }
+        else = { lore_key_create_d_ruusk = yes }
+    }
+    set_ruler_flag = lore_character_d_ruusk
+    set_global_flag = lore_d_ruusk_introduced
+    set_country_flag = lore_key_served_d_ruusk
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_a54_d_ishanah_ruler = {
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_ishanah } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_ishanah } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_ishanah }
+            set_ruler = lore_key_actor_d_ishanah
+        }
+        else = { lore_key_create_d_ishanah = yes }
+    }
+    set_ruler_flag = lore_character_d_ishanah
+    set_global_flag = lore_d_ishanah_introduced
+    set_country_flag = lore_key_served_d_ishanah
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_a54_d_adal_ruler = {
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_adal } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_adal } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_adal }
+            set_ruler = lore_key_actor_d_adal
+        }
+        else = { lore_key_create_d_adal = yes }
+    }
+    set_ruler_flag = lore_character_d_adal
+    set_global_flag = lore_d_adal_introduced
+    set_country_flag = lore_key_served_d_adal
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_ald_d_ishanah_ruler = {
+    A54 = {
+        if = {
+            limit = { exists = yes ai = yes lore_key_heir_d_ishanah = yes NOT = { lore_key_ruler_d_ishanah = yes } }
+            set_country_flag = lore_family_scripted_absence
+            exile_heir_as = lore_key_actor_d_ishanah
+            set_global_flag = lore_key_saved_d_ishanah
+            clr_country_flag = lore_family_scripted_absence
+        }
+    }
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_ishanah } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    if = {
+        limit = { A54 = { exists = yes lore_key_ruler_d_ishanah = yes } }
+        A54 = {
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            exile_ruler_as = { name = lore_key_actor_d_ishanah }
+            set_global_flag = lore_key_saved_d_ishanah
+            lore_draenor_fallback_d_adal = yes
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+            lore_key_observe = yes
+        }
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_ishanah } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_ishanah }
+            set_ruler = lore_key_actor_d_ishanah
+        }
+        else = { lore_key_create_d_ishanah = yes }
+    }
+    set_ruler_flag = lore_character_d_ishanah
+    set_global_flag = lore_d_ishanah_introduced
+    set_country_flag = lore_key_served_d_ishanah
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_a49_d_maulgar_ruler = {
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_maulgar } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_maulgar } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_maulgar }
+            set_ruler = lore_key_actor_d_maulgar
+        }
+        else = { lore_key_create_d_maulgar = yes }
+    }
+    set_ruler_flag = lore_character_d_maulgar
+    set_global_flag = lore_d_maulgar_introduced
+    set_country_flag = lore_key_served_d_maulgar
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_b77_d_shohhazgrash_ruler = {
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_shohhazgrash } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_shohhazgrash } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_shohhazgrash }
+            set_ruler = lore_key_actor_d_shohhazgrash
+        }
+        else = { lore_key_create_d_shohhazgrash = yes }
+    }
+    set_ruler_flag = lore_character_d_shohhazgrash
+    set_global_flag = lore_d_shohhazgrash_introduced
+    set_country_flag = lore_key_served_d_shohhazgrash
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_draenor_initialize_campaign = {
+    if = {
+        limit = { NOT = { has_country_flag = lore_draenor_initialized } }
+        set_country_flag = lore_draenor_initialized
+        if = {
+            limit = { tag = A34 is_date = 600.1.1 NOT = { has_global_flag = lore_d_orbarokh_introduced } }
+            set_global_flag = lore_d_orbarokh_unavailable
+        }
+        if = {
+            limit = { tag = A37 is_date = 617.1.1 NOT = { has_global_flag = lore_d_garm_introduced } }
+            set_global_flag = lore_d_garm_unavailable
+        }
+        if = {
+            limit = { tag = A39 is_date = 592.1.1 NOT = { has_global_flag = lore_d_tagar_introduced } }
+            set_global_flag = lore_d_tagar_unavailable
+        }
+        if = {
+            limit = { tag = A40 is_date = 617.1.1 NOT = { has_global_flag = lore_d_grillok_introduced } }
+            set_global_flag = lore_d_grillok_unavailable
+        }
+        if = {
+            limit = { tag = A41 is_date = 597.1.1 NOT = { has_global_flag = lore_d_orgrim_introduced } }
+            set_global_flag = lore_d_orgrim_unavailable
+        }
+        if = {
+            limit = { tag = A41 is_date = 600.1.1 NOT = { has_global_flag = lore_d_rend_introduced } }
+            set_global_flag = lore_d_rend_unavailable
+        }
+        if = {
+            limit = { tag = A42 is_date = 597.1.1 NOT = { has_global_flag = lore_d_guldan_introduced } }
+            set_global_flag = lore_d_guldan_unavailable
+        }
+        if = {
+            limit = { tag = B88 is_date = 598.1.1 NOT = { has_global_flag = lore_d_feldan_introduced } }
+            set_global_flag = lore_d_feldan_unavailable
+        }
+        if = {
+            limit = { tag = U03 is_date = 560.1.1 NOT = { has_global_flag = lore_d_blackhand_introduced } }
+            set_global_flag = lore_d_blackhand_unavailable
+        }
+        if = {
+            limit = { tag = U03 is_date = 597.1.1 NOT = { has_global_flag = lore_d_orgrim_introduced } }
+            set_global_flag = lore_d_orgrim_unavailable
+        }
+        if = {
+            limit = { tag = A45 is_date = 600.1.1 NOT = { has_global_flag = lore_d_nekrosh_introduced } }
+            set_global_flag = lore_d_nekrosh_unavailable
+        }
+        if = {
+            limit = { tag = A45 is_date = 626.1.1 NOT = { has_global_flag = lore_d_morghor_introduced } }
+            set_global_flag = lore_d_morghor_unavailable
+        }
+        if = {
+            limit = { tag = A45 is_date = 631.1.1 NOT = { has_global_flag = lore_d_zaela_introduced } }
+            set_global_flag = lore_d_zaela_unavailable
+        }
+        if = {
+            limit = { tag = A45 is_date = 633.1.1 NOT = { has_global_flag = lore_d_gorfax_introduced } }
+            set_global_flag = lore_d_gorfax_unavailable
+        }
+        if = {
+            limit = { tag = F48 is_date = 601.1.1 NOT = { has_global_flag = lore_d_zuluhed_introduced } }
+            set_global_flag = lore_d_zuluhed_unavailable
+        }
+        if = {
+            limit = { tag = B89 is_date = 605.1.1 NOT = { has_global_flag = lore_d_magtheridon_introduced } }
+            set_global_flag = lore_d_magtheridon_unavailable
+        }
+        if = {
+            limit = { tag = B89 is_date = 622.1.1 NOT = { has_global_flag = lore_d_kargath_introduced } }
+            set_global_flag = lore_d_kargath_unavailable
+        }
+        if = {
+            limit = { tag = B87 is_date = 626.1.1 NOT = { has_global_flag = lore_d_ruusk_introduced } }
+            set_global_flag = lore_d_ruusk_unavailable
+        }
+        if = {
+            limit = { tag = A54 is_date = 592.1.1 NOT = { has_global_flag = lore_d_ishanah_introduced } }
+            set_global_flag = lore_d_ishanah_unavailable
+        }
+        if = {
+            limit = { tag = A54 is_date = 625.1.1 NOT = { has_global_flag = lore_d_adal_introduced } }
+            set_global_flag = lore_d_adal_unavailable
+        }
+        if = {
+            limit = { tag = ALD is_date = 625.1.1 NOT = { has_global_flag = lore_d_ishanah_introduced } }
+            set_global_flag = lore_d_ishanah_unavailable
+        }
+        if = {
+            limit = { tag = A49 is_date = 600.1.1 NOT = { has_global_flag = lore_d_maulgar_introduced } }
+            set_global_flag = lore_d_maulgar_unavailable
+        }
+        if = {
+            limit = { tag = B77 is_date = 590.1.1 NOT = { has_global_flag = lore_d_shohhazgrash_introduced } }
+            set_global_flag = lore_d_shohhazgrash_unavailable
+        }
+        if = { limit = { tag = A42 is_date = 600.1.1 NOT = { has_global_flag = lore_d_stormreaver_council_introduced } } set_global_flag = lore_d_stormreaver_council_unavailable }
+        if = { limit = { tag = A43 is_date = 632.1.1 NOT = { has_global_flag = lore_d_twilight_council_introduced } } set_global_flag = lore_d_twilight_council_unavailable }
+    }
+}
+
+lore_draenor_maintain = {
+    lore_draenor_initialize_campaign = yes
+    if = {
+        limit = { lore_key_eligible_a34_d_orbarokh_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_a34_d_orbarokh_ruler
+        country_event = { id = wwu_lore_draenor.1 }
+    }
+    if = {
+        limit = { lore_key_eligible_a37_d_garm_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_a37_d_garm_ruler
+        country_event = { id = wwu_lore_draenor.2 }
+    }
+    if = {
+        limit = { lore_key_eligible_a39_d_tagar_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_a39_d_tagar_ruler
+        country_event = { id = wwu_lore_draenor.3 }
+    }
+    if = {
+        limit = { lore_key_eligible_a40_d_grillok_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_a40_d_grillok_ruler
+        country_event = { id = wwu_lore_draenor.4 }
+    }
+    if = {
+        limit = { lore_key_eligible_a41_d_orgrim_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_a41_d_orgrim_ruler
+        country_event = { id = wwu_lore_draenor.5 }
+    }
+    if = {
+        limit = { lore_key_eligible_a41_d_rend_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_a41_d_rend_ruler
+        country_event = { id = wwu_lore_draenor.6 }
+    }
+    if = {
+        limit = { lore_key_eligible_a42_d_guldan_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_a42_d_guldan_ruler
+        country_event = { id = wwu_lore_draenor.7 }
+    }
+    if = {
+        limit = { lore_key_eligible_b88_d_feldan_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_b88_d_feldan_ruler
+        country_event = { id = wwu_lore_draenor.8 }
+    }
+    if = {
+        limit = { lore_key_eligible_u03_d_blackhand_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_u03_d_blackhand_ruler
+        country_event = { id = wwu_lore_draenor.9 }
+    }
+    if = {
+        limit = { lore_key_eligible_u03_d_orgrim_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_u03_d_orgrim_ruler
+        country_event = { id = wwu_lore_draenor.10 }
+    }
+    if = {
+        limit = { lore_key_eligible_a45_d_nekrosh_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_a45_d_nekrosh_ruler
+        country_event = { id = wwu_lore_draenor.11 }
+    }
+    if = {
+        limit = { lore_key_eligible_a45_d_morghor_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_a45_d_morghor_ruler
+        country_event = { id = wwu_lore_draenor.12 }
+    }
+    if = {
+        limit = { lore_key_eligible_a45_d_zaela_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_a45_d_zaela_ruler
+        country_event = { id = wwu_lore_draenor.13 }
+    }
+    if = {
+        limit = { lore_key_eligible_a45_d_gorfax_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_a45_d_gorfax_ruler
+        country_event = { id = wwu_lore_draenor.14 }
+    }
+    if = {
+        limit = { lore_key_eligible_f48_d_zuluhed_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_f48_d_zuluhed_ruler
+        country_event = { id = wwu_lore_draenor.15 }
+    }
+    if = {
+        limit = { lore_key_eligible_b89_d_magtheridon_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_b89_d_magtheridon_ruler
+        country_event = { id = wwu_lore_draenor.16 }
+    }
+    if = {
+        limit = { lore_key_eligible_b89_d_kargath_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_b89_d_kargath_ruler
+        country_event = { id = wwu_lore_draenor.17 }
+    }
+    if = {
+        limit = { lore_key_eligible_b87_d_ruusk_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_b87_d_ruusk_ruler
+        country_event = { id = wwu_lore_draenor.18 }
+    }
+    if = {
+        limit = { lore_key_eligible_a54_d_ishanah_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_a54_d_ishanah_ruler
+        country_event = { id = wwu_lore_draenor.19 }
+    }
+    if = {
+        limit = { lore_key_eligible_a54_d_adal_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_a54_d_adal_ruler
+        country_event = { id = wwu_lore_draenor.20 }
+    }
+    if = {
+        limit = { lore_key_eligible_ald_d_ishanah_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_ald_d_ishanah_ruler
+        country_event = { id = wwu_lore_draenor.21 }
+    }
+    if = {
+        limit = { lore_key_eligible_a49_d_maulgar_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_a49_d_maulgar_ruler
+        country_event = { id = wwu_lore_draenor.22 }
+    }
+    if = {
+        limit = { lore_key_eligible_b77_d_shohhazgrash_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } }
+        set_country_flag = lore_key_proposal_pending
+        set_country_flag = lore_key_pending_b77_d_shohhazgrash_ruler
+        country_event = { id = wwu_lore_draenor.23 }
+    }
+    if = { limit = { lore_key_eligible_a42_d_stormreaver_council_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } } set_country_flag = lore_key_proposal_pending set_country_flag = lore_key_pending_a42_d_stormreaver_council_ruler country_event = { id = wwu_lore_draenor.24 } }
+    if = { limit = { lore_key_eligible_a43_d_twilight_council_ruler = yes NOT = { has_country_flag = lore_key_proposal_pending } } set_country_flag = lore_key_proposal_pending set_country_flag = lore_key_pending_a43_d_twilight_council_ruler country_event = { id = wwu_lore_draenor.25 } }
+}
+
+lore_draenor_fallback_d_adal = {
+    if = {
+        limit = {
+            NOT = { has_global_flag = lore_d_adal_dead }
+            OR = { NOT = { has_global_flag = lore_d_adal_unavailable } has_global_flag = lore_key_saved_d_adal }
+            NOT = { any_country = { exists = yes OR = { lore_key_ruler_d_adal = yes lore_key_heir_d_adal = yes } } }
+        }
+        if = { limit = { has_global_flag = lore_key_saved_d_adal } set_ruler = lore_key_actor_d_adal }
+        else = { lore_key_create_d_adal = yes }
+    }
+    else = { define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 } }
+}
+
+lore_draenor_fallback_d_feldan = {
+    if = {
+        limit = {
+            NOT = { has_global_flag = lore_d_feldan_dead }
+            OR = { NOT = { has_global_flag = lore_d_feldan_unavailable } has_global_flag = lore_key_saved_d_feldan }
+            NOT = { any_country = { exists = yes OR = { lore_key_ruler_d_feldan = yes lore_key_heir_d_feldan = yes } } }
+        }
+        if = { limit = { has_global_flag = lore_key_saved_d_feldan } set_ruler = lore_key_actor_d_feldan }
+        else = { lore_key_create_d_feldan = yes }
+    }
+    else = { define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 } }
+}
+
+lore_draenor_fallback_d_ishanah = {
+    if = {
+        limit = {
+            NOT = { has_global_flag = lore_d_ishanah_dead }
+            OR = { NOT = { has_global_flag = lore_d_ishanah_unavailable } has_global_flag = lore_key_saved_d_ishanah }
+            NOT = { any_country = { exists = yes OR = { lore_key_ruler_d_ishanah = yes lore_key_heir_d_ishanah = yes } } }
+        }
+        if = { limit = { has_global_flag = lore_key_saved_d_ishanah } set_ruler = lore_key_actor_d_ishanah }
+        else = { lore_key_create_d_ishanah = yes }
+    }
+    else = { define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 } }
+}
+
+lore_draenor_fallback_d_nekrosh = {
+    if = {
+        limit = {
+            NOT = { has_global_flag = lore_d_nekrosh_dead }
+            OR = { NOT = { has_global_flag = lore_d_nekrosh_unavailable } has_global_flag = lore_key_saved_d_nekrosh }
+            NOT = { any_country = { exists = yes OR = { lore_key_ruler_d_nekrosh = yes lore_key_heir_d_nekrosh = yes } } }
+        }
+        if = { limit = { has_global_flag = lore_key_saved_d_nekrosh } set_ruler = lore_key_actor_d_nekrosh }
+        else = { lore_key_create_d_nekrosh = yes }
+    }
+    else = { define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 } }
+}
+
+lore_draenor_fallback_d_orgrim = {
+    if = {
+        limit = {
+            NOT = { has_global_flag = lore_d_orgrim_dead }
+            OR = { NOT = { has_global_flag = lore_d_orgrim_unavailable } has_global_flag = lore_key_saved_d_orgrim }
+            NOT = { any_country = { exists = yes OR = { lore_key_ruler_d_orgrim = yes lore_key_heir_d_orgrim = yes } } }
+        }
+        if = { limit = { has_global_flag = lore_key_saved_d_orgrim } set_ruler = lore_key_actor_d_orgrim }
+        else = { lore_key_create_d_orgrim = yes }
+    }
+    else = { define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 } }
+}
+
+lore_draenor_fallback_d_rend = {
+    if = {
+        limit = {
+            NOT = { has_global_flag = lore_d_rend_dead }
+            OR = { NOT = { has_global_flag = lore_d_rend_unavailable } has_global_flag = lore_key_saved_d_rend }
+            NOT = { any_country = { exists = yes OR = { lore_key_ruler_d_rend = yes lore_key_heir_d_rend = yes } } }
+        }
+        if = { limit = { has_global_flag = lore_key_saved_d_rend } set_ruler = lore_key_actor_d_rend }
+        else = { lore_key_create_d_rend = yes }
+    }
+    else = { define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 } }
+}
+
+lore_draenor_seat_u03_d_blackhand = {
+    if = {
+        limit = { lore_draenor_can_seat_u03_d_blackhand = yes OR = { NOT = { lore_key_ruler_d_blackhand = yes } A41 = { exists = yes ai = yes lore_key_ruler_d_blackhand = yes } } }
+        A41 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_heir_d_blackhand = yes NOT = { lore_key_ruler_d_blackhand = yes } }
+                set_country_flag = lore_family_scripted_absence
+                exile_heir_as = lore_key_actor_d_blackhand
+                set_global_flag = lore_key_saved_d_blackhand
+                clr_country_flag = lore_family_scripted_absence
+            }
+        }
+        lore_key_observe = yes
+        set_country_flag = lore_family_scripted_absence
+        set_country_flag = lore_family_update_in_progress
+        set_country_flag = skip_next_succession_event
+        if = {
+            limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_blackhand } }
+            exile_heir_as = lore_key_sheltered_heir_@ROOT
+            set_country_flag = lore_key_heir_sheltered
+        }
+        A41 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_ruler_d_blackhand = yes }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                exile_ruler_as = { name = lore_key_actor_d_blackhand }
+                set_global_flag = lore_key_saved_d_blackhand
+                lore_draenor_fallback_d_orgrim = yes
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+                lore_key_observe = yes
+            }
+        }
+        exile_ruler_as = { name = lore_key_retired_@ROOT }
+        if = {
+            limit = { NOT = { has_ruler_flag = lore_character_d_blackhand } }
+            if = { limit = { has_global_flag = lore_key_saved_d_blackhand } set_ruler = lore_key_actor_d_blackhand }
+            else = { lore_key_create_d_blackhand = yes }
+        }
+        set_ruler_flag = lore_character_d_blackhand
+        set_global_flag = lore_d_blackhand_introduced
+        set_country_flag = lore_key_served_d_blackhand
+        if = {
+            limit = { has_country_flag = lore_key_heir_sheltered }
+            set_heir = lore_key_sheltered_heir_@ROOT
+            clr_country_flag = lore_key_heir_sheltered
+        }
+        clr_country_flag = skip_next_succession_event
+        clr_country_flag = lore_family_update_in_progress
+        clr_country_flag = lore_family_scripted_absence
+        lore_key_observe = yes
+    }
+}
+
+lore_draenor_seat_a41_d_orgrim = {
+    if = {
+        limit = { lore_draenor_can_seat_a41_d_orgrim = yes OR = { NOT = { lore_key_ruler_d_orgrim = yes } U03 = { exists = yes ai = yes lore_key_ruler_d_orgrim = yes } } }
+        U03 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_heir_d_orgrim = yes NOT = { lore_key_ruler_d_orgrim = yes } }
+                set_country_flag = lore_family_scripted_absence
+                exile_heir_as = lore_key_actor_d_orgrim
+                set_global_flag = lore_key_saved_d_orgrim
+                clr_country_flag = lore_family_scripted_absence
+            }
+        }
+        lore_key_observe = yes
+        set_country_flag = lore_family_scripted_absence
+        set_country_flag = lore_family_update_in_progress
+        set_country_flag = skip_next_succession_event
+        if = {
+            limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_orgrim } }
+            exile_heir_as = lore_key_sheltered_heir_@ROOT
+            set_country_flag = lore_key_heir_sheltered
+        }
+        U03 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_ruler_d_orgrim = yes }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                exile_ruler_as = { name = lore_key_actor_d_orgrim }
+                set_global_flag = lore_key_saved_d_orgrim
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+                lore_key_observe = yes
+            }
+        }
+        exile_ruler_as = { name = lore_key_retired_@ROOT }
+        if = {
+            limit = { NOT = { has_ruler_flag = lore_character_d_orgrim } }
+            if = { limit = { has_global_flag = lore_key_saved_d_orgrim } set_ruler = lore_key_actor_d_orgrim }
+            else = { lore_key_create_d_orgrim = yes }
+        }
+        set_ruler_flag = lore_character_d_orgrim
+        set_global_flag = lore_d_orgrim_introduced
+        set_country_flag = lore_key_served_d_orgrim
+        if = {
+            limit = { has_country_flag = lore_key_heir_sheltered }
+            set_heir = lore_key_sheltered_heir_@ROOT
+            clr_country_flag = lore_key_heir_sheltered
+        }
+        clr_country_flag = skip_next_succession_event
+        clr_country_flag = lore_family_update_in_progress
+        clr_country_flag = lore_family_scripted_absence
+        lore_key_observe = yes
+    }
+}
+
+lore_draenor_seat_b88_d_guldan = {
+    if = {
+        limit = { lore_draenor_can_seat_b88_d_guldan = yes OR = { NOT = { lore_key_ruler_d_guldan = yes } A42 = { exists = yes ai = yes lore_key_ruler_d_guldan = yes } } }
+        A42 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_heir_d_guldan = yes NOT = { lore_key_ruler_d_guldan = yes } }
+                set_country_flag = lore_family_scripted_absence
+                exile_heir_as = lore_key_actor_d_guldan
+                set_global_flag = lore_key_saved_d_guldan
+                clr_country_flag = lore_family_scripted_absence
+            }
+        }
+        lore_key_observe = yes
+        set_country_flag = lore_family_scripted_absence
+        set_country_flag = lore_family_update_in_progress
+        set_country_flag = skip_next_succession_event
+        if = {
+            limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_guldan } }
+            exile_heir_as = lore_key_sheltered_heir_@ROOT
+            set_country_flag = lore_key_heir_sheltered
+        }
+        A42 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_ruler_d_guldan = yes }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                exile_ruler_as = { name = lore_key_actor_d_guldan }
+                set_global_flag = lore_key_saved_d_guldan
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+                lore_key_observe = yes
+            }
+        }
+        exile_ruler_as = { name = lore_key_retired_@ROOT }
+        if = {
+            limit = { NOT = { has_ruler_flag = lore_character_d_guldan } }
+            if = { limit = { has_global_flag = lore_key_saved_d_guldan } set_ruler = lore_key_actor_d_guldan }
+            else = { lore_key_create_d_guldan = yes }
+        }
+        set_ruler_flag = lore_character_d_guldan
+        set_global_flag = lore_d_guldan_introduced
+        set_country_flag = lore_key_served_d_guldan
+        if = {
+            limit = { has_country_flag = lore_key_heir_sheltered }
+            set_heir = lore_key_sheltered_heir_@ROOT
+            clr_country_flag = lore_key_heir_sheltered
+        }
+        clr_country_flag = skip_next_succession_event
+        clr_country_flag = lore_family_update_in_progress
+        clr_country_flag = lore_family_scripted_absence
+        lore_key_observe = yes
+    }
+}
+
+lore_draenor_seat_a42_d_guldan = {
+    if = {
+        limit = { lore_draenor_can_seat_a42_d_guldan = yes OR = { NOT = { lore_key_ruler_d_guldan = yes } B88 = { exists = yes ai = yes lore_key_ruler_d_guldan = yes } } }
+        B88 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_heir_d_guldan = yes NOT = { lore_key_ruler_d_guldan = yes } }
+                set_country_flag = lore_family_scripted_absence
+                exile_heir_as = lore_key_actor_d_guldan
+                set_global_flag = lore_key_saved_d_guldan
+                clr_country_flag = lore_family_scripted_absence
+            }
+        }
+        lore_key_observe = yes
+        set_country_flag = lore_family_scripted_absence
+        set_country_flag = lore_family_update_in_progress
+        set_country_flag = skip_next_succession_event
+        if = {
+            limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_guldan } }
+            exile_heir_as = lore_key_sheltered_heir_@ROOT
+            set_country_flag = lore_key_heir_sheltered
+        }
+        B88 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_ruler_d_guldan = yes }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                exile_ruler_as = { name = lore_key_actor_d_guldan }
+                set_global_flag = lore_key_saved_d_guldan
+                lore_draenor_fallback_d_feldan = yes
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+                lore_key_observe = yes
+            }
+        }
+        exile_ruler_as = { name = lore_key_retired_@ROOT }
+        if = {
+            limit = { NOT = { has_ruler_flag = lore_character_d_guldan } }
+            if = { limit = { has_global_flag = lore_key_saved_d_guldan } set_ruler = lore_key_actor_d_guldan }
+            else = { lore_key_create_d_guldan = yes }
+        }
+        set_ruler_flag = lore_character_d_guldan
+        set_global_flag = lore_d_guldan_introduced
+        set_country_flag = lore_key_served_d_guldan
+        if = {
+            limit = { has_country_flag = lore_key_heir_sheltered }
+            set_heir = lore_key_sheltered_heir_@ROOT
+            clr_country_flag = lore_key_heir_sheltered
+        }
+        clr_country_flag = skip_next_succession_event
+        clr_country_flag = lore_family_update_in_progress
+        clr_country_flag = lore_family_scripted_absence
+        lore_key_observe = yes
+    }
+}
+
+lore_draenor_seat_a34_d_terongor = {
+    if = {
+        limit = { lore_draenor_can_seat_a34_d_terongor = yes NOT = { lore_key_ruler_d_terongor = yes } }
+        lore_key_observe = yes
+        set_country_flag = lore_family_scripted_absence
+        set_country_flag = lore_family_update_in_progress
+        set_country_flag = skip_next_succession_event
+        if = {
+            limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_terongor } }
+            exile_heir_as = lore_key_sheltered_heir_@ROOT
+            set_country_flag = lore_key_heir_sheltered
+        }
+        exile_ruler_as = { name = lore_key_retired_@ROOT }
+        if = {
+            limit = { NOT = { has_ruler_flag = lore_character_d_terongor } }
+            if = { limit = { has_global_flag = lore_key_saved_d_terongor } set_ruler = lore_key_actor_d_terongor }
+            else = { lore_key_create_d_terongor = yes }
+        }
+        set_ruler_flag = lore_character_d_terongor
+        set_global_flag = lore_d_terongor_introduced
+        set_country_flag = lore_key_served_d_terongor
+        if = {
+            limit = { has_country_flag = lore_key_heir_sheltered }
+            set_heir = lore_key_sheltered_heir_@ROOT
+            clr_country_flag = lore_key_heir_sheltered
+        }
+        clr_country_flag = skip_next_succession_event
+        clr_country_flag = lore_family_update_in_progress
+        clr_country_flag = lore_family_scripted_absence
+        lore_key_observe = yes
+    }
+}
+
+lore_draenor_seat_b87_d_illidan = {
+    if = {
+        limit = { lore_draenor_can_seat_b87_d_illidan = yes NOT = { lore_key_ruler_d_illidan = yes } }
+        lore_key_observe = yes
+        set_country_flag = lore_family_scripted_absence
+        set_country_flag = lore_family_update_in_progress
+        set_country_flag = skip_next_succession_event
+        if = {
+            limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_illidan } }
+            exile_heir_as = lore_key_sheltered_heir_@ROOT
+            set_country_flag = lore_key_heir_sheltered
+        }
+        exile_ruler_as = { name = lore_key_retired_@ROOT }
+        if = {
+            limit = { NOT = { has_ruler_flag = lore_character_d_illidan } }
+            if = { limit = { has_global_flag = lore_key_saved_d_illidan } set_ruler = lore_key_actor_d_illidan }
+            else = { lore_key_create_d_illidan = yes }
+        }
+        set_ruler_flag = lore_character_d_illidan
+        set_global_flag = lore_d_illidan_introduced
+        set_country_flag = lore_key_served_d_illidan
+        if = {
+            limit = { has_country_flag = lore_key_heir_sheltered }
+            set_heir = lore_key_sheltered_heir_@ROOT
+            clr_country_flag = lore_key_heir_sheltered
+        }
+        clr_country_flag = skip_next_succession_event
+        clr_country_flag = lore_family_update_in_progress
+        clr_country_flag = lore_family_scripted_absence
+        lore_key_observe = yes
+    }
+}
+
+lore_draenor_seat_b89_d_magtheridon = {
+    if = {
+        limit = { lore_draenor_can_seat_b89_d_magtheridon = yes NOT = { lore_key_ruler_d_magtheridon = yes } }
+        lore_key_observe = yes
+        set_country_flag = lore_family_scripted_absence
+        set_country_flag = lore_family_update_in_progress
+        set_country_flag = skip_next_succession_event
+        if = {
+            limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_magtheridon } }
+            exile_heir_as = lore_key_sheltered_heir_@ROOT
+            set_country_flag = lore_key_heir_sheltered
+        }
+        exile_ruler_as = { name = lore_key_retired_@ROOT }
+        if = {
+            limit = { NOT = { has_ruler_flag = lore_character_d_magtheridon } }
+            if = { limit = { has_global_flag = lore_key_saved_d_magtheridon } set_ruler = lore_key_actor_d_magtheridon }
+            else = { lore_key_create_d_magtheridon = yes }
+        }
+        set_ruler_flag = lore_character_d_magtheridon
+        set_global_flag = lore_d_magtheridon_introduced
+        set_country_flag = lore_key_served_d_magtheridon
+        if = {
+            limit = { has_country_flag = lore_key_heir_sheltered }
+            set_heir = lore_key_sheltered_heir_@ROOT
+            clr_country_flag = lore_key_heir_sheltered
+        }
+        clr_country_flag = skip_next_succession_event
+        clr_country_flag = lore_family_update_in_progress
+        clr_country_flag = lore_family_scripted_absence
+        lore_key_observe = yes
+    }
+}
+
+lore_draenor_seat_a43_d_chogall = {
+    if = {
+        limit = { lore_draenor_can_seat_a43_d_chogall = yes NOT = { lore_key_ruler_d_chogall = yes } }
+        lore_key_observe = yes
+        set_country_flag = lore_family_scripted_absence
+        set_country_flag = lore_family_update_in_progress
+        set_country_flag = skip_next_succession_event
+        if = {
+            limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_chogall } }
+            exile_heir_as = lore_key_sheltered_heir_@ROOT
+            set_country_flag = lore_key_heir_sheltered
+        }
+        exile_ruler_as = { name = lore_key_retired_@ROOT }
+        if = {
+            limit = { NOT = { has_ruler_flag = lore_character_d_chogall } }
+            if = { limit = { has_global_flag = lore_key_saved_d_chogall } set_ruler = lore_key_actor_d_chogall }
+            else = { lore_key_create_d_chogall = yes }
+        }
+        set_ruler_flag = lore_character_d_chogall
+        set_global_flag = lore_d_chogall_introduced
+        set_country_flag = lore_key_served_d_chogall
+        if = {
+            limit = { has_country_flag = lore_key_heir_sheltered }
+            set_heir = lore_key_sheltered_heir_@ROOT
+            clr_country_flag = lore_key_heir_sheltered
+        }
+        clr_country_flag = skip_next_succession_event
+        clr_country_flag = lore_family_update_in_progress
+        clr_country_flag = lore_family_scripted_absence
+        lore_key_observe = yes
+    }
+}
+
+lore_draenor_seat_a56_k_velen = {
+    if = {
+        limit = { lore_draenor_can_seat_a56_k_velen = yes OR = { NOT = { lore_key_ruler_k_velen = yes } A54 = { exists = yes ai = yes lore_key_ruler_k_velen = yes } } }
+        A54 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_heir_k_velen = yes NOT = { lore_key_ruler_k_velen = yes } }
+                set_country_flag = lore_family_scripted_absence
+                exile_heir_as = lore_key_actor_k_velen
+                set_global_flag = lore_key_saved_k_velen
+                clr_country_flag = lore_family_scripted_absence
+            }
+        }
+        lore_key_observe = yes
+        set_country_flag = lore_family_scripted_absence
+        set_country_flag = lore_family_update_in_progress
+        set_country_flag = skip_next_succession_event
+        if = {
+            limit = { has_heir = yes NOT = { has_heir_flag = lore_character_k_velen } }
+            exile_heir_as = lore_key_sheltered_heir_@ROOT
+            set_country_flag = lore_key_heir_sheltered
+        }
+        A54 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_ruler_k_velen = yes }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                exile_ruler_as = { name = lore_key_actor_k_velen }
+                set_global_flag = lore_key_saved_k_velen
+                lore_draenor_fallback_d_ishanah = yes
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+                lore_key_observe = yes
+            }
+        }
+        exile_ruler_as = { name = lore_key_retired_@ROOT }
+        if = {
+            limit = { NOT = { has_ruler_flag = lore_character_k_velen } }
+            if = { limit = { has_global_flag = lore_key_saved_k_velen } set_ruler = lore_key_actor_k_velen }
+            else = { lore_key_create_k_velen = yes }
+        }
+        set_ruler_flag = lore_character_k_velen
+        set_global_flag = lore_k_velen_introduced
+        set_country_flag = lore_key_served_k_velen
+        if = {
+            limit = { has_country_flag = lore_key_heir_sheltered }
+            set_heir = lore_key_sheltered_heir_@ROOT
+            clr_country_flag = lore_key_heir_sheltered
+        }
+        clr_country_flag = skip_next_succession_event
+        clr_country_flag = lore_family_update_in_progress
+        clr_country_flag = lore_family_scripted_absence
+        lore_key_observe = yes
+    }
+}
+
+lore_draenor_seat_p98_d_rend = {
+    if = {
+        limit = { lore_draenor_can_seat_p98_d_rend = yes OR = { NOT = { lore_key_ruler_d_rend = yes } A41 = { exists = yes ai = yes lore_key_ruler_d_rend = yes } } }
+        A41 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_heir_d_rend = yes NOT = { lore_key_ruler_d_rend = yes } }
+                set_country_flag = lore_family_scripted_absence
+                exile_heir_as = lore_key_actor_d_rend
+                set_global_flag = lore_key_saved_d_rend
+                clr_country_flag = lore_family_scripted_absence
+            }
+        }
+        lore_key_observe = yes
+        set_country_flag = lore_family_scripted_absence
+        set_country_flag = lore_family_update_in_progress
+        set_country_flag = skip_next_succession_event
+        if = {
+            limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_rend } }
+            exile_heir_as = lore_key_sheltered_heir_@ROOT
+            set_country_flag = lore_key_heir_sheltered
+        }
+        A41 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_ruler_d_rend = yes }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                exile_ruler_as = { name = lore_key_actor_d_rend }
+                set_global_flag = lore_key_saved_d_rend
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+                lore_key_observe = yes
+            }
+        }
+        exile_ruler_as = { name = lore_key_retired_@ROOT }
+        if = {
+            limit = { NOT = { has_ruler_flag = lore_character_d_rend } }
+            if = { limit = { has_global_flag = lore_key_saved_d_rend } set_ruler = lore_key_actor_d_rend }
+            else = { lore_key_create_d_rend = yes }
+        }
+        set_ruler_flag = lore_character_d_rend
+        set_global_flag = lore_d_rend_introduced
+        set_country_flag = lore_key_served_d_rend
+        if = {
+            limit = { has_country_flag = lore_key_heir_sheltered }
+            set_heir = lore_key_sheltered_heir_@ROOT
+            clr_country_flag = lore_key_heir_sheltered
+        }
+        clr_country_flag = skip_next_succession_event
+        clr_country_flag = lore_family_update_in_progress
+        clr_country_flag = lore_family_scripted_absence
+        lore_key_observe = yes
+    }
+}
+
+lore_draenor_seat_a45_d_zuluhed = {
+    if = {
+        limit = { lore_draenor_can_seat_a45_d_zuluhed = yes OR = { NOT = { lore_key_ruler_d_zuluhed = yes } F48 = { exists = yes ai = yes lore_key_ruler_d_zuluhed = yes } } }
+        F48 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_heir_d_zuluhed = yes NOT = { lore_key_ruler_d_zuluhed = yes } }
+                set_country_flag = lore_family_scripted_absence
+                exile_heir_as = lore_key_actor_d_zuluhed
+                set_global_flag = lore_key_saved_d_zuluhed
+                clr_country_flag = lore_family_scripted_absence
+            }
+        }
+        lore_key_observe = yes
+        set_country_flag = lore_family_scripted_absence
+        set_country_flag = lore_family_update_in_progress
+        set_country_flag = skip_next_succession_event
+        if = {
+            limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_zuluhed } }
+            exile_heir_as = lore_key_sheltered_heir_@ROOT
+            set_country_flag = lore_key_heir_sheltered
+        }
+        F48 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_ruler_d_zuluhed = yes }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                exile_ruler_as = { name = lore_key_actor_d_zuluhed }
+                set_global_flag = lore_key_saved_d_zuluhed
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+                lore_key_observe = yes
+            }
+        }
+        exile_ruler_as = { name = lore_key_retired_@ROOT }
+        if = {
+            limit = { NOT = { has_ruler_flag = lore_character_d_zuluhed } }
+            if = { limit = { has_global_flag = lore_key_saved_d_zuluhed } set_ruler = lore_key_actor_d_zuluhed }
+            else = { lore_key_create_d_zuluhed = yes }
+        }
+        set_ruler_flag = lore_character_d_zuluhed
+        set_global_flag = lore_d_zuluhed_introduced
+        set_country_flag = lore_key_served_d_zuluhed
+        if = {
+            limit = { has_country_flag = lore_key_heir_sheltered }
+            set_heir = lore_key_sheltered_heir_@ROOT
+            clr_country_flag = lore_key_heir_sheltered
+        }
+        clr_country_flag = skip_next_succession_event
+        clr_country_flag = lore_family_update_in_progress
+        clr_country_flag = lore_family_scripted_absence
+        lore_key_observe = yes
+    }
+}
+
+lore_draenor_seat_ald_d_ishanah = {
+    if = {
+        limit = { lore_draenor_can_seat_ald_d_ishanah = yes OR = { NOT = { lore_key_ruler_d_ishanah = yes } A54 = { exists = yes ai = yes lore_key_ruler_d_ishanah = yes } } }
+        A54 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_heir_d_ishanah = yes NOT = { lore_key_ruler_d_ishanah = yes } }
+                set_country_flag = lore_family_scripted_absence
+                exile_heir_as = lore_key_actor_d_ishanah
+                set_global_flag = lore_key_saved_d_ishanah
+                clr_country_flag = lore_family_scripted_absence
+            }
+        }
+        lore_key_observe = yes
+        set_country_flag = lore_family_scripted_absence
+        set_country_flag = lore_family_update_in_progress
+        set_country_flag = skip_next_succession_event
+        if = {
+            limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_ishanah } }
+            exile_heir_as = lore_key_sheltered_heir_@ROOT
+            set_country_flag = lore_key_heir_sheltered
+        }
+        A54 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_ruler_d_ishanah = yes }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                exile_ruler_as = { name = lore_key_actor_d_ishanah }
+                set_global_flag = lore_key_saved_d_ishanah
+                lore_draenor_fallback_d_adal = yes
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+                lore_key_observe = yes
+            }
+        }
+        exile_ruler_as = { name = lore_key_retired_@ROOT }
+        if = {
+            limit = { NOT = { has_ruler_flag = lore_character_d_ishanah } }
+            if = { limit = { has_global_flag = lore_key_saved_d_ishanah } set_ruler = lore_key_actor_d_ishanah }
+            else = { lore_key_create_d_ishanah = yes }
+        }
+        set_ruler_flag = lore_character_d_ishanah
+        set_global_flag = lore_d_ishanah_introduced
+        set_country_flag = lore_key_served_d_ishanah
+        if = {
+            limit = { has_country_flag = lore_key_heir_sheltered }
+            set_heir = lore_key_sheltered_heir_@ROOT
+            clr_country_flag = lore_key_heir_sheltered
+        }
+        clr_country_flag = skip_next_succession_event
+        clr_country_flag = lore_family_update_in_progress
+        clr_country_flag = lore_family_scripted_absence
+        lore_key_observe = yes
+    }
+}
+
+lore_draenor_seat_scr_d_vorenthal = {
+    if = {
+        limit = { lore_draenor_can_seat_scr_d_vorenthal = yes NOT = { lore_key_ruler_d_vorenthal = yes } }
+        lore_key_observe = yes
+        set_country_flag = lore_family_scripted_absence
+        set_country_flag = lore_family_update_in_progress
+        set_country_flag = skip_next_succession_event
+        if = {
+            limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_vorenthal } }
+            exile_heir_as = lore_key_sheltered_heir_@ROOT
+            set_country_flag = lore_key_heir_sheltered
+        }
+        exile_ruler_as = { name = lore_key_retired_@ROOT }
+        if = {
+            limit = { NOT = { has_ruler_flag = lore_character_d_vorenthal } }
+            if = { limit = { has_global_flag = lore_key_saved_d_vorenthal } set_ruler = lore_key_actor_d_vorenthal }
+            else = { lore_key_create_d_vorenthal = yes }
+        }
+        set_ruler_flag = lore_character_d_vorenthal
+        set_global_flag = lore_d_vorenthal_introduced
+        set_country_flag = lore_key_served_d_vorenthal
+        if = {
+            limit = { has_country_flag = lore_key_heir_sheltered }
+            set_heir = lore_key_sheltered_heir_@ROOT
+            clr_country_flag = lore_key_heir_sheltered
+        }
+        clr_country_flag = skip_next_succession_event
+        clr_country_flag = lore_family_update_in_progress
+        clr_country_flag = lore_family_scripted_absence
+        lore_key_observe = yes
+    }
+}
+
+lore_draenor_seat_a35_k_grommash = {
+    if = {
+        limit = { lore_draenor_can_seat_a35_k_grommash = yes NOT = { lore_key_ruler_k_grommash = yes } }
+        lore_key_observe = yes
+        set_country_flag = lore_family_scripted_absence
+        set_country_flag = lore_family_update_in_progress
+        set_country_flag = skip_next_succession_event
+        if = {
+            limit = { has_heir = yes NOT = { has_heir_flag = lore_character_k_grommash } }
+            exile_heir_as = lore_key_sheltered_heir_@ROOT
+            set_country_flag = lore_key_heir_sheltered
+        }
+        exile_ruler_as = { name = lore_key_retired_@ROOT }
+        if = {
+            limit = { NOT = { has_ruler_flag = lore_character_k_grommash } }
+            if = { limit = { has_global_flag = lore_key_saved_k_grommash } set_ruler = lore_key_actor_k_grommash }
+            else = { lore_key_create_k_grommash = yes }
+        }
+        set_ruler_flag = lore_character_k_grommash
+        set_global_flag = lore_k_grommash_introduced
+        set_country_flag = lore_key_served_k_grommash
+        if = {
+            limit = { has_country_flag = lore_key_heir_sheltered }
+            set_heir = lore_key_sheltered_heir_@ROOT
+            clr_country_flag = lore_key_heir_sheltered
+        }
+        clr_country_flag = skip_next_succession_event
+        clr_country_flag = lore_family_update_in_progress
+        clr_country_flag = lore_family_scripted_absence
+        lore_key_observe = yes
+    }
+}
+
+lore_draenor_seat_b89_d_kargath = {
+    if = {
+        limit = { lore_draenor_can_seat_b89_d_kargath = yes OR = { NOT = { lore_key_ruler_d_kargath = yes } A36 = { exists = yes ai = yes lore_key_ruler_d_kargath = yes } } }
+        A36 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_heir_d_kargath = yes NOT = { lore_key_ruler_d_kargath = yes } }
+                set_country_flag = lore_family_scripted_absence
+                exile_heir_as = lore_key_actor_d_kargath
+                set_global_flag = lore_key_saved_d_kargath
+                clr_country_flag = lore_family_scripted_absence
+            }
+        }
+        lore_key_observe = yes
+        set_country_flag = lore_family_scripted_absence
+        set_country_flag = lore_family_update_in_progress
+        set_country_flag = skip_next_succession_event
+        if = {
+            limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_kargath } }
+            exile_heir_as = lore_key_sheltered_heir_@ROOT
+            set_country_flag = lore_key_heir_sheltered
+        }
+        A36 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_ruler_d_kargath = yes }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                exile_ruler_as = { name = lore_key_actor_d_kargath }
+                set_global_flag = lore_key_saved_d_kargath
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+                lore_key_observe = yes
+            }
+        }
+        exile_ruler_as = { name = lore_key_retired_@ROOT }
+        if = {
+            limit = { NOT = { has_ruler_flag = lore_character_d_kargath } }
+            if = { limit = { has_global_flag = lore_key_saved_d_kargath } set_ruler = lore_key_actor_d_kargath }
+            else = { lore_key_create_d_kargath = yes }
+        }
+        set_ruler_flag = lore_character_d_kargath
+        set_global_flag = lore_d_kargath_introduced
+        set_country_flag = lore_key_served_d_kargath
+        if = {
+            limit = { has_country_flag = lore_key_heir_sheltered }
+            set_heir = lore_key_sheltered_heir_@ROOT
+            clr_country_flag = lore_key_heir_sheltered
+        }
+        clr_country_flag = skip_next_succession_event
+        clr_country_flag = lore_family_update_in_progress
+        clr_country_flag = lore_family_scripted_absence
+        lore_key_observe = yes
+    }
+}
+
+lore_draenor_seat_f48_d_zuluhed = {
+    if = {
+        limit = { lore_draenor_can_seat_f48_d_zuluhed = yes OR = { NOT = { lore_key_ruler_d_zuluhed = yes } A45 = { exists = yes ai = yes lore_key_ruler_d_zuluhed = yes } } }
+        A45 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_heir_d_zuluhed = yes NOT = { lore_key_ruler_d_zuluhed = yes } }
+                set_country_flag = lore_family_scripted_absence
+                exile_heir_as = lore_key_actor_d_zuluhed
+                set_global_flag = lore_key_saved_d_zuluhed
+                clr_country_flag = lore_family_scripted_absence
+            }
+        }
+        lore_key_observe = yes
+        set_country_flag = lore_family_scripted_absence
+        set_country_flag = lore_family_update_in_progress
+        set_country_flag = skip_next_succession_event
+        if = {
+            limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_zuluhed } }
+            exile_heir_as = lore_key_sheltered_heir_@ROOT
+            set_country_flag = lore_key_heir_sheltered
+        }
+        A45 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_ruler_d_zuluhed = yes }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                exile_ruler_as = { name = lore_key_actor_d_zuluhed }
+                set_global_flag = lore_key_saved_d_zuluhed
+                lore_draenor_fallback_d_nekrosh = yes
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+                lore_key_observe = yes
+            }
+        }
+        exile_ruler_as = { name = lore_key_retired_@ROOT }
+        if = {
+            limit = { NOT = { has_ruler_flag = lore_character_d_zuluhed } }
+            if = { limit = { has_global_flag = lore_key_saved_d_zuluhed } set_ruler = lore_key_actor_d_zuluhed }
+            else = { lore_key_create_d_zuluhed = yes }
+        }
+        set_ruler_flag = lore_character_d_zuluhed
+        set_global_flag = lore_d_zuluhed_introduced
+        set_country_flag = lore_key_served_d_zuluhed
+        if = {
+            limit = { has_country_flag = lore_key_heir_sheltered }
+            set_heir = lore_key_sheltered_heir_@ROOT
+            clr_country_flag = lore_key_heir_sheltered
+        }
+        clr_country_flag = skip_next_succession_event
+        clr_country_flag = lore_family_update_in_progress
+        clr_country_flag = lore_family_scripted_absence
+        lore_key_observe = yes
+    }
+}
+
+# A bookmark can contain two native definitions of the same person.
+# Resolve only an actual simultaneous duplicate, preserving a human source.
+lore_draenor_reconcile_duplicates = {
+    if = {
+        limit = {
+            has_global_flag = enabled_lore_successions
+            NOT = { has_country_flag = lore_draenor_reconciling }
+            NOT = { has_country_flag = lore_family_scripted_absence }
+            NOT = { has_country_flag = lore_family_update_in_progress }
+            NOT = { has_country_flag = lore_military_rescue_pending }
+        }
+        set_country_flag = lore_draenor_reconciling
+        if = {
+            limit = { tag = U03 lore_key_ruler_d_blackhand = yes A41 = { exists = yes lore_key_ruler_d_blackhand = yes } }
+            if = { limit = { lore_draenor_can_seat_u03_d_blackhand = yes } lore_draenor_seat_u03_d_blackhand = yes }
+            else_if = {
+                limit = { ai = yes A41 = { ai = no } }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+            }
+        }
+        if = {
+            limit = { tag = U03 lore_key_ruler_d_orgrim = yes A41 = { exists = yes lore_key_ruler_d_orgrim = yes } }
+            if = { limit = { lore_draenor_can_seat_u03_d_orgrim = yes } lore_draenor_seat_u03_d_orgrim = yes }
+            else_if = {
+                limit = { ai = yes A41 = { ai = no } }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+            }
+        }
+        if = {
+            limit = { tag = A42 lore_key_ruler_d_guldan = yes B88 = { exists = yes lore_key_ruler_d_guldan = yes } }
+            if = { limit = { lore_draenor_can_seat_a42_d_guldan = yes } lore_draenor_seat_a42_d_guldan = yes }
+            else_if = {
+                limit = { ai = yes B88 = { ai = no } }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+            }
+        }
+        if = {
+            limit = { tag = B89 lore_key_ruler_d_kargath = yes A36 = { exists = yes lore_key_ruler_d_kargath = yes } }
+            if = { limit = { lore_draenor_can_seat_b89_d_kargath = yes } lore_draenor_seat_b89_d_kargath = yes }
+            else_if = {
+                limit = { ai = yes A36 = { ai = no } }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+            }
+        }
+        if = {
+            limit = { tag = F48 lore_key_ruler_d_zuluhed = yes A45 = { exists = yes lore_key_ruler_d_zuluhed = yes } }
+            if = { limit = { lore_draenor_can_seat_f48_d_zuluhed = yes } lore_draenor_seat_f48_d_zuluhed = yes }
+            else_if = {
+                limit = { ai = yes A45 = { ai = no } }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+            }
+        }
+        if = {
+            limit = { tag = ALD lore_key_ruler_d_ishanah = yes A54 = { exists = yes lore_key_ruler_d_ishanah = yes } }
+            if = { limit = { lore_draenor_can_seat_ald_d_ishanah = yes } lore_draenor_seat_ald_d_ishanah = yes }
+            else_if = {
+                limit = { ai = yes A54 = { ai = no } }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+            }
+        }
+        if = {
+            limit = { tag = A56 lore_key_ruler_k_velen = yes A54 = { exists = yes lore_key_ruler_k_velen = yes } }
+            if = { limit = { lore_draenor_can_seat_a56_k_velen = yes } lore_draenor_seat_a56_k_velen = yes }
+            else_if = {
+                limit = { ai = yes A54 = { ai = no } }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+            }
+        }
+        if = {
+            limit = { tag = P98 lore_key_ruler_d_rend = yes A41 = { exists = yes lore_key_ruler_d_rend = yes } }
+            if = { limit = { lore_draenor_can_seat_p98_d_rend = yes } lore_draenor_seat_p98_d_rend = yes }
+            else_if = {
+                limit = { ai = yes A41 = { ai = no } }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+            }
+        }
+        clr_country_flag = lore_draenor_reconciling
+    }
+}
+
+lore_draenor_seat_u03_d_orgrim = {
+    if = {
+        limit = { lore_draenor_can_seat_u03_d_orgrim = yes OR = { NOT = { lore_key_ruler_d_orgrim = yes } A41 = { exists = yes ai = yes lore_key_ruler_d_orgrim = yes } } }
+        A41 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_heir_d_orgrim = yes NOT = { lore_key_ruler_d_orgrim = yes } }
+                set_country_flag = lore_family_scripted_absence
+                exile_heir_as = lore_key_actor_d_orgrim
+                set_global_flag = lore_key_saved_d_orgrim
+                clr_country_flag = lore_family_scripted_absence
+            }
+        }
+        lore_key_observe = yes
+        set_country_flag = lore_family_scripted_absence
+        set_country_flag = lore_family_update_in_progress
+        set_country_flag = skip_next_succession_event
+        if = {
+            limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_orgrim } }
+            exile_heir_as = lore_key_sheltered_heir_@ROOT
+            set_country_flag = lore_key_heir_sheltered
+        }
+        A41 = {
+            if = {
+                limit = { exists = yes ai = yes lore_key_ruler_d_orgrim = yes }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                exile_ruler_as = { name = lore_key_actor_d_orgrim }
+                set_global_flag = lore_key_saved_d_orgrim
+                lore_draenor_fallback_d_rend = yes
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+                lore_key_observe = yes
+            }
+        }
+        exile_ruler_as = { name = lore_key_retired_@ROOT }
+        if = {
+            limit = { NOT = { has_ruler_flag = lore_character_d_orgrim } }
+            if = { limit = { has_global_flag = lore_key_saved_d_orgrim } set_ruler = lore_key_actor_d_orgrim }
+            else = { lore_key_create_d_orgrim = yes }
+        }
+        set_ruler_flag = lore_character_d_orgrim
+        set_global_flag = lore_d_orgrim_introduced
+        set_country_flag = lore_key_served_d_orgrim
+        if = {
+            limit = { has_country_flag = lore_key_heir_sheltered }
+            set_heir = lore_key_sheltered_heir_@ROOT
+            clr_country_flag = lore_key_heir_sheltered
+        }
+        clr_country_flag = skip_next_succession_event
+        clr_country_flag = lore_family_update_in_progress
+        clr_country_flag = lore_family_scripted_absence
+        lore_key_observe = yes
+    }
+}
+
+
+lore_key_create_d_stormreaver_council = {
+    define_ruler = {
+        name = "Stormreaver Council"
+        adm = 2
+        dip = 1
+        mil = 3
+        age = 40
+    }
+    set_ruler_flag = lore_character_d_stormreaver_council
+}
+
+lore_key_create_d_twilight_council = {
+    define_ruler = {
+        name = "Twilight Council"
+        adm = 6
+        dip = 6
+        mil = 6
+        age = 40
+    }
+    set_ruler_flag = lore_character_d_twilight_council
+}
+
+lore_key_install_a42_d_stormreaver_council_ruler = {
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_stormreaver_council } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_stormreaver_council } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_stormreaver_council }
+            set_ruler = lore_key_actor_d_stormreaver_council
+        }
+        else = { lore_key_create_d_stormreaver_council = yes }
+    }
+    set_ruler_flag = lore_character_d_stormreaver_council
+    set_global_flag = lore_d_stormreaver_council_introduced
+    set_country_flag = lore_key_served_d_stormreaver_council
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}
+
+lore_key_install_a43_d_twilight_council_ruler = {
+    set_country_flag = lore_family_scripted_absence
+    set_country_flag = lore_family_update_in_progress
+    if = {
+        limit = { has_heir = yes NOT = { has_heir_flag = lore_character_d_twilight_council } }
+        exile_heir_as = lore_key_sheltered_heir_@ROOT
+        set_country_flag = lore_key_heir_sheltered
+    }
+    set_country_flag = skip_next_succession_event
+    exile_ruler_as = { name = lore_key_retired_@ROOT }
+    if = {
+        limit = { NOT = { has_ruler_flag = lore_character_d_twilight_council } }
+        if = {
+            limit = { has_global_flag = lore_key_saved_d_twilight_council }
+            set_ruler = lore_key_actor_d_twilight_council
+        }
+        else = { lore_key_create_d_twilight_council = yes }
+    }
+    set_ruler_flag = lore_character_d_twilight_council
+    set_global_flag = lore_d_twilight_council_introduced
+    set_country_flag = lore_key_served_d_twilight_council
+    if = {
+        limit = { has_country_flag = lore_key_heir_sheltered }
+        set_heir = lore_key_sheltered_heir_@ROOT
+        clr_country_flag = lore_key_heir_sheltered
+    }
+    clr_country_flag = skip_next_succession_event
+    clr_country_flag = lore_family_update_in_progress
+    clr_country_flag = lore_family_scripted_absence
+    lore_key_grant_reward = yes
+    lore_key_observe = yes
+}

@@ -6,7 +6,7 @@ STW_stormwind_column_1 = {
 	generic = no
 	ai = yes
     has_country_shield = yes
-    
+
 	potential = {
 		tag = STW
         has_personal_tab_active = yes
@@ -161,10 +161,7 @@ STW_stormwind_column_1 = {
 		required_missions = { STW_stormwind_m_morgan_camp }
 
 		trigger = {
-			area_ashen_shore = {
-				type = all
-				country_or_non_sovereign_subject_holds = ROOT
-			}
+
 			area_chiselgrip = {
 				type = all
 				country_or_non_sovereign_subject_holds = ROOT
@@ -179,7 +176,7 @@ STW_stormwind_column_1 = {
 			OR = {
 				area = area_dreadmaul_rock
 				area = area_chiselgrip
-				area = area_ashen_shore
+
 			}
 		}
 
@@ -405,7 +402,7 @@ STW_stormwind_column_1 = {
 				add_base_tax = 2
 				add_base_production = 2
 			}
-			
+
 			if = {
 				limit = {
 					2202 = {
@@ -531,7 +528,7 @@ STW_stormwind_column_1 = {
 				add_base_production = 1
 				add_base_manpower = 1
 			}
-			
+
 			define_advisor = {
 				type = natural_scientist
 				name = "Grimand Elmore"
@@ -588,7 +585,7 @@ STW_stormwind_column_2 = {
 	generic = no
 	ai = yes
     has_country_shield = yes
-    
+
 	potential = {
 		tag = STW
         has_personal_tab_active = yes
@@ -1048,14 +1045,14 @@ STW_stormwind_column_3 = {
 	generic = no
 	ai = yes
     has_country_shield = yes
-    
+
 	potential = {
 		tag = STW
         has_personal_tab_active = yes
 		has_country_flag = stormwind_one_finished
 	}
 
-	STW_stormwind_m_reestablish_order = { 
+	STW_stormwind_m_reestablish_order = {
 		icon = mission_paladin_empowered_seals_righteous
         position = 1
 
@@ -1122,7 +1119,7 @@ STW_stormwind_column_3 = {
 	STW_stormwind_m_stormwind_ironforge_pact = {
 		icon = mission_ironforge_crest
 		position = 2
-		
+
 		required_missions = { STW_stormwind_m_reestablish_order}
 
 		trigger = {
@@ -1536,15 +1533,15 @@ STW_stormwind_column_3 = {
 				}
 			}
 		}
-	} 
+	}
 }
 
-STW_stormwind_column_4 = { 
+STW_stormwind_column_4 = {
 	slot = 4
 	generic = no
 	ai = yes
     has_country_shield = yes
-    
+
 	potential = {
 		tag = STW
         has_personal_tab_active = yes
@@ -2014,7 +2011,7 @@ STW_stormwind_column_5 = {
 	generic = no
 	ai = yes
     has_country_shield = yes
-    
+
 	potential = {
 		tag = STW
         has_personal_tab_active = yes
@@ -2201,7 +2198,7 @@ STW_stormwind_column_5 = {
 			OR = {
 				NOT = { exists = A66 }
 				A66 = {
-					defensive_war_with = STW 
+					defensive_war_with = STW
 				}
 			}
 			area_zul_gurub = {
@@ -2216,7 +2213,7 @@ STW_stormwind_column_5 = {
 
 		effect = {
 			country_event = { id = wwu_mission_stw_main.6 }
-			
+
 			A66 = {
 				country_event = { id = wwu_mission_stw_main.7 days = 3 }
 			}
@@ -2316,5 +2313,5 @@ STW_stormwind_column_5 = {
 				}
 			}
 		}
-	} 
+	}
 }

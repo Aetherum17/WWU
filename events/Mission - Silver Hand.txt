@@ -6,12 +6,12 @@ country_event = {
     title = wwu_mission_silver_hand.1.title
     desc = wwu_mission_silver_hand.1.desc
     picture = SILVER_HAND_RECRUIT_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
-        name = wwu_mission_silver_hand.1.option.a       
+        name = wwu_mission_silver_hand.1.option.a
     }
 }
 
@@ -21,12 +21,12 @@ country_event = {
     title = wwu_mission_silver_hand.2.title
     desc = wwu_mission_silver_hand.2.desc
     picture = SILVER_HAND_KNIGHT_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
-        name = wwu_mission_silver_hand.2.option.a       
+        name = wwu_mission_silver_hand.2.option.a
     }
 }
 
@@ -36,19 +36,19 @@ country_event = {
     title = wwu_mission_silver_hand.3.title
     desc = wwu_mission_silver_hand.3.desc
     picture = OLD_HORDE_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.3.option.a
     }
 	option = {
         name = wwu_mission_silver_hand.3.option.b
-        
+
         # Grant Menethil area to Menethil
 		if = {
-            limit = {    
+            limit = {
                 1055 = {
                     owned_by = ROOT
                 }
@@ -61,7 +61,7 @@ country_event = {
 			}
         }
 		if = {
-            limit = {    
+            limit = {
                 622 = {
                     owned_by = ROOT
                 }
@@ -74,7 +74,7 @@ country_event = {
 			}
         }
 		if = {
-            limit = {    
+            limit = {
                 1767 = {
                     owned_by = ROOT
                 }
@@ -87,7 +87,7 @@ country_event = {
 			}
         }
 		if = {
-            limit = {    
+            limit = {
                 3022 = {
                     owned_by = ROOT
                 }
@@ -100,7 +100,7 @@ country_event = {
 			}
         }
     }
-    
+
     after = {
         A06 = {
             add_nation_boost_1 = yes
@@ -114,10 +114,10 @@ country_event = {
     title = wwu_mission_silver_hand.4.title
     desc = wwu_mission_silver_hand.4.desc
     picture = DWARF_WARRIOR_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.4.option.a
     }
@@ -129,46 +129,46 @@ country_event = {
     title = wwu_mission_silver_hand.5.title
     desc = wwu_mission_silver_hand.5.desc
     picture = BLACKROCK_MOUNTAIN_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.5.option.a
-		
+
 		add_prestige = 20
 		add_mil_power = 200
     }
 }
 
-#Stonewatch 
+#Stonewatch
 country_event = {
     id = wwu_mission_silver_hand.6
     title = wwu_mission_silver_hand.6.title
     desc = wwu_mission_silver_hand.6.desc
     picture = KODO_RIDER_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.6.option.a
     }
 }
 
-#Restoration of Kingdom of Stormwind 
+#Restoration of Kingdom of Stormwind
 country_event = {
     id = wwu_mission_silver_hand.7
     title = wwu_mission_silver_hand.7.title
     desc = wwu_mission_silver_hand.7.desc
     picture = STORMWIND_CHAMPION_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.7.option.a
-		
+
 		add_prestige = 30
     }
 }
@@ -179,10 +179,10 @@ country_event = {
     title = wwu_mission_silver_hand.8.title
     desc = wwu_mission_silver_hand.8.desc
     picture = ECHO_OF_MEDIVH_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.8.option.a
     }
@@ -194,13 +194,13 @@ country_event = {
     title = wwu_mission_silver_hand.9.title
     desc = wwu_mission_silver_hand.9.desc
     picture = SILVER_HAND_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.9.option.a
-		
+
 		add_prestige = 10
 		add_mil_power = 100
     }
@@ -212,10 +212,10 @@ country_event = {
     title = wwu_mission_silver_hand.10.title
     desc = wwu_mission_silver_hand.10.desc
     picture = ARTHAS_MENETHIL_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.10.option.a
     }
@@ -227,13 +227,13 @@ country_event = {
     title = wwu_mission_silver_hand.11.title
     desc = wwu_mission_silver_hand.11.desc
     picture = UTHER_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.11.option.a
-		
+
 		add_devotion = -20
 		add_prestige = -20
     }
@@ -245,13 +245,13 @@ country_event = {
     title = wwu_mission_silver_hand.12.title
     desc = wwu_mission_silver_hand.12.desc
     picture = ALEXANDROS_MOGRAINE_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.12.option.a
-		
+
 		add_dip_power = 100
 		add_mil_power = 100
 		add_adm_power = 100
@@ -264,13 +264,13 @@ country_event = {
     title = wwu_mission_silver_hand.13.title
     desc = wwu_mission_silver_hand.13.desc
     picture = ASHBRINGER_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.13.option.a
-		
+
 		unlock_artifact = {
             artifact = ashbringer
         }
@@ -283,24 +283,24 @@ country_event = {
     title = wwu_mission_silver_hand.14.title
     desc = wwu_mission_silver_hand.14.desc
     picture = ALEXANDROS_MOGRAINE_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.14.option.a
-		
+
 		add_devotion = -30
 		clr_country_flag = artifact_ashbringer
         clr_country_flag = primary_artifact_ashbringer
-		
+
         # This prevents the normal succession event from occuring
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
-        
+
 		define_ruler = {
-            name = "Saiden" 
+            name = "Saiden"
 		    dynasty = "Dathrohan"
             ADM = 3
             DIP = 2
@@ -315,20 +315,20 @@ country_event = {
     title = wwu_mission_silver_hand.15.title
     desc = wwu_mission_silver_hand.15.desc
     picture = SILVER_HAND_RECRUIT_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.15.option.a
-		
+
 		add_accepted_culture = culture_ironforge
 		add_accepted_culture = culture_high_elf
 		add_accepted_culture = culture_gnome
 		add_accepted_culture = culture_wildhammer
     }
 	option = {
-        name = wwu_mission_silver_hand.15.option.b		
+        name = wwu_mission_silver_hand.15.option.b
     }
 }
 
@@ -338,20 +338,20 @@ country_event = {
     title = wwu_mission_silver_hand.16.title
     desc = wwu_mission_silver_hand.16.desc
     picture = SILVER_HAND_KNIGHT_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.16.option.a
-		
+
 		add_prestige = -10
 		add_dip_power = -50
 		add_devotion = 20
     }
 	option = {
         name = wwu_mission_silver_hand.16.option.b
-		
+
 		add_dip_power = 100
     }
 }
@@ -362,10 +362,10 @@ country_event = {
     title = wwu_mission_silver_hand.17.title
     desc = wwu_mission_silver_hand.17.desc
     picture = NATHREZIM_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.17.option.a
     }
@@ -377,24 +377,24 @@ country_event = {
     title = wwu_mission_silver_hand.18.title
     desc = wwu_mission_silver_hand.18.desc
     picture = SCARLET_MONASTERY_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.18.option.a
-		
+
         # Scarlet Crusade
         change_tag = A22
         trigger_ni_switch = yes
         change_religion = scarlet_light
-    
+
 		spawn_argent_dawn = yes
-        
+
         apply_scarlet_reform_center = yes
         apply_argent_reform_center = yes
     }
-    
+
     after = {
         A24 = {
             add_nation_boost_1 = yes
@@ -408,35 +408,52 @@ country_event = {
     title = wwu_mission_silver_hand.19.title
     desc = wwu_mission_silver_hand.19.desc
     picture = ALEXANDROS_MOGRAINE_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
-        name = wwu_mission_silver_hand.19.option.a		
-		
+        name = wwu_mission_silver_hand.19.option.a
+
         # Remain Silver Hand
-        
+
         spawn_argent_dawn = yes
 		spawn_scarlet_crusade = yes
-        
+
         apply_scarlet_reform_center = yes
         apply_argent_reform_center = yes
-		
+
         # This prevents the normal succession event from occuring
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
-        
-		define_ruler = {
-            name = "Tirion" 
-            dynasty = "Fordring" 
-	        ADM = 3
-		    DIP = 6
-		    MIL = 6
-		}
+
+        if = {
+            limit = { NOT = { has_global_flag = enabled_lore_successions } }
+            define_ruler = {
+                name = "Tirion"
+                dynasty = "Fordring"
+                ADM = 3
+                DIP = 6
+                MIL = 6
+            }
+        }
+        else_if = {
+            limit = { lore_azeroth_can_seat_svh_a_tirion_fordring = yes }
+            lore_azeroth_seat_svh_a_tirion_fordring = yes
+
+        }
+        else_if = {
+            limit = { has_global_flag = enabled_lore_successions lore_key_ruler_a_tirion_fordring = yes }
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+        }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
 	}
-    
+
     after = {
         A24 = {
             add_nation_boost_1 = yes
@@ -453,36 +470,53 @@ country_event = {
     title = wwu_mission_silver_hand.20.title
     desc = wwu_mission_silver_hand.20.desc
     picture = LIGHTS_HOPE_CHAPEL_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
-        name = wwu_mission_silver_hand.20.option.a		
-		
+        name = wwu_mission_silver_hand.20.option.a
+
         # Argent Dawn
         change_tag = A24
         change_religion = argent_light
-        
+
 		spawn_scarlet_crusade = yes
-        
+
         apply_scarlet_reform_center = yes
         apply_argent_reform_center = yes
-		
+
         # This prevents the normal succession event from occuring
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
-        
-		define_ruler = {
-            name = "Maxwell" 
-            dynasty = "Tyrosus" 
-            ADM = 3
-            DIP = 6
-            MIL = 3
-		}
+
+        if = {
+            limit = { NOT = { has_global_flag = enabled_lore_successions } }
+            define_ruler = {
+                name = "Maxwell"
+                dynasty = "Tyrosus"
+                ADM = 3
+                DIP = 6
+                MIL = 3
+            }
+        }
+        else_if = {
+            limit = { lore_azeroth_can_seat_a24_a_maxwell_tyrosus = yes }
+            lore_azeroth_seat_a24_a_maxwell_tyrosus = yes
+
+        }
+        else_if = {
+            limit = { has_global_flag = enabled_lore_successions lore_key_ruler_a_maxwell_tyrosus = yes }
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+        }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
     }
-    
+
     after = {
         A24 = {
             add_nation_boost_1 = yes
@@ -496,10 +530,10 @@ country_event = {
     title = wwu_mission_silver_hand.21.title
     desc = wwu_mission_silver_hand.21.desc
     picture = TAELAN_FORDRING_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.21.option.a
     }
@@ -511,15 +545,15 @@ country_event = {
     title = wwu_mission_silver_hand.22.title
     desc = wwu_mission_silver_hand.22.desc
     picture = TIRION_FORDRING_eventPicture
-	
+
     fire_only_once = yes
     major = yes
-    
+
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.22.option.a
-		
+
 		set_country_flag = artifact_ashbringer
 		set_country_flag = primary_artifact_ashbringer
     }
@@ -531,13 +565,13 @@ country_event = {
     title = wwu_mission_silver_hand.23.title
     desc = wwu_mission_silver_hand.23.desc
     picture = TIRION_FORDRING_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.23.option.a
-		
+
 		add_stability = 1
     }
 }
@@ -548,15 +582,15 @@ country_event = {
     title = wwu_mission_silver_hand.24.title
     desc = wwu_mission_silver_hand.24.desc
     picture = OLD_HORDE_eventPicture
-	
+
     fire_only_once = yes
     major = yes
-    
+
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.24.option.a
-		
+
 		add_prestige = 20
     }
 }
@@ -567,13 +601,13 @@ country_event = {
     title = wwu_mission_silver_hand.25.title
     desc = wwu_mission_silver_hand.25.desc
     picture = FORSAKEN_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.25.option.a
-		
+
         543 = {
 		    change_culture = culture_lordaeron
 		}
@@ -582,9 +616,9 @@ country_event = {
     }
 	option = {
         name = wwu_mission_silver_hand.25.option.b
-		
+
 		add_accepted_culture = culture_forsaken
-		
+
 		add_corruption = -1
 		set_country_flag = integrate_the_forsaken
     }
@@ -596,13 +630,13 @@ country_event = {
     title = wwu_mission_silver_hand.26.title
     desc = wwu_mission_silver_hand.26.desc
     picture = GARITHOS_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.26.option.a
-		
+
         add_opinion = {
             who = F54
             modifier = crush_the_forsaken
@@ -611,13 +645,13 @@ country_event = {
             who = A91
             modifier = crush_the_forsaken
         }
-        
+
 		add_historical_friend = F54
 		add_historical_friend = A91
     }
 	option = {
         name = wwu_mission_silver_hand.26.option.b
-		
+
 		add_corruption = 1
     }
 }
@@ -628,13 +662,13 @@ country_event = {
     title = wwu_mission_silver_hand.27.title
     desc = wwu_mission_silver_hand.27.desc
     picture = TYRS_HAND_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.27.option.a
-		
+
 		add_corruption = 1
     }
 }
@@ -645,13 +679,13 @@ country_event = {
     title = wwu_mission_silver_hand.28.title
     desc = wwu_mission_silver_hand.28.desc
     picture = VALGARDE_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.28.option.a
-		
+
 		add_corruption = -1
     }
 }
@@ -662,13 +696,13 @@ country_event = {
     title = wwu_mission_silver_hand.29.title
     desc = wwu_mission_silver_hand.29.desc
     picture = LICH_KING_CLOSEUP_eventPicture
-	
+
     major = yes
     is_triggered_only = yes
-   
+
     option = {
         name = wwu_mission_silver_hand.29.option.a
-		
+
 		add_stability = 1
 		add_prestige = 50
     }

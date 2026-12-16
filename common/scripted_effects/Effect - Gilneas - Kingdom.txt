@@ -252,16 +252,35 @@ A12_gilneas_arugal_flees = {
                             has_global_flag = A12_arugal_dead
                         }
                     }
-                    define_ruler = {
-                        name = "Arugal"
-                        dynasty = "of Dalaran"
-                        adm = 3
-                        dip = 2
-                        mil = 4
-                        age = 45
+                    if = {
+                        limit = { NOT = { has_global_flag = enabled_lore_successions } }
+                        define_ruler = {
+                            name = "Arugal"
+                            dynasty = "of Dalaran"
+                            adm = 3
+                            dip = 2
+                            mil = 4
+                            age = 45
+                        }
+                        set_ruler_flag = ruler_portrait_arugal
+                        set_ruler_flag = mage_personality
                     }
-                    set_ruler_flag = ruler_portrait_arugal
-                    set_ruler_flag = mage_personality
+                    else_if = {
+                        limit = { lore_azeroth_can_seat_a13_a_arugal_of_dalaran = yes }
+                        lore_azeroth_seat_a13_a_arugal_of_dalaran = yes
+
+                        set_ruler_flag = ruler_portrait_arugal
+                        set_ruler_flag = mage_personality
+                    }
+                    else_if = {
+                        limit = { has_global_flag = enabled_lore_successions lore_key_ruler_a_arugal_of_dalaran = yes }
+                        set_country_flag = lore_family_scripted_absence
+                        set_country_flag = skip_next_succession_event
+                        define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                        clr_country_flag = skip_next_succession_event
+                        clr_country_flag = lore_family_scripted_absence
+                    }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
                     set_global_flag = A12_arugal_at_shadowfang
                 }
                 else = {
@@ -464,19 +483,7 @@ A12_gilneas_on_worgen_transition = {
             limit = {
                 has_country_flag = A12_gilneas_taldoren_complete
             }
-            remove_country_modifier = A12_gilneas_worgen_muster
-            if = {
-                limit = {
-                    NOT = {
-                        has_country_flag = A12_gilneas_taldoren_army_granted
-                    }
-                }
-                add_country_modifier = {
-                    name = A12_gilneas_taldoren_army
-                    duration = 7300
-                }
-                set_country_flag = A12_gilneas_taldoren_army_granted
-            }
+            A12_gilneas_upgrade_army = yes
         }
         else_if = {
             limit = {
@@ -537,15 +544,33 @@ A12_godfrey_take_shadowfang = {
             change_unit_type = tech_undead
             change_graphical_culture = undead_gfx
             change_religion = forgotten_shadow
-            define_ruler = {
-                name = "Vincent"
-                dynasty = "Godfrey"
-                adm = 3
-                dip = 1
-                mil = 4
-                age = 45
+            if = {
+                limit = { NOT = { has_global_flag = enabled_lore_successions } }
+                define_ruler = {
+                    name = "Vincent"
+                    dynasty = "Godfrey"
+                    adm = 3
+                    dip = 1
+                    mil = 4
+                    age = 45
+                }
+                set_ruler_flag = ruler_portrait_undead_vincent_godfrey
             }
-            set_ruler_flag = ruler_portrait_undead_vincent_godfrey
+            else_if = {
+                limit = { lore_azeroth_can_seat_a13_a_godfrey_undead = yes }
+                lore_azeroth_seat_a13_a_godfrey_undead = yes
+
+                set_ruler_flag = ruler_portrait_undead_vincent_godfrey
+            }
+            else_if = {
+                limit = { has_global_flag = enabled_lore_successions lore_key_ruler_a_godfrey_undead = yes }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+            }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
             define_general = {
                 name = "Baron Ashbury"
                 fire = 3

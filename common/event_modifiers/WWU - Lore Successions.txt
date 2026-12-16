@@ -1,0 +1,16 @@
+lore_military_convalescence = {
+    global_tax_modifier = -0.10
+    diplomatic_reputation = -1
+}
+
+lore_recognized_succession = {
+    legitimacy = 1
+    prestige = 0.5
+    global_unrest = -1
+}
+
+lore_recognized_leadership = {
+    diplomatic_reputation = 1
+    prestige = 0.5
+    global_unrest = -1
+}

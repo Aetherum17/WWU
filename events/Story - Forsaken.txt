@@ -8,11 +8,11 @@ country_event = {
 	picture = SYLVANAS_WINDRUNNER_eventPicture
 
 	is_triggered_only = yes
-	
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_forsaken.1.option.a
 
@@ -47,7 +47,7 @@ country_event = {
             change_culture = culture_forsaken
         }
     }
-    
+
     after = {
         hidden_effect = {
             P14 = {
@@ -65,18 +65,23 @@ country_event = {
 	picture = SYLVANAS_WINDRUNNER_eventPicture
 
 	is_triggered_only = yes
-	
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_forsaken.2.option.a
 
         set_capital = 931
-	
+
+        if = {
+            limit = { has_global_flag = enabled_lore_successions }
+            lore_azeroth_seat_p14_k_sylvanas = yes
+            if = { limit = { lore_key_ruler_k_sylvanas = yes } set_ruler_culture = culture_forsaken set_ruler_religion = forgotten_shadow }
+        }
         set_ruler_flag = ruler_portrait_sylvanas_windrunner
-    
+
         setup_spellcaster_history = {
             APTITUDE = 2
             FINESSE = 2
@@ -88,12 +93,12 @@ country_event = {
         set_ruler_flag = hunter_personality
         add_ruler_personality = obsessive_perfectionist_personality
         add_ruler_personality = tactical_genius_personality
-        
+
         declare_war_with_cb = {
             who = P11
             casus_belli = cb_independence_war
         }
-        
+
         add_nation_boost_3 = yes
     }
 }

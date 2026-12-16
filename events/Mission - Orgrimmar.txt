@@ -8,23 +8,38 @@ country_event = {
     picture = KUL_TIRAN_SHIP_eventPicture
 
     fire_only_once = yes
-	
+
 	trigger = {
+        NOT = { has_global_flag = lore_k_garrosh_dead }
+        NOT = { has_country_flag = lore_key_declined_a48_k_garrosh_ruler }
+        NOT = { has_country_flag = lore_key_served_k_voljin }
+        NOT = { A35 = { exists = yes ai = no lore_key_ruler_k_garrosh = yes } }
+        NOT = { H07 = { exists = yes ai = no OR = { lore_key_ruler_k_garrosh = yes lore_key_heir_k_garrosh = yes } } }
+
         tag = A48
 		A23 = {
             mission_completed = A23_orgrimmar_radical_voices
 		}
     }
-	
+
     mean_time_to_happen = {
         days = 1
     }
-    
+
     option = {
         name = wwu_mission_orgrimmar.1.option.a
-        
+
 		A48 = {
-			define_ruler = {
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+			if = {
+                limit = { NOT = { lore_key_ruler_k_garrosh = yes } }
+                if = {
+                    limit = { has_global_flag = enabled_lore_successions }
+                    lore_key_install_a48_k_garrosh_ruler = yes
+                }
+                else = {
+                    define_ruler = {
                 name = "Garrosh"
                 dynasty = "Hellscream"
                 adm = 4
@@ -33,14 +48,19 @@ country_event = {
                 age = 30
                 claim = 95
             }
+                }
+            }
+            clr_country_flag = lore_family_scripted_absence
+            clr_country_flag = skip_next_succession_event
+
  		}
 		set_country_flag = garrosh_in_charge_a48
-		
+
 		add_country_modifier = {
     		name = event_garrosh_rally_a48
 	    	duration = 14600
     	}
-		
+
         ai_chance = {
             factor = 1
         }

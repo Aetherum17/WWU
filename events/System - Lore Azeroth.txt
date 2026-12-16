@@ -1,0 +1,1489 @@
+namespace = wwu_lore_azeroth
+
+country_event = {
+    id = wwu_lore_azeroth.1
+    title = wwu_lore_azeroth.1.title
+    desc = wwu_lore_azeroth.1.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a07_a_vanessa_vancleef_ruler }
+    option = {
+        name = wwu_lore_azeroth.1.a
+        trigger = { lore_key_eligible_a07_a_vanessa_vancleef_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a07_a_vanessa_vancleef_ruler = yes } lore_key_install_a07_a_vanessa_vancleef_ruler = yes }
+        clr_country_flag = lore_key_pending_a07_a_vanessa_vancleef_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a07_a_vanessa_vancleef_ruler = yes } }
+        set_country_flag = lore_key_declined_a07_a_vanessa_vancleef_ruler
+        clr_country_flag = lore_key_pending_a07_a_vanessa_vancleef_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.2
+    title = wwu_lore_azeroth.2.title
+    desc = wwu_lore_azeroth.2.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a09_a_tirion_fordring_heir }
+    option = {
+        name = wwu_lore_azeroth.2.a
+        trigger = { lore_key_eligible_a09_a_tirion_fordring_heir = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a09_a_tirion_fordring_heir = yes } lore_key_install_a09_a_tirion_fordring_heir = yes }
+        clr_country_flag = lore_key_pending_a09_a_tirion_fordring_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_heir
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a09_a_tirion_fordring_heir = yes } }
+        set_country_flag = lore_key_declined_a09_a_tirion_fordring_heir
+        clr_country_flag = lore_key_pending_a09_a_tirion_fordring_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.3
+    title = wwu_lore_azeroth.3.title
+    desc = wwu_lore_azeroth.3.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a09_a_taelan_fordring_heir }
+    option = {
+        name = wwu_lore_azeroth.3.a
+        trigger = { lore_key_eligible_a09_a_taelan_fordring_heir = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a09_a_taelan_fordring_heir = yes } lore_key_install_a09_a_taelan_fordring_heir = yes }
+        clr_country_flag = lore_key_pending_a09_a_taelan_fordring_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_heir
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a09_a_taelan_fordring_heir = yes } }
+        set_country_flag = lore_key_declined_a09_a_taelan_fordring_heir
+        clr_country_flag = lore_key_pending_a09_a_taelan_fordring_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.4
+    title = wwu_lore_azeroth.4.title
+    desc = wwu_lore_azeroth.4.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a10_a_alexander_ii_rivendare_heir }
+    option = {
+        name = wwu_lore_azeroth.4.a
+        trigger = { lore_key_eligible_a10_a_alexander_ii_rivendare_heir = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a10_a_alexander_ii_rivendare_heir = yes } lore_key_install_a10_a_alexander_ii_rivendare_heir = yes }
+        clr_country_flag = lore_key_pending_a10_a_alexander_ii_rivendare_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_heir
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a10_a_alexander_ii_rivendare_heir = yes } }
+        set_country_flag = lore_key_declined_a10_a_alexander_ii_rivendare_heir
+        clr_country_flag = lore_key_pending_a10_a_alexander_ii_rivendare_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.5
+    title = wwu_lore_azeroth.5.title
+    desc = wwu_lore_azeroth.5.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a11_a_luke_abbendis_ruler }
+    option = {
+        name = wwu_lore_azeroth.5.a
+        trigger = { lore_key_eligible_a11_a_luke_abbendis_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a11_a_luke_abbendis_ruler = yes } lore_key_install_a11_a_luke_abbendis_ruler = yes }
+        clr_country_flag = lore_key_pending_a11_a_luke_abbendis_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a11_a_luke_abbendis_ruler = yes } }
+        set_country_flag = lore_key_declined_a11_a_luke_abbendis_ruler
+        clr_country_flag = lore_key_pending_a11_a_luke_abbendis_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.6
+    title = wwu_lore_azeroth.6.title
+    desc = wwu_lore_azeroth.6.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a11_a_anduin_lothar_ruler }
+    option = {
+        name = wwu_lore_azeroth.6.a
+        trigger = { lore_key_eligible_a11_a_anduin_lothar_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a11_a_anduin_lothar_ruler = yes } lore_key_install_a11_a_anduin_lothar_ruler = yes }
+        clr_country_flag = lore_key_pending_a11_a_anduin_lothar_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a11_a_anduin_lothar_ruler = yes } }
+        set_country_flag = lore_key_declined_a11_a_anduin_lothar_ruler
+        clr_country_flag = lore_key_pending_a11_a_anduin_lothar_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.7
+    title = wwu_lore_azeroth.7.title
+    desc = wwu_lore_azeroth.7.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a11_a_aedelas_blackmoore_ruler }
+    option = {
+        name = wwu_lore_azeroth.7.a
+        trigger = { lore_key_eligible_a11_a_aedelas_blackmoore_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a11_a_aedelas_blackmoore_ruler = yes } lore_key_install_a11_a_aedelas_blackmoore_ruler = yes }
+        clr_country_flag = lore_key_pending_a11_a_aedelas_blackmoore_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a11_a_aedelas_blackmoore_ruler = yes } }
+        set_country_flag = lore_key_declined_a11_a_aedelas_blackmoore_ruler
+        clr_country_flag = lore_key_pending_a11_a_aedelas_blackmoore_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.8
+    title = wwu_lore_azeroth.8.title
+    desc = wwu_lore_azeroth.8.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a11_a_henry_maleb_ruler }
+    option = {
+        name = wwu_lore_azeroth.8.a
+        trigger = { lore_key_eligible_a11_a_henry_maleb_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a11_a_henry_maleb_ruler = yes } lore_key_install_a11_a_henry_maleb_ruler = yes }
+        clr_country_flag = lore_key_pending_a11_a_henry_maleb_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a11_a_henry_maleb_ruler = yes } }
+        set_country_flag = lore_key_declined_a11_a_henry_maleb_ruler
+        clr_country_flag = lore_key_pending_a11_a_henry_maleb_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.9
+    title = wwu_lore_azeroth.9.title
+    desc = wwu_lore_azeroth.9.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a22_a_sally_whitemane_ruler }
+    option = {
+        name = wwu_lore_azeroth.9.a
+        trigger = { lore_key_eligible_a22_a_sally_whitemane_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a22_a_sally_whitemane_ruler = yes } lore_key_install_a22_a_sally_whitemane_ruler = yes }
+        clr_country_flag = lore_key_pending_a22_a_sally_whitemane_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a22_a_sally_whitemane_ruler = yes } }
+        set_country_flag = lore_key_declined_a22_a_sally_whitemane_ruler
+        clr_country_flag = lore_key_pending_a22_a_sally_whitemane_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.10
+    title = wwu_lore_azeroth.10.title
+    desc = wwu_lore_azeroth.10.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a22_a_michael_goodchilde_ruler }
+    option = {
+        name = wwu_lore_azeroth.10.a
+        trigger = { lore_key_eligible_a22_a_michael_goodchilde_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a22_a_michael_goodchilde_ruler = yes } lore_key_install_a22_a_michael_goodchilde_ruler = yes }
+        clr_country_flag = lore_key_pending_a22_a_michael_goodchilde_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a22_a_michael_goodchilde_ruler = yes } }
+        set_country_flag = lore_key_declined_a22_a_michael_goodchilde_ruler
+        clr_country_flag = lore_key_pending_a22_a_michael_goodchilde_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.11
+    title = wwu_lore_azeroth.11.title
+    desc = wwu_lore_azeroth.11.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a27_a_jorach_ravenholdt_ruler }
+    option = {
+        name = wwu_lore_azeroth.11.a
+        trigger = { lore_key_eligible_a27_a_jorach_ravenholdt_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a27_a_jorach_ravenholdt_ruler = yes } lore_key_install_a27_a_jorach_ravenholdt_ruler = yes }
+        clr_country_flag = lore_key_pending_a27_a_jorach_ravenholdt_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a27_a_jorach_ravenholdt_ruler = yes } }
+        set_country_flag = lore_key_declined_a27_a_jorach_ravenholdt_ruler
+        clr_country_flag = lore_key_pending_a27_a_jorach_ravenholdt_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.12
+    title = wwu_lore_azeroth.12.title
+    desc = wwu_lore_azeroth.12.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a27_a_wrathion_the_black_ruler }
+    option = {
+        name = wwu_lore_azeroth.12.a
+        trigger = { lore_key_eligible_a27_a_wrathion_the_black_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a27_a_wrathion_the_black_ruler = yes } lore_key_install_a27_a_wrathion_the_black_ruler = yes }
+        clr_country_flag = lore_key_pending_a27_a_wrathion_the_black_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a27_a_wrathion_the_black_ruler = yes } }
+        set_country_flag = lore_key_declined_a27_a_wrathion_the_black_ruler
+        clr_country_flag = lore_key_pending_a27_a_wrathion_the_black_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.13
+    title = wwu_lore_azeroth.13.title
+    desc = wwu_lore_azeroth.13.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a31_a_muradin_ruler }
+    option = {
+        name = wwu_lore_azeroth.13.a
+        trigger = { lore_key_eligible_a31_a_muradin_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a31_a_muradin_ruler = yes } lore_key_install_a31_a_muradin_ruler = yes }
+        clr_country_flag = lore_key_pending_a31_a_muradin_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a31_a_muradin_ruler = yes } }
+        set_country_flag = lore_key_declined_a31_a_muradin_ruler
+        clr_country_flag = lore_key_pending_a31_a_muradin_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.14
+    title = wwu_lore_azeroth.14.title
+    desc = wwu_lore_azeroth.14.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a31_a_velog_icebellow_ruler }
+    option = {
+        name = wwu_lore_azeroth.14.a
+        trigger = { lore_key_eligible_a31_a_velog_icebellow_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a31_a_velog_icebellow_ruler = yes } lore_key_install_a31_a_velog_icebellow_ruler = yes }
+        clr_country_flag = lore_key_pending_a31_a_velog_icebellow_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a31_a_velog_icebellow_ruler = yes } }
+        set_country_flag = lore_key_declined_a31_a_velog_icebellow_ruler
+        clr_country_flag = lore_key_pending_a31_a_velog_icebellow_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.15
+    title = wwu_lore_azeroth.15.title
+    desc = wwu_lore_azeroth.15.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a58_a_zul_jin_of_amani_ruler }
+    option = {
+        name = wwu_lore_azeroth.15.a
+        trigger = { lore_key_eligible_a58_a_zul_jin_of_amani_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a58_a_zul_jin_of_amani_ruler = yes } lore_key_install_a58_a_zul_jin_of_amani_ruler = yes }
+        clr_country_flag = lore_key_pending_a58_a_zul_jin_of_amani_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a58_a_zul_jin_of_amani_ruler = yes } }
+        set_country_flag = lore_key_declined_a58_a_zul_jin_of_amani_ruler
+        clr_country_flag = lore_key_pending_a58_a_zul_jin_of_amani_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.16
+    title = wwu_lore_azeroth.16.title
+    desc = wwu_lore_azeroth.16.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a58_a_daakara_of_amani_ruler }
+    option = {
+        name = wwu_lore_azeroth.16.a
+        trigger = { lore_key_eligible_a58_a_daakara_of_amani_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a58_a_daakara_of_amani_ruler = yes } lore_key_install_a58_a_daakara_of_amani_ruler = yes }
+        clr_country_flag = lore_key_pending_a58_a_daakara_of_amani_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a58_a_daakara_of_amani_ruler = yes } }
+        set_country_flag = lore_key_declined_a58_a_daakara_of_amani_ruler
+        clr_country_flag = lore_key_pending_a58_a_daakara_of_amani_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.17
+    title = wwu_lore_azeroth.17.title
+    desc = wwu_lore_azeroth.17.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a58_a_kazra_jin_amani_ruler }
+    option = {
+        name = wwu_lore_azeroth.17.a
+        trigger = { lore_key_eligible_a58_a_kazra_jin_amani_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a58_a_kazra_jin_amani_ruler = yes } lore_key_install_a58_a_kazra_jin_amani_ruler = yes }
+        clr_country_flag = lore_key_pending_a58_a_kazra_jin_amani_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a58_a_kazra_jin_amani_ruler = yes } }
+        set_country_flag = lore_key_declined_a58_a_kazra_jin_amani_ruler
+        clr_country_flag = lore_key_pending_a58_a_kazra_jin_amani_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.18
+    title = wwu_lore_azeroth.18.title
+    desc = wwu_lore_azeroth.18.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a71_a_jammal_an_atal_ai_ruler }
+    option = {
+        name = wwu_lore_azeroth.18.a
+        trigger = { lore_key_eligible_a71_a_jammal_an_atal_ai_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a71_a_jammal_an_atal_ai_ruler = yes } lore_key_install_a71_a_jammal_an_atal_ai_ruler = yes }
+        clr_country_flag = lore_key_pending_a71_a_jammal_an_atal_ai_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a71_a_jammal_an_atal_ai_ruler = yes } }
+        set_country_flag = lore_key_declined_a71_a_jammal_an_atal_ai_ruler
+        clr_country_flag = lore_key_pending_a71_a_jammal_an_atal_ai_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.19
+    title = wwu_lore_azeroth.19.title
+    desc = wwu_lore_azeroth.19.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a73_a_sul_sandcrawler_ruler }
+    option = {
+        name = wwu_lore_azeroth.19.a
+        trigger = { lore_key_eligible_a73_a_sul_sandcrawler_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a73_a_sul_sandcrawler_ruler = yes } lore_key_install_a73_a_sul_sandcrawler_ruler = yes }
+        clr_country_flag = lore_key_pending_a73_a_sul_sandcrawler_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a73_a_sul_sandcrawler_ruler = yes } }
+        set_country_flag = lore_key_declined_a73_a_sul_sandcrawler_ruler
+        clr_country_flag = lore_key_pending_a73_a_sul_sandcrawler_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.20
+    title = wwu_lore_azeroth.20.title
+    desc = wwu_lore_azeroth.20.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a73_a_jakra_zet_the_general_ruler }
+    option = {
+        name = wwu_lore_azeroth.20.a
+        trigger = { lore_key_eligible_a73_a_jakra_zet_the_general_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a73_a_jakra_zet_the_general_ruler = yes } lore_key_install_a73_a_jakra_zet_the_general_ruler = yes }
+        clr_country_flag = lore_key_pending_a73_a_jakra_zet_the_general_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a73_a_jakra_zet_the_general_ruler = yes } }
+        set_country_flag = lore_key_declined_a73_a_jakra_zet_the_general_ruler
+        clr_country_flag = lore_key_pending_a73_a_jakra_zet_the_general_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.21
+    title = wwu_lore_azeroth.21.title
+    desc = wwu_lore_azeroth.21.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a80_a_fizzex_copperfuse_ruler }
+    option = {
+        name = wwu_lore_azeroth.21.a
+        trigger = { lore_key_eligible_a80_a_fizzex_copperfuse_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a80_a_fizzex_copperfuse_ruler = yes } lore_key_install_a80_a_fizzex_copperfuse_ruler = yes }
+        clr_country_flag = lore_key_pending_a80_a_fizzex_copperfuse_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a80_a_fizzex_copperfuse_ruler = yes } }
+        set_country_flag = lore_key_declined_a80_a_fizzex_copperfuse_ruler
+        clr_country_flag = lore_key_pending_a80_a_fizzex_copperfuse_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.22
+    title = wwu_lore_azeroth.22.title
+    desc = wwu_lore_azeroth.22.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a81_a_mogul_razdunk_ruler }
+    option = {
+        name = wwu_lore_azeroth.22.a
+        trigger = { lore_key_eligible_a81_a_mogul_razdunk_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a81_a_mogul_razdunk_ruler = yes } lore_key_install_a81_a_mogul_razdunk_ruler = yes }
+        clr_country_flag = lore_key_pending_a81_a_mogul_razdunk_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a81_a_mogul_razdunk_ruler = yes } }
+        set_country_flag = lore_key_declined_a81_a_mogul_razdunk_ruler
+        clr_country_flag = lore_key_pending_a81_a_mogul_razdunk_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.23
+    title = wwu_lore_azeroth.23.title
+    desc = wwu_lore_azeroth.23.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_b01_a_arygos_the_spellweaver_ruler }
+    option = {
+        name = wwu_lore_azeroth.23.a
+        trigger = { lore_key_eligible_b01_a_arygos_the_spellweaver_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_b01_a_arygos_the_spellweaver_ruler = yes } lore_key_install_b01_a_arygos_the_spellweaver_ruler = yes }
+        clr_country_flag = lore_key_pending_b01_a_arygos_the_spellweaver_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_b01_a_arygos_the_spellweaver_ruler = yes } }
+        set_country_flag = lore_key_declined_b01_a_arygos_the_spellweaver_ruler
+        clr_country_flag = lore_key_pending_b01_a_arygos_the_spellweaver_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.24
+    title = wwu_lore_azeroth.24.title
+    desc = wwu_lore_azeroth.24.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_b01_a_kalecgos_the_spellweaver_ruler }
+    option = {
+        name = wwu_lore_azeroth.24.a
+        trigger = { lore_key_eligible_b01_a_kalecgos_the_spellweaver_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_b01_a_kalecgos_the_spellweaver_ruler = yes } lore_key_install_b01_a_kalecgos_the_spellweaver_ruler = yes }
+        clr_country_flag = lore_key_pending_b01_a_kalecgos_the_spellweaver_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_b01_a_kalecgos_the_spellweaver_ruler = yes } }
+        set_country_flag = lore_key_declined_b01_a_kalecgos_the_spellweaver_ruler
+        clr_country_flag = lore_key_pending_b01_a_kalecgos_the_spellweaver_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.25
+    title = wwu_lore_azeroth.25.title
+    desc = wwu_lore_azeroth.25.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_b08_a_ymiron_dragonflayer_ruler }
+    option = {
+        name = wwu_lore_azeroth.25.a
+        trigger = { lore_key_eligible_b08_a_ymiron_dragonflayer_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_b08_a_ymiron_dragonflayer_ruler = yes } lore_key_install_b08_a_ymiron_dragonflayer_ruler = yes }
+        clr_country_flag = lore_key_pending_b08_a_ymiron_dragonflayer_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_b08_a_ymiron_dragonflayer_ruler = yes } }
+        set_country_flag = lore_key_declined_b08_a_ymiron_dragonflayer_ruler
+        clr_country_flag = lore_key_pending_b08_a_ymiron_dragonflayer_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.26
+    title = wwu_lore_azeroth.26.title
+    desc = wwu_lore_azeroth.26.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_b70_a_ramtusk_razorfen_ruler }
+    option = {
+        name = wwu_lore_azeroth.26.a
+        trigger = { lore_key_eligible_b70_a_ramtusk_razorfen_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_b70_a_ramtusk_razorfen_ruler = yes } lore_key_install_b70_a_ramtusk_razorfen_ruler = yes }
+        clr_country_flag = lore_key_pending_b70_a_ramtusk_razorfen_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_b70_a_ramtusk_razorfen_ruler = yes } }
+        set_country_flag = lore_key_declined_b70_a_ramtusk_razorfen_ruler
+        clr_country_flag = lore_key_pending_b70_a_ramtusk_razorfen_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.27
+    title = wwu_lore_azeroth.27.title
+    desc = wwu_lore_azeroth.27.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_b70_a_charlga_ruler }
+    option = {
+        name = wwu_lore_azeroth.27.a
+        trigger = { lore_key_eligible_b70_a_charlga_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_b70_a_charlga_ruler = yes } lore_key_install_b70_a_charlga_ruler = yes }
+        clr_country_flag = lore_key_pending_b70_a_charlga_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_b70_a_charlga_ruler = yes } }
+        set_country_flag = lore_key_declined_b70_a_charlga_ruler
+        clr_country_flag = lore_key_pending_b70_a_charlga_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.28
+    title = wwu_lore_azeroth.28.title
+    desc = wwu_lore_azeroth.28.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_b73_a_thorim_ruler }
+    option = {
+        name = wwu_lore_azeroth.28.a
+        trigger = { lore_key_eligible_b73_a_thorim_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_b73_a_thorim_ruler = yes } lore_key_install_b73_a_thorim_ruler = yes }
+        clr_country_flag = lore_key_pending_b73_a_thorim_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_b73_a_thorim_ruler = yes } }
+        set_country_flag = lore_key_declined_b73_a_thorim_ruler
+        clr_country_flag = lore_key_pending_b73_a_thorim_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.29
+    title = wwu_lore_azeroth.29.title
+    desc = wwu_lore_azeroth.29.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_bd1_a_emberstrife_of_wyrmbog_ruler }
+    option = {
+        name = wwu_lore_azeroth.29.a
+        trigger = { lore_key_eligible_bd1_a_emberstrife_of_wyrmbog_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_bd1_a_emberstrife_of_wyrmbog_ruler = yes } lore_key_install_bd1_a_emberstrife_of_wyrmbog_ruler = yes }
+        clr_country_flag = lore_key_pending_bd1_a_emberstrife_of_wyrmbog_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_bd1_a_emberstrife_of_wyrmbog_ruler = yes } }
+        set_country_flag = lore_key_declined_bd1_a_emberstrife_of_wyrmbog_ruler
+        clr_country_flag = lore_key_pending_bd1_a_emberstrife_of_wyrmbog_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.30
+    title = wwu_lore_azeroth.30.title
+    desc = wwu_lore_azeroth.30.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_bd4_a_vexiona_of_twilight_ruler }
+    option = {
+        name = wwu_lore_azeroth.30.a
+        trigger = { lore_key_eligible_bd4_a_vexiona_of_twilight_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_bd4_a_vexiona_of_twilight_ruler = yes } lore_key_install_bd4_a_vexiona_of_twilight_ruler = yes }
+        clr_country_flag = lore_key_pending_bd4_a_vexiona_of_twilight_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_bd4_a_vexiona_of_twilight_ruler = yes } }
+        set_country_flag = lore_key_declined_bd4_a_vexiona_of_twilight_ruler
+        clr_country_flag = lore_key_pending_bd4_a_vexiona_of_twilight_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.31
+    title = wwu_lore_azeroth.31.title
+    desc = wwu_lore_azeroth.31.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_bdh_k_baine_ruler }
+    option = {
+        name = wwu_lore_azeroth.31.a
+        trigger = { lore_key_eligible_bdh_k_baine_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_bdh_k_baine_ruler = yes } lore_key_install_bdh_k_baine_ruler = yes }
+        clr_country_flag = lore_key_pending_bdh_k_baine_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_bdh_k_baine_ruler = yes } }
+        set_country_flag = lore_key_declined_bdh_k_baine_ruler
+        clr_country_flag = lore_key_pending_bdh_k_baine_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.32
+    title = wwu_lore_azeroth.32.title
+    desc = wwu_lore_azeroth.32.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_crl_a_sally_whitemane_ruler }
+    option = {
+        name = wwu_lore_azeroth.32.a
+        trigger = { lore_key_eligible_crl_a_sally_whitemane_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_crl_a_sally_whitemane_ruler = yes } lore_key_install_crl_a_sally_whitemane_ruler = yes }
+        clr_country_flag = lore_key_pending_crl_a_sally_whitemane_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_crl_a_sally_whitemane_ruler = yes } }
+        set_country_flag = lore_key_declined_crl_a_sally_whitemane_ruler
+        clr_country_flag = lore_key_pending_crl_a_sally_whitemane_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.33
+    title = wwu_lore_azeroth.33.title
+    desc = wwu_lore_azeroth.33.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_dre_a_malakk_drakkari_ruler }
+    option = {
+        name = wwu_lore_azeroth.33.a
+        trigger = { lore_key_eligible_dre_a_malakk_drakkari_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_dre_a_malakk_drakkari_ruler = yes } lore_key_install_dre_a_malakk_drakkari_ruler = yes }
+        clr_country_flag = lore_key_pending_dre_a_malakk_drakkari_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_dre_a_malakk_drakkari_ruler = yes } }
+        set_country_flag = lore_key_declined_dre_a_malakk_drakkari_ruler
+        clr_country_flag = lore_key_pending_dre_a_malakk_drakkari_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.34
+    title = wwu_lore_azeroth.34.title
+    desc = wwu_lore_azeroth.34.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_f21_a_masophet_the_black_ruler }
+    option = {
+        name = wwu_lore_azeroth.34.a
+        trigger = { lore_key_eligible_f21_a_masophet_the_black_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_f21_a_masophet_the_black_ruler = yes } lore_key_install_f21_a_masophet_the_black_ruler = yes }
+        clr_country_flag = lore_key_pending_f21_a_masophet_the_black_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_f21_a_masophet_the_black_ruler = yes } }
+        set_country_flag = lore_key_declined_f21_a_masophet_the_black_ruler
+        clr_country_flag = lore_key_pending_f21_a_masophet_the_black_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.35
+    title = wwu_lore_azeroth.35.title
+    desc = wwu_lore_azeroth.35.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_f38_a_andrew_keller_ruler }
+    option = {
+        name = wwu_lore_azeroth.35.a
+        trigger = { lore_key_eligible_f38_a_andrew_keller_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_f38_a_andrew_keller_ruler = yes } lore_key_install_f38_a_andrew_keller_ruler = yes }
+        clr_country_flag = lore_key_pending_f38_a_andrew_keller_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_f38_a_andrew_keller_ruler = yes } }
+        set_country_flag = lore_key_declined_f38_a_andrew_keller_ruler
+        clr_country_flag = lore_key_pending_f38_a_andrew_keller_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.36
+    title = wwu_lore_azeroth.36.title
+    desc = wwu_lore_azeroth.36.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_f54_a_halduron_brightwing_ruler }
+    option = {
+        name = wwu_lore_azeroth.36.a
+        trigger = { lore_key_eligible_f54_a_halduron_brightwing_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_f54_a_halduron_brightwing_ruler = yes } lore_key_install_f54_a_halduron_brightwing_ruler = yes }
+        clr_country_flag = lore_key_pending_f54_a_halduron_brightwing_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_f54_a_halduron_brightwing_ruler = yes } }
+        set_country_flag = lore_key_declined_f54_a_halduron_brightwing_ruler
+        clr_country_flag = lore_key_pending_f54_a_halduron_brightwing_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.37
+    title = wwu_lore_azeroth.37.title
+    desc = wwu_lore_azeroth.37.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_f57_a_rexxar_mok_nathal_ruler }
+    option = {
+        name = wwu_lore_azeroth.37.a
+        trigger = { lore_key_eligible_f57_a_rexxar_mok_nathal_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_f57_a_rexxar_mok_nathal_ruler = yes } lore_key_install_f57_a_rexxar_mok_nathal_ruler = yes }
+        clr_country_flag = lore_key_pending_f57_a_rexxar_mok_nathal_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_f57_a_rexxar_mok_nathal_ruler = yes } }
+        set_country_flag = lore_key_declined_f57_a_rexxar_mok_nathal_ruler
+        clr_country_flag = lore_key_pending_f57_a_rexxar_mok_nathal_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.38
+    title = wwu_lore_azeroth.38.title
+    desc = wwu_lore_azeroth.38.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_f57_a_mok_morokk_stonemaul_ruler }
+    option = {
+        name = wwu_lore_azeroth.38.a
+        trigger = { lore_key_eligible_f57_a_mok_morokk_stonemaul_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_f57_a_mok_morokk_stonemaul_ruler = yes } lore_key_install_f57_a_mok_morokk_stonemaul_ruler = yes }
+        clr_country_flag = lore_key_pending_f57_a_mok_morokk_stonemaul_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_f57_a_mok_morokk_stonemaul_ruler = yes } }
+        set_country_flag = lore_key_declined_f57_a_mok_morokk_stonemaul_ruler
+        clr_country_flag = lore_key_pending_f57_a_mok_morokk_stonemaul_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.39
+    title = wwu_lore_azeroth.39.title
+    desc = wwu_lore_azeroth.39.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_f57_a_tharg_stonemaul_ruler }
+    option = {
+        name = wwu_lore_azeroth.39.a
+        trigger = { lore_key_eligible_f57_a_tharg_stonemaul_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_f57_a_tharg_stonemaul_ruler = yes } lore_key_install_f57_a_tharg_stonemaul_ruler = yes }
+        clr_country_flag = lore_key_pending_f57_a_tharg_stonemaul_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_f57_a_tharg_stonemaul_ruler = yes } }
+        set_country_flag = lore_key_declined_f57_a_tharg_stonemaul_ruler
+        clr_country_flag = lore_key_pending_f57_a_tharg_stonemaul_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.40
+    title = wwu_lore_azeroth.40.title
+    desc = wwu_lore_azeroth.40.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_g06_a_duke_lionheart_ruler }
+    option = {
+        name = wwu_lore_azeroth.40.a
+        trigger = { lore_key_eligible_g06_a_duke_lionheart_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_g06_a_duke_lionheart_ruler = yes } lore_key_install_g06_a_duke_lionheart_ruler = yes }
+        clr_country_flag = lore_key_pending_g06_a_duke_lionheart_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_g06_a_duke_lionheart_ruler = yes } }
+        set_country_flag = lore_key_declined_g06_a_duke_lionheart_ruler
+        clr_country_flag = lore_key_pending_g06_a_duke_lionheart_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.41
+    title = wwu_lore_azeroth.41.title
+    desc = wwu_lore_azeroth.41.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_g06_a_jen_fairmount_ruler }
+    option = {
+        name = wwu_lore_azeroth.41.a
+        trigger = { lore_key_eligible_g06_a_jen_fairmount_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_g06_a_jen_fairmount_ruler = yes } lore_key_install_g06_a_jen_fairmount_ruler = yes }
+        clr_country_flag = lore_key_pending_g06_a_jen_fairmount_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_g06_a_jen_fairmount_ruler = yes } }
+        set_country_flag = lore_key_declined_g06_a_jen_fairmount_ruler
+        clr_country_flag = lore_key_pending_g06_a_jen_fairmount_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.42
+    title = wwu_lore_azeroth.42.title
+    desc = wwu_lore_azeroth.42.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_g06_a_tarlen_aubrey_ruler }
+    option = {
+        name = wwu_lore_azeroth.42.a
+        trigger = { lore_key_eligible_g06_a_tarlen_aubrey_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_g06_a_tarlen_aubrey_ruler = yes } lore_key_install_g06_a_tarlen_aubrey_ruler = yes }
+        clr_country_flag = lore_key_pending_g06_a_tarlen_aubrey_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_g06_a_tarlen_aubrey_ruler = yes } }
+        set_country_flag = lore_key_declined_g06_a_tarlen_aubrey_ruler
+        clr_country_flag = lore_key_pending_g06_a_tarlen_aubrey_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.43
+    title = wwu_lore_azeroth.43.title
+    desc = wwu_lore_azeroth.43.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_g06_a_john_hartley_ruler }
+    option = {
+        name = wwu_lore_azeroth.43.a
+        trigger = { lore_key_eligible_g06_a_john_hartley_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_g06_a_john_hartley_ruler = yes } lore_key_install_g06_a_john_hartley_ruler = yes }
+        clr_country_flag = lore_key_pending_g06_a_john_hartley_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_g06_a_john_hartley_ruler = yes } }
+        set_country_flag = lore_key_declined_g06_a_john_hartley_ruler
+        clr_country_flag = lore_key_pending_g06_a_john_hartley_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.44
+    title = wwu_lore_azeroth.44.title
+    desc = wwu_lore_azeroth.44.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_gmt_a_magatha_grimtotem_ruler }
+    option = {
+        name = wwu_lore_azeroth.44.a
+        trigger = { lore_key_eligible_gmt_a_magatha_grimtotem_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_gmt_a_magatha_grimtotem_ruler = yes } lore_key_install_gmt_a_magatha_grimtotem_ruler = yes }
+        clr_country_flag = lore_key_pending_gmt_a_magatha_grimtotem_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_gmt_a_magatha_grimtotem_ruler = yes } }
+        set_country_flag = lore_key_declined_gmt_a_magatha_grimtotem_ruler
+        clr_country_flag = lore_key_pending_gmt_a_magatha_grimtotem_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.45
+    title = wwu_lore_azeroth.45.title
+    desc = wwu_lore_azeroth.45.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_h03_a_hamuul_runetotem_ruler }
+    option = {
+        name = wwu_lore_azeroth.45.a
+        trigger = { lore_key_eligible_h03_a_hamuul_runetotem_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_h03_a_hamuul_runetotem_ruler = yes } lore_key_install_h03_a_hamuul_runetotem_ruler = yes }
+        clr_country_flag = lore_key_pending_h03_a_hamuul_runetotem_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_h03_a_hamuul_runetotem_ruler = yes } }
+        set_country_flag = lore_key_declined_h03_a_hamuul_runetotem_ruler
+        clr_country_flag = lore_key_pending_h03_a_hamuul_runetotem_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.46
+    title = wwu_lore_azeroth.46.title
+    desc = wwu_lore_azeroth.46.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_h15_a_bael_gun_flamebeard_ruler }
+    option = {
+        name = wwu_lore_azeroth.46.a
+        trigger = { lore_key_eligible_h15_a_bael_gun_flamebeard_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_h15_a_bael_gun_flamebeard_ruler = yes } lore_key_install_h15_a_bael_gun_flamebeard_ruler = yes }
+        clr_country_flag = lore_key_pending_h15_a_bael_gun_flamebeard_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_h15_a_bael_gun_flamebeard_ruler = yes } }
+        set_country_flag = lore_key_declined_h15_a_bael_gun_flamebeard_ruler
+        clr_country_flag = lore_key_pending_h15_a_bael_gun_flamebeard_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.47
+    title = wwu_lore_azeroth.47.title
+    desc = wwu_lore_azeroth.47.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_p11_arthas_ruler }
+    option = {
+        name = wwu_lore_azeroth.47.a
+        trigger = { lore_key_eligible_p11_arthas_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_p11_arthas_ruler = yes } lore_key_install_p11_arthas_ruler = yes }
+        clr_country_flag = lore_key_pending_p11_arthas_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_p11_arthas_ruler = yes } }
+        set_country_flag = lore_key_declined_p11_arthas_ruler
+        clr_country_flag = lore_key_pending_p11_arthas_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.48
+    title = wwu_lore_azeroth.48.title
+    desc = wwu_lore_azeroth.48.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_p11_a_bolvar_fordragon_ruler }
+    option = {
+        name = wwu_lore_azeroth.48.a
+        trigger = { lore_key_eligible_p11_a_bolvar_fordragon_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_p11_a_bolvar_fordragon_ruler = yes } lore_key_install_p11_a_bolvar_fordragon_ruler = yes }
+        clr_country_flag = lore_key_pending_p11_a_bolvar_fordragon_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_p11_a_bolvar_fordragon_ruler = yes } }
+        set_country_flag = lore_key_declined_p11_a_bolvar_fordragon_ruler
+        clr_country_flag = lore_key_pending_p11_a_bolvar_fordragon_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.49
+    title = wwu_lore_azeroth.49.title
+    desc = wwu_lore_azeroth.49.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_p12_a_gandling_the_cruel_ruler }
+    option = {
+        name = wwu_lore_azeroth.49.a
+        trigger = { lore_key_eligible_p12_a_gandling_the_cruel_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_p12_a_gandling_the_cruel_ruler = yes } lore_key_install_p12_a_gandling_the_cruel_ruler = yes }
+        clr_country_flag = lore_key_pending_p12_a_gandling_the_cruel_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_p12_a_gandling_the_cruel_ruler = yes } }
+        set_country_flag = lore_key_declined_p12_a_gandling_the_cruel_ruler
+        clr_country_flag = lore_key_pending_p12_a_gandling_the_cruel_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.50
+    title = wwu_lore_azeroth.50.title
+    desc = wwu_lore_azeroth.50.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_p15_a_kreug_oathbreaker_ruler }
+    option = {
+        name = wwu_lore_azeroth.50.a
+        trigger = { lore_key_eligible_p15_a_kreug_oathbreaker_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_p15_a_kreug_oathbreaker_ruler = yes } lore_key_install_p15_a_kreug_oathbreaker_ruler = yes }
+        clr_country_flag = lore_key_pending_p15_a_kreug_oathbreaker_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_p15_a_kreug_oathbreaker_ruler = yes } }
+        set_country_flag = lore_key_declined_p15_a_kreug_oathbreaker_ruler
+        clr_country_flag = lore_key_pending_p15_a_kreug_oathbreaker_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.51
+    title = wwu_lore_azeroth.51.title
+    desc = wwu_lore_azeroth.51.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_p22_k_falstad_ruler }
+    option = {
+        name = wwu_lore_azeroth.51.a
+        trigger = { lore_key_eligible_p22_k_falstad_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_p22_k_falstad_ruler = yes } lore_key_install_p22_k_falstad_ruler = yes }
+        clr_country_flag = lore_key_pending_p22_k_falstad_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_p22_k_falstad_ruler = yes } }
+        set_country_flag = lore_key_declined_p22_k_falstad_ruler
+        clr_country_flag = lore_key_pending_p22_k_falstad_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.52
+    title = wwu_lore_azeroth.52.title
+    desc = wwu_lore_azeroth.52.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_p52_a_titus_rivendare_ruler }
+    option = {
+        name = wwu_lore_azeroth.52.a
+        trigger = { lore_key_eligible_p52_a_titus_rivendare_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_p52_a_titus_rivendare_ruler = yes } lore_key_install_p52_a_titus_rivendare_ruler = yes }
+        clr_country_flag = lore_key_pending_p52_a_titus_rivendare_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_p52_a_titus_rivendare_ruler = yes } }
+        set_country_flag = lore_key_declined_p52_a_titus_rivendare_ruler
+        clr_country_flag = lore_key_pending_p52_a_titus_rivendare_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.53
+    title = wwu_lore_azeroth.53.title
+    desc = wwu_lore_azeroth.53.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_p52_a_aurius_undead_ruler }
+    option = {
+        name = wwu_lore_azeroth.53.a
+        trigger = { lore_key_eligible_p52_a_aurius_undead_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_p52_a_aurius_undead_ruler = yes } lore_key_install_p52_a_aurius_undead_ruler = yes }
+        clr_country_flag = lore_key_pending_p52_a_aurius_undead_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_p52_a_aurius_undead_ruler = yes } }
+        set_country_flag = lore_key_declined_p52_a_aurius_undead_ruler
+        clr_country_flag = lore_key_pending_p52_a_aurius_undead_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.54
+    title = wwu_lore_azeroth.54.title
+    desc = wwu_lore_azeroth.54.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_p59_a_medivh_aran_ruler }
+    option = {
+        name = wwu_lore_azeroth.54.a
+        trigger = { lore_key_eligible_p59_a_medivh_aran_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_p59_a_medivh_aran_ruler = yes } lore_key_install_p59_a_medivh_aran_ruler = yes }
+        clr_country_flag = lore_key_pending_p59_a_medivh_aran_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_p59_a_medivh_aran_ruler = yes } }
+        set_country_flag = lore_key_declined_p59_a_medivh_aran_ruler
+        clr_country_flag = lore_key_pending_p59_a_medivh_aran_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.55
+    title = wwu_lore_azeroth.55.title
+    desc = wwu_lore_azeroth.55.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_p59_a_malchezaar_of_karazhan_ruler }
+    option = {
+        name = wwu_lore_azeroth.55.a
+        trigger = { lore_key_eligible_p59_a_malchezaar_of_karazhan_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_p59_a_malchezaar_of_karazhan_ruler = yes } lore_key_install_p59_a_malchezaar_of_karazhan_ruler = yes }
+        clr_country_flag = lore_key_pending_p59_a_malchezaar_of_karazhan_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_p59_a_malchezaar_of_karazhan_ruler = yes } }
+        set_country_flag = lore_key_declined_p59_a_malchezaar_of_karazhan_ruler
+        clr_country_flag = lore_key_pending_p59_a_malchezaar_of_karazhan_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.56
+    title = wwu_lore_azeroth.56.title
+    desc = wwu_lore_azeroth.56.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_ql6_k_sylvanas_ruler }
+    option = {
+        name = wwu_lore_azeroth.56.a
+        trigger = { lore_key_eligible_ql6_k_sylvanas_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_ql6_k_sylvanas_ruler = yes } lore_key_install_ql6_k_sylvanas_ruler = yes }
+        clr_country_flag = lore_key_pending_ql6_k_sylvanas_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_ql6_k_sylvanas_ruler = yes } }
+        set_country_flag = lore_key_declined_ql6_k_sylvanas_ruler
+        clr_country_flag = lore_key_pending_ql6_k_sylvanas_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.57
+    title = wwu_lore_azeroth.57.title
+    desc = wwu_lore_azeroth.57.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_svh_a_uther_the_lightbringer_ruler }
+    option = {
+        name = wwu_lore_azeroth.57.a
+        trigger = { lore_key_eligible_svh_a_uther_the_lightbringer_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_svh_a_uther_the_lightbringer_ruler = yes } lore_key_install_svh_a_uther_the_lightbringer_ruler = yes }
+        clr_country_flag = lore_key_pending_svh_a_uther_the_lightbringer_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_svh_a_uther_the_lightbringer_ruler = yes } }
+        set_country_flag = lore_key_declined_svh_a_uther_the_lightbringer_ruler
+        clr_country_flag = lore_key_pending_svh_a_uther_the_lightbringer_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.58
+    title = wwu_lore_azeroth.58.title
+    desc = wwu_lore_azeroth.58.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_svh_a_alexandros_mograine_ruler }
+    option = {
+        name = wwu_lore_azeroth.58.a
+        trigger = { lore_key_eligible_svh_a_alexandros_mograine_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_svh_a_alexandros_mograine_ruler = yes } lore_key_install_svh_a_alexandros_mograine_ruler = yes }
+        clr_country_flag = lore_key_pending_svh_a_alexandros_mograine_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_svh_a_alexandros_mograine_ruler = yes } }
+        set_country_flag = lore_key_declined_svh_a_alexandros_mograine_ruler
+        clr_country_flag = lore_key_pending_svh_a_alexandros_mograine_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.59
+    title = wwu_lore_azeroth.59.title
+    desc = wwu_lore_azeroth.59.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a10_a_aurius_heir }
+    option = {
+        name = wwu_lore_azeroth.59.a
+        trigger = { lore_key_eligible_a10_a_aurius_heir = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a10_a_aurius_heir = yes } lore_key_install_a10_a_aurius_heir = yes }
+        clr_country_flag = lore_key_pending_a10_a_aurius_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_heir
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a10_a_aurius_heir = yes } }
+        set_country_flag = lore_key_declined_a10_a_aurius_heir
+        clr_country_flag = lore_key_pending_a10_a_aurius_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.60
+    title = wwu_lore_azeroth.60.title
+    desc = wwu_lore_azeroth.60.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_p74_a_nadox_azjol_anak_ruler }
+    option = {
+        name = wwu_lore_azeroth.60.a
+        trigger = { lore_key_eligible_p74_a_nadox_azjol_anak_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_p74_a_nadox_azjol_anak_ruler = yes } lore_key_install_p74_a_nadox_azjol_anak_ruler = yes }
+        clr_country_flag = lore_key_pending_p74_a_nadox_azjol_anak_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_p74_a_nadox_azjol_anak_ruler = yes } }
+        set_country_flag = lore_key_declined_p74_a_nadox_azjol_anak_ruler
+        clr_country_flag = lore_key_pending_p74_a_nadox_azjol_anak_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.61
+    title = wwu_lore_azeroth.61.title
+    desc = wwu_lore_azeroth.61.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_f42_a_kulash_frosthold_ruler }
+    option = {
+        name = wwu_lore_azeroth.61.a
+        trigger = { lore_key_eligible_f42_a_kulash_frosthold_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_f42_a_kulash_frosthold_ruler = yes } lore_key_install_f42_a_kulash_frosthold_ruler = yes }
+        clr_country_flag = lore_key_pending_f42_a_kulash_frosthold_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_f42_a_kulash_frosthold_ruler = yes } }
+        set_country_flag = lore_key_declined_f42_a_kulash_frosthold_ruler
+        clr_country_flag = lore_key_pending_f42_a_kulash_frosthold_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_azeroth.62
+    title = wwu_lore_azeroth.62.title
+    desc = wwu_lore_azeroth.62.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_b81_a_yitrek_icelash_ruler }
+    option = {
+        name = wwu_lore_azeroth.62.a
+        trigger = { lore_key_eligible_b81_a_yitrek_icelash_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_b81_a_yitrek_icelash_ruler = yes } lore_key_install_b81_a_yitrek_icelash_ruler = yes }
+        clr_country_flag = lore_key_pending_b81_a_yitrek_icelash_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_b81_a_yitrek_icelash_ruler = yes } }
+        set_country_flag = lore_key_declined_b81_a_yitrek_icelash_ruler
+        clr_country_flag = lore_key_pending_b81_a_yitrek_icelash_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}

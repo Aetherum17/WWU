@@ -1,0 +1,291 @@
+STW_finish_gnoll_missions = {
+    set_country_flag = stormwind_one_finished
+    set_country_flag = STW_post_gnoll_missions_restored
+    switch_mission_set__personal = yes
+}
+wwu_nerubian_route_sync = {
+    if = {
+        limit = { NOT = { has_global_flag = wwu_nerubian_route_kaheti_anchor } }
+        set_global_flag = wwu_nerubian_route_kaheti_anchor
+        set_global_flag = wwu_nerubian_route_initialized
+        # Migrate the original gate before opening the Kaheti end.
+        4788 = {
+            remove_canal = nerubian_deep_tunnels
+            if = {
+                limit = { has_great_project = { type = nerubian_deep_tunnels } }
+                destroy_great_project = { type = nerubian_deep_tunnels }
+            }
+        }
+        if = {
+            limit = { NOT = { has_global_flag = wwu_kaheti_tunnels_sealed } }
+            6160 = {
+                if = {
+                    limit = { NOT = { has_great_project = { type = nerubian_deep_tunnels } } }
+                    add_great_project = { type = nerubian_deep_tunnels instant = yes }
+                }
+                add_canal = nerubian_deep_tunnels
+            }
+            6160 = { discover_country = P74 }
+            4788 = { discover_country = AKT }
+        }
+    }
+    if = {
+        limit = { NOT = { has_global_flag = wwu_nerubian_northern_entrance_initialized } }
+        set_global_flag = wwu_nerubian_northern_entrance_initialized
+        4788 = {
+            if = {
+                limit = { has_global_flag = wwu_kaheti_tunnels_sealed }
+                if = {
+                    limit = { has_great_project = { type = nerubian_deep_tunnels_northrend } }
+                    destroy_great_project = { type = nerubian_deep_tunnels_northrend }
+                }
+            }
+            else_if = {
+                limit = { NOT = { has_great_project = { type = nerubian_deep_tunnels_northrend } } }
+                add_great_project = { type = nerubian_deep_tunnels_northrend instant = yes }
+            }
+        }
+    }
+}
+wwu_seal_kaheti_tunnels = {
+    wwu_nerubian_route_sync = yes
+    set_global_flag = wwu_kaheti_tunnels_sealed
+    6160 = {
+        remove_canal = nerubian_deep_tunnels
+        if = {
+            limit = { has_great_project = { type = nerubian_deep_tunnels } }
+            destroy_great_project = { type = nerubian_deep_tunnels }
+        }
+    }
+    4788 = {
+        if = {
+            limit = { has_great_project = { type = nerubian_deep_tunnels_northrend } }
+            destroy_great_project = { type = nerubian_deep_tunnels_northrend }
+        }
+    }
+}
+wwu_nerubian_rivalry_sync = {
+    if = {
+        limit = {
+            P74 = { exists = yes primary_culture = culture_nerubian }
+            AKT = { exists = yes primary_culture = culture_kaheti }
+        }
+        # Repair inherited rivalries once, then only correct AI choices.
+        if = {
+            limit = { NOT = { has_global_flag = wwu_nerubian_rivalries_initialized } }
+            P74 = { remove_rival = AKT }
+            AKT = { remove_rival = P74 }
+            set_global_flag = wwu_nerubian_rivalries_initialized
+        }
+        P74 = {
+            if = { limit = { ai = yes is_rival = AKT } remove_rival = AKT }
+        }
+        AKT = {
+            if = { limit = { ai = yes is_rival = P74 } remove_rival = P74 }
+        }
+    }
+}
+wwu_kaheti_expedition = {
+    join_all_defensive_wars_of = P74
+    discover_northrend = yes
+    add_years_of_income = -0.5
+    add_yearly_manpower = -0.25
+    add_opinion = { who = P74 modifier = wwu_nerubian_solidarity }
+    P74 = {
+        clr_country_flag = wwu_spider_appeal_pending
+        add_opinion = { who = AKT modifier = wwu_nerubian_solidarity }
+        add_country_modifier = { name = wwu_kaheti_relief duration = 3650 }
+        if = {
+            limit = { capital_scope = { controlled_by = P74 } }
+            capital_scope = { infantry = P74 infantry = P74 infantry = P74 cavalry = P74 }
+        }
+        else_if = {
+            limit = { any_owned_province = { controlled_by = P74 } }
+            random_owned_province = {
+                limit = { controlled_by = P74 }
+                infantry = P74 infantry = P74 infantry = P74 cavalry = P74
+            }
+        }
+        else = {
+            AKT = {
+                if = {
+                    limit = { capital_scope = { controlled_by = AKT } }
+                    capital_scope = { infantry = P74 infantry = P74 infantry = P74 cavalry = P74 }
+                }
+            }
+        }
+        country_event = { id = wwu_kaheti_appeal.3 }
+    }
+}
+wwu_first_bookmark_support = {
+    if = {
+        limit = {
+            ai = yes started_in = 546.1.1 NOT = { is_date = 567.1.1 }
+            OR = {
+                AND = { tag = STW is_in_war = { casus_belli = cb_gnoll_resurgence attackers = GHR defenders = STW } }
+                AND = { tag = A29 is_in_war = { casus_belli = cb_frostmane_war attackers = A75 defenders = A29 } }
+            }
+            wwu_player_in_southern_eastern_kingdoms = no
+        }
+        if = {
+            limit = { NOT = { has_country_modifier = wwu_early_defensive_muster } }
+            add_country_modifier = { name = wwu_early_defensive_muster duration = 730 }
+        }
+        if = {
+            limit = { NOT = { has_country_flag = wwu_early_muster_received } capital_scope = { controlled_by = ROOT } }
+            set_country_flag = wwu_early_muster_received
+            add_yearly_manpower = 2
+            add_years_of_income = 1
+            if = {
+                limit = { NOT = { num_of_generals = 1 } }
+                define_general = { fire = 1 shock = 4 manuever = 3 siege = 1 }
+            }
+            capital_scope = { infantry = ROOT infantry = ROOT infantry = ROOT infantry = ROOT cavalry = ROOT cavalry = ROOT }
+        }
+    }
+    else = {
+        remove_country_modifier = wwu_early_defensive_muster
+    }
+}
+wwu_lordaeron_early_diplomacy = {
+    if = {
+        limit = { wwu_early_lordaeron = yes }
+        if = {
+            limit = { NOT = { has_country_modifier = wwu_council_of_eastern_lords } }
+            add_country_modifier = { name = wwu_council_of_eastern_lords duration = 3650 }
+        }
+        A10 = {
+            if = {
+                limit = { wwu_eastern_lord = yes NOT = { has_country_flag = wwu_lordaeron_fealty_decided }
+                    OR = {
+                        NOT = { has_country_flag = wwu_lordaeron_fealty_invited }
+                        had_country_flag = { flag = wwu_lordaeron_fealty_invited days = 365 }
+                    } }
+                set_country_flag = wwu_lordaeron_fealty_invited
+                country_event = { id = wwu_early_kingdoms.1 days = 1 }
+            }
+        }
+        LDN = {
+            if = {
+                limit = { wwu_eastern_lord = yes NOT = { has_country_flag = wwu_lordaeron_fealty_decided }
+                    OR = {
+                        NOT = { has_country_flag = wwu_lordaeron_fealty_invited }
+                        had_country_flag = { flag = wwu_lordaeron_fealty_invited days = 365 }
+                    } }
+                set_country_flag = wwu_lordaeron_fealty_invited
+                country_event = { id = wwu_early_kingdoms.1 days = 1 }
+            }
+        }
+        LDD = {
+            if = {
+                limit = { wwu_eastern_lord = yes NOT = { has_country_flag = wwu_lordaeron_fealty_decided }
+                    OR = {
+                        NOT = { has_country_flag = wwu_lordaeron_fealty_invited }
+                        had_country_flag = { flag = wwu_lordaeron_fealty_invited days = 365 }
+                    } }
+                set_country_flag = wwu_lordaeron_fealty_invited
+                country_event = { id = wwu_early_kingdoms.1 days = 1 }
+            }
+        }
+        GRE = {
+            if = {
+                limit = { wwu_eastern_lord = yes NOT = { has_country_flag = wwu_lordaeron_fealty_decided }
+                    OR = {
+                        NOT = { has_country_flag = wwu_lordaeron_fealty_invited }
+                        had_country_flag = { flag = wwu_lordaeron_fealty_invited days = 365 }
+                    } }
+                set_country_flag = wwu_lordaeron_fealty_invited
+                country_event = { id = wwu_early_kingdoms.1 days = 1 }
+            }
+        }
+        BLC = {
+            if = {
+                limit = { wwu_eastern_lord = yes NOT = { has_country_flag = wwu_lordaeron_fealty_decided }
+                    OR = {
+                        NOT = { has_country_flag = wwu_lordaeron_fealty_invited }
+                        had_country_flag = { flag = wwu_lordaeron_fealty_invited days = 365 }
+                    } }
+                set_country_flag = wwu_lordaeron_fealty_invited
+                country_event = { id = wwu_early_kingdoms.1 days = 1 }
+            }
+        }
+        CRC = {
+            if = {
+                limit = { wwu_eastern_lord = yes NOT = { has_country_flag = wwu_lordaeron_fealty_decided }
+                    OR = {
+                        NOT = { has_country_flag = wwu_lordaeron_fealty_invited }
+                        had_country_flag = { flag = wwu_lordaeron_fealty_invited days = 365 }
+                    } }
+                set_country_flag = wwu_lordaeron_fealty_invited
+                country_event = { id = wwu_early_kingdoms.1 days = 1 }
+            }
+        }
+        LDC = {
+            if = {
+                limit = { wwu_eastern_lord = yes NOT = { has_country_flag = wwu_lordaeron_fealty_decided }
+                    OR = {
+                        NOT = { has_country_flag = wwu_lordaeron_fealty_invited }
+                        had_country_flag = { flag = wwu_lordaeron_fealty_invited days = 365 }
+                    } }
+                set_country_flag = wwu_lordaeron_fealty_invited
+                country_event = { id = wwu_early_kingdoms.1 days = 1 }
+            }
+        }
+        if = {
+            limit = {
+                is_at_war = no
+                NOT = { truce_with = EAS }
+                NOT = { has_country_flag = wwu_eastern_campaign_EAS }
+                EAS = { exists = yes ai = yes is_subject = no is_at_war = no primary_culture = culture_lordaeron has_reform = criminal_organization_reform }
+            }
+            set_country_flag = wwu_eastern_campaign_EAS
+            EAS = { every_owned_province = { add_claim = A08 } }
+            declare_war_with_cb = { who = EAS casus_belli = cb_conquest }
+        }
+        if = {
+            limit = {
+                is_at_war = no
+                NOT = { truce_with = LDB }
+                NOT = { has_country_flag = wwu_eastern_campaign_LDB }
+                LDB = { exists = yes ai = yes is_subject = no is_at_war = no primary_culture = culture_lordaeron has_reform = criminal_organization_reform }
+            }
+            set_country_flag = wwu_eastern_campaign_LDB
+            LDB = { every_owned_province = { add_claim = A08 } }
+            declare_war_with_cb = { who = LDB casus_belli = cb_conquest }
+        }
+        if = {
+            limit = {
+                is_at_war = no
+                NOT = { truce_with = LDR }
+                NOT = { has_country_flag = wwu_eastern_campaign_LDR }
+                LDR = { exists = yes ai = yes is_subject = no is_at_war = no primary_culture = culture_lordaeron has_reform = criminal_organization_reform }
+            }
+            set_country_flag = wwu_eastern_campaign_LDR
+            LDR = { every_owned_province = { add_claim = A08 } }
+            declare_war_with_cb = { who = LDR casus_belli = cb_conquest }
+        }
+    }
+    else = { remove_country_modifier = wwu_council_of_eastern_lords }
+}
+on_pulse__spider_and_early_kingdoms = {
+    wwu_nerubian_route_sync = yes
+    if = {
+        limit = { OR = { tag = P74 tag = AKT } }
+        wwu_nerubian_rivalry_sync = yes
+    }
+    if = {
+        limit = { tag = STW has_country_flag = stormwind_one_finished has_personal_tab_active = yes NOT = { has_country_flag = STW_post_gnoll_missions_restored } }
+        STW_finish_gnoll_missions = yes
+    }
+    wwu_first_bookmark_support = yes
+    if = {
+        limit = { has_country_modifier = wwu_gnoll_leaderless_horde wwu_player_in_southern_eastern_kingdoms = yes }
+        remove_country_modifier = wwu_gnoll_leaderless_horde
+    }
+    wwu_lordaeron_early_diplomacy = yes
+    if = {
+        limit = { has_country_modifier = wwu_eastern_oath wwu_player_in_northern_eastern_kingdoms = yes }
+        remove_country_modifier = wwu_eastern_oath
+    }
+    if = { limit = { wwu_spider_emergency = yes } country_event = { id = wwu_kaheti_appeal.1 } }
+}

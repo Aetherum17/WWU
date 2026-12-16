@@ -10,6 +10,8 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+
 		has_dlc = "Rights of Man"
 		has_heir = no
 		has_consort = yes
@@ -34,11 +36,11 @@ country_event = {
 		name = "mf_negative_personality.EVTOPTA1"
 		
 		add_prestige = -10
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			dynasty = ROOT
 			male = yes
 			claim = 25
-		}
+		} }
 	}
 
 	option = {
@@ -58,11 +60,11 @@ country_event = {
 				ruler_has_personality = charismatic_negotiator_personality
 			}
 		}
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			dynasty = ROOT
 			male = yes
 			claim = 60
-		}
+		} }
 	}
 }
 

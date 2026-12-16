@@ -1,37 +1,37 @@
 namespace = wwu_kul_tiras
- 
+
 # Appointment of Heir
 country_event = {
 	id = wwu_kul_tiras.1
 	title = wwu_kul_tiras.1.title
 	desc = wwu_kul_tiras.1.desc
 	picture = KUL_TIRAN_SHIP_eventPicture
-	
+
     is_triggered_only = yes
-    
+
 	trigger = {
 		primary_culture = culture_kul_tiran
 		has_reform = kul_tiras_admiralty_reform
 		has_heir = no
 	}
-	
+
 	mean_time_to_happen = {
 		days = 1
 	}
-	
+
 	option = {
 		name = wwu_kul_tiras.1.option.a
-		
+
         define_heir = {
             claim = 90
             dynasty = ROOT
         }
-        
+
 		if = {
             limit = {
                 dynasty = "Proudmoore"
             }
-            
+
             add_faction_influence = {
                 faction = faction_house_proudmoore
                 influence = 20
@@ -41,7 +41,7 @@ country_event = {
             limit = {
                 dynasty = "Stormsong"
             }
-            
+
             add_faction_influence = {
                 faction = faction_house_stormsong
                 influence = 20
@@ -51,7 +51,7 @@ country_event = {
             limit = {
                 dynasty = "Ashvane"
             }
-            
+
             add_faction_influence = {
                 faction = faction_house_ashvane
                 influence = 20
@@ -61,80 +61,80 @@ country_event = {
             limit = {
                 dynasty = "Waycrest"
             }
-            
+
             add_faction_influence = {
                 faction = faction_house_waycrest
                 influence = 20
             }
         }
 	}
-	
+
 	option = {
 		name = wwu_kul_tiras.1.option.b
-		
+
         trigger = {
             NOT = { dynasty = "Proudmoore" }
         }
-        
+
 		define_heir = {
             claim = 50
             dynasty = "Proudmoore"
         }
-        
+
 		add_faction_influence = {
             faction = faction_house_proudmoore
             influence = 20
         }
 	}
-    
+
     option = {
 		name = wwu_kul_tiras.1.option.c
-		
+
         trigger = {
             NOT = { dynasty = "Stormsong" }
         }
-        
+
 		define_heir = {
             claim = 50
             dynasty = "Stormsong"
         }
-        
+
 		add_faction_influence = {
             faction = faction_house_stormsong
             influence = 20
         }
 	}
-    
+
     option = {
 		name = wwu_kul_tiras.1.option.d
-		
+
         trigger = {
             NOT = { dynasty = "Ashvane" }
         }
-        
+
 		define_heir = {
             claim = 50
             dynasty = "Ashvane"
         }
-        
+
 		add_faction_influence = {
             faction = faction_house_ashvane
             influence = 20
         }
 	}
-    
+
     option = {
 		name = wwu_kul_tiras.1.option.e
-		
+
         trigger = {
             NOT = { dynasty = "Waycrest" }
         }
-        
+
 		define_heir = {
             claim = 50
             dynasty = "Waycrest"
         }
-        
+
 		add_faction_influence = {
             faction = faction_house_waycrest
             influence = 20
@@ -148,9 +148,9 @@ country_event = {
 	title = wwu_kul_tiras.10.title
 	desc = wwu_kul_tiras.10.desc
 	picture = KUL_TIRAS_eventPicture
-	
+
     is_triggered_only = yes
-    
+
 	trigger = {
 		primary_culture = culture_kul_tiran
 		has_reform = kul_tiras_admiralty_reform
@@ -160,41 +160,41 @@ country_event = {
             influence = 60
         }
 	}
-	
+
 	mean_time_to_happen = {
 		days = 1
-        
+
         modifier = {
             factor = 1.2
-            
+
             faction_influence = {
                 faction = faction_house_proudmoore
                 influence = 80
             }
         }
-        
+
         modifier = {
             factor = 1.2
-            
+
             faction_influence = {
                 faction = faction_house_proudmoore
                 influence = 90
             }
         }
 	}
-	
+
 	option = {
 		name = wwu_kul_tiras.10.option.a
-		
+
         add_faction_influence = {
             faction = faction_house_proudmoore
             influence = -30
         }
 	}
-	
+
     option = {
 		name = wwu_kul_tiras.10.option.b
-		
+
         add_stability = -1
 	}
 }
@@ -205,9 +205,9 @@ country_event = {
 	title = wwu_kul_tiras.11.title
 	desc = wwu_kul_tiras.11.desc
 	picture = KUL_TIRAN_CHAPLAIN_eventPicture
-	
+
     is_triggered_only = yes
-    
+
 	trigger = {
 		primary_culture = culture_kul_tiran
 		has_reform = kul_tiras_admiralty_reform
@@ -220,46 +220,46 @@ country_event = {
             superregion = kul_tiras_superregion
         }
 	}
-	
+
 	mean_time_to_happen = {
 		days = 1
-        
+
         modifier = {
             factor = 1.2
-            
+
             faction_influence = {
                 faction = faction_house_stormsong
                 influence = 80
             }
         }
-        
+
         modifier = {
             factor = 1.2
-            
+
             faction_influence = {
                 faction = faction_house_stormsong
                 influence = 90
             }
         }
 	}
-	
+
 	option = {
 		name = wwu_kul_tiras.11.option.a
-		
+
         add_faction_influence = {
             faction = faction_house_stormsong
             influence = -30
         }
 	}
-	
+
     option = {
 		name = wwu_kul_tiras.11.option.b
-		
+
         random_owned_province = {
             limit = {
                 superregion = kul_tiras_superregion
             }
-            
+
             spawn_rebels = {
                 type = pretender_rebels
                 size = 3
@@ -274,9 +274,9 @@ country_event = {
 	title = wwu_kul_tiras.12.title
 	desc = wwu_kul_tiras.12.desc
 	picture = BLACKROCK_FOUNDRY_eventPicture
-	
+
     is_triggered_only = yes
-    
+
 	trigger = {
 		primary_culture = culture_kul_tiran
 		has_reform = kul_tiras_admiralty_reform
@@ -286,41 +286,41 @@ country_event = {
             influence = 60
         }
 	}
-	
+
 	mean_time_to_happen = {
 		days = 1
-        
+
         modifier = {
             factor = 1.2
-            
+
             faction_influence = {
                 faction = faction_house_ashvane
                 influence = 80
             }
         }
-        
+
         modifier = {
             factor = 1.2
-            
+
             faction_influence = {
                 faction = faction_house_ashvane
                 influence = 90
             }
         }
 	}
-	
+
 	option = {
 		name = wwu_kul_tiras.12.option.a
-		
+
         add_faction_influence = {
             faction = faction_house_ashvane
             influence = -30
         }
 	}
-	
+
     option = {
 		name = wwu_kul_tiras.12.option.b
-		
+
         add_prestige = -25
 	}
 }
@@ -331,9 +331,9 @@ country_event = {
 	title = wwu_kul_tiras.13.title
 	desc = wwu_kul_tiras.13.desc
 	picture = BLESSING_OF_MIGHT_eventPicture
-	
+
     is_triggered_only = yes
-    
+
 	trigger = {
 		primary_culture = culture_kul_tiran
 		has_reform = kul_tiras_admiralty_reform
@@ -343,41 +343,41 @@ country_event = {
             influence = 60
         }
 	}
-	
+
 	mean_time_to_happen = {
 		days = 1
-        
+
         modifier = {
             factor = 1.2
-            
+
             faction_influence = {
                 faction = faction_house_waycrest
                 influence = 80
             }
         }
-        
+
         modifier = {
             factor = 1.2
-            
+
             faction_influence = {
                 faction = faction_house_waycrest
                 influence = 90
             }
         }
 	}
-	
+
 	option = {
 		name = wwu_kul_tiras.13.option.a
-		
+
         add_faction_influence = {
             faction = faction_house_waycrest
             influence = -30
         }
 	}
-	
+
     option = {
 		name = wwu_kul_tiras.13.option.b
-		
+
         add_mil_power = -100
 	}
 }
@@ -389,48 +389,48 @@ country_event = {
 	title = wwu_kul_tiras.100.title
 	desc = wwu_kul_tiras.100.desc
 	picture = BARADIN_HOLD_eventPicture
-	
+
     is_triggered_only = yes
-	
+
 	mean_time_to_happen = {
 		days = 1
 	}
-	
+
 	option = {
 		name = wwu_kul_tiras.100.option.a
-		
+
         add_prestige = 25
-        
+
         if = {
             limit = {
                 exists = TOB
             }
-            
+
             region_tol_barad = {
                 limit = {
                     owned_by = ROOT
                 }
-                
+
                 cede_province = TOB
             }
         }
         else = {
             release = TOB
         }
-        
+
         ai_chance = {
             factor = 100
         }
 	}
-	
+
     option = {
 		name = wwu_kul_tiras.100.option.b
-        
+
         if = {
             limit = {
                 tag = A14 # Kul Tiras
             }
-            
+
             # Stromgarde
             A16 = {
                 add_opinion = {
@@ -450,7 +450,7 @@ country_event = {
             limit = {
                 tag = A12 # Gilneas
             }
-            
+
             # Stromgarde
             A16 = {
                 add_opinion = {
@@ -470,7 +470,7 @@ country_event = {
             limit = {
                 tag = A16 # Stromgarde
             }
-            
+
             # Kul Tiras
             A14 = {
                 add_opinion = {
@@ -486,12 +486,12 @@ country_event = {
                 }
             }
         }
-        
+
         ai_chance = {
             factor = 0
-        } 
+        }
 	}
-    
+
     after = {
         # Tol Barad
         if = {
@@ -511,16 +511,16 @@ country_event = {
 	title = wwu_kul_tiras.101.title
 	desc = wwu_kul_tiras.101.desc
 	picture = BARADIN_HOLD_eventPicture
-	
+
     is_triggered_only = yes
-	
+
 	mean_time_to_happen = {
 		days = 1
 	}
-	
+
 	option = {
 		name = wwu_kul_tiras.101.option.a
-		
+
         add_prestige = -10
 	}
 }
@@ -531,25 +531,25 @@ country_event = {
 	title = wwu_kul_tiras.102.title
 	desc = wwu_kul_tiras.102.desc
 	picture = BARADIN_HOLD_eventPicture
-	
+
     is_triggered_only = yes
-	
+
 	mean_time_to_happen = {
 		days = 1
 	}
-	
+
 	option = {
 		name = wwu_kul_tiras.102.option.a
-		
+
         add_prestige = 50
-        
+
         ai_chance = {
             factor = 70
         }
 	}
     option = {
 		name = wwu_kul_tiras.102.option.b
-		
+
         # Kul Tiras
         A14 = {
             create_subject = {
@@ -557,14 +557,14 @@ country_event = {
                 subject = ROOT
             }
         }
-        
+
         ai_chance = {
             factor = 20
         }
 	}
     option = {
 		name = wwu_kul_tiras.102.option.c
-		
+
         # Gilneas
         A12 = {
             create_subject = {
@@ -572,14 +572,14 @@ country_event = {
                 subject = ROOT
             }
         }
-        
+
         ai_chance = {
             factor = 20
         }
 	}
     option = {
 		name = wwu_kul_tiras.102.option.d
-		
+
 
         # Stromgarde
         A16 = {
@@ -588,7 +588,7 @@ country_event = {
                 subject = ROOT
             }
         }
-        
+
         ai_chance = {
             factor = 20
         }
@@ -601,26 +601,26 @@ country_event = {
 	title = wwu_kul_tiras.103.title
 	desc = wwu_kul_tiras.103.desc
 	picture = KUL_TIRAN_SHIP_eventPicture
-	
+
     is_triggered_only = yes
-	
+
 	mean_time_to_happen = {
 		days = 1
 	}
-	
+
 	option = {
 		name = wwu_kul_tiras.103.option.a
-		
+
         # This prevents the normal succession event from occuring
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
-        
+
         define_ruler = {
             dynasty = A14
             male = yes
         }
-        
+
         add_opinion = {
             who = A14
             modifier = accepted_kul_tiran_ruler
@@ -631,14 +631,14 @@ country_event = {
                 modifier = accepted_kul_tiran_ruler
             }
         }
-        
+
         ai_chance = {
             factor = 80
         }
 	}
     option = {
 		name = wwu_kul_tiras.103.option.b
-		
+
         add_opinion = {
             who = A14
             modifier = rejected_kul_tiran_ruler
@@ -649,12 +649,12 @@ country_event = {
                 modifier = rejected_kul_tiran_ruler
             }
         }
-        
+
         ai_chance = {
             factor = 20
         }
 	}
-    
+
     after = {
         hidden_effect = {
             set_global_flag = kul_tiras_pretenders
@@ -668,16 +668,16 @@ country_event = {
 	title = wwu_kul_tiras.104.title
 	desc = wwu_kul_tiras.104.desc
 	picture = KUL_TIRAN_SHIP_eventPicture
-	
+
     is_triggered_only = yes
-	
+
 	mean_time_to_happen = {
 		days = 1
 	}
-	
+
 	option = {
 		name = wwu_kul_tiras.104.option.a
-		
+
         # Kul Tiras
         A14 = {
             create_subject = {
@@ -685,14 +685,14 @@ country_event = {
                 subject = ROOT
             }
         }
-        
+
         ai_chance = {
             factor = 90
         }
 	}
     option = {
 		name = wwu_kul_tiras.104.option.b
-		
+
         A14 = {
             add_casus_belli = {
                 target = ROOT
@@ -712,7 +712,7 @@ country_event = {
 	title = wwu_kul_tiras.110.title
 	desc = wwu_kul_tiras.110.desc
 	picture = BLUBBER_BARON_eventPicture
-	
+
     trigger = {
         tag = A14 # KuL Tiras
         NOT = { has_country_flag = province_bargain_menethil_harbor }
@@ -730,11 +730,11 @@ country_event = {
         }
         treasury = 300
     }
-	
+
 	mean_time_to_happen = {
 		months = 30
 	}
-    
+
     immediate = {
         hidden_effect = {
             1055 = {
@@ -745,23 +745,23 @@ country_event = {
             set_country_flag = province_bargain_menethil_harbor
         }
     }
-	
+
 	option = {
 		name = wwu_kul_tiras.110.option.a
-		
+
         add_treasury = -500
-        
+
         event_target:target_country = {
             country_event = { id = wwu_kul_tiras.111 }
         }
-        
+
         ai_chance = {
             factor = 80
         }
 	}
     option = {
 		name = wwu_kul_tiras.110.option.b
-		
+
         1055 = {
             add_permanent_claim = ROOT
         }
@@ -778,41 +778,41 @@ country_event = {
 	title = wwu_kul_tiras.111.title
 	desc = wwu_kul_tiras.111.desc
 	picture = BLUBBER_BARON_eventPicture
-	
+
     is_triggered_only = yes
-	
+
 	mean_time_to_happen = {
 		days = 1
 	}
-	
+
 	option = {
 		name = wwu_kul_tiras.111.option.a
-		
+
         add_treasury = 500
-        
+
         # Menethil Harbor
         1055 = {
             cede_province = A14 # Kul Tiras
         }
-        
+
         # Kul Tiras
         A14 = {
             country_event = { id = wwu_kul_tiras.118 }
         }
-        
+
         ai_chance = {
             factor = 80
         }
 	}
     option = {
 		name = wwu_kul_tiras.111.option.b
-		
+
         add_prestige = 25
         # Kul Tiras
         A14 = {
             country_event = { id = wwu_kul_tiras.119 }
         }
-        
+
         ai_chance = {
             factor = 20
         }
@@ -825,9 +825,9 @@ country_event = {
 	title = wwu_kul_tiras.112.title
 	desc = wwu_kul_tiras.112.desc
 	picture = BLUBBER_BARON_eventPicture
-	
+
     is_triggered_only = yes
-    
+
     trigger = {
         tag = A14 # KuL Tiras
         NOT = { has_country_flag = province_bargain_balor }
@@ -845,11 +845,11 @@ country_event = {
         }
         treasury = 300
     }
-	
+
 	mean_time_to_happen = {
 		days = 1
 	}
-    
+
     immediate = {
         hidden_effect = {
             4111 = {
@@ -860,23 +860,23 @@ country_event = {
             set_country_flag = province_bargain_balor
         }
     }
-	
+
 	option = {
 		name = wwu_kul_tiras.112.option.a
-		
+
         add_treasury = -500
-        
+
         event_target:target_country = {
             country_event = { id = wwu_kul_tiras.113 }
         }
-        
+
         ai_chance = {
             factor = 80
         }
 	}
     option = {
 		name = wwu_kul_tiras.112.option.b
-		
+
         4111 = {
             add_permanent_claim = ROOT
         }
@@ -893,41 +893,41 @@ country_event = {
 	title = wwu_kul_tiras.113.title
 	desc = wwu_kul_tiras.113.desc
 	picture = BLUBBER_BARON_eventPicture
-	
+
     is_triggered_only = yes
-	
+
 	mean_time_to_happen = {
 		days = 1
 	}
-	
+
 	option = {
 		name = wwu_kul_tiras.113.option.a
-		
+
         add_treasury = 500
-        
+
         # Kul Tiras
         A14 = {
             country_event = { id = wwu_kul_tiras.118 }
         }
-        
+
         # Balor
         4111 = {
             cede_province = A14 # Kul Tiras
         }
-        
+
         ai_chance = {
             factor = 80
         }
 	}
     option = {
 		name = wwu_kul_tiras.113.option.b
-		
+
         add_prestige = 25
         # Kul Tiras
         A14 = {
             country_event = { id = wwu_kul_tiras.119 }
         }
-        
+
         ai_chance = {
             factor = 20
         }
@@ -940,9 +940,9 @@ country_event = {
 	title = wwu_kul_tiras.114.title
 	desc = wwu_kul_tiras.114.desc
 	picture = BLUBBER_BARON_eventPicture
-	
+
     is_triggered_only = yes
-    
+
     trigger = {
         tag = A14 # KuL Tiras
         NOT = { has_country_flag = province_bargain_southshore }
@@ -960,11 +960,11 @@ country_event = {
         }
         treasury = 300
     }
-	
+
 	mean_time_to_happen = {
 		days = 1
 	}
-    
+
     immediate = {
         hidden_effect = {
             991 = {
@@ -975,23 +975,23 @@ country_event = {
             set_country_flag = province_bargain_southshore
         }
     }
-	
+
 	option = {
 		name = wwu_kul_tiras.114.option.a
-		
+
         add_treasury = -500
-        
+
         event_target:target_country = {
             country_event = { id = wwu_kul_tiras.115 }
         }
-        
+
         ai_chance = {
             factor = 80
         }
 	}
     option = {
 		name = wwu_kul_tiras.114.option.b
-		
+
         991 = {
             add_permanent_claim = ROOT
         }
@@ -1008,42 +1008,42 @@ country_event = {
 	title = wwu_kul_tiras.115.title
 	desc = wwu_kul_tiras.115.desc
 	picture = BLUBBER_BARON_eventPicture
-	
+
     is_triggered_only = yes
-	
+
 	mean_time_to_happen = {
 		days = 1
 	}
-	
+
 	option = {
 		name = wwu_kul_tiras.115.option.a
-		
+
         add_treasury = 500
-        
+
         # Kul Tiras
         A14 = {
             country_event = { id = wwu_kul_tiras.118 }
         }
-        
+
         # Southshore
         991 = {
             cede_province = A14 # Kul Tiras
         }
-        
+
         ai_chance = {
             factor = 80
         }
 	}
     option = {
 		name = wwu_kul_tiras.115.option.b
-		
+
         add_prestige = 25
-    
+
         # Kul Tiras
         A14 = {
             country_event = { id = wwu_kul_tiras.119 }
         }
-        
+
         ai_chance = {
             factor = 20
         }
@@ -1056,9 +1056,9 @@ country_event = {
 	title = wwu_kul_tiras.116.title
 	desc = wwu_kul_tiras.116.desc
 	picture = BLUBBER_BARON_eventPicture
-	
+
     is_triggered_only = yes
-    
+
     trigger = {
         tag = A14 # KuL Tiras
         NOT = { has_country_flag = province_bargain_thandol_span }
@@ -1076,11 +1076,11 @@ country_event = {
         }
         treasury = 300
     }
-	
+
 	mean_time_to_happen = {
 		days = 1
 	}
-    
+
     immediate = {
         hidden_effect = {
             1933 = {
@@ -1091,23 +1091,23 @@ country_event = {
             set_country_flag = province_bargain_thandol_span
         }
     }
-	
+
 	option = {
 		name = wwu_kul_tiras.116.option.a
-		
+
         add_treasury = -500
-        
+
         event_target:target_country = {
             country_event = { id = wwu_kul_tiras.117 }
         }
-        
+
         ai_chance = {
             factor = 80
         }
 	}
     option = {
 		name = wwu_kul_tiras.116.option.b
-		
+
         1933 = {
             add_permanent_claim = ROOT
         }
@@ -1124,37 +1124,37 @@ country_event = {
 	title = wwu_kul_tiras.117.title
 	desc = wwu_kul_tiras.117.desc
 	picture = BLUBBER_BARON_eventPicture
-	
+
     is_triggered_only = yes
-	
+
 	mean_time_to_happen = {
 		days = 1
 	}
-	
+
 	option = {
 		name = wwu_kul_tiras.117.option.a
-		
+
         add_treasury = 500
-        
+
         # Kul Tiras
         A14 = {
             country_event = { id = wwu_kul_tiras.118 }
         }
-        
+
         # Thandol Span
         1933 = {
             cede_province = A14 # Kul Tiras
         }
-        
+
         ai_chance = {
             factor = 80
         }
 	}
     option = {
 		name = wwu_kul_tiras.117.option.b
-		
+
         add_prestige = 25
-        
+
         # Kul Tiras
         A14 = {
             country_event = { id = wwu_kul_tiras.119 }
@@ -1172,13 +1172,13 @@ country_event = {
 	title = wwu_kul_tiras.118.title
 	desc = wwu_kul_tiras.118.desc
 	picture = ILLUMINATOR_eventPicture
-	
+
     is_triggered_only = yes
-	
+
 	mean_time_to_happen = {
 		days = 1
 	}
-	
+
 	option = {
 		name = wwu_kul_tiras.118.option.a
 	}
@@ -1190,16 +1190,16 @@ country_event = {
 	title = wwu_kul_tiras.119.title
 	desc = wwu_kul_tiras.119.desc
 	picture = GARR_eventPicture
-	
+
     is_triggered_only = yes
-	
+
 	mean_time_to_happen = {
 		days = 1
 	}
-	
+
 	option = {
 		name = wwu_kul_tiras.119.option.a
-		
+
         add_treasury = 500
 	}
 }
@@ -1320,7 +1320,7 @@ country_event = {
         area_raptor_grounds = {
             add_permanent_claim = ROOT
         }
-        area_fray_island = {
+        3463 = {
             add_permanent_claim = ROOT
         }
         area_ratchet = {
@@ -1349,14 +1349,14 @@ country_event = {
             change_culture = culture_kul_tiran
             change_religion = tidemother
         }
-        
+
         area_northwatch_hold = {
             add_permanent_claim = G06
         }
         area_raptor_grounds = {
             add_permanent_claim = G06
         }
-        area_fray_island = {
+        3463 = {
             add_permanent_claim = G06
         }
         area_ratchet = {
@@ -1390,14 +1390,14 @@ country_event = {
             change_culture = culture_kul_tiran
             change_religion = tidemother
         }
-        
+
         area_northwatch_hold = {
             add_permanent_claim = G06
         }
         area_raptor_grounds = {
             add_permanent_claim = G06
         }
-        area_fray_island = {
+        3463 = {
             add_permanent_claim = G06
         }
         area_ratchet = {
@@ -1475,7 +1475,7 @@ country_event = {
             change_culture = culture_kul_tiran
             change_religion = tidemother
         }
-        
+
         region_dustwallow_marsh = {
             add_permanent_claim = A23
         }
@@ -1521,7 +1521,7 @@ country_event = {
             change_culture = culture_kul_tiran
             change_religion = tidemother
         }
-        
+
         region_dustwallow_marsh = {
             add_permanent_claim = A23
         }

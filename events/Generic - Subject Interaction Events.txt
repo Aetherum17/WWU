@@ -172,6 +172,8 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
+        NOT = { lore_succession_protects_ruler = yes }
+
 		has_dlc = "Common Sense"
 		has_regency = no
 		any_subject_country = {
@@ -243,11 +245,11 @@ country_event = {
                 set_country_flag = skip_next_succession_event
             }
             
-			define_ruler = {
+			if = { limit = { NOT = { lore_succession_protects_ruler = yes } } define_ruler = {
 				dynasty = ROOT
 				culture = ROOT
 				religion = ROOT
-			}
+			} }
 		}
 	}
 	option = {
@@ -328,6 +330,8 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
+        NOT = { lore_succession_protects_ruler = yes }
+
 		has_dlc = "Common Sense"
 		has_regency = no
 		government = monarchy
@@ -383,11 +387,11 @@ country_event = {
                 set_country_flag = skip_next_succession_event
             }
             
-			define_ruler = {
+			if = { limit = { NOT = { lore_succession_protects_ruler = yes } } define_ruler = {
 				dynasty = ROOT
 				culture = ROOT
 				religion = ROOT
-			}
+			} }
 			random_province = {
 				limit = {
 					owned_by = ROOT

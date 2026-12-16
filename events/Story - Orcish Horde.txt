@@ -8,50 +8,75 @@ country_event = {
 	title = wwu_orcish_horde.1.title
 	desc = wwu_orcish_horde.1.desc
 	picture = DARK_PORTAL_eventPicture
-    
+
     is_triggered_only = yes
-    
+
     mean_time_to_happen = {
 		days = 1
 	}
-    
+
     immediate = {
         hidden_effect = {
             discover_eastern_kingdoms = yes
             discover_broken_isles = yes
             discover_plunder_isle = yes
-            
+
             discover_outland = yes
             discover_draenor = yes
         }
     }
-    
+
 	option = {
 		name = wwu_orcish_horde.1.option.a
-        
+
         if = {
             limit = {
                 ai = yes
             }
-            
+
             # This prevents the normal succession event from occuring
             hidden_effect = {
                 set_country_flag = skip_next_succession_event
             }
-            
-            define_ruler = {
-                name = "Blackhand" 
-                dynasty = "the Destroyer"
-                adm = 4
-                dip = 3
-                mil = 6
-                age = 50
-                claim = 100
+
+            if = {
+                limit = { NOT = { has_global_flag = enabled_lore_successions } }
+                define_ruler = {
+                    name = "Blackhand"
+                    dynasty = "the Destroyer"
+                    adm = 4
+                    dip = 3
+                    mil = 6
+                    age = 50
+                    claim = 100
+                }
+                clear_scripted_personalities = yes
+                add_ruler_personality = conqueror_personality
+                add_ruler_personality = impaler_personality
+                add_ruler_personality = hotheaded_personality
             }
-            clear_scripted_personalities = yes
-            add_ruler_personality = conqueror_personality
-            add_ruler_personality = impaler_personality
-            add_ruler_personality = hotheaded_personality
+            else_if = {
+                limit = { lore_draenor_can_seat_u03_d_blackhand = yes }
+
+                lore_draenor_seat_u03_d_blackhand = yes
+
+                clear_scripted_personalities = yes
+                add_ruler_personality = conqueror_personality
+                add_ruler_personality = impaler_personality
+                add_ruler_personality = hotheaded_personality
+            }
+            else_if = {
+                limit = { has_global_flag = enabled_lore_successions lore_key_ruler_d_blackhand = yes }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+            }
+            if = {
+                limit = { has_global_flag = enabled_lore_successions }
+                clr_country_flag = skip_next_succession_event
+            }
         }
         if = {
             limit = {
@@ -60,57 +85,81 @@ country_event = {
                 }
             }
             A41 = {
-            
+
                 # This prevents the normal succession event from occuring
                 hidden_effect = {
                     set_country_flag = skip_next_succession_event
                 }
-                
-                define_ruler = {
-                    name = "Orgrim" 
-                    dynasty = "Doomhammer" 
-                    adm = 4
-                    dip = 3
-                    mil = 6
-                    age = 30
-                    claim = 100
+
+                if = {
+                    limit = { NOT = { has_global_flag = enabled_lore_successions } }
+                    define_ruler = {
+                        name = "Orgrim"
+                        dynasty = "Doomhammer"
+                        adm = 4
+                        dip = 3
+                        mil = 6
+                        age = 30
+                        claim = 100
+                    }
+                    clear_scripted_personalities = yes
+                    add_ruler_personality = conqueror_personality
+                    add_ruler_personality = strict_personality
                 }
-                clear_scripted_personalities = yes
-                add_ruler_personality = conqueror_personality
-                add_ruler_personality = strict_personality
+                else_if = {
+                    limit = { lore_draenor_can_seat_a41_d_orgrim = yes }
+
+                    lore_draenor_seat_a41_d_orgrim = yes
+
+                    clear_scripted_personalities = yes
+                    add_ruler_personality = conqueror_personality
+                    add_ruler_personality = strict_personality
+                }
+                else_if = {
+                    limit = { has_global_flag = enabled_lore_successions lore_key_ruler_d_orgrim = yes }
+                    set_country_flag = lore_family_scripted_absence
+                    set_country_flag = skip_next_succession_event
+                    define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                    clr_country_flag = skip_next_succession_event
+                    clr_country_flag = lore_family_scripted_absence
+                }
+                if = {
+                    limit = { has_global_flag = enabled_lore_successions }
+                    clr_country_flag = skip_next_succession_event
+                }
             }
         }
-        
+
         set_head_of_faction = {
             faction = horde
         }
-        
+
         set_member_of_faction = {
             faction = horde
         }
-        
+
         # Add military edge
         add_mil_tech = 2
-            
+
         add_country_modifier = {
             name = motivated_for_assault
             duration = 3650
         }
-        
+
         # Setup nation for strong conquest
         add_treasury = 5000
         add_manpower = 50
-        
+
         add_adm_power = 500
         add_dip_power = 500
         add_mil_power = 500
-        
+
         hidden_effect = {
             if = {
                 limit = {
                     ai = yes
                 }
-                
+
                 capital_scope = {
                     infantry = ROOT
                     infantry = ROOT
@@ -136,7 +185,7 @@ country_event = {
                     artillery = ROOT
                 }
             }
-            
+
             set_global_flag = orcish_horde_established
         }
     }
@@ -150,26 +199,26 @@ country_event = {
 	title = wwu_orcish_horde.2.title
 	desc = wwu_orcish_horde.2.desc
 	picture = OLD_HORDE_eventPicture
-    
+
     is_triggered_only = yes
-    
+
     mean_time_to_happen = {
 		days = 1
 	}
-    
+
     immediate = {
         hidden_effect = { set_country_flag = established_azeroth_clan }
     }
-    
+
     option = {
 		name = wwu_orcish_horde.2.option.a
-        
+
         trigger = {
             area_serpents_coil = {
                 owned_by = U03
             }
         }
-        
+
         area_serpents_coil = {
             limit = { owned_by = U03 }
             cede_province = ROOT
@@ -178,16 +227,16 @@ country_event = {
             change_culture = ROOT
         }
     }
-    
+
     option = {
 		name = wwu_orcish_horde.2.option.b
-        
+
         trigger = {
             area_the_blasted_land = {
                 owned_by = U03
             }
         }
-        
+
         area_the_blasted_land = {
             limit = { owned_by = U03 }
             cede_province = ROOT
@@ -196,16 +245,16 @@ country_event = {
             change_culture = ROOT
         }
     }
-    
+
     option = {
 		name = wwu_orcish_horde.2.option.c
-        
+
         trigger = {
             area_the_tainted_land = {
                 owned_by = U03
             }
         }
-        
+
         area_the_tainted_land = {
             limit = { owned_by = U03 }
             cede_province = ROOT
@@ -214,16 +263,16 @@ country_event = {
             change_culture = ROOT
         }
     }
-    
+
     option = {
 		name = wwu_orcish_horde.2.option.d
-        
+
         trigger = {
             area_the_red_reaches = {
                 owned_by = U03
             }
         }
-        
+
         area_the_red_reaches = {
             limit = { owned_by = U03 }
             cede_province = ROOT
@@ -232,16 +281,16 @@ country_event = {
             change_culture = ROOT
         }
     }
-    
+
     option = {
 		name = wwu_orcish_horde.2.option.e
-        
+
         trigger = {
             area_the_shattered_landing = {
                 owned_by = U03
             }
         }
-        
+
         area_the_shattered_landing = {
             limit = { owned_by = U03 }
             cede_province = ROOT
@@ -250,16 +299,16 @@ country_event = {
             change_culture = ROOT
         }
     }
-    
+
     option = {
 		name = wwu_orcish_horde.2.option.f
-        
+
         trigger = {
             area_stonard = {
                 owned_by = U03
             }
         }
-        
+
         area_stonard = {
             limit = { owned_by = U03 }
             cede_province = ROOT
@@ -268,16 +317,16 @@ country_event = {
             change_culture = ROOT
         }
     }
-    
+
     option = {
 		name = wwu_orcish_horde.2.option.g
-        
+
         trigger = {
             area_splinterspear_bog = {
                 owned_by = U03
             }
         }
-        
+
         area_splinterspear_bog = {
             limit = { owned_by = U03 }
             cede_province = ROOT
@@ -286,16 +335,16 @@ country_event = {
             change_culture = ROOT
         }
     }
-    
+
     option = {
 		name = wwu_orcish_horde.2.option.h
-        
+
         trigger = {
             area_swamps_of_sorrow = {
                 owned_by = U03
             }
         }
-        
+
         area_swamps_of_sorrow = {
             limit = { owned_by = U03 }
             cede_province = ROOT
@@ -304,16 +353,16 @@ country_event = {
             change_culture = ROOT
         }
     }
-    
+
     option = {
 		name = wwu_orcish_horde.2.option.i
-        
+
         trigger = {
             area_sorrowmurk = {
                 owned_by = U03
             }
         }
-        
+
         area_sorrowmurk = {
             limit = { owned_by = U03 }
             cede_province = ROOT
@@ -322,16 +371,16 @@ country_event = {
             change_culture = ROOT
         }
     }
-    
+
     option = {
 		name = wwu_orcish_horde.2.option.j
-        
+
         trigger = {
             area_crackling_banks = {
                 owned_by = U03
             }
         }
-        
+
         area_crackling_banks = {
             limit = { owned_by = U03 }
             cede_province = ROOT
@@ -340,16 +389,16 @@ country_event = {
             change_culture = ROOT
         }
     }
-    
+
     option = {
 		name = wwu_orcish_horde.2.option.k
-        
+
         trigger = {
             area_stagalbog = {
                 owned_by = U03
             }
         }
-        
+
         area_stagalbog = {
             limit = { owned_by = U03 }
             cede_province = ROOT
@@ -358,16 +407,16 @@ country_event = {
             change_culture = ROOT
         }
     }
-    
+
     option = {
 		name = wwu_orcish_horde.2.option.l
-        
+
         trigger = {
             area_misty_reed = {
                 owned_by = U03
             }
         }
-        
+
         area_misty_reed = {
             limit = { owned_by = U03 }
             cede_province = ROOT
@@ -376,16 +425,16 @@ country_event = {
             change_culture = ROOT
         }
     }
-    
+
     option = {
 		name = wwu_orcish_horde.2.option.m
-        
+
         trigger = {
             area_deadwind_pass = {
                 owned_by = U03
             }
         }
-        
+
         area_deadwind_pass = {
             limit = { owned_by = U03 }
             cede_province = ROOT
@@ -404,45 +453,45 @@ country_event = {
 	title = wwu_orcish_horde.10.title
 	desc = wwu_orcish_horde.10.desc
 	picture = OLD_HORDE_eventPicture
-    
+
     is_triggered_only = yes
-    
+
     mean_time_to_happen = {
 		days = 1
 	}
-    
+
     option = {
 		name = wwu_orcish_horde.10.option.a
-        
+
         change_tag = U03
         custom_tooltip = ORCISH_HORDE_IS_SPAWNED_TT
-        
+
         hidden_effect = {
             spawn_orcish_horde = yes
         }
-        
+
         ai_chance ={
             factor = 100
         }
     }
     option = {
 		name = wwu_orcish_horde.10.option.c
-        
+
         custom_tooltip = ORCISH_HORDE_IS_SELF_TT
-        
+
         hidden_effect = {
             spawn_orcish_horde_self = yes
         }
-        
+
         ai_chance = {
             factor = 0
         }
     }
-    
+
     after = {
         hidden_effect = {
             set_global_flag = orcish_horde_has_been_spawned
         }
     }
 }
- 
+

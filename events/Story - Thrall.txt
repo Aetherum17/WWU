@@ -8,56 +8,84 @@ country_event = {
 	picture = GULDAN_eventPicture
 
 	is_triggered_only = yes
-    
+
 	trigger = {
         NOT = { has_global_flag = discovery_of_goel }
         NOT = { started_in = 598.1.1 }
-        
+
         tag = A46
 		area_frostwolf_keep = {
             owned_by = A46
         }
 	}
-	
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
     immediate = {
         hidden_effect = {
-            set_global_flag = discovery_of_goel 
+            set_global_flag = discovery_of_goel
         }
     }
-    
+
 	option = {
-		name = wwu_thrall.1.option.a    
-        
+		name = wwu_thrall.1.option.a
+
         # This prevents the normal succession event from occuring
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
-        
-        define_ruler = {
-            name = "Drek'Thar"
-            dynasty = "the Seer"
-            adm = 5
-            dip = 5
-            mil = 3
-            min_age = 80
-            max_age = 100
+
+        if = {
+            limit = { NOT = { has_global_flag = enabled_lore_successions } }
+            define_ruler = {
+                name = "Drek'Thar"
+                dynasty = "the Seer"
+                adm = 5
+                dip = 5
+                mil = 3
+                min_age = 80
+                max_age = 100
+            }
+
+            set_ruler_flag = is_immortal
+            set_ruler_flag = shaman_personality
+
+            setup_spellcaster_history = {
+                APTITUDE = 4
+                FINESSE = 4
+                CONCENTRATION = 5
+                MANA = 5
+                shamanism = yes
+            }
         }
-            
-        set_ruler_flag = is_immortal
-        set_ruler_flag = shaman_personality
-        
-        setup_spellcaster_history = {
-            APTITUDE = 4
-            FINESSE = 4
-            CONCENTRATION = 5
-            MANA = 5
-            shamanism = yes
+        else_if = {
+            limit = { lore_azeroth_can_seat_a46_k_drekthar = yes }
+            lore_azeroth_seat_a46_k_drekthar = yes
+
+
+            set_ruler_flag = is_immortal
+            set_ruler_flag = shaman_personality
+
+            setup_spellcaster_history = {
+                APTITUDE = 4
+                FINESSE = 4
+                CONCENTRATION = 5
+                MANA = 5
+                shamanism = yes
+            }
         }
-        
+        else_if = {
+            limit = { has_global_flag = enabled_lore_successions lore_key_ruler_k_drekthar = yes }
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+        }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
+
         hidden_effect = {
             country_event = { id = wwu_thrall.2 days = 5475 random = 365 }
         }
@@ -72,23 +100,23 @@ country_event = {
 	picture = ACOLYTE_OF_PAIN_eventPicture
 
 	is_triggered_only = yes
-    
+
 	trigger = {
         tag = A46
 		area_frostwolf_keep = {
             owned_by = A46
         }
 	}
-	
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
-		name = wwu_thrall.2.option.a    
-        
+		name = wwu_thrall.2.option.a
+
         add_prestige = 10
-        
+
         hidden_effect = {
             country_event = { id = wwu_thrall.3 days = 1095 }
         }
@@ -103,52 +131,81 @@ country_event = {
 	picture = WARCHIEF_THRALL_eventPicture
 
 	is_triggered_only = yes
-    
+
 	trigger = {
         tag = A46
 		area_frostwolf_keep = {
             owned_by = A46
         }
 	}
-	
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
-		name = wwu_thrall.3.option.a    
-        
+		name = wwu_thrall.3.option.a
+
         # This prevents the normal succession event from occuring
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
-        
-        define_ruler = {
-            name = "Thrall"
-            dynasty = "Frostwolf"
-            adm = 4
-            dip = 6
-            mil = 5
-            min_age = 20
-            max_age = 30
+
+        if = {
+            limit = { NOT = { has_global_flag = enabled_lore_successions } }
+            define_ruler = {
+                name = "Thrall"
+                dynasty = "Frostwolf"
+                adm = 4
+                dip = 6
+                mil = 5
+                min_age = 20
+                max_age = 30
+            }
+
+            set_ruler_flag = is_immortal
+            set_ruler_flag = shaman_personality
+            set_ruler_flag = ruler_portrait_thrall
+
+            setup_spellcaster_history = {
+                APTITUDE = 3
+                FINESSE = 3
+                CONCENTRATION = 3
+                MANA = 5
+                shamanism = yes
+            }
         }
-            
-        set_ruler_flag = is_immortal
-        set_ruler_flag = shaman_personality
-        set_ruler_flag = ruler_portrait_thrall
-        
-        setup_spellcaster_history = {
-            APTITUDE = 3
-            FINESSE = 3
-            CONCENTRATION = 3
-            MANA = 5
-            shamanism = yes
+        else_if = {
+            limit = { lore_azeroth_can_seat_a46_k_thrall = yes }
+            lore_azeroth_seat_a46_k_thrall = yes
+
+
+            set_ruler_flag = is_immortal
+            set_ruler_flag = shaman_personality
+            set_ruler_flag = ruler_portrait_thrall
+
+            setup_spellcaster_history = {
+                APTITUDE = 3
+                FINESSE = 3
+                CONCENTRATION = 3
+                MANA = 5
+                shamanism = yes
+            }
         }
-        
+        else_if = {
+            limit = { has_global_flag = enabled_lore_successions lore_key_ruler_k_thrall = yes }
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+        }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
+
         unlock_artifact = {
             artifact = doomhammer
         }
-        
+
         hidden_effect = {
             country_event = { id = wwu_thrall.4 days = 3650 }
         }
@@ -163,51 +220,79 @@ country_event = {
 	picture = THRALL_eventPicture
 
 	is_triggered_only = yes
-    
+
 	trigger = {
         tag = A46
 		area_frostwolf_keep = {
             owned_by = A46
         }
 	}
-	
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
-		name = wwu_thrall.4.option.a    
-        
+		name = wwu_thrall.4.option.a
+
         # This prevents the normal succession event from occuring
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
-        
-        define_ruler = {
-            name = "Drek'Thar"
-            dynasty = "the Seer"
-            adm = 5
-            dip = 5
-            mil = 3
-            min_age = 80
-            max_age = 100
+
+        if = {
+            limit = { NOT = { has_global_flag = enabled_lore_successions } }
+            define_ruler = {
+                name = "Drek'Thar"
+                dynasty = "the Seer"
+                adm = 5
+                dip = 5
+                mil = 3
+                min_age = 80
+                max_age = 100
+            }
+
+            set_ruler_flag = is_immortal
+            set_ruler_flag = shaman_personality
+
+            setup_spellcaster_history = {
+                APTITUDE = 4
+                FINESSE = 4
+                CONCENTRATION = 5
+                MANA = 5
+                shamanism = yes
+            }
         }
-            
-        set_ruler_flag = is_immortal
-        set_ruler_flag = shaman_personality
-        
-        setup_spellcaster_history = {
-            APTITUDE = 4
-            FINESSE = 4
-            CONCENTRATION = 5
-            MANA = 5
-            shamanism = yes
+        else_if = {
+            limit = { lore_azeroth_can_seat_a46_k_drekthar = yes }
+            lore_azeroth_seat_a46_k_drekthar = yes
+
+
+            set_ruler_flag = is_immortal
+            set_ruler_flag = shaman_personality
+
+            setup_spellcaster_history = {
+                APTITUDE = 4
+                FINESSE = 4
+                CONCENTRATION = 5
+                MANA = 5
+                shamanism = yes
+            }
         }
-        
+        else_if = {
+            limit = { has_global_flag = enabled_lore_successions lore_key_ruler_k_drekthar = yes }
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+        }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
+
         remove_artifact = {
             artifact = doomhammer
         }
-        
+
         hidden_effect = {
             set_global_flag = thralls_journey
         }

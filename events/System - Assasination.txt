@@ -924,12 +924,12 @@ country_event = {
 	option = {
 		name = assassination.30.option.a
         
-        kill_ruler_or_debuff_immortal_ruler = yes
+        kill_ruler_or_debuff_immortal_ruler_story = yes
     }
     option = {
 		name = assassination.30.option.b
         
-        kill_ruler_or_debuff_immortal_ruler = yes
+        kill_ruler_or_debuff_immortal_ruler_story = yes
         add_treasury = -100
         custom_tooltip = PLOT_INVESTIGATION_TT
         

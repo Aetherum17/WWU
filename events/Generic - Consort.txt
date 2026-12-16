@@ -20,6 +20,8 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_consort = yes }
+
         is_high_cultured = yes
 		has_dlc = "Rights of Man"
 		has_consort = no
@@ -80,9 +82,9 @@ country_event = {
 			}
 		}
 		give_estate_land_share_small = { estate = estate_nobility }
-		define_consort = {
+		if = { limit = { NOT = { lore_succession_protects_consort = yes } } define_consort = {
 			female = yes
-		}
+		} }
 	}
 	option = {
 		name = wwu_consort.1.b #
@@ -108,6 +110,9 @@ country_event = {
 	goto = origin_of_queens_family
     
 	trigger = {
+        NOT = { has_country_flag = lore_military_rescue_pending }
+        NOT = { has_country_flag = lore_military_restoring }
+
         is_high_cultured = yes
 		has_dlc = "Rights of Man"
 		has_foreign_consort = no
@@ -811,6 +816,8 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_consort = yes }
+
         is_high_cultured = yes
 		has_dlc = "Rights of Man"
 		is_lesser_in_union = no
@@ -873,7 +880,7 @@ country_event = {
 		name = wwu_consort.6.a 
 		goto = consort_home
 		set_ruler_flag = has_lowborn_consort #Before creating the consort!
-		define_consort = { }
+		if = { limit = { NOT = { lore_succession_protects_consort = yes } } define_consort = { } }
 		add_ruler_modifier = { 
 			name = consort_of_the_people
 			duration = -1
@@ -2363,6 +2370,8 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+
         is_high_cultured = yes
 		has_dlc = "Rights of Man"
 		has_heir = yes
@@ -2409,37 +2418,37 @@ country_event = {
 			if = {
 				limit = { has_ruler_flag = mil_child }
 
-				define_heir = {
+				if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 					mil = 1
 					female = no
 					age = 6
 					dynasty = ROOT
 					claim = 80
-				}
+				} }
 			}
 
 			if = {
 				limit = { has_ruler_flag = adm_child }
 
-				define_heir = {
+				if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 					adm = 1
 					female = no
 					age = 6
 					dynasty = ROOT
 					claim = 80
-				}
+				} }
 			}
 
 			if = {
 				limit = { has_ruler_flag = dip_child }
 
-				define_heir = {
+				if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 					dip = 1
 					female = no
 					age = 6
 					dynasty = ROOT
 					claim = 80
-				}
+				} }
 			}
 		}
 
@@ -2449,37 +2458,37 @@ country_event = {
 			if = {
 				limit = { has_ruler_flag = mil_child }
 
-				define_heir = {
+				if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 					mil = 1
 					female = yes
 					age = 6
 					dynasty = ROOT
 					claim = 80
-				}
+				} }
 			}
 
 			if = {
 				limit = { has_ruler_flag = adm_child }
 
-				define_heir = {
+				if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 					adm = 1
 					female = yes
 					age = 6
 					dynasty = ROOT
 					claim = 80
-				}
+				} }
 			}
 
 			if = {
 				limit = { has_ruler_flag = dip_child }
 
-				define_heir = {
+				if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 					dip = 1
 					female = yes
 					age = 6
 					dynasty = ROOT
 					claim = 80
-				}
+				} }
 			}
 		}
 
@@ -2518,6 +2527,8 @@ country_event = {
 	}
 
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+
         is_high_cultured = yes
 		is_lesser_in_union = no
 		has_dlc = "Rights of Man"
@@ -2566,37 +2577,37 @@ country_event = {
 			if = {
 				limit = { has_ruler_flag = mil_child }
 
-				define_heir = {
+				if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 					mil = 2
 					female = no
 					age = 6
 					dynasty = ROOT
 					claim = 60
-				}
+				} }
 			}
 
 			if = {
 				limit = { has_ruler_flag = adm_child }
 
-				define_heir = {
+				if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 					adm = 2
 					female = no
 					age = 6
 					dynasty = ROOT
 					claim = 60
-				}
+				} }
 			}
 
 			if = {
 				limit = { has_ruler_flag = dip_child }
 
-				define_heir = {
+				if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 					dip = 2
 					female = no
 					age = 6
 					dynasty = ROOT
 					claim = 60
-				}
+				} }
 			}
 		}
 
@@ -2606,37 +2617,37 @@ country_event = {
 			if = {
 				limit = { has_ruler_flag = mil_child }
 
-				define_heir = {
+				if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 					mil = 2
 					female = yes
 					age = 6
 					dynasty = ROOT
 					claim = 60
-				}
+				} }
 			}
 
 			if = {
 				limit = { has_ruler_flag = adm_child }
 
-				define_heir = {
+				if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 					adm = 2
 					female = yes
 					age = 6
 					dynasty = ROOT
 					claim = 60
-				}
+				} }
 			}
 
 			if = {
 				limit = { has_ruler_flag = dip_child }
 
-				define_heir = {
+				if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 					dip = 2
 					female = yes
 					age = 6
 					dynasty = ROOT
 					claim = 60
-				}
+				} }
 			}
 		}
 
@@ -2660,37 +2671,37 @@ country_event = {
 			if = {
 				limit = { has_ruler_flag = mil_child }
 
-				define_heir = {
+				if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 					mil = 2
 					female = no
 					age = 30
 					dynasty = ROOT
 					claim = 60
-				}
+				} }
 			}
 
 			if = {
 				limit = { has_ruler_flag = adm_child }
 
-				define_heir = {
+				if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 					adm = 2
 					female = no
 					age = 30
 					dynasty = ROOT
 					claim = 60
-				}
+				} }
 			}
 
 			if = {
 				limit = { has_ruler_flag = dip_child }
 
-				define_heir = {
+				if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 					dip = 2
 					female = no
 					age = 30
 					dynasty = ROOT
 					claim = 60
-				}
+				} }
 			}
 		}
 
@@ -2700,37 +2711,37 @@ country_event = {
 			if = {
 				limit = { has_ruler_flag = mil_child }
 
-				define_heir = {
+				if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 					mil = 2
 					female = yes
 					age = 30
 					dynasty = ROOT
 					claim = 60
-				}
+				} }
 			}
 
 			if = {
 				limit = { has_ruler_flag = adm_child }
 
-				define_heir = {
+				if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 					adm = 2
 					female = yes
 					age = 30
 					dynasty = ROOT
 					claim = 60
-				}
+				} }
 			}
 
 			if = {
 				limit = { has_ruler_flag = dip_child }
 
-				define_heir = {
+				if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 					dip = 2
 					female = yes
 					age = 30
 					dynasty = ROOT
 					claim = 60
-				}
+				} }
 			}
 		}
 
@@ -2860,6 +2871,8 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+
         is_high_cultured = yes
 		has_dlc = "Rights of Man"
 		is_lesser_in_union = no
@@ -2898,20 +2911,20 @@ country_event = {
 		if = {
 			limit = { has_ruler_flag = male_cousin }
 
-			define_heir = {
+			if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 				claim = 60
 				male = yes
 				age = 30
-			}
+			} }
 		}
 		if = {
 			limit = { has_ruler_flag = female_cousin }
 
-			define_heir = {
+			if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 				claim = 60
 				female = yes
 				age = 30
-			}
+			} }
 		}
 
 		clr_ruler_flag = male_cousin

@@ -23,6 +23,8 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
+        NOT = { lore_succession_protects_ruler = yes }
+
 		has_reform = pirate_republic_reform
 	}
 	option = { # Current ruler
@@ -90,12 +92,12 @@ country_event = {
                 set_country_flag = skip_next_succession_event
             }
             
-			define_ruler = {
+			if = { limit = { NOT = { lore_succession_protects_ruler = yes } } define_ruler = {
 				mil = 1
 				adm = 4
 				dip = 1
 				random_gender = yes # Allows random gender for republics
-			}
+			} }
 		}
 		else = {
             # This prevents the normal succession event from occuring
@@ -103,11 +105,11 @@ country_event = {
                 set_country_flag = skip_next_succession_event
             }
             
-			define_ruler = {
+			if = { limit = { NOT = { lore_succession_protects_ruler = yes } } define_ruler = {
 				mil = 1
 				adm = 4
 				dip = 1
-			}
+			} }
 		}
 		if = {
 			limit = { 
@@ -131,12 +133,12 @@ country_event = {
                 set_country_flag = skip_next_succession_event
             }
             
-			define_ruler = {
+			if = { limit = { NOT = { lore_succession_protects_ruler = yes } } define_ruler = {
 				dip = 4
 				adm = 1
 				mil = 1
 				random_gender = yes # Allows random gender for republics
-			}
+			} }
 		}
 		else = {
             # This prevents the normal succession event from occuring
@@ -144,11 +146,11 @@ country_event = {
                 set_country_flag = skip_next_succession_event
             }
             
-			define_ruler = {
+			if = { limit = { NOT = { lore_succession_protects_ruler = yes } } define_ruler = {
 				dip = 4
 				adm = 1
 				mil = 1
-			}
+			} }
 		}
 		if = {
 			limit = { 
@@ -172,12 +174,12 @@ country_event = {
                 set_country_flag = skip_next_succession_event
             }
             
-			define_ruler = {
+			if = { limit = { NOT = { lore_succession_protects_ruler = yes } } define_ruler = {
 				mil = 4
 				adm = 1
 				dip = 1
 				random_gender = yes # Allows random gender for republics
-			}
+			} }
 		}
 		else = {
             # This prevents the normal succession event from occuring
@@ -185,11 +187,11 @@ country_event = {
                 set_country_flag = skip_next_succession_event
             }
             
-			define_ruler = {
+			if = { limit = { NOT = { lore_succession_protects_ruler = yes } } define_ruler = {
 				mil = 4
 				adm = 1
 				dip = 1
-			}
+			} }
 		}
 		if = {
 			limit = { 

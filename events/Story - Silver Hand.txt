@@ -9,22 +9,22 @@ country_event = {
 
     major = yes
     is_triggered_only = yes
-	
+
 	trigger = {
         NOT = { has_global_flag = silver_hand_offer }
         NOT = { exists = SVH }
-        
+
 		tag = A08 # Lordaeron
         A10 = {
             is_subject_of = A08
         }
-        
+
         # Alliance exists
         any_country = {
             has_country_modifier = head_of_alliance
         }
         exists = U03 # Orcish Horde
-        
+
         2975 = {
             OR = {
                 owned_by = A08
@@ -32,18 +32,18 @@ country_event = {
             }
         }
 	}
-	
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	immediate = {
 		hidden_effect = { set_global_flag = silver_hand_offer }
     }
-	
+
 	option = {
 		name = silver_hand.1.option.a
-		
+
         # Scarlet Bastion
         if = {
             limit = {
@@ -58,7 +58,7 @@ country_event = {
                 cede_province = SVH
             }
         }
-        
+
         # Deathrot Enclave
         if = {
             limit = {
@@ -73,7 +73,7 @@ country_event = {
                 cede_province = SVH
             }
         }
-        
+
         # Westdale
         if = {
             limit = {
@@ -88,7 +88,7 @@ country_event = {
                 cede_province = SVH
             }
         }
-        
+
         # Plagueshore
         if = {
             limit = {
@@ -103,7 +103,7 @@ country_event = {
                 cede_province = SVH
             }
         }
-        
+
         # Lost King's Rest
         if = {
             limit = {
@@ -114,7 +114,7 @@ country_event = {
                     }
                 }
             }
-            
+
             2168 = {
                 cede_province = SVH
             }
@@ -125,37 +125,56 @@ country_event = {
             subject_type = vassal
             subject = SVH
         }
-        
+
         hidden_effect = {
             SVH = {
                 country_event = { id = silver_hand.3 days = 7 }
-                
+
                 # This prevents the normal succession event from occuring
                 hidden_effect = {
                     set_country_flag = skip_next_succession_event
                 }
-                
-                define_ruler = {
-                    name = "Alonsus" 
-                    dynasty = "Faol" 
-                    adm = 5
-                    dip = 5
-                    mil = 3
+
+                if = {
+                    limit = { NOT = { has_global_flag = enabled_lore_successions } }
+                    define_ruler = {
+                        name = "Alonsus"
+                        dynasty = "Faol"
+                        adm = 5
+                        dip = 5
+                        mil = 3
+                    }
+
+                    set_ruler_flag = priest_personality
                 }
-                
-                set_ruler_flag = priest_personality
+                else_if = {
+                    limit = { lore_azeroth_can_seat_svh_a_alonsus_faol = yes }
+                    lore_azeroth_seat_svh_a_alonsus_faol = yes
+
+
+                    set_ruler_flag = priest_personality
+                }
+                else_if = {
+                    limit = { has_global_flag = enabled_lore_successions lore_key_ruler_a_alonsus_faol = yes }
+                    set_country_flag = lore_family_scripted_absence
+                    set_country_flag = skip_next_succession_event
+                    define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                    clr_country_flag = skip_next_succession_event
+                    clr_country_flag = lore_family_scripted_absence
+                }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
             }
         }
-        
+
         ai_chance = {
             factor = 50
         }
 	}
     option = {
 		name = silver_hand.1.option.b
-		
+
         add_prestige = 25
-        
+
         ai_chance = {
             factor = 50
         }
@@ -170,23 +189,23 @@ country_event = {
 	picture = SILVER_HAND_eventPicture
 
 	is_triggered_only = yes
-	
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
     immediate = {
         hidden_effect = {
             discover_eastern_kingdoms = yes
-            
+
             add_treasury = 5000
             add_manpower = 10
         }
     }
-    
+
 	option = {
 		name = silver_hand.3.option.a
-		
+
 	}
 }
 
@@ -198,29 +217,49 @@ country_event = {
 	picture = UTHER_eventPicture
 
 	is_triggered_only = yes
-	
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = silver_hand.4.option.a
-		
+
         # This prevents the normal succession event from occuring
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
-        
-        define_ruler = { 
-            name = "Uther" 
-            dynasty = "the Lightbringer" 
-            adm = 5
-            dip = 6
-            mil = 6
+
+        if = {
+            limit = { NOT = { has_global_flag = enabled_lore_successions } }
+            define_ruler = {
+                name = "Uther"
+                dynasty = "the Lightbringer"
+                adm = 5
+                dip = 6
+                mil = 6
+            }
+
+            set_ruler_flag = ruler_portrait_uther_the_lightbringer
+            set_ruler_flag = paladin_personality
         }
-        
-        set_ruler_flag = ruler_portrait_uther_the_lightbringer
-        set_ruler_flag = paladin_personality
+        else_if = {
+            limit = { lore_azeroth_can_seat_svh_a_uther_the_lightbringer = yes }
+            lore_azeroth_seat_svh_a_uther_the_lightbringer = yes
+
+
+            set_ruler_flag = ruler_portrait_uther_the_lightbringer
+            set_ruler_flag = paladin_personality
+        }
+        else_if = {
+            limit = { has_global_flag = enabled_lore_successions lore_key_ruler_a_uther_the_lightbringer = yes }
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+        }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
 	}
 }
 
@@ -232,14 +271,14 @@ country_event = {
 	picture = UTHER_eventPicture
 
 	is_triggered_only = yes
-	
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = silver_hand.5.option.a
-		
+
         # Spawn the Silver Hand
         custom_tooltip = silver_hand_provinces_tt
         hidden_effect = {

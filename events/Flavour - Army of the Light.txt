@@ -77,7 +77,7 @@ country_event = {
 			add_prestige = -100
 			add_legitimacy = -100
 
-			kill_ruler = yes
+			lore_succession_scripted_ruler_death = yes
 			kill_heir = { }
 
 			release_all_subjects = yes

@@ -8,16 +8,16 @@ country_event = {
 	picture = LICH_KING_eventPicture
 
 	is_triggered_only = yes
-	
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_sunwell.1.option.a
-    
+
         add_stability = -2
-        
+
         hidden_effect = {
             set_global_flag = quelthalas_assaulted_by_lich_king
         }
@@ -33,39 +33,39 @@ country_event = {
 
     is_triggered_only = yes
     major = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_sunwell.2.option.a
-		
+
         # Deatholme
         1039 = {
             cede_province = F21
             add_core = F21
             change_religion = cult_of_the_damned
             change_culture = culture_cultist
-            
+
             add_base_tax = 4
             add_base_production = 4
             add_base_manpower = 8
             center_of_trade = 1
-            
+
             add_or_improve_temple = yes
             add_or_improve_fort = yes
             add_or_improve_arsenal = yes
             add_or_improve_barracks = yes
-            
+
             change_trade_goods = resource_fel
-            
-            add_permanent_province_modifier = { 
+
+            add_permanent_province_modifier = {
                 name = necropolis_province
                 duration = -1
             }
         }
-        
+
         area_deatholme = {
             cede_province = F21
             add_core = F21
@@ -73,7 +73,7 @@ country_event = {
             change_culture = culture_cultist
         }
 	}
-    
+
     after = {
         hidden_effect = {
             F21 = {
@@ -91,27 +91,27 @@ country_event = {
 	picture = DEATHLORD_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_sunwell.3.option.a
-		
+
         add_government_reform = scourge_domain_reform
-        
+
         region_ghostlands = {
             add_permanent_claim = ROOT
         }
-       
+
         set_capital = 1039
-        
+
         # This prevents the normal succession event from occuring
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
-        
+
         define_ruler = {
             name = "Dar'Khan"
             dynasty = "Drathir"
@@ -121,7 +121,7 @@ country_event = {
         }
         set_ruler_flag = is_immortal
         set_ruler_flag = mage_personality
-        
+
         setup_spellcaster_history = {
             APTITUDE = 2
             FINESSE = 3
@@ -129,7 +129,7 @@ country_event = {
             MANA = 5
             fel = yes
         }
-        
+
         P11 = {
             create_subject = {
                 subject_type = scourge_vassal
@@ -147,14 +147,14 @@ country_event = {
 	picture = MOONFIRE_2_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_sunwell.4.option.a
-		
+
         add_stability = -2
 	}
 }
@@ -167,14 +167,14 @@ country_event = {
 	picture = MAGISTERS_TERRACE_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_sunwell.5.option.a
-		
+
         change_tag = F54
 	}
 }
@@ -187,18 +187,18 @@ country_event = {
 	picture = SUNWELL_PLATEAU_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_sunwell.6.option.a
-		
+
         add_adm_power = 250
         add_dip_power = 250
         add_mil_power = 250
-        
+
         define_general = {
             name = "Sylvanas Windrunner"
             shock = 5
@@ -218,37 +218,72 @@ country_event = {
 	picture = KELTHUZAD_2_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_sunwell.7.option.a
-		
+
         # This prevents the normal succession event from occuring
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
-        
-        define_ruler = {
-            name = "Kel'Thuzad"
-            adm = 6
-            dip = 6
-            mil = 6
+
+        if = {
+            limit = { has_global_flag = enabled_lore_successions }
+            clr_global_flag = lore_a_kel_thuzad_of_dalaran_dead
+            clr_global_flag = lore_a_kel_thuzad_of_dalaran_unavailable
         }
-        set_ruler_flag = is_immortal
-        set_ruler_flag = mage_personality
-        add_ruler_personality = ruthless_personality
-        
-        set_ruler_flag = ruler_portrait_portrait_kelthuzad
-    
-        setup_spellcaster_history = {
-            APTITUDE = 5
-            FINESSE = 5
-            CONCENTRATION = 5
-            MANA = 5
-            necromancy = yes
+        if = {
+            limit = { NOT = { has_global_flag = enabled_lore_successions } }
+            define_ruler = {
+                name = "Kel'Thuzad"
+                adm = 6
+                dip = 6
+                mil = 6
+            }
+            set_ruler_flag = is_immortal
+            set_ruler_flag = mage_personality
+            add_ruler_personality = ruthless_personality
+
+            set_ruler_flag = ruler_portrait_portrait_kelthuzad
+
+            setup_spellcaster_history = {
+                APTITUDE = 5
+                FINESSE = 5
+                CONCENTRATION = 5
+                MANA = 5
+                necromancy = yes
+            }
         }
+        else_if = {
+            limit = { lore_azeroth_can_seat_story_a_kel_thuzad_of_dalaran = yes }
+            lore_azeroth_seat_story_a_kel_thuzad_of_dalaran = yes
+
+            set_ruler_flag = is_immortal
+            set_ruler_flag = mage_personality
+            add_ruler_personality = ruthless_personality
+
+            set_ruler_flag = ruler_portrait_portrait_kelthuzad
+
+            setup_spellcaster_history = {
+                APTITUDE = 5
+                FINESSE = 5
+                CONCENTRATION = 5
+                MANA = 5
+                necromancy = yes
+            }
+        }
+        else_if = {
+            limit = { has_global_flag = enabled_lore_successions lore_key_ruler_a_kel_thuzad_of_dalaran = yes }
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+        }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
 	}
 }

@@ -163,7 +163,8 @@ country_event = {
     hidden = yes
     trigger = {
         tag = A12
-        ai = yes
+        A12_gilneas_ai_help_allowed = yes
+        NOT = { mission_completed = A12_gilneas_stromgarde_settlement }
         OR = {
             NOT = {
                 has_country_flag = A12_gilneas_ai_help_timer
@@ -487,14 +488,31 @@ country_event = {
                 change_unit_type = tech_human
                 change_graphical_culture = gilneas_gfx
                 change_religion = holy_light
-                define_ruler = {
-                    name = "Vincent"
-                    dynasty = "Godfrey"
-                    adm = 3
-                    dip = 1
-                    mil = 4
-                    age = 45
+                if = {
+                    limit = { NOT = { has_global_flag = enabled_lore_successions } }
+                    define_ruler = {
+                        name = "Vincent"
+                        dynasty = "Godfrey"
+                        adm = 3
+                        dip = 1
+                        mil = 4
+                        age = 45
+                    }
                 }
+                else_if = {
+                    limit = { lore_azeroth_can_seat_x02_a_godfrey = yes }
+                    lore_azeroth_seat_x02_a_godfrey = yes
+
+                }
+                else_if = {
+                    limit = { has_global_flag = enabled_lore_successions lore_key_ruler_a_godfrey = yes }
+                    set_country_flag = lore_family_scripted_absence
+                    set_country_flag = skip_next_succession_event
+                    define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                    clr_country_flag = skip_next_succession_event
+                    clr_country_flag = lore_family_scripted_absence
+                }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
                 add_country_modifier = {
                     name = A12_godfrey_war_preparations
                     duration = 1095
@@ -652,7 +670,7 @@ country_event = {
                 exists = X02
             }
             X02 = {
-                kill_ruler = yes
+                lore_succession_scripted_ruler_death = yes
                 kill_leader = {
                     type = "Baron Ashbury"
                 }
@@ -661,6 +679,7 @@ country_event = {
                 }
             }
         }
+        A12_gilneas_rebuild_after_civil_war = yes
         add_prestige = 15
         add_legitimacy = 10
     }
@@ -781,7 +800,7 @@ country_event = {
             factor = 5
         }
         custom_tooltip = A12_GIL_SYLVANAS_DIES_TT
-        kill_ruler = yes
+        lore_succession_scripted_ruler_death = yes
         add_stability = -2
         A12_godfrey_take_shadowfang = yes
     }
@@ -853,7 +872,8 @@ country_event = {
     hidden = yes
     trigger = {
         tag = A12
-        ai = yes
+        A12_gilneas_ai_help_allowed = yes
+        capital_scope = { controlled_by = ROOT }
         has_country_flag = A12_gilneas_ruler_exiled
         war_with = X02
         NOT = {

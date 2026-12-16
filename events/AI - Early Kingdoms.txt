@@ -1,0 +1,31 @@
+namespace = wwu_early_kingdoms
+country_event = {
+    id = wwu_early_kingdoms.1
+    title = wwu_early_kingdoms.1.title
+    desc = wwu_early_kingdoms.1.desc
+    picture = STORMWIND_KNIGHT_eventPicture
+    is_triggered_only = yes
+    hidden = yes
+    trigger = { wwu_eastern_lord = yes A08 = { wwu_early_lordaeron = yes } }
+    option = {
+        name = wwu_early_kingdoms.1.a
+        set_country_flag = wwu_lordaeron_fealty_decided
+        trigger = { wwu_eastern_lord = yes A08 = { wwu_early_lordaeron = yes } }
+        if = {
+            limit = { wwu_eastern_lord = yes A08 = { wwu_early_lordaeron = yes } }
+            A08 = { create_subject = { subject_type = tributary_vassal subject = ROOT } }
+            add_opinion = { who = A08 modifier = wwu_eastern_fealty }
+            add_liberty_desire = -25
+            add_country_modifier = { name = wwu_eastern_oath duration = 7300 }
+        }
+        ai_chance = { factor = 100 }
+    }
+    option = {
+        name = wwu_early_kingdoms.1.b
+        set_country_flag = wwu_lordaeron_fealty_decided
+        ai_chance = {
+            factor = 1
+            modifier = { factor = 0 wwu_eastern_lord = yes A08 = { wwu_early_lordaeron = yes } }
+        }
+    }
+}

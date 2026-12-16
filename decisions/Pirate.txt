@@ -121,7 +121,7 @@ country_decisions = {
             NOT = { republican_tradition = 30 }
 		}
 		effect = {
-			kill_ruler = yes
+			lore_succession_scripted_ruler_death = yes
             add_prestige = -100
             
             add_stability = 1

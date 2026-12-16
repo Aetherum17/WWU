@@ -1,6 +1,7 @@
 # ROOT = Country
 # Fires on game start.
 on_startup = {
+    on_startup__lore_successions = yes
     on_startup__gilneas_rework = yes
     # Effects
     on_startup__init = yes
@@ -18,6 +19,9 @@ on_startup = {
 	##set_up_of_estate_privileges = yes
     on_startup__omens = yes
     on_startup__decisions = yes
+    lore_military_save_commander = yes
+    on_pulse__spider_and_early_kingdoms = yes
+    on_pulse__gilneas_progression = yes
 }
 
 # ROOT = Country
@@ -31,7 +35,7 @@ on_religion_change = {
 # ROOT = Country
 # Fires when national secondary religion is changed.
 on_secondary_religion_change = {
-	
+
 }
 
 # ROOT = Winning Country, FROM = Losing Country
@@ -43,25 +47,25 @@ on_enforce_rebel_demands = {
 # ROOT = Country
 # Fires when a colonial nation is liberated
 on_colonial_liberation = {
-	
+
 }
 
 # ROOT = Country
 # Fires when a colonial nation is reintegrated
 on_colonial_reintegration = {
-	
+
 }
 
 # ROOT = Country
 # Fires when a peace is executed for the Peace sender.
 on_peace_actor = {
-	
+
 }
 
 # ROOT = Country
 # Fires when a peace is executed for the Peace recipient.
 on_peace_recipient = {
-	
+
 }
 
 # ROOT = Winning Country, FROM = Losing Country
@@ -69,11 +73,11 @@ on_peace_recipient = {
 on_war_won = {
     # Effects
 	on_war_won__statistics = yes
-    
+
     # Events
 	events = {
         tributary_events.32                 # Cancellation of Military Support against Overlord's Rival
-        wwu_elemental_attunement.1          # Triumph of the Elements 
+        wwu_elemental_attunement.1          # Triumph of the Elements
         wwu_nightfallen.101                 # Arcane Siphoning
         wwu_artifact_unlocks.3              # Blades of the Fallen Prince
         wwu_mantid.4                        # Lessons from the Cycle
@@ -93,8 +97,8 @@ on_main_war_won = {
 # ROOT = Winning Country, FROM = Losing Country
 # Fires when ROOT has won the war against a non-main participant.
 on_separate_war_won = {
-	
-    
+
+
 }
 
 # ROOT = Losing Country, FROM = Winning Country
@@ -105,7 +109,7 @@ on_war_lost = {
     on_war_lost__missions = yes
     on_war_lost__invasion = yes
     on_war_lost__rebels = yes
-    
+
     # Events
 	events = {
         tributary_events.32                 # Cancellation of Military Support against Overlord's Rival
@@ -117,13 +121,13 @@ on_war_lost = {
 # ROOT = Losing Country, FROM = Winning Country
 # Fires when ROOT has lost a war against the main participant.
 on_main_war_lost = {
-	
+
 }
 
 # ROOT = Losing Country, FROM = Winning Country
 # Fires when ROOT has lost a war against a non-main participant.
 on_separate_war_lost = {
-	
+
 }
 
 # ROOT = Winning Country, FROM = Losing Country
@@ -136,12 +140,12 @@ on_battle_won_country = {
     on_battle_won_country__cultural = yes
     on_battle_won_country__faction = yes
     on_battle_won_country__discovery = yes
-    
+
     # Events
     events = {
         wwu_scourge_estate.3        # Raise the Dead
     }
-    
+
     # Random Events
     random_events = {
         2000 = 0
@@ -157,7 +161,7 @@ on_battle_lost_country = {
     on_battle_lost_country__artifacts = yes
     on_battle_lost_country__ideagroups = yes
     on_battle_lost_country__government = yes
-    
+
 	random_events = {
 		12 = 0
 		2 = friendship_events.1     # Historical Friendship Broken
@@ -184,33 +188,33 @@ on_battle_won_province = {
 
 # ROOT = Unit
 on_battle_won_unit = {
-	
+
 }
 
 # ROOT = Unit
 on_battle_lost_unit = {
-	
-    
+
+
 }
 
 # ROOT = Province, FROM = Country
 on_added_to_trade_company = {
-	
+
 }
 
 # ROOT = Province, FROM = Country
 on_removed_from_company = {
-	
+
 }
 
 # ROOT = Province, FROM = Country
 on_company_formed = {
-	
+
 }
 
 # ROOT = Province, FROM = Country
 on_company_disolved = {
-	
+
 }
 
 # ROOT = Province, FROM = Winning Country
@@ -227,7 +231,7 @@ on_siege_won_country = {
     on_siege_won_country__invasion = yes
     on_siege_won_country__map = yes
     on_siege_won_country__estate = yes
-    
+
     # Events
     random_events = {
 		10 = army_professionalism_events.1 # City Sacked
@@ -237,7 +241,7 @@ on_siege_won_country = {
 
 # ROOT = Losing Country, FROM = Province
 on_siege_lost_country = {
-	
+
 }
 
 # ROOT = Province, FROM = Losing Country
@@ -259,65 +263,89 @@ on_siege_lost_province =  {
 # ROOT = Province, FROM = Country
 # Fired right before the colony is abandoned.
 on_abandon_colony = {
-	
+
 }
 
 # ROOT = Province, FROM = Country
 # Fired right after the great project is constructed
 on_great_project_constructed = {
-	
+
 }
 
 # ROOT = Country
 on_new_monarch = {
+    lore_succession_clear_reward = yes
+    on_new_family_member__lore_successions = yes
 	# Effects
-    on_new_monarch__ruler = yes
-    on_new_monarch__magic = yes
-    on_new_monarch__class = yes
-	
-    
+    if = {
+        limit = {
+            NOT = { has_country_flag = lore_military_rescue_pending }
+            NOT = { has_country_flag = lore_military_restoring }
+        }
+        on_new_monarch__ruler = yes
+        on_new_monarch__magic = yes
+        on_new_monarch__class = yes
+    }
+
+
     # Events
     events = {
 		wwu_dynastic.19             # Fear and Loathing removal on ruler death, ontriggered
 		wwu_pretender.1             # Rise of a Pretender
     }
-    
+
     # Random Events
 	random_events = {
 		50      = wwu_dynastic.30   # The Ruler's Daughter
 		1000    = 0
 	}
-	
+
 }
 
 # ROOT = Country
 on_new_consort = {
+    on_new_family_member__lore_successions = yes
 	# Effects
-    on_new_consort__ruler = yes
-    
+    if = {
+        limit = {
+            NOT = { has_country_flag = lore_military_rescue_pending }
+            NOT = { has_country_flag = lore_military_restoring }
+        }
+        on_new_consort__ruler = yes
+    }
+
 	# Events
     events = {
 		wwu_consort.2 # Meet the in-laws
     }
-	
+
 }
 
 # ROOT = Country
 on_monarch_death = {
+    lore_military_on_monarch_death = yes
+    lore_succession_clear_reward = yes
+    on_monarch_death__lore_successions = yes
 	# Effect
-    on_monarch_death__government = yes
-    on_monarch_death__magic = yes
-    on_monarch_death__class = yes
-    on_monarch_death__faction = yes
-    on_monarch_death__estate = yes
-    on_monarch_death__religion = yes
-    
+    if = {
+        limit = {
+            NOT = { has_country_flag = lore_military_rescue_pending }
+            NOT = { has_country_flag = lore_military_restoring }
+        }
+        on_monarch_death__government = yes
+        on_monarch_death__magic = yes
+        on_monarch_death__class = yes
+        on_monarch_death__faction = yes
+        on_monarch_death__estate = yes
+        on_monarch_death__religion = yes
+    }
+
     # Events
 	events = {
         wwu_shamanism.1             # Passing of Great Leader
         wwu_government.11           # Gavelkind Succession
 	}
-    
+
     # Random Events
     random_events = {
         100 = wwu_government.12     # Puppet Ruler
@@ -347,9 +375,13 @@ on_new_term_election = {
 
 # ROOT = Country
 on_death_election = {
+    lore_military_on_monarch_death = yes
     # Effects
-	on_death_election__government = yes
-    
+    if = {
+        limit = { NOT = { has_country_flag = lore_military_rescue_pending } NOT = { has_country_flag = lore_military_restoring } NOT = { has_country_flag = lore_family_scripted_absence } NOT = { has_country_flag = lore_family_update_in_progress } }
+        on_death_election__government = yes
+    }
+
     # Events
 	events = {
 		wwu_government.1            # On Death Election
@@ -359,7 +391,7 @@ on_death_election = {
 
 # ROOT = Country
 on_death_foreign_slave_ruler = {
-	
+
 }
 
 # ROOT = Country
@@ -372,14 +404,14 @@ on_replace_governor = {
 
 # ROOT = Country
 on_bankruptcy = {
-	
+
 }
 
 # ROOT = Target Country
 on_diplomatic_annex = {
 	# Effects
     on_diplomatic_annex__statistics = yes
-    
+
     # Events
 	events = {
 		wwu_integration.1           # Integrating FROMCOUNTRY
@@ -388,9 +420,17 @@ on_diplomatic_annex = {
 
 # ROOT = Country
 on_heir_death = {
+    lore_succession_clear_reward = yes
+    on_heir_death__lore_successions = yes
 	# Effects
-    on_heir_death__ruler = yes
-    
+    if = {
+        limit = {
+            NOT = { has_country_flag = lore_military_rescue_pending }
+            NOT = { has_country_flag = lore_military_restoring }
+        }
+        on_heir_death__ruler = yes
+    }
+
     # Events
     events = {
         wwu_government.10           # Heir Apparent
@@ -399,23 +439,32 @@ on_heir_death = {
 
 # ROOT = Country
 on_queen_death = {
+    on_queen_death__lore_successions = yes
 	# Effects
-    on_queen_death__ruler = yes
+    if = {
+        limit = {
+            NOT = { has_country_flag = lore_military_rescue_pending }
+            NOT = { has_country_flag = lore_military_restoring }
+        }
+        on_queen_death__ruler = yes
+    }
 }
 
 # ROOT = Country
 on_new_heir = {
-	 
+    lore_succession_clear_reward = yes
+    on_new_family_member__lore_successions = yes
+
 }
 
 # ROOT = Country
 on_weak_heir_claim = {
-	
+
 }
 
 # ROOT = Country
 on_heir_needed_theocracy = {
-    
+
 }
 
 # ROOT = Country
@@ -440,13 +489,13 @@ on_released_hre_member = {
 # ROOT = Country
 # HRE Prince converts to non-Emperor religion
 on_hre_member_false_religion = {
-	
+
 }
 
 # ROOT = Country
 # HRE Prince converts to Emperor religion
 on_hre_member_true_religion = {
-	
+
 }
 
 # ROOT = Country
@@ -466,13 +515,13 @@ on_hre_member_annexed = {
 # ROOT = Country
 # HRE member released from non-HRE vassalage
 on_hre_released_vassal = {
-	
+
 }
 
 # ROOT = Country
 # HRE member transferred from non-HRE vassalage to Emperor
 on_hre_transfered_vassal = {
-	
+
 }
 
 # ROOT = Country
@@ -492,25 +541,25 @@ on_hre_non_defense = {
 # ROOT = Country
 # HRE Member takes a HRE province from an outs100e country in a peace (province scope)
 on_hre_province_reconquest = {
-	
+
 }
 
 # ROOT = Country
 on_lock_hre_religion = {
-	
-    
+
+
 }
 
 # ROOT = Country
 on_change_hre_religion = {
-	
-    
+
+
 }
 
 # ROOT = Country
 on_hre_religion_white_peace = {
-	
-    
+
+
 }
 
 # ROOT = Country
@@ -522,7 +571,7 @@ on_government_change = {
 # ROOT = Country
 # When a native changes government after filling all their advancement groups.
 on_native_change_government = {
-	
+
 }
 
 # ROOT = Country
@@ -567,27 +616,27 @@ on_mandate_of_heaven_lost = {
 
 # ROOT = Country
 on_embrace_revolution = {
-	
+
 }
 
 # ROOT = Country
 on_dismantle_revolution = {
-	
+
 }
 
 # ROOT = Province
 on_adm_development = {
-    
+
 }
 
 # ROOT = Province
 on_dip_development = {
-    
+
 }
 
 # ROOT = Province
 on_mil_development = {
-    
+
 }
 
 # ROOT = Country
@@ -605,7 +654,7 @@ on_overextension_pulse = {
 		100 = wwu_overextension.9               # Magistrates Resigns
 		100 = wwu_overextension.10              # Advisor Resigns
         50 = wwu_overextension.11               # Rebel Sentiment
-        
+
         # None
         400 = 0
 	}
@@ -613,27 +662,30 @@ on_overextension_pulse = {
 
 # ROOT = Country
 on_colonial_pulse = {
-	
+
 }
 
 # ROOT = Country
 on_siberian_pulse = {
-	
+
 }
 
 # ROOT = Country
 on_monthly_pulse = {
+    on_pulse__spider_and_early_kingdoms = yes
+    on_pulse__gilneas_progression = yes
+    on_monthly_pulse__lore_successions = yes
     # Run only once (on the player).
     if = {
         limit = {
             ai = no
             has_country_flag = host_player
         }
-        
+
         on_monthly_pulse__story = yes
         on_monthly_pulse__ambient_objects = yes
     }
-    
+
     # Effects
     on_monthly_pulse__init_random_seed = yes
     on_monthly_pulse__worgen_policy = yes
@@ -652,7 +704,7 @@ on_monthly_pulse = {
     on_monthly_pulse__custom_gui = yes
     on_monthly_pulse__decision = yes
     on_monthly_pulse__omens = yes
-    
+
     # Events
     events = {
         # Factions
@@ -667,55 +719,55 @@ on_monthly_pulse = {
         wwu_faction_system_government.12            # Demotion - Grom's Horde
         wwu_faction_system_government.13            # Demotion - Trade Coalition
         wwu_faction_system_government.14            # Demotion - Dragon Aspects
-        
+
         # Faction Collapse
         wwu_faction_system_collapse.10              # Alliance Collapse
         wwu_faction_system_collapse.11              # Thrall's Horde Collapse
         wwu_faction_system_collapse.12              # Grom's Horde Collapse
         wwu_faction_system_collapse.13              # Trade Coalition Collapse
         wwu_faction_system_collapse.14              # Dragon Aspects Collapse
-        
+
         # Magic
         wwu_magic_effect.11             # Polymorph
-        
+
         # Invasion
         wwu_invasion.1                  # Elemental Rift
         wwu_invasion.2                  # Demonic Rift
         wwu_invasion.3                  # Mawsworn Invasion
-        
+
         # Kel Thuzad
         wwu_kel_thuzad.2                # Capture of Naxxramas
-        
+
         # Tribal Succession
         tribal_succession.2             # Succession Secured!
-        
+
         # Subject Interactions
         subject_interaction_events.45   # No longer subject - Smugglers removed
         subject_interaction_events.46   # No longer embargoing - Smugglers removed
-        
+
         # Quel'Thalas
         wwu_quelthalas.1                # Lordaeron Border Agreement Broken!
-        
+
         # Privateers
         privateers.15                   # Undeclared Trade War Now Declared
-        
+
         # Cocktail
         wwu_banana_flavour.100          # Volcano Cocktail - Pick event
-        
+
         # Mana
         wwu_magic.70                    # Mana Fulfilment
     }
-    
+
     random_events = {
         10 = wwu_mission_botani.1 # Infested Culture Spreads in Gorgrond
         10 = wwu_mission_botani.2 # Sporemounds Religion Spreads in Gorgrond
-        
+
         10 = wwu_mission_botani.3 # Infested Culture Spreads in North Draenor
         10 = wwu_mission_botani.4 # Sporemounds Religion Spreads in North Draenor
-        
+
         10 = wwu_mission_botani.5 # Infested Culture Spreads in South Draenor
         10 = wwu_mission_botani.6 # Sporemounds Religion Spreads in South Draenor
-        
+
         120 = 0
     }
 }
@@ -727,12 +779,12 @@ on_yearly_pulse = {
         limit = {
             ai = no
         }
-        
+
         on_yearly_pulse__trade_goods = yes
         on_yearly_pulse__building_management = yes
         on_yearly_pulse__statistics = yes
     }
-	
+
     # Effects
     on_yearly_pulse__ai = yes
     on_yearly_pulse__balance_of_power = yes
@@ -756,18 +808,18 @@ on_yearly_pulse = {
     on_yearly_pulse__decision = yes
     on_yearly_pulse__spells = yes
     on_yearly_pulse__artifacts = yes
-    
+
     # Events
     events = {
         # Spells
         wwu_spell_necromancy.1
-        
+
         # Civilization
         wwu_civilization.100                        # Civilization of [Root.GetName]
-        
+
         # Inventions
         wwu_inventions.1                            # Research Project: Initial Focus
-        
+
         # Monument Research
         wwu_monument_research.1                     # Research Begins
         wwu_monument_research.10                    # Research Complete! (Broken Isles)
@@ -788,7 +840,7 @@ on_yearly_pulse = {
         wwu_monument_research.25                    # Research Complete! (Dragon Isles)
         wwu_monument_research.26                    # Research Complete! (Shadowlands)
         wwu_monument_research.27                    # Research Complete! (Khaz Algar)
-        
+
         # Player Switch
         wwu_player_switch.100                       # The Scourge
         wwu_player_switch.101                       # Scourge of Lordaeron
@@ -803,20 +855,20 @@ on_yearly_pulse = {
         wwu_player_switch.112                       # Shadowfang
         wwu_player_switch.113                       # Sons of Lothar
         wwu_player_switch.114                       # Lord of the East
-        
+
         # Raid
         wwu_raid.4                                  # Raid Failure
         # Government
         wwu_government_heir.10                      # Champion of the Scourge
-        
+
         # Story: Major Events
         wwu_setup_outland.2                         # Collapse of Draenor
         wwu_scourge.1                               # Ner'zhul's Arrival to Icecrown Citadel
         wwu_scourge.36                              # Prince Arthas
-        
+
         # Story: Minor Events
         wwu_story_misc.1                            # Darkness Falls
-        
+
         # Illidari
         wwu_illidan.1                               # Kil'jaeden's Bargain
         wwu_illidan.2                               # Illidan's Naga
@@ -828,14 +880,14 @@ on_yearly_pulse = {
         wwu_illidan.10                              # Escape to Outland
         wwu_illidan.12                              # Akama and the Ashtongue Deathsworn
         wwu_illidan.20                              # Magtheridon and the Fel Horde
-        
+
         # Cataclysm
         cataclysm.3                                 # Life purpose fullfilled!
         cataclysm.6                                 # Migration of Gilneans
-        
+
         # Broken Shore
         broken_shore.1                              # Broken Shore Rises
-        
+
         # Monuments
         wwu_great_projects.1                        # Bastion of Twilight
         wwu_great_projects.2                        # Deathknell
@@ -848,55 +900,55 @@ on_yearly_pulse = {
         wwu_great_projects.10                       # Shadow Vault
         wwu_great_projects.11                       # Corp'Rethar
         wwu_great_projects.12                       # Uther's Tomb
-        
+
         # Discovery
         wwu_discovery.1                             # Compendium of Azeroth
         wwu_discovery.3                             # Scourge Discovery
         wwu_discovery.6                             # Discovery of Azeroth
-        
+
         # Scarlet Crusade
         wwu_mission_scarlet_crusade.8               # Opening the Package
-        
+
         # Zem'lan Pirates
         wwu_zemlan_pirates.1                        # Zem'lan Pirates - Reduce Ruler Stats
         wwu_zemlan_pirates.2                        # Zem'lan Revenants - Reduce Ruler Stats - Improved Curse
         wwu_zemlan_pirates.3                        # No access to the curse!
         wwu_zemlan_pirates.4                        # The Undying Zem'lan Curse
-		
+
 		# Nazmir
 		wwu_nazmir_fungarian_invasion.10			# Fungarian Invasion!
 		wwu_nazmir_fungarian_invasion.11			# Fungarian Driven Out!
 		wwu_nazmir_fungarian_invasion.12			# Defeated by the Fungarian!
-		
+
 		wwu_nazmir.4								# Fungarian mission reward every 25 years
 		wwu_nazmir.5								# Expedition into nazmir mission reward
 
 		wwu_nazmir.7								# Blood cycle mission reward
 
         wwu_nazmir.9								# Gift from blood mothers
-		
+
 		wwu_nazmir.10								# Question about immortal gift
 		wwu_nazmir.12								# Yearly puls about immortal gift
-        
-        # Zandalar 
+
+        # Zandalar
         wwu_zandalar_rise_of_the_zandalari.1        # The Prophet demands access to the Golden Fleet
         wwu_zandalar_rise_of_the_zandalari.2        # Rise of the Zandalari
-        
+
         wwu_zandalar_pirate_invasion.1              # Port of Zem'lan
         wwu_zandalar_pirate_invasion.2              # Port of Zem'lan has been cleared
         wwu_zandalar_pirate_invasion.3              # Humiliated by the Pirate-king
-        
+
         wwu_zandalar_pandaria_invasion.20           # Partition of Pandaria
         wwu_zandalar_pandaria_invasion.30           # Lei Shen's Body
-        
+
         wwu_zandalar_naga_invasion.10               # Nazeshi Invasion!
         wwu_zandalar_naga_invasion.11               # Nazeshi Driven Out!
         wwu_zandalar_naga_invasion.12               # Defeated by the Nazeshi
-        
+
         wwu_zandalar_naga_invasion.20               # Vilescale Naga invasion!
         wwu_zandalar_naga_invasion.21               # Vilescale Driven Out!
         wwu_zandalar_naga_invasion.22               # Defeated by the Vilescale
-        
+
         wwu_zandalar.1                              # A Show of Strength
         wwu_zandalar.7                              # Oondasta is ready for Armor
         wwu_zandalar.30                             # Amani Destroyed
@@ -904,43 +956,43 @@ on_yearly_pulse = {
         wwu_zandalar.32                             # Drakkari Destroyed
         wwu_zandalar.33                             # Farraki Destroyed
         wwu_zandalar.42                             # Birth of Talanji
-        
+
         wwu_zandalar_great_civil_war.2              # Threat of Civil War Dissipates
-        
+
         wwu_zandalar_cataclysm.10                   # Visions of The Cataclysm
         wwu_zandalar_cataclysm.11                   # Visions about the Armored Dragon
         wwu_zandalar_cataclysm.12                   # Visions of a legion of Water Serpents
         wwu_zandalar_cataclysm.13                   # Visions of the Sinking of Zandalar
         wwu_zandalar_cataclysm.14                   # Earthquake!
-        
+
         # Reliquary
         reliquary_guild.1                           # The Reliquary
-        
+
         # Explorer's League
         explorers_league.1                          # The Explorer's League
-        
+
         # Onyxia
         wwu_the_missing_diplomat.1                  # The Missing Diplomat
         wwu_the_missing_diplomat.10                 # Victory over Onyxia
-        
+
         # Sunwell
         thalassian.1                                # The Sunwell has been restored!
-        
+
         # Sunfury
         mission_sunfury.1                           # Reject The Burning Legion!
-        
+
         # Silvermoon
         wwu_silvermoon.1                            # Leadership of Silvermoon
         wwu_silvermoon.2                            # Blood Knights Arise!
         wwu_silvermoon.3                            # Sunwell Restored
-        
+
         # Aldor/Scryer
         wwu_setup_aldor_scryer.1                    # Aldor Scryer Emergence in Shattrath
-        
+
         # Shadow Council
         wwu_shadow_council.1                        # The Shadow Council
         wwu_shadow_council.2                        # Mantle of the Horde
-        
+
         # Old Gods
         wwu_old_gods.1                              # C'thun Rises!
         wwu_old_gods.2                              # Yogg-Saron Rises!
@@ -948,43 +1000,43 @@ on_yearly_pulse = {
         wwu_old_gods.4                              # Y'Shaarj Rises!
         wwu_old_gods.11                             # Whispers from the Deep
         wwu_old_gods.12                             # Tidemother answers
-        
+
         # Maw
         wwu_flavour_maw.1                           # Deal with Sire Denethius
-        
+
         # Mantid
-        wwu_mantid.2                                # Failure to Adhere to the Cycle 
+        wwu_mantid.2                                # Failure to Adhere to the Cycle
         wwu_mantid.3                                # The Cycle Continues
-        
+
         # Lei Shen
         wwu_lei_shen.1                              # Zandalari Allies
         wwu_lei_shen.2                              # Prophet Khar'zul
         wwu_lei_shen.4                              # Submission to Lei Shen
-        
+
         # Kul Tiras
         wwu_kul_tiras.1                             # Appointment of Heir
         wwu_kul_tiras.112                           # Balor - Kul Tiras
         wwu_kul_tiras.114                           # Southshore - Kul Tiras
         wwu_kul_tiras.116                           # Thandol Span - Kul Tiras
-        
+
         # Ebon Blade
         wwu_ebon_blade_flavour.1                    # Conquest of Tyr's Hand
         wwu_ebon_blade_flavour.2                    # Deathcharger Access
         wwu_ebon_blade_flavour.3                    # Undead Gryphon Access
         wwu_ebon_blade_flavour.4                    # Battle for Light's Hope Chapel
-        
+
         # Karazhan
         karazhan.4                                  # Send Khadgar to spy on Medivh
         karazhan.6                                  # Medivh's plot is revealed by Khadgar
         karazhan.7                                  # Medivh's plot is revealed by someone else
-        
+
         # Hydraxian Waterlords
         wwu_hydraxia_waterlords.1                   # Presence in Azshara
         wwu_hydraxia_waterlords.2                   # Weakness of Neptulon
-        
+
         # Gilneas
         # wwu_gilneas.1                               # Build the Wall
-        
+
         # Forsaken
         wwu_forsaken.3                              # Confront Nathanos Blightcaller
         wwu_forsaken.4                              # Send Vengance Expedition to Northrend
@@ -992,48 +1044,48 @@ on_yearly_pulse = {
         wwu_forsaken.6                              # Koltira Deathweaver
         wwu_forsaken.7                              # Establish Tranquillen
         wwu_forsaken.8                              # Establish New Stromgarde
-        
+
         # Stonemason Uprising
         wwu_stonemason_uprising.1                   # Stonemasons' Guild
-        
+
         # Council of Zanchul
         wwu_council_of_zanchul.10                   # The Prophet Zul and the Council of Zanchul
         wwu_council_of_zanchul.12                   # Threat of Civil War Dissipates
-        
+
         # Council of Tirisfal
         wwu_council_of_tirisfal.1                   # Council of Tirisfal
-        
+
         # Army of the Light
         wwu_army_of_the_light.1                     # Interdimensional Travel
-        
+
         # Argussian Reach
         wwu_argussian_reach.1                       # Interdimensional Travel
-        
+
         # Arathor
         wwu_arathor_flavour.1                       # True Heirs of Arathor
-        
+
         # Anvilmar
         wwu_anvilmar.1                              # Leadership of Anvilmar
-        
+
         # Drakkari
         wwu_drakkari.1                              # Arrival of the Scourge
         wwu_drakkari.4                              # Submission to the Lich King
-        
+
         # Druidism
         wwu_druidism.4                              # The Emerald Nightmare
-        
+
         # Emerald Nightmare
         wwu_emerald_nightmare.1                     # Corruption of Shaladrassil
-        
+
         # Sons of Lothar
         wwu_sons_of_lothar.1                        # Sons of Lothar
-        
+
         # Blackwing Lair
         wwu_blackwing_lair.1                        # Nefarian's Experiments
-        
+
         # Rise of the Blood God
         wwu_rise_of_the_blood_god.1                 # Hakkar the Soulflayer
-        
+
         # Centres of Fanaticism
         wwu_centres_of_fanaticism.10                # Incitation of C'Thun Fanatics
         wwu_centres_of_fanaticism.20                # Incitation of N'Zoth Fanatics
@@ -1045,57 +1097,57 @@ on_yearly_pulse = {
         wwu_centres_of_fanaticism.80                # Incitation of Void Fanatics
         wwu_centres_of_fanaticism.90                # Incitation of Damned Fanatics
         wwu_centres_of_fanaticism.100               # Incitation of Decay Fanatics
-        
+
         # Outland Exodus
         wwu_outland_exodus.1                        # The Uneasy Alliance
         wwu_outland_exodus.2                        # Garithos's Betrayal
         wwu_outland_exodus.3                        # Exodus to Outland (Blood Elf)
         wwu_outland_exodus.10                       # Exodus to Outland (Naga)
-        
+
         # Knights of the Ebon Blade
         wwu_knights_of_the_ebon_blade.1             # Knights of the Ebon Blade
-        
+
         # Kel Thuzad
         wwu_kel_thuzad.1                            # Arrival of Naxxramas
-        
+
         # World Tree
         world_tree.1                                # Burning of Nordrassil
         world_tree.2                                # Burning of Teldrassil
-        
+
         # Lordaeron Survivors
         wwu_lordaeron_survivors.1                   # Survivors of the Scourge
-        
+
         # Council of Zanchul
         wwu_council_of_zanchul.11                   # Estate Investment in [target_province.GetName]
-        
+
         # Elune
         wwu_elune.3                                 # Restoration of the Shrines
-        
+
         # Sunfury
         wwu_sunfury_f.1                             # Expansion of Botanica
         wwu_sunfury_f.2                             # Expansion of Mechanar
         wwu_sunfury_f.3                             # Expansion of Alcatraz
         wwu_sunfury_f.4                             # Expansion in Tempest Keep Lower
         wwu_sunfury_f.5                             # Expansion of Tempest Keep Upper
-        
+
         # Scourge
         wwu_scourge.201                             # AI Helper: spawn Scourge of Lordaeron for the AI if north EK is not touched by the player
         wwu_scourge.301                             # Clear Plague Flag
-        
-		
+
+
     }
-    
+
     # Random Events
     random_events = {
         # Raid
         100 = wwu_raid.3                            # Bolster Raid
-        
+
         # Inventions
         800 = wwu_inventions.2                      # Research Project in Jeopardy
         800 = wwu_inventions.3                      # Breakthrough Attempt
         800 = wwu_inventions.4                      # Eureka!
         800 = wwu_inventions.5                      # Resource Management
-        
+
         # Invasion
         100 = wwu_invasion.10                       # Fury of Ragnaros
         100 = wwu_invasion.11                       # Might of Therazane
@@ -1103,14 +1155,14 @@ on_yearly_pulse = {
         100 = wwu_invasion.13                       # Storm of Al'Akir
         100 = wwu_invasion.100                      # AI - Invasion Helper - Elemental
         100 = wwu_invasion.101                      # AI - Invasion Helper - Demonic
-        
+
         # Government
         500 = wwu_government_mechanics.3            # Criminal Acumen - Spying
-        
+
         # Decisions
         500 = wwu_decision_events.2                 # Kaja'mite
         500 = wwu_decision_events.1                 # Mage Discovery
-        
+
         # Archaeology
         300 = wwu_archaeology_dig.1                 # Opportunists
         300 = wwu_archaeology_dig.2                 # Dig in Jeopardy
@@ -1121,28 +1173,28 @@ on_yearly_pulse = {
         300 = wwu_archaeology_dig.7                 # Tomb Raiders
         300 = wwu_archaeology_dig.8                 # Hostile Predators
         300 = wwu_archaeology_dig.9                 # Corrupt Archaeologist
-        
+
         # Gurubashi Conflict
         500 = wwu_gurubashi_conflict.1              # Border Friction between Azerothian farmers and Stranglethorn Trolls
-        
+
         # Cataclysm
         500 = cataclysm.1                           # Discontent in the Horde
         500 = cataclysm.2                           # Duel of Honour
         100 = cataclysm.5                           # Power to Reanimate
-        
+
         # Zandalar
         500 = wwu_zandalar.4                        # Growth of Oondasta
         500 = wwu_zandalar.5                        # A Sudden Breakthrough in Growth
         500 = wwu_zandalar.6                        # Fighting on the Island of Giants
         500 = wwu_zandalar.7                        # Oondasta is ready for Armor
-        
+
         # Yaungol
         500 = wwu_yaungol.3                         # Burning Oil
-        
+
         # Titan Corruption
         500 = wwu_titan_corruption.3                # Corruption of the Keeper
         500 = wwu_titan_corruption.4                # Cleansing of the Keeper
-        
+
         # Nightfallen
         100 = wwu_nightfallen.1                     # Withering
         100 = wwu_nightfallen.2                     # Arcwine Caravan
@@ -1150,10 +1202,10 @@ on_yearly_pulse = {
         50  = wwu_nightfallen.4                     # Empower the Eastern Leylines
         50  = wwu_nightfallen.5                     # Leyline Nourishment
         100 = wwu_nightfallen.6                     # Nightwell Nourishment
-        
+
         # Dwarf
         500 = wwu_dwarf.10                          # Dwarven Treasurer
-        
+
         # Consort
         100 = wwu_consort.1                         # Marriage Proposal
         100 = wwu_consort.2                         # Meet the in-laws
@@ -1168,7 +1220,7 @@ on_yearly_pulse = {
         100 = wwu_consort.55                        # Consort is unhappy in their new country
         100 = wwu_consort.56                        # Country asks another country's consort of their dynasty for favors
         100 = wwu_consort.61                        # The influence from the consort's home country is strong
-        100 = wwu_consort.101                       # Queen wants her own child to become heir 
+        100 = wwu_consort.101                       # Queen wants her own child to become heir
         100 = wwu_consort.102                       # Queen wants favourite child on throne
         100 = wwu_consort.103                       # Infertile royal couple
         100 = wwu_consort.104                       # Consort educates heir
@@ -1184,21 +1236,21 @@ on_yearly_pulse = {
         100 = wwu_consort.311                       # Consort is popular among the commoners
         100 = wwu_consort.312                       # Consort suggests advisor
         100 = wwu_consort.313                       # Another child
-        100 = wwu_consort.314                       # Affair 
-        100 = wwu_consort.315                       # Questions concerning legitimacy 
-        
+        100 = wwu_consort.314                       # Affair
+        100 = wwu_consort.315                       # Questions concerning legitimacy
+
         # Drakkari
         100 = wwu_drakkari.3                        # Scourge Assault
-        
+
         # Sunfury
         100 = mission_sunfury.6                     # Fel Corruption
-        
+
         # Dwarf
         100 = wwu_dwarf.11                                # Dwarves At War
-        
+
         # Exodar (AI only)
         500 = wwu_exodar.10
-        
+
         # None
         1000 = 0
     }
@@ -1246,14 +1298,14 @@ on_yearly_pulse_2 = {
         20 = wwu_setup_goblin.2             # Gadgetzan
         20 = wwu_setup_dragonflight.1       # Infinite Dragonflight
         20 = wwu_setup_teldrassil.1         # Bloodfeather
-        
+
         500 = 0
     }
 }
 
 # ROOT = Country
 on_yearly_pulse_3 = {
-    
+
 }
 
 # ROOT = Country
@@ -1262,7 +1314,7 @@ on_yearly_pulse_4 = {
     random_events = {
         1 = wwu_ruler.20            # Illness befalls [Root.Monarch.GetTitle] [Root.Monarch.GetName]
         1 = wwu_ruler.21            # Illness befalls [Root.Heir.GetTitle] [Root.Heir.GetName]
-        
+
         99 = 0
     }
 }
@@ -1273,12 +1325,12 @@ on_yearly_pulse_5 = {
     random_events = {
         1 = wwu_ruler.1                     # Immortal Ruler - Growth
         1 = wwu_ruler.2                     # Immortal Ruler - Regression
-        
+
         # Pirate Ruler Death
         1 = wwu_pirate_ruler_death.1        # Rum Deal
         1 = wwu_pirate_ruler_death.2        # Clash of Swords
         1 = wwu_pirate_ruler_death.3        # Crossed Hooks
-        
+
         98 = 0
     }
 }
@@ -1300,7 +1352,7 @@ on_bi_yearly_pulse = {
 		100 = trade.10
 		100 = trade.11
 		100 = trade.12
-        
+
 		# Trade League Events
 		100 = trade_league.1
 		100 = trade_league.2
@@ -1341,7 +1393,7 @@ on_bi_yearly_pulse = {
         100 = 9202
         100 = 9203
         20  = 9204
-        
+
 		# Sailor events
 		100 = sailor_event.1
 		100 = sailor_event.2
@@ -1368,14 +1420,14 @@ on_bi_yearly_pulse = {
 		100 = expel_minority_events.3
 		100 = expel_minority_events.4
 		100 = expel_minority_events.5
-        
+
         # Civilization
         300 = wwu_civilization.2
         300 = wwu_civilization.3
         300 = wwu_civilization.4
         300 = wwu_civilization.5
         300 = wwu_civilization.6
-        
+
         # Dynastic
         100 = wwu_dynastic.2
         100 = wwu_dynastic.3
@@ -1423,25 +1475,25 @@ on_bi_yearly_pulse_2 = {
 		200 = wwu_corruption.13
 		200 = wwu_corruption.14
 		200 = wwu_corruption.15
-        
+
         # Fel
         100 = wwu_fel.10
         100 = wwu_fel.11
         100 = wwu_fel.12
         100 = wwu_fel.13
-        
+
         # Fel - Legion Strength 100%
         200 = wwu_fel.20
         200 = wwu_fel.21
-        
+
         # Elemental Attunement
         400 = wwu_elemental_attunement.10
         50 = wwu_elemental_attunement.11
         50 = wwu_elemental_attunement.12
-        
+
         # Druidism
         100 = wwu_druidism.3
-        
+
 		4000 = 0
 	}
 }
@@ -1473,14 +1525,14 @@ on_bi_yearly_pulse_4 = {
 		100 = espionage_events.1
 		100 = espionage_events.8
 		100 = espionage_events.9
-        
+
         # Minority Expulsion Events
 		100 = expel_minority_events.1
 		100 = expel_minority_events.2
 		100 = expel_minority_events.3
 		100 = expel_minority_events.4
 		100 = expel_minority_events.5
-        
+
         # Innovativeness
 		100 = innovativeness_events.4
 		100 = innovativeness_events.5
@@ -1491,16 +1543,16 @@ on_bi_yearly_pulse_4 = {
 		100 = innovativeness_events.10
 		100 = innovativeness_events.13
 		100 = innovativeness_events.15
-        
+
         # Mercenaries
 		100 = mercs.3
 		100 = mercs.4
 		100 = mercs.8
 		100 = mercs.11
-		
+
 		# Savage
 		100 = random_savage.1
-        
+
         # Professionalism
 		100 = army_professionalism_events.4
 		100 = army_professionalism_events.5
@@ -1592,14 +1644,14 @@ on_thri_yearly_pulse = {
 		75 = meritocracy_events.3
 		75 = meritocracy_events.4
 		75 = meritocracy_events.5
-		
+
 		2000 = 0
 	}
 }
 
 # ROOT = Country
 on_thri_yearly_pulse_2 = {
-	
+
 }
 
 # ROOT = Country
@@ -1664,7 +1716,7 @@ on_thri_yearly_pulse_3 = {
 
 # ROOT = Country
 on_thri_yearly_pulse_4 = {
-	
+
 }
 
 # ROOT = Country
@@ -1689,7 +1741,7 @@ on_four_year_pulse = {
 		100 = pirates.17
 		100 = pirates.18
 		100 = pirates.19
-        
+
         # Republican Dictatorship
 		100 = republican_dictatorship.1
 		100 = republican_dictatorship.2
@@ -1699,11 +1751,11 @@ on_four_year_pulse = {
 		100 = republican_dictatorship.6
 		100 = republican_dictatorship.7
 		100 = republican_dictatorship.8
-        
+
         # Elune
         100 = wwu_elune.1
         100 = wwu_elune.2
-        
+
         # Druidism
         100 = wwu_druidism.1
         100 = wwu_druidism.2
@@ -1713,21 +1765,21 @@ on_four_year_pulse = {
         100 = wwu_druidism.8
         100 = wwu_druidism.9
         100 = wwu_druidism.10
-        
+
         # Celestials
         100 = wwu_celestials.1
         100 = wwu_celestials.2
         100 = wwu_celestials.3
         100 = wwu_celestials.4
-        
+
         # Yaungol
         100 = wwu_yaungol.1
         100 = wwu_yaungol.2
         100 = wwu_yaungol.4
-        
+
         # Local Province Flavour
         500 = wwu_local_province_flavour.100
-        
+
         1000 = 0
 	}
 }
@@ -1740,7 +1792,7 @@ on_four_year_pulse_2 = {
         wwu_thrall.1                        # Discovery of Go'el
         silver_hand.1                       # Order of the Silver Hand
     }
-    
+
     # Random Events
     random_events = {
         # Twilight Infiltration
@@ -1749,17 +1801,17 @@ on_four_year_pulse_2 = {
         100 = wwu_twilight_hammer.3
         100 = wwu_twilight_hammer.10
         100 = wwu_twilight_hammer.20
-        
+
         # First War
         500 = first_war.1
         500 = first_war.2
-        
+
         # Second War
         500 = the_second_war.1
         500 = the_second_war.2
         500 = the_second_war.3
         500 = the_second_war.5
-        
+
         1000 = 0
     }
 }
@@ -1856,31 +1908,31 @@ on_four_year_pulse_3 = {
 
 # ROOT = Country
 on_four_year_pulse_4 = {
-	
+
 }
 
 # ROOT = Country
 on_five_year_pulse = {
 	# Effects
     on_five_year_pulse__game_configuration = yes
-    
+
     # Events
     events = {
         # Government
         wwu_government.14               # Organisational Focus
         wwu_government.16               # Warsong!
-        
+
         # Estates
         estate_system.3                 # Estates bailing out the player
-        
+
         # Arcane
         wwu_arcane.1                    # Succumb to Chaos
-        
+
         # Kel Thuzad
         wwu_kel_thuzad.4                # Kel'Thuzad's Offer
         wwu_kel_thuzad.5                # Fall of [Root.GetName]
     }
-    
+
     # Random Events
     random_events = {
 		# Aristocracy 		13  (8g 5b)
@@ -2163,48 +2215,48 @@ on_five_year_pulse = {
 		100 = ideagroups.1908
 		100 = ideagroups.1909
 		100 = ideagroups.1910
-        
+
         # Additional Ideagroups
         100 = wwu_ideagroups.9              # Integration of Royalty
         100 = wwu_ideagroups.10             # Integration of Vassal
         300 = wwu_ideagroups.12             # Wartime Communities
         100 = wwu_ideagroups.13             # Trusted Realm
-        
+
         # Union
         100 = 7001                          # Local Nobles Protesting
         100 = 7002                          # $MONARCH$ ignores $COUNTRY$
         100 = 7003                          # $COUNTRY$ neglected economically
         100 = 7004                          # Cultural Differences
         100 = 7005                          # Our Union has a bad reputation
-        
+
         # Uncivilized
         100 = wwu_uncivilized.1             # Hostile Adventurers
-        
+
         # Privateers
         100 = privateers.4                  # A Reckless Privateer
         100 = privateers.5                  # Privateer Captain Goes Rogue
-        100 = privateers.6                  # Oceans Beyond Privateering 
-        100 = privateers.7                  # Pirates Seeking Allegiance 
+        100 = privateers.6                  # Oceans Beyond Privateering
+        100 = privateers.7                  # Pirates Seeking Allegiance
         100 = privateers.9                  # Captured Slavers
         100 = privateers.11                 # Plausible Deniability
         100 = privateers.12                 # Merchants call for Trade Protection War
-        
+
         # Personality
         100 = mf_positive_personality.1     # Military Advisor Recruited
         100 = mf_negative_personality.1     # Bastard Child
         100 = mf_negative_personality.2     # An Inferior Castle
         100 = mf_negative_personality.3     # A Lax Military
-        
+
         # Monsoon
         100 = monsoon_events.1              # Severe monsoon causes damage
         100 = monsoon_events.2              # Monsoon fails. Drought.
         100 = monsoon_events.3              # Monsoon rains bring fertility
         100 = monsoon_events.4              # Famine caused by Trade Company policy
         100 = monsoon_events.5              # Plum Rains
-        
+
         # Military Reform
         100 = wwu_military_reform.1         # Military Reform
-        
+
         # Mercantilism
         100 = mercantilism_events.1         # Importing Food to Combat Famine
         100 = mercantilism_events.2         # Imports Compete with [Country] Quality Goods
@@ -2216,7 +2268,7 @@ on_five_year_pulse = {
         100 = mercantilism_events.8         # Chocolate Imports
         100 = mercantilism_events.9         # Coffee Imports
         100 = mercantilism_events.10        # Tea Imports
-        
+
         # Great Men
         100 = wwu_great_men.1               # Philosopher
         100 = wwu_great_men.2               # Natural Scientist
@@ -2248,7 +2300,7 @@ on_five_year_pulse = {
         100 = wwu_great_men.50              # Sapper
         100 = wwu_great_men.51              # Scout
         100 = wwu_great_men.52              # Orator
-        
+
 		1000 = 0
 	}
 }
@@ -2263,46 +2315,46 @@ on_five_year_pulse_2 = {
         # Estate
         30 = wwu_estate_crownland.1         # Estate Demands Influence
         30 = wwu_estate_crownland.2         # Estate Seizes Influence
-        
+
         # Government
         100 = wwu_government.4              # Ruled by Despot
         100 = wwu_government.6              # Call for Abdication
-        
+
         # Artifacts
         10 = wwu_artifact_unlocks.1         # Skull of Man'ari
         10 = wwu_artifact_unlocks.2         # Maw of the Damned
         10 = wwu_artifact_unlocks.4         # Aldrachi Warblades
         10 = wwu_artifact_unlocks.5         # T'uure
         10 = wwu_artifact_unlocks.6         # Fangs of the Devourer
-        
+
         # Titan Corruption
         100 = wwu_titan_corruption.1        # Corruption of the Keeper
         100 = wwu_titan_corruption.2        # Cleansing of the Keeper
-        
+
         # Scourge Rebellion
         500 = wwu_scourge_flavour.1         # Rebellion of the Living
-        
+
         # Pandaren
         500 = wwu_pandaren.1                # Demands from Yu'lon Disciples
         500 = wwu_pandaren.2                # Demands from Chi'ji Disciples
         500 = wwu_pandaren.3                # Demands from Niuzao Disciples
         500 = wwu_pandaren.4                # Demands from Xu'en Disciples
-        
+
         # Old Gods
         300 = wwu_old_gods.10               # Whispers from Ulduar
-        
+
         # Murloc
         100 = wwu_murloc.1                  # The Mating Call
         100 = wwu_murloc.2                  # Better Nets For our Netters
         100 = wwu_murloc.3                  # King Mrgl-Mrgl!
-        
+
         # Mantid
         100 = wwu_mantid.1                  # The Cycle
         100 = wwu_mantid.5                  # Excellent Amber Growth
         100 = wwu_mantid.6                  # Poor Amber Growth
         100 = wwu_mantid.8                  # Will of the Empress
         100 = wwu_mantid.9                  # Kunchong Stampede
-        
+
         # Loa
         100 = wwu_loa.10                    # Altar of [Root.GetCurrentLoa]
         100 = wwu_loa.11                    # Heretics in Court
@@ -2315,18 +2367,18 @@ on_five_year_pulse_2 = {
         100 = wwu_loa.18                    # Forbidden Loa Worship
         100 = wwu_loa.19                    # Omens of [Root.GetCurrentLoa]
         100 = wwu_loa.20                    # [Root.GetCurrentLoa]'s Coup
-        
+
         # Kul Tiras
         100 = wwu_kul_tiras.10              # Proudmoore Arrogance
         100 = wwu_kul_tiras.11              # Stormsong Presumption
         100 = wwu_kul_tiras.12              # Ashvane Greed
         100 = wwu_kul_tiras.13              # Waycrest Autonomy
-        
+
         # Gnoll
         100 = gnoll.1                       # Battle Tactics!
         100 = gnoll.2                       # Kidnapping Incident
         100 = gnoll.3                       # Rotten Food
-        
+
         # Fallen Arakkoa
         100 = wwu_fallen_arakkoa.1          # Aerial Assault
         100 = wwu_fallen_arakkoa.2          # Shadows Gather
@@ -2336,21 +2388,21 @@ on_five_year_pulse_2 = {
         100 = wwu_fallen_arakkoa.6          # Envoy of the Ravenspeakers
         100 = wwu_fallen_arakkoa.7          # Murky Bargain
         100 = wwu_fallen_arakkoa.8          # Emergence of the Void
-        
+
         # Aqir
         500 = wwu_aqir.1                    # Cycling of the Twin Emperor
         500 = wwu_aqir.2                    # Cycling of the Twin Emperor
         100 = wwu_aqir.3                    # Hatred of the Titans
         100 = wwu_aqir.4                    # Qiraji Jewelery
         100 = wwu_aqir.5                    # Qiraji Arsenal
-        100 = wwu_aqir.6                    # Shattered Crystalline Prism 
+        100 = wwu_aqir.6                    # Shattered Crystalline Prism
         100 = wwu_aqir.7                    # Crazed Lieutenant
         500 = wwu_aqir.8                    # Breeding Boom
-        
+
         # Ancestral Shamanism
         100 = wwu_shamanism.2               # Passing of Great Leader
         100 = wwu_shamanism.3               # Help of Ancestors
-        
+
         # Drakkari
         100 = wwu_drakkari.10               # Reverance of the Loa
         100 = wwu_drakkari.11               # Mojo-imbued Beserker
@@ -2360,7 +2412,7 @@ on_five_year_pulse_2 = {
         100 = wwu_drakkari.15               # Temple Upkeep
         100 = wwu_drakkari.16               # Elevated Farms
         100 = wwu_drakkari.17               # Aquaduct Upkeep
-        
+
         # Elune
         100 = wwu_elune.4                   # Restoration of the Shrines
         100 = wwu_elune.5                   # Ancient Relic: Elune's Handmaiden
@@ -2373,26 +2425,26 @@ on_five_year_pulse_2 = {
         100 = wwu_elune.12                  # Blessing of Immortality
         100 = wwu_elune.13                  # Wildkin Gather
         100 = wwu_elune.14                  # Elune's Warriors
-        
+
         # Deep Mother
         100 = wwu_deep_mother.1             # Favour of the Deep Mother
         100 = wwu_deep_mother.2             # Collapse of Ritual Den
         100 = wwu_deep_mother.3             # Unbreaking Wave
         100 = wwu_deep_mother.4             # Commune with the Sea
         10  = wwu_deep_mother.5             # Chosen of the Deep Mother
-        
+
         # Grand Warlock
         100 = wwu_grand_warlock.1           # Assignment of the Grand Warlock
         100 = wwu_grand_warlock.2           # Pilfer the Treasury
         100 = wwu_grand_warlock.3           # Demonic Crucible
-        
+
         # Candle
         100 = wwu_candle_flavour.1          # Protect the Candles
         100 = wwu_candle_flavour.2          # Darkness Approaches
         100 = wwu_candle_flavour.3          # Mineshaft Collapse
         100 = wwu_candle_flavour.4          # Enduring Wax
         100 = wwu_candle_flavour.5          # The Candle Guides Us
-        
+
         # Tuskarr Idolatry
         100 = wwu_tuskarr_idolatry.1        # Deeds of Great Distinction
         100 = wwu_tuskarr_idolatry.2        # Oilskin Clothes
@@ -2401,10 +2453,10 @@ on_five_year_pulse_2 = {
         100 = wwu_tuskarr_idolatry.5        # Turtle Ships
         100 = wwu_tuskarr_idolatry.6        # Patient to a Fault
         100 = wwu_tuskarr_idolatry.7        # Corrupt Catch Master
-        
+
         # Emerald Nightmare
         100 = wwu_emerald_nightmare.2       # Corruption in [target_province.GetName]
-        
+
         1000 = 0
     }
 }
@@ -2422,37 +2474,37 @@ on_five_year_pulse_3 = {
         100 = wwu_emerald_dream.6       # Friendly Spirits
         100 = wwu_emerald_dream.7       # Burst of Corruption
         100 = wwu_emerald_dream.8       # Corruption of Heir
-        
+
         100 = wwu_naga.1                # Harbingers of N'Zoth
         100 = wwu_naga.2                # N'Zoth's Guile
         100 = wwu_naga.3                # N'Zoth's Influence
-        
+
         # Government
         100 = wwu_government.9          # Decadence
         100 = wwu_government.10         # Heir Apparent
-        
+
         # Monument Research
         100 = wwu_monument_research.2   # Adventurers Attacked!
         100 = wwu_monument_research.3   # Further Research Required
         100 = wwu_monument_research.4   # Local Squabbles
-        
+
         # Distant Claims
         300 = wwu_distant_claims.1      # Naga Aggression
         300 = wwu_distant_claims.2      # Deepholm Intrusion
         300 = wwu_distant_claims.3      # Kezani Ambitions
         300 = wwu_distant_claims.4      # South Sea Scramble
         300 = wwu_distant_claims.5      # Plunder Abound
-        
+
         # Kel Thuzad
         200 = wwu_kel_thuzad.3          # Scourge Corruption
-        
+
         # Guilds
         10 = wwu_guilds.1               # Mercantile Opportunity
         10 = wwu_guilds.2               # Military Opportunity
         10 = wwu_guilds.3               # Divine Opportunity
         10 = wwu_guilds.4               # Criminal Opportunity
         10 = wwu_guilds.5               # Adventuring Opportunity
-        
+
 		1000 = 0
 	}
 }
@@ -2463,7 +2515,7 @@ on_five_year_pulse_4 = {
     on_five_year_pulse_4__scourge = yes
     on_five_year_pulse_4__advisor = yes
     on_five_year_pulse_4__ai = yes
-	
+
     # Random Events
     random_events = {
         # Magic
@@ -2473,13 +2525,13 @@ on_five_year_pulse_4 = {
         20 = wwu_magic.17              # Advancement of Aptitude
         20 = wwu_magic.18              # Advancement of Finesse
         20 = wwu_magic.19              # Advancement of Concentration
-        20 = wwu_magic.52              # Diminishment in Concentration 
+        20 = wwu_magic.52              # Diminishment in Concentration
         20 = wwu_magic.51              # Diminishment in Finesse
-        20 = wwu_magic.50              # Diminishment in Aptitude 
+        20 = wwu_magic.50              # Diminishment in Aptitude
         20 = wwu_magic.42              # Improvement in Concentration
         20 = wwu_magic.41              # Improvement in Finesse
-        20 = wwu_magic.40              # Improvement in Aptitude 
-        
+        20 = wwu_magic.40              # Improvement in Aptitude
+
         1000 = 0
     }
 }
@@ -2505,17 +2557,17 @@ on_explore_coast = {
 
 # ROOT = Province, FROM = Country
 on_conquistador_empty = {
-	
+
 }
 
 # ROOT = Province, FROM = Country
 on_conquistador_native = {
-	
+
 }
 
 # ROOT = Country
 on_buy_religious_reform = {
-	
+
 }
 
 # ROOT = Country
@@ -2529,12 +2581,12 @@ on_circumnavigation = {
 
 # ROOT = Country
 on_become_free_city = {
-	
+
 }
 
 # ROOT = Country
 on_remove_free_city = {
-	
+
 }
 
 # ROOT = Province
@@ -2575,17 +2627,17 @@ on_grant_estate_land = {
 
 # ROOT = Country
 on_death_has_harem = {
-	
+
 }
 
 # ROOT = Country
 on_select_heir_from_harem = {
-	
+
 }
 
 # ROOT = Country
 on_fetishist_cult_change = {
-	
+
 }
 
 # ROOT = Country
@@ -2596,7 +2648,7 @@ on_gain_great_power_status = {
 
 # ROOT = Country
 on_lose_great_power_status = {
-	
+
 }
 
 # ROOT = Province, FROM = Country
@@ -2612,7 +2664,7 @@ on_province_religion_converted = {
 
 # ROOT = Province, FROM = Country
 on_province_religion_changed = {
-    
+
 }
 
 # ROOT = Province, FROM = Country
@@ -2624,12 +2676,12 @@ on_province_culture_converted = {
 
 # ROOT = Province, FROM = Country
 on_province_culture_changed = {
-    
+
 }
 
 # ROOT = Province, FROM = Country
 on_convert_by_trade_policy = {
-	
+
 }
 
 # ROOT = Province, FROM = Previous Owner, OWNER = Current Owner
@@ -2647,27 +2699,27 @@ on_province_owner_change = {
 
 # ROOT = Country
 on_parliament_debate_reset = {
-    
+
 }
 
 # ROOT = Country
 on_parliament_seat_given = {
-    
+
 }
 
 # ROOT = Country
 on_parliament_seat_lost = {
-    
+
 }
 
 # ROOT = Country
 on_parliament_debate_failed = {
-	
+
 }
 
 # ROOT = Country
 on_parliament_debate_succeeded = {
-	
+
 }
 
 # ROOT = Country
@@ -2792,49 +2844,53 @@ on_harmonized_crystal = {
 
 # ROOT = Province, FROM = Country
 on_consecrate_patriarch = {
-	
+
 }
 
 # ROOT = Country, FROM = Overlord Country
 on_accept_tribute = {
-	
+
 }
 
 # ROOT = Country, FROM = Overlord Country
 on_refuse_tribute = {
-	
+
 }
 
 # ROOT = Country
 on_leader_recruited = {
-	
+
 }
 
 # ROOT = Country
 on_general_recruited = {
 	# Effects
     on_general_recruited__military = yes
+    lore_succession_observe = yes
+    lore_military_save_commander = yes
 }
 
 # ROOT = Country
 on_admiral_recruited = {
 	# Effects
     on_admiral_recruited__military = yes
+    lore_succession_observe = yes
+    lore_military_save_commander = yes
 }
 
 # ROOT = Country
 on_conquistador_recruited = {
-	
+
 }
 
 # ROOT = Country
 on_explorer_recruited = {
-	
+
 }
 
 # ROOT = Province, FROM = Country
 on_regiment_recruited = {
-	
+
 }
 
 # ROOT = Province, FROM = Country
@@ -2844,7 +2900,7 @@ on_mercenary_recruited = {
 
 # ROOT = Province
 on_add_pasha = {
-	
+
 }
 
 # ROOT = Province
@@ -2855,67 +2911,67 @@ on_remove_pasha = {
 
 # ROOT = Province
 on_janissaries_raised = {
-	
+
 }
 
 # ROOT = Province
 on_cawa_raised = {
-	
+
 }
 
 # ROOT = Province
 on_carolean_raised = {
-	
+
 }
 
 # ROOT = Province
 on_hussars_raised = {
-	
+
 }
 
 # ROOT = Province
 on_revolutionary_guard_raised = {
-    
+
 }
 
 # ROOT = Province
 on_banner_raised = {
-    
+
 }
 
 # ROOT = Province
 on_cossack_raised = {
-    
+
 }
 
 # ROOT = Province
 on_marine_raised = {
-    
+
 }
 
 # ROOT = Province
 on_rajput_raised = {
-    
+
 }
 
 # ROOT = Province
 on_streltsy_raised = {
-    
+
 }
 
 # ROOT = Province
 on_tercio_raised = {
-    
+
 }
 
 # ROOT = Province
 on_musketeer_raised = {
-    
+
 }
 
 # ROOT = Province
 on_samurai_raised = {
-    
+
 }
 
 # ROOT = Province
@@ -2928,57 +2984,57 @@ on_mamluks_raised = {
 
 # ROOT = Province
 on_geobukseon_raised = {
-    
+
 }
 
 # ROOT = Province
 on_man_of_war_raised = {
-    
+
 }
 
 # ROOT = Province
 on_galleon_raised = {
-    
+
 }
 
 # ROOT = Province
 on_galleass_raised = {
-    
+
 }
 
 # ROOT = Province
 on_caravel_raised = {
-    
+
 }
 
 # ROOT = Province
 on_voc_indiamen_raised = {
-    
+
 }
 
 # ROOT = Country
 on_hre_reform_passed = {
-    
+
 }
 
 # ROOT = Country
 on_mandate_reform_passed = {
-    
+
 }
 
 # ROOT = Country
 on_reform_enacted = {
-	
+
 }
 
 # ROOT = Country
 on_reform_changed = {
-	
+
 }
 
 # ROOT = Province
 on_trade_company_investment = {
-	
+
 }
 
 # ROOT = Province
@@ -2990,7 +3046,7 @@ on_center_of_trade_upgrade = {
 
 # ROOT = Province
 on_center_of_trade_downgrade = {
-	
+
 }
 
 # ROOT = Country
@@ -3001,17 +3057,17 @@ on_culture_promoted = {
 
 # ROOT = Country
 on_culture_demoted = {
-	
+
 }
 
 # ROOT = Country
 on_primary_culture_changed = {
-	
+
 }
 
 # ROOT = Province, FROM = Former Country
 on_company_chartered = {
-	
+
 }
 
 # ROOT = Overlord Country, FROM = Subject Country
@@ -3022,22 +3078,22 @@ on_dependency_gained = {
 
 # ROOT = Overlord Country, FROM = Subject Country
 on_dependency_lost = {
-	
+
 }
 
 # ROOT = Subject Country, FROM = Overlord Country
 on_create_vassal = {
-	
+
 }
 
 # ROOT = Country
 on_holy_order_established = {
-	
+
 }
 
 # ROOT = Colony Country, FROM = Home Province
 on_minority_expelled = {
-	
+
 }
 
 # ROOT = Raiding Country, FROM = Sea province
@@ -3105,27 +3161,27 @@ on_pre_mil_advisor_fired = {
 
 # ROOT = Country
 on_post_adm_advisor_fired = {
-	
+
 }
 
 # ROOT = Country
 on_post_dip_advisor_fired = {
-	
+
 }
 
 # ROOT = Country
 on_post_mil_advisor_fired = {
-	
+
 }
 
 # ROOT = Country, FROM = Overlord Country
 on_create_client_state = {
-	
+
 }
 
 # ROOT = Target Country, FROM = Former Target Country
 on_change_revolution_target = {
-	
+
 }
 
 # ROOT = Country
@@ -3159,12 +3215,12 @@ on_federation_leader_change = {
 
 # ROOT = Winning Country, FROM = Losing COuntry
 on_pillaged_capital = {
-	
+
 }
 
 # ROOT = Winning Country, FROM = Losing COuntry
 on_transfer_development = {
-	
+
 }
 
 # ROOT = Country
@@ -3175,27 +3231,27 @@ on_colonial_type_change = {
 
 # ROOT = Country
 on_estate_led_regency = {
-	
+
 }
 
 # ROOT = Country
 on_estate_led_regency_surpassed = {
-	
+
 }
 
 # ROOT = Country
 on_extended_regency = {
-	
+
 }
 
 # ROOT = Country
 on_estate_removed = {
-	
+
 }
 
 # ROOT = Province, FROM = Owner Country / Province if Minority Expulsion
 on_colony_established = {
-    
+
 }
 #Secret Society of Sasquatch
 on_colony_finished = { #ROOT - Province
@@ -3213,14 +3269,14 @@ on_colony_finished = { #ROOT - Province
             country_event = { id = wwu_secret_society_discovered.1 days = 1 random = 100 }
         }
     }
-	
+
 	# Effects
     on_colony_finished__estate = yes
 }
 
 # ROOT = Country, FROM = Overlord Country
 on_colonial_nation_established = {
-    
+
 }
 
 # ROOT = Province, FROM = Owner Country / Province if Minority Expulsion
@@ -3231,22 +3287,22 @@ on_colonist_boosting_colony = {
 
 # ROOT = Losing Country, FROM = Winning Country
 on_force_conversion = {
-	
+
 }
 
 # ROOT = Country,
 on_institution_embracement = {
-	
+
 }
 
 # ROOT = Country,
 on_national_focus_change = {
-	
+
 }
 
 # ROOT = Country,
 on_capital_moved = {
-	
+
 }
 
 # ROOT = Province, FROM = Country
@@ -3266,17 +3322,17 @@ on_centralized_state = {
 
 # ROOT = Country
 monarch_on_shipwreck = {
-	
+
 }
 
 # ROOT = Country
 heir_on_shipwreck = {
-	
+
 }
 
 # ROOT = Country
 consort_on_shipwreck = {
-	
+
 }
 
 # ROOT = Country
@@ -3293,7 +3349,7 @@ on_defender_of_faith_claim = {
 
 # ROOT = Country
 on_hre_dismantled = {
-	
+
 }
 
 # ROOT = Country
@@ -3304,27 +3360,27 @@ on_new_age = {
 
 # ROOT = Province
 on_adm_exploited = {
-	
+
 }
 
 # ROOT = Province
 on_dip_exploited = {
-    
+
 }
 
 # ROOT = Province
 on_mil_exploited = {
-    
+
 }
 
 # ROOT = Province
 on_raze = {
-    
+
 }
 
 # ROOT = Province
 on_concentrate_development = {
-    
+
 }
 
 # ROOT = Country
@@ -3340,93 +3396,94 @@ on_slacken_stop = {
 }
 
 # ROOT = Country
-on_advisor_hired = { 
-    
+on_advisor_hired = {
+
 }
 
 # ROOT = Country
-on_adm_advisor_hired = { 
-    
+on_adm_advisor_hired = {
+
 }
 
 # ROOT = Country
-on_dip_advisor_hired = { 
-    
+on_dip_advisor_hired = {
+
 }
 
 # ROOT = Country
-on_mil_advisor_hired = { 
-    
+on_mil_advisor_hired = {
+
 }
 
 # ROOT = Province, FROM = Country
-on_core = { 
-    
+on_core = {
+
 }
 
 # ROOT = Country
-on_tech_taken = { 
-    
+on_tech_taken = {
+
 }
 
 # ROOT = Country
-on_adm_tech_taken = { 
-    
+on_adm_tech_taken = {
+
 }
 
 # ROOT = Country
-on_dip_tech_taken = { 
-    
+on_dip_tech_taken = {
+
 }
 
 # ROOT = Country
-on_mil_tech_taken = { 
-    
-} 
+on_mil_tech_taken = {
 
-# ROOT = Country, FROM = Province
-on_barrage = { 
-    
 }
 
 # ROOT = Country, FROM = Province
-on_naval_barrage = { 
-    
+on_barrage = {
+
 }
 
 # ROOT = Country, FROM = Province
-on_scorch_earth  = { 
-    
+on_naval_barrage = {
+
+}
+
+# ROOT = Country, FROM = Province
+on_scorch_earth  = {
+
 }
 
 # ROOT = Winning Country, FROM = Losing Country
-on_war_ended = { 
-	
+on_war_ended = {
+
 }
 
 # ROOT = Host Country, FROM = Allied Country
-on_alliance_broken = { 
-    
+on_alliance_broken = {
+
 }
 
 # ROOT = Host Country, FROM = Married Country
-on_royal_marriage_broken = { 
-    
+on_royal_marriage_broken = {
+
 }
 
 # ROOT = Host Country, FROM = Allied Country
-on_alliance_created = { 
-    
+on_alliance_created = {
+
 }
 
 # ROOT = Host Country, FROM = Married Country
-on_royal_marriage = { 
-    
+on_royal_marriage = {
+
 }
 
 # ROOT = Country
 on_heir_disinherited = {
-	
+    lore_succession_clear_reward = yes
+    on_heir_disinherited__lore_successions = yes
 }
 
 on_overrun = { #ROOT - winner, FROM - loser, on stackwipe

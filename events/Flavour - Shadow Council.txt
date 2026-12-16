@@ -6,63 +6,93 @@ country_event = {
 	title = wwu_shadow_council.1.title
 	desc = wwu_shadow_council.1.desc
 	picture = GULDAN_eventPicture
-    
+
 	major = yes
     is_triggered_only = yes
-    
+
 	trigger = {
         NOT = { has_global_flag = shadow_council_setup }
         tag = B88
 	}
-	
+
 	mean_time_to_happen = {
 		days = 1
 	}
-    
+
     immediate = {
         hidden_effect = {
-            set_global_flag = shadow_council_setup 
+            set_global_flag = shadow_council_setup
         }
     }
-    
+
 	option = {
 		name = wwu_shadow_council.1.option.a
-		
+
         # This prevents the normal succession event from occuring
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
-        
-        define_ruler = { 
-            name = "Gul'dan" 
-            dynasty = "Shadowmoon" 
-            adm = 5
-            dip = 5
-            mil = 3
-            age = 80
-        }
-        set_ruler_flag = is_immortal
 
-        setup_spellcaster_history = {
-            APTITUDE = 4
-            FINESSE = 4
-            CONCENTRATION = 4
-            MANA = 5
-            fel = yes
+        if = {
+            limit = { NOT = { has_global_flag = enabled_lore_successions } }
+            define_ruler = {
+                name = "Gul'dan"
+                dynasty = "Shadowmoon"
+                adm = 5
+                dip = 5
+                mil = 3
+                age = 80
+            }
+            set_ruler_flag = is_immortal
+
+            setup_spellcaster_history = {
+                APTITUDE = 4
+                FINESSE = 4
+                CONCENTRATION = 4
+                MANA = 5
+                fel = yes
+            }
         }
-        
+        else_if = {
+            limit = { lore_draenor_can_seat_b88_d_guldan = yes }
+
+            lore_draenor_seat_b88_d_guldan = yes
+
+            set_ruler_flag = is_immortal
+
+            setup_spellcaster_history = {
+                APTITUDE = 4
+                FINESSE = 4
+                CONCENTRATION = 4
+                MANA = 5
+                fel = yes
+            }
+        }
+        else_if = {
+            limit = { has_global_flag = enabled_lore_successions lore_key_ruler_d_guldan = yes }
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+        }
+        if = {
+            limit = { has_global_flag = enabled_lore_successions }
+            clr_country_flag = skip_next_succession_event
+        }
+
         add_country_modifier = {
             name = the_shadow_council
             duration = -1
-        }	
-        
+        }
+
         if = {
             limit = {
                 any_country = {
                     has_country_modifier = head_of_horde
                 }
             }
-            
+
             set_member_of_faction = {
                 faction = horde
             }
@@ -76,9 +106,9 @@ country_event = {
 	title = wwu_shadow_council.2.title
 	desc = wwu_shadow_council.2.desc
 	picture = HORDE_TRIAL_eventPicture
-    
+
     is_triggered_only = yes
-    
+
 	trigger = {
         NOT = { has_global_flag = shadow_council_claim_horde }
         ai = no
@@ -87,28 +117,28 @@ country_event = {
             has_country_modifier = head_of_horde
         }
 	}
-	
+
 	mean_time_to_happen = {
 		days = 1
 	}
-    
+
     immediate = {
         hidden_effect = {
             set_global_flag = shadow_council_claim_horde
         }
     }
-    
+
 	option = {
 		name = wwu_shadow_council.2.option.a
-		
+
         set_head_of_faction = {
             faction = horde
         }
 	}
-    
+
     option = {
 		name = wwu_shadow_council.2.option.b
-		
+
         add_stability_or_adm_power = yes
 	}
 }

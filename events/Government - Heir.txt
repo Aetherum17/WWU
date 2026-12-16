@@ -10,6 +10,8 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+
 		has_government_attribute = heir_selection_scourge
 		has_heir = no
 	}
@@ -22,12 +24,12 @@ country_event = {
 	option = {
 		name = wwu_government_heir.10.option.a
 		
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			age = 30
 			max_random_adm = 4
 			max_random_dip = 4
 			max_random_mil = 4
-		}
+		} }
 	}
 	
 	# Vassals
@@ -38,11 +40,11 @@ country_event = {
 			num_of_subjects = 1
 			NOT = { num_of_subjects = 2 }
 		}
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			age = 30
 			adm = 1
 			dip = 1
-		}
+		} }
 		every_subject_country = {
 			if = {
                 limit = {
@@ -63,11 +65,11 @@ country_event = {
 			num_of_subjects = 2
 			NOT = { num_of_subjects = 3 }
 		}
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			age = 30
 			adm = 2
 			dip = 2
-		}
+		} }
 		every_subject_country = {
 			if = {
                 limit = {
@@ -88,11 +90,11 @@ country_event = {
 			num_of_subjects = 3
 			NOT = { num_of_subjects = 4 }
 		}
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			age = 30
 			adm = 3
 			dip = 3
-		}
+		} }
 		every_subject_country = {
 			if = {
                 limit = {
@@ -112,11 +114,11 @@ country_event = {
 		trigger = {
 			num_of_subjects = 4
 		}
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			age = 30
 			adm = 4
 			dip = 4
-		}
+		} }
 		every_subject_country = {
 			if = {
                 limit = {
@@ -137,11 +139,11 @@ country_event = {
 			num_accepted_cultures = 1
 			NOT = { num_accepted_cultures = 3 }
 		}
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			age = 30
 			adm = 1
 			mil = 1
-		}
+		} }
 		add_legitimacy = 15
 	}
 	
@@ -152,11 +154,11 @@ country_event = {
 			num_accepted_cultures = 3
 			NOT = { num_accepted_cultures = 5 }
 		}
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			age = 30
 			adm = 2
 			mil = 2
-		}
+		} }
 		add_legitimacy = 15
 	}
 	
@@ -167,11 +169,11 @@ country_event = {
 			num_accepted_cultures = 5
 			NOT = { num_accepted_cultures = 7 }
 		}
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			age = 30
 			adm = 3
 			mil = 3
-		}
+		} }
 		add_legitimacy = 15
 	}
 	
@@ -181,11 +183,11 @@ country_event = {
 		trigger = {
 			num_accepted_cultures = 7
 		}
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			age = 30
 			adm = 4
 			mil = 4
-		}
+		} }
 		add_legitimacy = 15
 	}
 	# num of Allies
@@ -196,11 +198,11 @@ country_event = {
 			num_of_allies = 1
 			NOT = { num_of_allies = 2 }
 		}
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			age = 30
 			dip = 1
 			mil = 1
-		}
+		} }
 	}
 	
 	option = {
@@ -210,11 +212,11 @@ country_event = {
 			num_of_allies = 2
 			NOT = { num_of_allies = 3 }
 		}
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			age = 30
 			dip = 2
 			mil = 2
-		}
+		} }
 	}
 	
 	option = {
@@ -224,11 +226,11 @@ country_event = {
 			num_of_allies = 3
 			NOT = { num_of_allies = 4 }
 		}
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			age = 30
 			dip = 3
 			mil = 3
-		}
+		} }
 	}
 	
 	option = {
@@ -237,10 +239,10 @@ country_event = {
 		trigger = {
 			num_of_allies = 4
 		}
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			age = 30
 			dip = 4
 			mil = 4
-		}
+		} }
 	}
 }

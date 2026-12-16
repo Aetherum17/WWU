@@ -412,11 +412,7 @@ country_event = {
             duration = 3650
         }
 
-        hidden_effect = {
-            set_country_flag = stormwind_one_finished
-        }
-
-        swap_non_generic_missions = yes
+        STW_finish_gnoll_missions = yes
     }
 }
 

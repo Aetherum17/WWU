@@ -5,27 +5,27 @@ country_event = {
 	title = wwu_general_nation_setup.1.title
 	desc = wwu_general_nation_setup.1.desc
 	picture = SHATTRATH_eventPicture
-    
+
     is_triggered_only = yes
     hidden = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-	
+
 	option = {
 		name = wwu_general_nation_setup.1.option.a
-		
+
         reveal_all_discovery = yes
-        
-        if = {  
+
+        if = {
             limit = {
                 num_of_cities = 3
                 NOT = { num_of_cities = 5 }
             }
             add_nation_boost_2 = yes
         }
-        if = {  
+        if = {
             limit = {
                 num_of_cities = 1
                 NOT = { num_of_cities = 2 }
@@ -35,12 +35,12 @@ country_event = {
         else = {
             add_nation_boost_1 = yes
         }
-        
+
         # This prevents the normal succession event from occuring
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
-        
+
         # Infinite Dragonflight
         if = {
             limit = {
@@ -61,8 +61,8 @@ country_event = {
                 tag = P29
             }
             define_ruler = {
-                name = "Alpha" 
-                dynasty = "Prime" 
+                name = "Alpha"
+                dynasty = "Prime"
                 adm = 3
                 dip = 2
                 mil = 6
@@ -74,8 +74,8 @@ country_event = {
                 tag = P31
             }
             define_ruler = {
-                name = "Gervase" 
-                dynasty = "the Nightbane" 
+                name = "Gervase"
+                dynasty = "the Nightbane"
                 adm = 3
                 dip = 3
                 mil = 6
@@ -86,55 +86,84 @@ country_event = {
             limit = {
                 tag = A15
             }
-            define_ruler = {  
-                name = "Robert"  
-                dynasty = "Falrevere"  
-                adm = 3 
+            define_ruler = {
+                name = "Robert"
+                dynasty = "Falrevere"
+                adm = 3
                 dip = 4
                 mil = 6
                 age = 40
-            } 
+            }
         }
         # Orgrimmar
         else_if = {
             limit = {
                 tag = A48
             }
-            
+
             set_country_flag = ignore_horde_vote
 
             set_global_flag = setup_the_horde
             set_global_flag = horde_exists
-        
+
             set_head_of_faction = {
                 faction = horde
             }
             set_member_of_faction = {
                 faction = horde
             }
-            
-            define_ruler = {
-                name = "Thrall"
-                dynasty = "Durotan"
-                adm = 4
-                dip = 6
-                mil = 5
-                min_age = 20
-                max_age = 30
+
+            if = {
+                limit = { NOT = { has_global_flag = enabled_lore_successions } }
+                define_ruler = {
+                    name = "Thrall"
+                    dynasty = "Durotan"
+                    adm = 4
+                    dip = 6
+                    mil = 5
+                    min_age = 20
+                    max_age = 30
+                }
+
+                set_ruler_flag = is_immortal
+                set_ruler_flag = shaman_personality
+                set_ruler_flag = ruler_portrait_thrall
+
+                setup_spellcaster_history = {
+                    APTITUDE = 3
+                    FINESSE = 3
+                    CONCENTRATION = 3
+                    MANA = 5
+                    shamanism = yes
+                }
             }
-                
-            set_ruler_flag = is_immortal
-            set_ruler_flag = shaman_personality
-            set_ruler_flag = ruler_portrait_thrall
-            
-            setup_spellcaster_history = {
-                APTITUDE = 3
-                FINESSE = 3
-                CONCENTRATION = 3
-                MANA = 5
-                shamanism = yes
+            else_if = {
+                limit = { lore_azeroth_can_seat_a48_k_thrall = yes }
+                lore_azeroth_seat_a48_k_thrall = yes
+
+
+                set_ruler_flag = is_immortal
+                set_ruler_flag = shaman_personality
+                set_ruler_flag = ruler_portrait_thrall
+
+                setup_spellcaster_history = {
+                    APTITUDE = 3
+                    FINESSE = 3
+                    CONCENTRATION = 3
+                    MANA = 5
+                    shamanism = yes
+                }
             }
-            
+            else_if = {
+                limit = { has_global_flag = enabled_lore_successions lore_key_ruler_k_thrall = yes }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+            }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
+
             unlock_artifact = {
                 artifact = doomhammer
             }
@@ -144,28 +173,51 @@ country_event = {
             limit = {
                 tag = A35
             }
-            
+
             if = {
                 limit = {
                     ai = yes
                 }
-                
+
                 # This prevents the normal succession event from occuring
                 hidden_effect = {
                     set_country_flag = skip_next_succession_event
                 }
-                
-                define_ruler = { 
-                    name = "Grommash" 
-                    dynasty = "Hellscream" 
-                    adm = 2
-                    dip = 2
-                    mil = 6
-                    min_age = 60
-                    max_age = 90
+
+                if = {
+                    limit = { NOT = { has_global_flag = enabled_lore_successions } }
+                    define_ruler = {
+                        name = "Grommash"
+                        dynasty = "Hellscream"
+                        adm = 2
+                        dip = 2
+                        mil = 6
+                        min_age = 60
+                        max_age = 90
+                    }
+
+                    set_ruler_flag = ruler_portrait_grommash
                 }
-                
-                set_ruler_flag = ruler_portrait_grommash
+                else_if = {
+                    limit = { lore_draenor_can_seat_a35_k_grommash = yes }
+
+                    lore_draenor_seat_a35_k_grommash = yes
+
+
+                    set_ruler_flag = ruler_portrait_grommash
+                }
+                else_if = {
+                    limit = { has_global_flag = enabled_lore_successions lore_key_ruler_k_grommash = yes }
+                    set_country_flag = lore_family_scripted_absence
+                    set_country_flag = skip_next_succession_event
+                    define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                    clr_country_flag = skip_next_succession_event
+                    clr_country_flag = lore_family_scripted_absence
+                }
+                if = {
+                    limit = { has_global_flag = enabled_lore_successions }
+                    clr_country_flag = skip_next_succession_event
+                }
             }
             else = {
                 add_legitimacy = 25
@@ -176,15 +228,36 @@ country_event = {
             limit = {
                 tag = P98
             }
-            
-            define_ruler = { 
-                name = "Rend" 
-                dynasty = "Blackhand" 
-                adm = 2
-                dip = 2
-                mil = 7
-                min_age = 50
-                max_age = 70
+
+            if = {
+                limit = { NOT = { has_global_flag = enabled_lore_successions } }
+                define_ruler = {
+                    name = "Rend"
+                    dynasty = "Blackhand"
+                    adm = 2
+                    dip = 2
+                    mil = 7
+                    min_age = 50
+                    max_age = 70
+                }
+            }
+            else_if = {
+                limit = { lore_draenor_can_seat_p98_d_rend = yes }
+
+                lore_draenor_seat_p98_d_rend = yes
+
+            }
+            else_if = {
+                limit = { has_global_flag = enabled_lore_successions lore_key_ruler_d_rend = yes }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+            }
+            if = {
+                limit = { has_global_flag = enabled_lore_successions }
+                clr_country_flag = skip_next_succession_event
             }
         }
         # Dragonmaw
@@ -192,58 +265,79 @@ country_event = {
             limit = {
                 tag = A45
             }
-            
+
             if = {
                 limit = {
                     ai = yes
                 }
-                
-                define_ruler = {
-                    name = "Zuluhed" 
-                    dynasty = "the Whacked" 
-                    adm = 4
-                    dip = 3
-                    mil = 3
-                    min_age = 40
-                    max_age = 60
+
+                if = {
+                    limit = { NOT = { has_global_flag = enabled_lore_successions } }
+                    define_ruler = {
+                        name = "Zuluhed"
+                        dynasty = "the Whacked"
+                        adm = 4
+                        dip = 3
+                        mil = 3
+                        min_age = 40
+                        max_age = 60
+                    }
                 }
-                
+                else_if = {
+                    limit = { lore_draenor_can_seat_a45_d_zuluhed = yes }
+
+                    lore_draenor_seat_a45_d_zuluhed = yes
+
+                }
+                else_if = {
+                    limit = { has_global_flag = enabled_lore_successions lore_key_ruler_d_zuluhed = yes }
+                    set_country_flag = lore_family_scripted_absence
+                    set_country_flag = skip_next_succession_event
+                    define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                    clr_country_flag = skip_next_succession_event
+                    clr_country_flag = lore_family_scripted_absence
+                }
+                if = {
+                    limit = { has_global_flag = enabled_lore_successions }
+                    clr_country_flag = skip_next_succession_event
+                }
+
                 if = {
                     limit = {
                         NOT = { religion = fel }
                     }
                     change_religion = fel
                 }
-                
+
                 set_capital = 1061
             }
             else = {
                 add_legitimacy = 25
             }
-            
+
             add_country_modifier = {
                 name = demon_soul_dragonmaw
                 duration = -1
             }
-            
+
             # Subjugate Vermillion Redoubt
             if = {
                 limit = {
                     exists = V01
                 }
-                
+
                 create_subject = {
                     subject_type = vassal
                     who = V01
                 }
             }
-            
+
             # Horde alliance
             if = {
                 limit = {
                     exists = U03
                 }
-                
+
                 create_alliance = U03
             }
         }
@@ -252,39 +346,39 @@ country_event = {
             limit = {
                 tag = A46
             }
-            
+
             if = {
                 limit = {
                     ai = yes
                 }
-                
+
                 define_ruler = {
-                    name = "Durotan" 
-                    dynasty = "Frostwolf" 
+                    name = "Durotan"
+                    dynasty = "Frostwolf"
                     adm = 6
                     dip = 3
                     mil = 4
                     min_age = 50
                     max_age = 80
                 }
-                
+
                 set_ruler_flag = ruler_portrait_durotan
-                
+
                 if = {
                     limit = {
                         religion = fel
                     }
                     change_religion = shamanism
                 }
-                
+
                 set_capital = 3061
             }
-            
+
             if = {
                 limit = {
                     has_country_modifier = member_of_horde
                 }
-                
+
                 remove_country_modifier = member_of_horde
             }
         }
@@ -293,7 +387,7 @@ country_event = {
             limit = {
                 tag = NYA
             }
-            
+
             define_ruler = {
                 name = "N'Zoth"
                 dynasty = "the Old God"
@@ -304,9 +398,9 @@ country_event = {
                 claim = 100
                 religion = nzoth
             }
-            
+
             set_ruler_flag = is_immortal
-            
+
             setup_spellcaster_history = {
                 APTITUDE = 5
                 FINESSE = 5
@@ -320,10 +414,10 @@ country_event = {
             limit = {
                 tag = A33
             }
-            
+
             define_ruler = {
-                name = "Sicco" 
-                dynasty = "Thermaplugg" 
+                name = "Sicco"
+                dynasty = "Thermaplugg"
                 adm = 3
                 dip = 2
                 mil = 3
@@ -335,7 +429,7 @@ country_event = {
             limit = {
                 tag = KKH
             }
-            
+
             define_ruler = {
                 name = "Qirot"
                 dynasty = "Zukk'ash"
@@ -374,22 +468,43 @@ country_event = {
             add_ruler_personality = reckless_leader_personality
             add_ruler_personality = greedy_personality
             add_ruler_personality = zealot_personality
-            
+
         }
         # Scryer
         else_if = {
             limit = {
                 tag = SCR
             }
-            
+
             add_stability_or_adm_power = yes
-            
-            define_ruler = {
-                name = "Vorenthal"
-                dynasty = "the Seer" 	
-                adm = 3
-                dip = 5	
-                mil = 4
+
+            if = {
+                limit = { NOT = { has_global_flag = enabled_lore_successions } }
+                define_ruler = {
+                    name = "Vorenthal"
+                    dynasty = "the Seer"
+                    adm = 3
+                    dip = 5
+                    mil = 4
+                }
+            }
+            else_if = {
+                limit = { lore_draenor_can_seat_scr_d_vorenthal = yes }
+
+                lore_draenor_seat_scr_d_vorenthal = yes
+
+            }
+            else_if = {
+                limit = { has_global_flag = enabled_lore_successions lore_key_ruler_d_vorenthal = yes }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+            }
+            if = {
+                limit = { has_global_flag = enabled_lore_successions }
+                clr_country_flag = skip_next_succession_event
             }
         }
         # Aldor
@@ -397,24 +512,45 @@ country_event = {
             limit = {
                 tag = ALD
             }
-            
+
             add_stability_or_adm_power = yes
-            
-            define_ruler = {
-                name = "Ishanah"
-                dynasty = "the High Priestess" 	
-                adm = 5
-                dip = 3	
-                mil = 4
+
+            if = {
+                limit = { NOT = { has_global_flag = enabled_lore_successions } }
+                define_ruler = {
+                    name = "Ishanah"
+                    dynasty = "the High Priestess"
+                    adm = 5
+                    dip = 3
+                    mil = 4
+                }
             }
-            
+            else_if = {
+                limit = { lore_draenor_can_seat_ald_d_ishanah = yes }
+
+                lore_draenor_seat_ald_d_ishanah = yes
+
+            }
+            else_if = {
+                limit = { has_global_flag = enabled_lore_successions lore_key_ruler_d_ishanah = yes }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+            }
+            if = {
+                limit = { has_global_flag = enabled_lore_successions }
+                clr_country_flag = skip_next_succession_event
+            }
+
             declare_war = SCR
         }
         else = {
-            define_ruler = { }
+            if = { limit = { NOT = { lore_key_protects_ruler = yes } } define_ruler = { } }
         }
     }
-    
+
     after = {
         clr_country_flag = ignore_horde_vote
     }

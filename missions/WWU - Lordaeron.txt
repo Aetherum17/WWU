@@ -1,21 +1,21 @@
 #--------------------------------------
 # Lordaeron
 #--------------------------------------
-A08_lordaeron_column_1 = { 
+A08_lordaeron_column_1 = {
 	slot = 1
 	generic = no
 	ai = yes
     has_country_shield = yes
-    
+
 	potential = {
 		tag = A08
         has_personal_tab_active = yes
 	}
 
-	A08_ingratiate_stratholme_region = { 
+	A08_ingratiate_stratholme_region = {
 		icon = mission_goblet
 		position = 1
-        
+
 		trigger = {
             A10 = {
 				OR = {
@@ -25,7 +25,10 @@ A08_lordaeron_column_1 = {
 							who = A08
 							value = 150
 						}
-						NOT = { liberty_desire = 10 }
+						OR = {
+                            AND = { A08 = { OR = { ai = no wwu_player_in_northern_eastern_kingdoms = yes } } NOT = { liberty_desire = 10 } }
+                            AND = { A08 = { ai = yes wwu_player_in_northern_eastern_kingdoms = no } NOT = { liberty_desire = 25 } }
+                        }
 						is_subject_of = A08
 					}
 				}
@@ -39,7 +42,10 @@ A08_lordaeron_column_1 = {
 							who = A08
 							value = 150
 						}
-						NOT = { liberty_desire = 10 }
+						OR = {
+                            AND = { A08 = { OR = { ai = no wwu_player_in_northern_eastern_kingdoms = yes } } NOT = { liberty_desire = 10 } }
+                            AND = { A08 = { ai = yes wwu_player_in_northern_eastern_kingdoms = no } NOT = { liberty_desire = 25 } }
+                        }
 						is_subject_of = A08
 					}
 				}
@@ -53,7 +59,10 @@ A08_lordaeron_column_1 = {
 							who = A08
 							value = 150
 						}
-						NOT = { liberty_desire = 10 }
+						OR = {
+                            AND = { A08 = { OR = { ai = no wwu_player_in_northern_eastern_kingdoms = yes } } NOT = { liberty_desire = 10 } }
+                            AND = { A08 = { ai = yes wwu_player_in_northern_eastern_kingdoms = no } NOT = { liberty_desire = 25 } }
+                        }
 						is_subject_of = A08
 					}
 				}
@@ -67,7 +76,10 @@ A08_lordaeron_column_1 = {
 							who = A08
 							value = 150
 						}
-						NOT = { liberty_desire = 10 }
+						OR = {
+                            AND = { A08 = { OR = { ai = no wwu_player_in_northern_eastern_kingdoms = yes } } NOT = { liberty_desire = 10 } }
+                            AND = { A08 = { ai = yes wwu_player_in_northern_eastern_kingdoms = no } NOT = { liberty_desire = 25 } }
+                        }
 						is_subject_of = A08
 					}
 				}
@@ -81,7 +93,10 @@ A08_lordaeron_column_1 = {
 							who = A08
 							value = 150
 						}
-						NOT = { liberty_desire = 10 }
+						OR = {
+                            AND = { A08 = { OR = { ai = no wwu_player_in_northern_eastern_kingdoms = yes } } NOT = { liberty_desire = 10 } }
+                            AND = { A08 = { ai = yes wwu_player_in_northern_eastern_kingdoms = no } NOT = { liberty_desire = 25 } }
+                        }
 						is_subject_of = A08
 					}
 				}
@@ -95,7 +110,10 @@ A08_lordaeron_column_1 = {
 							who = A08
 							value = 150
 						}
-						NOT = { liberty_desire = 10 }
+						OR = {
+                            AND = { A08 = { OR = { ai = no wwu_player_in_northern_eastern_kingdoms = yes } } NOT = { liberty_desire = 10 } }
+                            AND = { A08 = { ai = yes wwu_player_in_northern_eastern_kingdoms = no } NOT = { liberty_desire = 25 } }
+                        }
 						is_subject_of = A08
 					}
 				}
@@ -109,7 +127,10 @@ A08_lordaeron_column_1 = {
 							who = A08
 							value = 150
 						}
-						NOT = { liberty_desire = 10 }
+						OR = {
+                            AND = { A08 = { OR = { ai = no wwu_player_in_northern_eastern_kingdoms = yes } } NOT = { liberty_desire = 10 } }
+                            AND = { A08 = { ai = yes wwu_player_in_northern_eastern_kingdoms = no } NOT = { liberty_desire = 25 } }
+                        }
 						is_subject_of = A08
 					}
 				}
@@ -132,7 +153,7 @@ A08_lordaeron_column_1 = {
 			}
         }
 
-		effect = { 
+		effect = {
 			if = {
 				limit = {
 					LDC = {
@@ -206,12 +227,12 @@ A08_lordaeron_column_1 = {
 		}
 	}
 
-    A08_secure_the_eastern_outposts = { 
+    A08_secure_the_eastern_outposts = {
 		icon = mission_troll_male
 		position = 2
-        
-		required_missions = { A08_ingratiate_stratholme_region } 
-        
+
+		required_missions = { A08_ingratiate_stratholme_region }
+
 		trigger = {
             area_quellithien_lodge = {
 				type = all
@@ -256,7 +277,7 @@ A08_lordaeron_column_1 = {
 			}
         }
 
-		effect = { 
+		effect = {
 			add_country_modifier = {
 				name = "mission_eastern_security"
 				duration = -1
@@ -277,12 +298,12 @@ A08_lordaeron_column_1 = {
 			}
 		}
 	}
-    A08_eliminate_the_trolls = { 
+    A08_eliminate_the_trolls = {
 		icon = mission_troll_hexxer
 		position = 3
-        
-		required_missions = { A08_secure_the_eastern_outposts } 
-        
+
+		required_missions = { A08_secure_the_eastern_outposts }
+
 		trigger = {
             NOT = { exists = A60 }
             NOT = { exists = A61 }
@@ -300,7 +321,7 @@ A08_lordaeron_column_1 = {
             }
             NOT = { country_or_non_sovereign_subject_holds = ROOT }
         }
-		effect = { 
+		effect = {
 			add_country_modifier = {
 				name = "mission_troll_conqueror"
 				duration = -1
@@ -308,20 +329,20 @@ A08_lordaeron_column_1 = {
 
 			add_prestige = 10
 		}
-	} 
-    
-    A08_ready_the_soldiers = { 
+	}
+
+    A08_ready_the_soldiers = {
 		icon = mission_ancient_sword
         position = 9
 		completed_by = 618.12.31
-        
-		required_missions = { A08_uthers_investigations } 
-        
+
+		required_missions = { A08_uthers_investigations }
+
 		trigger = {
             exists = P52
             NOT = { army_size_percentage = 1.0 }
 		}
-		effect = { 
+		effect = {
 			capital_scope = {
                 infantry = ROOT
                 infantry = ROOT
@@ -338,69 +359,69 @@ A08_lordaeron_column_1 = {
 	}
 }
 
-A08_lordaeron_column_2 = { 
+A08_lordaeron_column_2 = {
 	slot = 2
 	generic = no
 	ai = yes
     has_country_shield = yes
-    
+
 	potential = {
 		tag = A08
         has_personal_tab_active = yes
 	}
-    
-    A08_uthers_investigations = { 
+
+    A08_uthers_investigations = {
 		icon = mission_crown_of_heavens
         position = 8
 		completed_by = 616.12.31
-        
-		required_missions = {  } 
-        
+
+		required_missions = {  }
+
 		trigger = {
             custom_trigger_tooltip = {
                 tooltip = UNDEAD_PLAGUE_ACTIVE_TT
-                
+
                 has_global_flag = undead_plague_active
             }
-            
+
             stability = 1
 		}
-		effect = { 
+		effect = {
 			add_country_modifier = {
                 name = mission_uthers_investigations
                 duration = 10950
             }
 		}
 	}
-    
-    A08_arthas_crusade = { 
+
+    A08_arthas_crusade = {
 		icon = mission_brimstone
         position = 10
 		completed_by = 618.12.31
-        
-		required_missions = { A08_uthers_investigations } 
-        
+
+		required_missions = { A08_uthers_investigations }
+
 		trigger = {
             exists = P12
             exists = P52
             army_size_percentage = 0.5
 		}
-		effect = { 
+		effect = {
 			P12 = {
                 country_event = { id = wwu_scourge.37 }
             }
-            
+
             add_prestige = 50
 		}
 	}
-    
-    A08_the_culling = { 
+
+    A08_the_culling = {
 		icon = mission_cannibalize
 		position = 11
 		completed_by = 618.12.31
-        
-		required_missions = { A08_arthas_crusade } 
-                		
+
+		required_missions = { A08_arthas_crusade }
+
 		trigger = {
             # Scourge of Lordaeron
 			P52 = {
@@ -408,7 +429,7 @@ A08_lordaeron_column_2 = {
             }
             OR = {
                 643 = { country_or_non_sovereign_subject_holds = ROOT }
-                
+
                 # Scourge of Lordaeron
                 P52 = {
                     owns = 642 # Stratholme
@@ -420,7 +441,7 @@ A08_lordaeron_column_2 = {
         }
 		effect = {
             add_mil_power = 200
-        
+
             # Stratholme
 			642 = {
 				set_base_tax = 1
@@ -429,21 +450,21 @@ A08_lordaeron_column_2 = {
 			}
         }
     }
-    
-    A08_expedition_to_northrend = { 
+
+    A08_expedition_to_northrend = {
 		icon = mission_frostmourne
 		position = 12
 		completed_by = 618.12.31
-        
-		required_missions = { A08_the_culling } 
-                		
+
+		required_missions = { A08_the_culling }
+
 		trigger = {
             # Scourge of Lordaeron
 			P52 = {
                 num_of_cities = 20
             }
 		}
-		effect = {  
+		effect = {
             if = {
                 limit = {
                     NOT = { has_global_flag = valgarde_spawned }
@@ -460,52 +481,52 @@ A08_lordaeron_column_2 = {
     }
 }
 
-A08_lordaeron_column_3 = { 
+A08_lordaeron_column_3 = {
 	slot = 3
 	generic = no
 	ai = yes
     has_country_shield = yes
-    
+
 	potential = {
 		tag = A08
         has_personal_tab_active = yes
-	} 
-    
-    A08_purge_the_infected = { 
+	}
+
+    A08_purge_the_infected = {
 		icon = mission_fireball_1
         position = 9
 		completed_by = 618.12.31
-        
-		required_missions = { A08_uthers_investigations } 
-        
+
+		required_missions = { A08_uthers_investigations }
+
 		trigger = {
             any_owned_province = { has_rebel_faction = cult_of_the_damned_rebels }
 		}
-		effect = { 
+		effect = {
             add_stability = -1
-            
+
 			disband_rebels = cult_of_the_damned_rebels
 		}
 	}
 }
 
-A08_lordaeron_column_4 = { 
+A08_lordaeron_column_4 = {
 	slot = 4
 	generic = no
 	ai = yes
     has_country_shield = yes
-    
+
 	potential = {
 		tag = A08
         has_personal_tab_active = yes
-	} 
-    
-	#A08_consolidate_vandelmar = { 
+	}
+
+	#A08_consolidate_vandelmar = {
 	#	icon = mission_ancient_tome
 	#	position = 1
-    #    
-	#	required_missions = {  } 
-    #    
+    #
+	#	required_missions = {  }
+    #
 	#	trigger = {
     #        OR = {
 	#			G50 = {
@@ -541,7 +562,7 @@ A08_lordaeron_column_4 = {
 	#		}
     #   }
 	#
-	#	effect = { 
+	#	effect = {
 	#		add_country_modifier = {
     #           name = mission_vadermar_elites
     #            duration = -1
@@ -558,10 +579,10 @@ A08_lordaeron_column_4 = {
 	#	}
 	#}
 
-    A08_eliminating_the_border_threats = { 
+    A08_eliminating_the_border_threats = {
 		icon = mission_faction_fight_2
 		position = 1
-        
+
 		trigger = {
             NOT = { exists = P55 }
 			NOT = { exists = B25 }
@@ -585,7 +606,7 @@ A08_lordaeron_column_4 = {
 				area = area_silverpine_fields
 			}
         }
-		effect = { 
+		effect = {
 			add_country_modifier = {
 				name = "mission_western_security"
 				duration = -1
@@ -601,12 +622,12 @@ A08_lordaeron_column_4 = {
 			}
 		}
 	}
-    A08_passage_to_southshore = { 
+    A08_passage_to_southshore = {
 		icon = mission_storehouse
 		position = 3
 
 		required_missions = { A08_eliminating_the_border_threats A08_cull_the_beasts }
-        
+
 		trigger = {
             991 = {
                 country_or_non_sovereign_subject_holds = ROOT
@@ -616,7 +637,7 @@ A08_lordaeron_column_4 = {
         provinces_to_highlight = {
             province_id = 991
         }
-		effect = { 
+		effect = {
 			add_country_modifier = {
 				name = "mission_southshore_connection"
 				duration = -1
@@ -625,10 +646,10 @@ A08_lordaeron_column_4 = {
 		}
 	}
 
-    A08_protect_stormwind = { 
+    A08_protect_stormwind = {
 		icon = mission_unity
 		position = 4
-        
+
 		trigger = {
             alliance_with = STW
             army_size_percentage = 0.9
@@ -636,7 +657,7 @@ A08_lordaeron_column_4 = {
         provinces_to_highlight = {
             is_capital_of = STW
         }
-		effect = { 
+		effect = {
 			add_country_modifier = {
 				name = "mission_stormwind_alliance"
 				duration = -1
@@ -645,12 +666,12 @@ A08_lordaeron_column_4 = {
 	}
 }
 
-A08_lordaeron_column_5 = { 
+A08_lordaeron_column_5 = {
 	slot = 5
 	generic = no
 	ai = yes
     has_country_shield = yes
-    
+
 	potential = {
 		tag = A08
         has_personal_tab_active = yes

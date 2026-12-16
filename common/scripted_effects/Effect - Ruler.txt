@@ -298,10 +298,18 @@ on_yearly_pulse__ruler = {
 #-----------------------------------
 kill_ruler_or_debuff_immortal_ruler = {
     if = {
+        limit = { NOT = { lore_succession_protects_ruler = yes } }
+        kill_ruler_or_debuff_immortal_ruler_story = yes
+    }
+}
+
+# Story deaths and intentional assassination attempts remain authoritative.
+kill_ruler_or_debuff_immortal_ruler_story = {
+    if = {
         limit = {
             is_immortal_lifespan = yes
         }
-        
+
         random_list = {
             33 = { change_adm = -1 }
             33 = { change_dip = -1 }
@@ -309,6 +317,6 @@ kill_ruler_or_debuff_immortal_ruler = {
         }
     }
     else = {
-        kill_ruler = yes
+        lore_succession_scripted_ruler_death = yes
     }
 }

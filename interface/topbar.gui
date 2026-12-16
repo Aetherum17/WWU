@@ -1278,6 +1278,28 @@ guiTypes = {
                 scripted = yes
             }
             
+            # Lore Successions
+            guiButtonType = {
+                name = "button_lore_successions_ON"
+                quadTextureSprite = "GFX_configuration_enabled_option"
+                position = { x = 134 y = 640 }
+                Orientation = "UPPER_LEFT"
+                clicksound = click
+                buttonText = "LORE_SUCCESSIONS_BUTTON"
+                buttonFont = "vic_18"
+                scripted = yes
+            }
+            guiButtonType = {
+                name = "button_lore_successions_OFF"
+                quadTextureSprite = "GFX_configuration_disabled_option"
+                position = { x = 134 y = 640 }
+                Orientation = "UPPER_LEFT"
+                clicksound = click
+                buttonText = "LORE_SUCCESSIONS_BUTTON"
+                buttonFont = "vic_18"
+                scripted = yes
+            }
+
             # Eastern Kingdoms
             guiButtonType = {
                 name ="button_eastern_kingdoms_ON"

@@ -8,7 +8,13 @@ country_event = {
 	
 	is_triggered_only = yes
 	
-	trigger = { 
+	trigger = {
+        NOT = { has_country_flag = lore_family_scripted_absence }
+        NOT = { has_country_flag = lore_family_update_in_progress }
+
+        NOT = { has_country_flag = lore_military_rescue_pending }
+        NOT = { has_country_flag = lore_military_restoring }
+
         NOT = { has_country_flag = A12_gilneas_ruler_exiled }
 		num_of_cities = 3 
 		government = monarchy

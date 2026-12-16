@@ -19,7 +19,7 @@ country_event = {
             name = mission_army_reform_one
             duration = -1
         }
-        
+
         ai_chance = {
             factor = 10
         }
@@ -32,7 +32,7 @@ country_event = {
             name = mission_army_reform_two
             duration = -1
         }
-        
+
         ai_chance = {
             factor = 1
         }
@@ -45,7 +45,7 @@ country_event = {
             name = mission_army_reform_three
             duration = -1
         }
-        
+
         ai_chance = {
             factor = 5
         }
@@ -65,7 +65,7 @@ country_event = {
     }
 
     option = {
-        name = wwu_mission_stw_main.2.option.a 
+        name = wwu_mission_stw_main.2.option.a
 
         add_country_modifier = {
             name = mission_priest_specialization
@@ -78,7 +78,7 @@ country_event = {
             location = 2204
             discount = yes
         }
-        
+
         ai_chance = {
             factor = 10
         }
@@ -192,7 +192,7 @@ country_event = {
                 culture = culture_stormwindian
                 religion = faithless
             }
-			
+
 			change_adm = 4
 			change_dip = 3
 			change_mil = 4
@@ -270,7 +270,7 @@ country_event = {
 
     is_triggered_only = yes
     fire_only_once = yes
-    
+
     mean_time_to_happen = {
         days = 1
     }
@@ -281,7 +281,7 @@ country_event = {
 
     immediate = {
         hidden_effect = {
-            set_global_flag = tainted_temple_destroyed 
+            set_global_flag = tainted_temple_destroyed
         }
     }
 
@@ -334,7 +334,7 @@ country_event = {
     picture = ZUL_GURUB_eventPicture
 
     is_triggered_only = yes
-    
+
     mean_time_to_happen = {
         days = 1
     }
@@ -381,10 +381,6 @@ country_event = {
 
         create_march = F61
 
-        area_ashen_shore = {
-            add_permanent_claim = F61
-            add_claim = ROOT
-        }
 
         area_chiselgrip = {
             add_permanent_claim = F61
@@ -405,9 +401,7 @@ country_event = {
             add_base_production = 3
             add_core = ROOT
         }
-        area_ashen_shore = {
-            add_permanent_claim = ROOT
-        }
+
 
         area_chiselgrip = {
             add_permanent_claim = ROOT
@@ -458,7 +452,7 @@ country_event = {
                 culture = culture_dark_iron
                 religion = holy_light
             }
-			
+
 			change_adm = 5
 			change_dip = 5
 			change_mil = 3
@@ -481,7 +475,7 @@ country_event = {
 
     option = {
         name = wwu_mission_stw_main.9.option.b
-        
+
         area_blackrock_exterior = {
             add_core = ROOT
         }
@@ -570,7 +564,7 @@ country_event = {
         name = wwu_mission_stw_main.11.option.a
 
         P26 = {
-            kill_ruler = yes
+            lore_succession_scripted_ruler_death = yes
             add_stability = -5
             add_prestige = -200
         }

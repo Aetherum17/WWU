@@ -5,100 +5,161 @@ namespace = wwu_arthas_expedition
 #-------------------------------------------
 # Valgarde Expedition
 country_event = {
-	id = wwu_arthas_expedition.1
-	title = wwu_arthas_expedition.1.title
-	desc = wwu_arthas_expedition.1.desc
-	picture = DWARF_WARRIOR_eventPicture
+    id = wwu_arthas_expedition.1
+    title = wwu_arthas_expedition.1.title
+    desc = wwu_arthas_expedition.1.desc
+    picture = DWARF_WARRIOR_eventPicture
 
     is_triggered_only = yes
-    
-	option = {
-		name = wwu_arthas_expedition.1.option.a
-		
-        ROOT = {
-            remove_heir = { }
+
+    trigger = {
+        NOT = { has_global_flag = lore_arthas_dead }
+        OR = {
+            NOT = { has_global_flag = enabled_lore_successions }
+            AND = { tag = A08 has_heir = "Arthas" heir_has_ruler_dynasty = yes dynasty = "Menethil" }
+            AND = { tag = F38 has_ruler = "Arthas" dynasty = "Menethil" }
         }
-        
-        # Valgarde
-        882 = {
-            cede_province = F38 # Valgarde
-            add_core = F38 # Valgarde
-            change_culture = culture_lordaeron
-            change_religion = holy_light
-            add_base_tax = 2
-            add_base_manpower = 4
-            center_of_trade = 1
-            add_building = wow_fort_1
-            add_or_improve_barracks = yes
-            add_or_improve_arsenal = yes
-        }
-        area_halvarde = {
-            cede_province = F38 # Valgarde
-            add_core = F38 # Valgarde
-            change_culture = culture_lordaeron
-            change_religion = holy_light
-        }
-        
-        # Explorers' League Outpost
-        749 = {
-            change_culture = culture_ironforge
-        }
-        
-        # Westguard Keep
-        635 = {
-            cede_province = F38 # Valgarde
-            add_core = F38 # Valgarde
-            change_culture = culture_lordaeron
-            change_religion = holy_light
-        }
-        # The Forgotten Shore
-        583 = {
-            cede_province = F38 # Valgarde
-            add_core = F38 # Valgarde
-            change_culture = culture_lordaeron
-            change_religion = holy_light
-        }
-        
-        # Valgarde
-        F38 = {
-            add_accepted_culture = culture_ironforge
-            set_capital = 882
-            
-            # This prevents the normal succession event from occuring
-            hidden_effect = {
-                set_country_flag = skip_next_succession_event
+    }
+
+    option = {
+        name = wwu_arthas_expedition.1.option.a
+        if = {
+            limit = {
+                NOT = { has_global_flag = lore_arthas_dead }
+                OR = {
+                    NOT = { has_global_flag = enabled_lore_successions }
+                    AND = { tag = A08 has_heir = "Arthas" heir_has_ruler_dynasty = yes dynasty = "Menethil" }
+                    AND = { tag = F38 has_ruler = "Arthas" dynasty = "Menethil" }
+                }
             }
-            
-            define_ruler = {
-                name = "Arthas"
-                dynasty = "Menethil"
-                age = 24
-                claim = 100
-                adm = 4
-                dip = 2
-                mil = 6
+
+            ROOT = {
+                if = {
+                    limit = { tag = A08 has_heir = "Arthas" }
+                    set_global_flag = lore_arthas_introduced
+                    set_global_flag = lore_arthas_unavailable
+                }
+                set_country_flag = lore_family_scripted_absence
+                if = {
+                    limit = { has_global_flag = enabled_lore_successions tag = A08 has_heir = "Arthas" }
+                    exile_heir_as = lore_key_actor_arthas
+                    set_global_flag = lore_key_saved_arthas
+                }
+                else = { remove_heir = { } }
+                clr_country_flag = lore_family_scripted_absence
             }
-            set_ruler_flag = ruler_portrait_arthas_menethil
-    
-            setup_spellcaster_history = {
-                APTITUDE = 3
-                FINESSE = 3
-                CONCENTRATION = 2
-                MANA = 5
-                necromancy = yes
+
+            # Valgarde
+            882 = {
+                cede_province = F38 # Valgarde
+                add_core = F38 # Valgarde
+                change_culture = culture_lordaeron
+                change_religion = holy_light
+                add_base_tax = 2
+                add_base_manpower = 4
+                center_of_trade = 1
+                add_building = wow_fort_1
+                add_or_improve_barracks = yes
+                add_or_improve_arsenal = yes
             }
-            set_ruler_flag = is_immortal
-            set_ruler_flag = paladin_personality
-            
-            define_general = {
-                name = "Muradin Bronzebeard"
-                fire = 5
-                shock = 7
-                manuever = 5
-                siege = 3
+            area_halvarde = {
+                cede_province = F38 # Valgarde
+                add_core = F38 # Valgarde
+                change_culture = culture_lordaeron
+                change_religion = holy_light
             }
+
+            # Explorers' League Outpost
+            749 = {
+                change_culture = culture_ironforge
+            }
+
+            # Westguard Keep
+            635 = {
+                cede_province = F38 # Valgarde
+                add_core = F38 # Valgarde
+                change_culture = culture_lordaeron
+                change_religion = holy_light
+            }
+            # The Forgotten Shore
+            583 = {
+                cede_province = F38 # Valgarde
+                add_core = F38 # Valgarde
+                change_culture = culture_lordaeron
+                change_religion = holy_light
+            }
+
+            # Valgarde
+            F38 = {
+                add_accepted_culture = culture_ironforge
+                set_capital = 882
+
+                # This prevents the normal succession event from occuring
+                hidden_effect = {
+                    set_country_flag = skip_next_succession_event
+                }
+
+                if = {
+                    limit = { NOT = { has_global_flag = enabled_lore_successions } }
+                    define_ruler = {
+                        name = "Arthas"
+                        dynasty = "Menethil"
+                        age = 24
+                        claim = 100
+                        adm = 4
+                        dip = 2
+                        mil = 6
+                    }
+                    set_ruler_flag = ruler_portrait_arthas_menethil
+
+                    setup_spellcaster_history = {
+                        APTITUDE = 3
+                        FINESSE = 3
+                        CONCENTRATION = 2
+                        MANA = 5
+                        necromancy = yes
+                    }
+                    set_ruler_flag = is_immortal
+                    set_ruler_flag = paladin_personality
+                }
+                else_if = {
+                    limit = { lore_azeroth_can_seat_f38_arthas = yes }
+                    lore_azeroth_seat_f38_arthas = yes
+
+                    set_ruler_flag = ruler_portrait_arthas_menethil
+
+                    setup_spellcaster_history = {
+                        APTITUDE = 3
+                        FINESSE = 3
+                        CONCENTRATION = 2
+                        MANA = 5
+                        necromancy = yes
+                    }
+                    set_ruler_flag = is_immortal
+                    set_ruler_flag = paladin_personality
+                }
+                else_if = {
+                    limit = { has_global_flag = enabled_lore_successions lore_key_ruler_arthas = yes }
+                    set_country_flag = lore_family_scripted_absence
+                    set_country_flag = skip_next_succession_event
+                    define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                    clr_country_flag = skip_next_succession_event
+                    clr_country_flag = lore_family_scripted_absence
+                }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
+
+                define_general = {
+                    name = "Muradin Bronzebeard"
+                    fire = 5
+                    shock = 7
+                    manuever = 5
+                    siege = 3
+                }
+            }
+
         }
-	}
+        else = { add_prestige = 5 }
+    }
 }
 
 # Corruption of Arthas
@@ -109,13 +170,13 @@ country_event = {
 	picture = ARTHAS_FALLS_eventPicture
 
     is_triggered_only = yes
-    
+
 	option = {
 		name = wwu_arthas_expedition.2.option.a
-		
+
         set_ruler_religion = cult_of_the_damned
         set_ruler_flag = is_immortal
-        
+
         2413 = {
             cede_province = ROOT
             add_core = ROOT
@@ -131,10 +192,10 @@ country_event = {
 	picture = MALGANIS_eventPicture
 
     is_triggered_only = yes
-    
+
 	option = {
 		name = wwu_arthas_expedition.3.option.a
-		
+
         kill_leader = {
             type = "Muradin Bronzebeard"
         }
@@ -143,18 +204,45 @@ country_event = {
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
-        
-        define_ruler = {
-            name = "Luc"
-            dynasty = "Valonforth"
-            age = 35
-            claim = 100
-            adm = 3
-            dip = 4
-            mil = 5
+
+        if = {
+            limit = { has_global_flag = enabled_lore_successions }
+            if = {
+                limit = { lore_key_ruler_arthas = yes }
+                exile_ruler_as = { name = lore_key_actor_arthas kill_monarch = no }
+                set_global_flag = lore_key_saved_arthas
+            }
         }
-        
-        set_ruler_flag = warrior_personality
+        if = {
+            limit = { NOT = { has_global_flag = enabled_lore_successions } }
+            define_ruler = {
+                name = "Luc"
+                dynasty = "Valonforth"
+                age = 35
+                claim = 100
+                adm = 3
+                dip = 4
+                mil = 5
+            }
+
+            set_ruler_flag = warrior_personality
+        }
+        else_if = {
+            limit = { lore_azeroth_can_seat_f38_a_luc_valonforth = yes }
+            lore_azeroth_seat_f38_a_luc_valonforth = yes
+
+
+            set_ruler_flag = warrior_personality
+        }
+        else_if = {
+            limit = { has_global_flag = enabled_lore_successions lore_key_ruler_a_luc_valonforth = yes }
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+        }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
 	}
 }
 
@@ -166,43 +254,74 @@ country_event = {
 	picture = LICH_KING_CLOSE_eventPicture
 
     is_triggered_only = yes
-    
+
 	option = {
 		name = wwu_arthas_expedition.4.option.a
-		
+
         hidden_effect = {
             set_global_flag = lich_king_is_arthas
         }
-        
+
         # This prevents the normal succession event from occuring
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
-        
-        define_ruler = {
-            name = "Arthas"
-            dynasty = "Menethil"
-            age = 25
-            claim = 100
-            adm = 5
-            dip = 4
-            mil = 6
+
+        if = {
+            limit = { NOT = { has_global_flag = enabled_lore_successions } }
+            define_ruler = {
+                name = "Arthas"
+                dynasty = "Menethil"
+                age = 25
+                claim = 100
+                adm = 5
+                dip = 4
+                mil = 6
+            }
+
+            set_ruler_flag = is_immortal
+            set_ruler_flag = death_knight_personality
+            set_ruler_flag = ruler_portrait_arthas_menethil_undead
+
+            set_ruler_culture = culture_death_knight
+
+            setup_spellcaster_history = {
+                APTITUDE = 3
+                FINESSE = 3
+                CONCENTRATION = 2
+                MANA = 5
+                necromancy = yes
+            }
         }
-        
-        set_ruler_flag = is_immortal
-        set_ruler_flag = death_knight_personality
-        set_ruler_flag = ruler_portrait_arthas_menethil_undead
-    
-        set_ruler_culture = culture_death_knight
-        
-        setup_spellcaster_history = {
-            APTITUDE = 3
-            FINESSE = 3
-            CONCENTRATION = 2
-            MANA = 5
-            necromancy = yes
+        else_if = {
+            limit = { lore_azeroth_can_seat_p52_arthas = yes }
+            lore_azeroth_seat_p52_arthas = yes
+
+
+            set_ruler_flag = is_immortal
+            set_ruler_flag = death_knight_personality
+            set_ruler_flag = ruler_portrait_arthas_menethil_undead
+
+            set_ruler_culture = culture_death_knight
+
+            setup_spellcaster_history = {
+                APTITUDE = 3
+                FINESSE = 3
+                CONCENTRATION = 2
+                MANA = 5
+                necromancy = yes
+            }
         }
-        
+        else_if = {
+            limit = { has_global_flag = enabled_lore_successions lore_key_ruler_arthas = yes }
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+        }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
+
         add_accepted_culture = culture_death_knight
         add_country_modifier = {
             name = frostmourne

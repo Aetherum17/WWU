@@ -133,7 +133,7 @@ country_event = {
 		random_list = {
 			2 = {
 				event_target:fellow_horde = {
-					kill_ruler_or_debuff_immortal_ruler = yes
+					kill_ruler_or_debuff_immortal_ruler_story = yes
 					add_opinion = {
 						who = ROOT
 						modifier = ruler_killed_in_duel
@@ -141,7 +141,7 @@ country_event = {
 				}
 			}
 			1 = {
-				kill_ruler_or_debuff_immortal_ruler = yes
+				kill_ruler_or_debuff_immortal_ruler_story = yes
 				event_target:fellow_horde = {
 					ROOT = {
 						add_opinion = {

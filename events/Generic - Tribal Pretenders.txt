@@ -52,6 +52,8 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+
 		has_reform = orc_clan_reform
 		NOT = { has_dlc = "The Cossacks" }
 		num_of_cities = 10
@@ -81,7 +83,7 @@ country_event = {
 	option = {
 		name = "EVTOPTA9203"
 		
-		kill_heir = { }
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } kill_heir = { } }
 	}
 	option = {
 		name = "EVTOPTB9203"

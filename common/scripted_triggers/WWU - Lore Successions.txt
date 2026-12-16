@@ -1,0 +1,553 @@
+# Lore succession intervenes only in the surviving native royal houses.
+lore_succession_country = {
+    OR = { tag = STW tag = A12 tag = A08 lore_key_nation = yes }
+}
+
+lore_succession_house_intact = {
+    lore_succession_country = yes
+    government = monarchy
+    has_government_attribute = heir
+    is_lesser_in_union = no
+    NOT = { has_country_flag = lore_succession_house_fallen }
+    NOT = { has_country_flag = missing_ruler_search }
+    NOT = { has_country_flag = lore_stormwind_ruler_missing }
+    NOT = { has_country_flag = A12_gilneas_ruler_exiled }
+    NOT = { has_country_flag = A12_gilneas_heir_sheltered }
+    NOT = { has_country_flag = A12_gilneas_consort_sheltered }
+    NOT = { has_country_flag = lore_family_update_in_progress }
+    OR = {
+        AND = { tag = STW dynasty = "Wrynn" primary_culture = culture_stormwindian }
+        AND = {
+            tag = A12 dynasty = "Greymane"
+            OR = { primary_culture = culture_gilnean primary_culture = culture_gilnean_worgen }
+        }
+        AND = { tag = A08 dynasty = "Menethil" primary_culture = culture_lordaeron }
+    }
+    NOT = { religion = cult_of_the_damned }
+    NOT = { technology_group = tech_undead }
+}
+
+lore_succession_can_guide = {
+    has_global_flag = enabled_lore_successions
+    lore_succession_house_intact = yes
+    has_regency = no
+    NOT = { has_country_flag = lore_military_rescue_pending }
+    NOT = { has_country_flag = lore_military_restoring }
+}
+
+# Protection applies to the actual character, including a protected heir
+# during a council regency. It does not mark anybody as an immortal race.
+lore_succession_protects_ruler = {
+    has_global_flag = enabled_lore_successions
+    lore_succession_country = yes
+    OR = { NOT = { has_country_flag = lore_succession_house_fallen } lore_azeroth_remnant_regime = yes }
+    OR = {
+        lore_key_protects_ruler = yes
+        AND = {
+            tag = STW
+            OR = { has_ruler_flag = lore_character_barathen AND = { has_ruler = "Barathen" dynasty = "Wrynn" } }
+            NOT = { is_date = 570.1.1 }
+            NOT = { has_global_flag = lore_barathen_dead }
+        }
+        AND = {
+            tag = STW
+            OR = { has_ruler_flag = lore_character_llane AND = { has_ruler = "Llane" dynasty = "Wrynn" } }
+            NOT = { is_date = 597.1.1 }
+            NOT = { has_global_flag = lore_llane_dead }
+        }
+        AND = {
+            tag = STW
+            OR = { has_ruler_flag = lore_character_varian AND = { has_ruler = "Varian" dynasty = "Wrynn" } }
+            NOT = { is_date = 637.1.1 }
+            NOT = { has_global_flag = lore_varian_dead }
+        }
+        AND = {
+            tag = STW
+            OR = { has_ruler_flag = lore_character_anduin AND = { has_ruler = "Anduin" dynasty = "Wrynn" } }
+
+            NOT = { has_global_flag = lore_anduin_dead }
+        }
+        AND = {
+            tag = A12
+            OR = { has_ruler_flag = lore_character_archibald AND = { has_ruler = "Archibald" dynasty = "Greymane" } }
+            NOT = { is_date = 597.1.1 }
+            NOT = { has_global_flag = lore_archibald_dead }
+        }
+        AND = {
+            tag = A12
+            OR = { has_ruler_flag = lore_character_genn AND = { has_ruler = "Genn" dynasty = "Greymane" } }
+
+            NOT = { has_global_flag = lore_genn_dead }
+        }
+        AND = {
+            tag = A12
+            OR = { has_ruler_flag = lore_character_liam AND = { has_ruler = "Liam" dynasty = "Greymane" } }
+            NOT = { is_date = 631.1.1 }
+            NOT = { has_global_flag = lore_liam_dead }
+        }
+        AND = {
+            tag = A12
+            OR = { has_ruler_flag = lore_character_tess AND = { has_ruler = "Tess" dynasty = "Greymane" } }
+
+            NOT = { has_global_flag = lore_tess_dead }
+        }
+        AND = {
+            tag = A08
+            OR = { has_ruler_flag = lore_character_terenas_i AND = { has_ruler = "Terenas I" dynasty = "Menethil" } }
+            NOT = { is_date = 592.1.1 }
+            NOT = { has_global_flag = lore_terenas_i_dead }
+        }
+        AND = {
+            tag = A08
+            OR = { has_ruler_flag = lore_character_terenas_ii AND = { has_ruler = "Terenas II" dynasty = "Menethil" } }
+            NOT = { is_date = 618.1.1 }
+            NOT = { has_global_flag = lore_terenas_ii_dead }
+        }
+        AND = {
+            tag = A08
+            OR = { has_ruler_flag = lore_character_arthas AND = { has_ruler = "Arthas" dynasty = "Menethil" } }
+            NOT = { is_date = 618.1.1 }
+            NOT = { has_global_flag = lore_arthas_dead }
+        }
+        AND = {
+            tag = A08
+            OR = { has_ruler_flag = lore_character_calia AND = { has_ruler = "Calia" dynasty = "Menethil" } }
+
+            NOT = { has_global_flag = lore_calia_dead }
+        }
+    }
+}
+
+# Protection applies to the actual character, including a protected heir
+# during a council regency. It does not mark anybody as an immortal race.
+lore_succession_protects_heir = {
+    has_global_flag = enabled_lore_successions
+    lore_succession_country = yes
+    OR = { NOT = { has_country_flag = lore_succession_house_fallen } lore_azeroth_remnant_regime = yes }
+    OR = {
+        lore_key_protects_heir = yes
+        AND = {
+            tag = STW
+            OR = { has_heir_flag = lore_character_barathen AND = { has_heir = "Barathen" } }
+            NOT = { is_date = 570.1.1 }
+            NOT = { has_global_flag = lore_barathen_dead }
+        }
+        AND = {
+            tag = STW
+            OR = { has_heir_flag = lore_character_llane AND = { has_heir = "Llane" } }
+            NOT = { is_date = 597.1.1 }
+            NOT = { has_global_flag = lore_llane_dead }
+        }
+        AND = {
+            tag = STW
+            OR = { has_heir_flag = lore_character_varian AND = { has_heir = "Varian" } }
+            NOT = { is_date = 637.1.1 }
+            NOT = { has_global_flag = lore_varian_dead }
+        }
+        AND = {
+            tag = STW
+            OR = { has_heir_flag = lore_character_anduin AND = { has_heir = "Anduin" } }
+
+            NOT = { has_global_flag = lore_anduin_dead }
+        }
+        AND = {
+            tag = A12
+            OR = { has_heir_flag = lore_character_archibald AND = { has_heir = "Archibald" } }
+            NOT = { is_date = 597.1.1 }
+            NOT = { has_global_flag = lore_archibald_dead }
+        }
+        AND = {
+            tag = A12
+            OR = { has_heir_flag = lore_character_genn AND = { has_heir = "Genn" } }
+
+            NOT = { has_global_flag = lore_genn_dead }
+        }
+        AND = {
+            tag = A12
+            OR = { has_heir_flag = lore_character_liam AND = { has_heir = "Liam" } }
+            NOT = { is_date = 631.1.1 }
+            NOT = { has_global_flag = lore_liam_dead }
+        }
+        AND = {
+            tag = A12
+            OR = { has_heir_flag = lore_character_tess AND = { has_heir = "Tess" } }
+
+            NOT = { has_global_flag = lore_tess_dead }
+        }
+        AND = {
+            tag = A08
+            OR = { has_heir_flag = lore_character_terenas_i AND = { has_heir = "Terenas I" } }
+            NOT = { is_date = 592.1.1 }
+            NOT = { has_global_flag = lore_terenas_i_dead }
+        }
+        AND = {
+            tag = A08
+            OR = { has_heir_flag = lore_character_terenas_ii AND = { OR = { has_heir = "Terenas" has_heir = "Terenas II" } } }
+            NOT = { is_date = 618.1.1 }
+            NOT = { has_global_flag = lore_terenas_ii_dead }
+        }
+        AND = {
+            tag = A08
+            OR = { has_heir_flag = lore_character_arthas AND = { has_heir = "Arthas" } }
+            NOT = { is_date = 618.1.1 }
+            NOT = { has_global_flag = lore_arthas_dead }
+        }
+        AND = {
+            tag = A08
+            OR = { has_heir_flag = lore_character_calia AND = { has_heir = "Calia" } }
+
+            NOT = { has_global_flag = lore_calia_dead }
+        }
+    }
+}
+
+lore_succession_protects_consort = {
+    has_global_flag = enabled_lore_successions
+    lore_succession_country = yes
+    NOT = { has_country_flag = lore_succession_house_fallen }
+    OR = {
+        lore_key_protects_consort = yes
+        AND = { tag = A12 has_consort_flag = lore_character_mia }
+        AND = { tag = STW has_consort_flag = lore_character_taria NOT = { is_date = 597.1.1 } }
+        AND = { tag = STW has_consort_flag = lore_character_tiffin NOT = { is_date = 614.1.1 } }
+        AND = { tag = A08 has_consort_flag = lore_character_lianne NOT = { is_date = 617.1.1 } }
+    }
+}
+
+# The engine has no dedicated general-death callback. A live commander
+# snapshot identifies a military death; all scripted deaths opt out below.
+lore_military_death_can_be_intercepted = {
+    has_global_flag = enabled_lore_successions
+    lore_succession_country = yes
+    has_country_flag = lore_military_commander_saved
+    NOT = { has_country_flag = lore_military_scripted_death }
+    NOT = { has_country_flag = lore_military_rescue_pending }
+    NOT = { has_country_flag = lore_military_restoring }
+    NOT = { has_country_flag = lore_family_scripted_absence }
+    NOT = { has_country_flag = lore_family_update_in_progress }
+    NOT = { has_country_flag = skip_next_succession_event }
+    NOT = { has_country_flag = A12_gilneas_ruler_exiled }
+    NOT = { has_country_flag = lore_stormwind_ruler_missing }
+    NOT = { has_country_flag = missing_ruler_search }
+    NOT = { has_country_flag = lore_succession_house_fallen }
+    OR = {
+        lore_key_military_saved_protected = yes
+        AND = {
+            has_country_flag = lore_military_saved_barathen
+            NOT = { is_date = 570.1.1 }
+            NOT = { has_global_flag = lore_barathen_dead }
+        }
+        AND = {
+            has_country_flag = lore_military_saved_llane
+            NOT = { is_date = 597.1.1 }
+            NOT = { has_global_flag = lore_llane_dead }
+        }
+        AND = {
+            has_country_flag = lore_military_saved_varian
+            NOT = { is_date = 637.1.1 }
+            NOT = { has_global_flag = lore_varian_dead }
+        }
+        AND = {
+            has_country_flag = lore_military_saved_anduin
+
+            NOT = { has_global_flag = lore_anduin_dead }
+        }
+        AND = {
+            has_country_flag = lore_military_saved_archibald
+            NOT = { is_date = 597.1.1 }
+            NOT = { has_global_flag = lore_archibald_dead }
+        }
+        AND = {
+            has_country_flag = lore_military_saved_genn
+
+            NOT = { has_global_flag = lore_genn_dead }
+        }
+        AND = {
+            has_country_flag = lore_military_saved_liam
+            NOT = { is_date = 631.1.1 }
+            NOT = { has_global_flag = lore_liam_dead }
+        }
+        AND = {
+            has_country_flag = lore_military_saved_tess
+
+            NOT = { has_global_flag = lore_tess_dead }
+        }
+        AND = {
+            has_country_flag = lore_military_saved_terenas_i
+            NOT = { is_date = 592.1.1 }
+            NOT = { has_global_flag = lore_terenas_i_dead }
+        }
+        AND = {
+            has_country_flag = lore_military_saved_terenas_ii
+            NOT = { is_date = 618.1.1 }
+            NOT = { has_global_flag = lore_terenas_ii_dead }
+        }
+        AND = {
+            has_country_flag = lore_military_saved_arthas
+            NOT = { is_date = 618.1.1 }
+            NOT = { has_global_flag = lore_arthas_dead }
+        }
+        AND = {
+            has_country_flag = lore_military_saved_calia
+
+            NOT = { has_global_flag = lore_calia_dead }
+        }
+    }
+}
+
+lore_heir_eligible_llane = {
+    lore_succession_can_guide = yes
+    tag = STW
+    OR = {
+        has_ruler = Barathen
+        has_ruler_flag = lore_character_barathen
+    }
+    is_date = 526.1.1
+    NOT = {
+        is_date = 597.1.1
+    }
+    NOT = {
+        has_global_flag = lore_llane_introduced
+    }
+    NOT = {
+        has_global_flag = lore_llane_dead
+    }
+    NOT = {
+        has_global_flag = lore_llane_unavailable
+    }
+    NOT = {
+        has_country_flag = lore_heir_declined_llane
+    }
+}
+
+lore_heir_eligible_varian = {
+    lore_succession_can_guide = yes
+    tag = STW
+    OR = {
+        has_ruler = Llane
+        has_ruler_flag = lore_character_llane
+    }
+    is_date = 582.1.1
+    NOT = {
+        is_date = 637.1.1
+    }
+    NOT = {
+        has_global_flag = lore_varian_introduced
+    }
+    NOT = {
+        has_global_flag = lore_varian_dead
+    }
+    NOT = {
+        has_global_flag = lore_varian_unavailable
+    }
+    NOT = {
+        has_country_flag = lore_heir_declined_varian
+    }
+}
+
+lore_heir_eligible_anduin = {
+    lore_succession_can_guide = yes
+    tag = STW
+    OR = {
+        has_ruler = Varian
+        has_ruler_flag = lore_character_varian
+    }
+    is_date = 612.1.1
+    NOT = {
+        is_date = 690.1.1
+    }
+    NOT = {
+        has_global_flag = lore_anduin_introduced
+    }
+    NOT = {
+        has_global_flag = lore_anduin_dead
+    }
+    NOT = {
+        has_global_flag = lore_anduin_unavailable
+    }
+    NOT = {
+        has_country_flag = lore_heir_declined_anduin
+    }
+}
+
+lore_heir_eligible_genn = {
+    lore_succession_can_guide = yes
+    tag = A12
+    OR = {
+        has_ruler = Archibald
+        has_ruler_flag = lore_character_archibald
+    }
+    is_date = 558.5.8
+    NOT = {
+        is_date = 640.1.1
+    }
+    NOT = {
+        has_global_flag = lore_genn_introduced
+    }
+    NOT = {
+        has_global_flag = lore_genn_dead
+    }
+    NOT = {
+        has_global_flag = lore_genn_unavailable
+    }
+    NOT = {
+        has_country_flag = lore_heir_declined_genn
+    }
+}
+
+lore_heir_eligible_liam = {
+    lore_succession_can_guide = yes
+    tag = A12
+    OR = {
+        has_ruler = Genn
+        has_ruler_flag = lore_character_genn
+    }
+    is_date = 605.1.1
+    NOT = {
+        is_date = 660.1.1
+    }
+    NOT = {
+        has_global_flag = lore_liam_introduced
+    }
+    NOT = {
+        has_global_flag = lore_liam_dead
+    }
+    NOT = {
+        has_global_flag = lore_liam_unavailable
+    }
+    NOT = {
+        has_global_flag = lore_tess_introduced
+    }
+    NOT = {
+        has_country_flag = A12_liam_already_died
+    }
+    NOT = {
+        has_country_flag = A12_gilneas_heir_slain_by_forsaken
+    }
+    NOT = {
+        has_country_flag = lore_heir_declined_liam
+    }
+}
+
+lore_heir_eligible_tess = {
+    lore_succession_can_guide = yes
+    tag = A12
+    OR = {
+        has_ruler = Genn
+        has_ruler_flag = lore_character_genn
+        has_ruler = Liam
+        has_ruler_flag = lore_character_liam
+    }
+    is_date = 605.1.1
+    NOT = {
+        is_date = 680.1.1
+    }
+    NOT = {
+        has_global_flag = lore_tess_introduced
+    }
+    NOT = {
+        has_global_flag = lore_tess_dead
+    }
+    NOT = {
+        has_global_flag = lore_tess_unavailable
+    }
+    OR = {
+        has_global_flag = lore_liam_dead
+        has_global_flag = lore_liam_unavailable
+        has_country_flag = A12_liam_already_died
+        has_ruler = Liam
+        has_ruler_flag = lore_character_liam
+    }
+    NOT = {
+        has_country_flag = lore_heir_declined_tess
+    }
+}
+
+lore_heir_eligible_terenas_ii = {
+    lore_succession_can_guide = yes
+    tag = A08
+    OR = {
+        has_ruler = "Terenas I"
+        has_ruler_flag = lore_character_terenas_i
+    }
+    is_date = 540.1.1
+    NOT = {
+        is_date = 620.1.1
+    }
+    NOT = {
+        has_global_flag = lore_terenas_ii_introduced
+    }
+    NOT = {
+        has_global_flag = lore_terenas_ii_dead
+    }
+    NOT = {
+        has_global_flag = lore_terenas_ii_unavailable
+    }
+    NOT = {
+        has_country_flag = lore_heir_declined_terenas_ii
+    }
+}
+
+lore_heir_eligible_arthas = {
+    lore_succession_can_guide = yes
+    tag = A08
+    OR = {
+        has_ruler = "Terenas II"
+        has_ruler_flag = lore_character_terenas_ii
+    }
+    is_date = 588.1.1
+    NOT = {
+        is_date = 645.1.1
+    }
+    NOT = {
+        has_global_flag = lore_arthas_introduced
+    }
+    NOT = {
+        has_global_flag = lore_arthas_dead
+    }
+    NOT = {
+        has_global_flag = lore_arthas_unavailable
+    }
+    NOT = {
+        has_global_flag = valgarde_spawned
+    }
+    NOT = {
+        has_global_flag = lich_king_is_arthas
+    }
+    NOT = {
+        has_country_flag = lore_heir_declined_arthas
+    }
+}
+
+lore_heir_eligible_calia = {
+    lore_succession_can_guide = yes
+    tag = A08
+    OR = {
+        has_ruler = "Terenas II"
+        has_ruler_flag = lore_character_terenas_ii
+        has_ruler = Arthas
+        has_ruler_flag = lore_character_arthas
+    }
+    is_date = 605.1.1
+    NOT = {
+        is_date = 655.1.1
+    }
+    NOT = {
+        has_global_flag = lore_calia_introduced
+    }
+    NOT = {
+        has_global_flag = lore_calia_dead
+    }
+    NOT = {
+        has_global_flag = lore_calia_unavailable
+    }
+    OR = {
+        has_global_flag = lore_arthas_dead
+        has_global_flag = lore_arthas_unavailable
+        has_ruler = Arthas
+        has_ruler_flag = lore_character_arthas
+    }
+    NOT = {
+        has_country_flag = lore_heir_declined_calia
+    }
+}

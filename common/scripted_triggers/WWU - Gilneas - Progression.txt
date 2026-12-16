@@ -1,0 +1,22 @@
+A12_gilneas_player_nearby = {
+    OR = {
+        any_country = {
+            ai = no
+            any_owned_province = {
+                OR = {
+                    region = region_gilneas
+                    region = region_silverpine_forest
+                    region = region_hillsbrad_foothills
+                    region = region_tirisfal_glades
+                    region = region_tol_barad
+                }
+            }
+        }
+        A12 = { any_neighbor_country = { ai = no } }
+    }
+}
+A12_gilneas_ai_help_allowed = {
+    tag = A12
+    ai = yes
+    A12_gilneas_player_nearby = no
+}

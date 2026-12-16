@@ -5,23 +5,23 @@ P74_nerubian_column_1 = {
     slot = 1
     generic = no
     ai = yes
- 
+
     potential = {
         tag = P74
         has_personal_tab_active = yes
     }
     has_country_shield = yes
- 
+
     # Encounter the Vrykuls
     P74_encounter_the_vrykuls = {
         icon = mission_nerub_vrykul
         position = 4
         required_missions = { P74_fighting_on_the_surface }
- 
+
         trigger = {
             calc_true_if = {
                 amount = 12
-                
+
                 all_owned_province = {
                     region = region_icecrown
                 }
@@ -35,40 +35,40 @@ P74_nerubian_column_1 = {
             region_icecrown = {
                 add_permanent_claim = ROOT
             }
-            
+
             custom_tooltip = P74_encounter_the_vrykuls_development_TT
-			
+
             hidden_effect = {
                 region_icecrown = {
                     limit = {
                         owned_by = ROOT
                     }
-                    
+
                     add_random_development = 1
                 }
-                
+
                 set_country_flag = cultural_dominantion_icecrown
             }
-            
+
             custom_tooltip = P74_encounter_the_vrykuls_cultural_domination_TT
-			
+
             hidden_effect = {
                 region_icecrown = {
                     limit = {
                         owned_by = ROOT
                     }
-                    add_permanent_province_modifier = { 
+                    add_permanent_province_modifier = {
                         name = nerubian_convert_culture
                         duration = -1
                     }
                 }
             }
         }
- 
+
         ai_weight   = { factor = 1 }
     }
 }
- 
+
 #--------------------------------------
 # Column 2
 #--------------------------------------
@@ -76,18 +76,18 @@ P74_nerubian_column_2 = {
     slot = 2
     generic = no
     ai = yes
- 
+
     potential = {
         tag = P74
         has_personal_tab_active = yes
     }
     has_country_shield = yes
- 
+
     P74_breach_the_surface = {
         icon = mission_nerub_nerubian_2
         position = 1
         required_missions = {  }
- 
+
         trigger = {
             army_size_percentage = 0.9
             manpower_percentage = 0.75
@@ -96,9 +96,9 @@ P74_nerubian_column_2 = {
                     value = 3
                     has_fort_building_trigger = yes
                 }
-            
+
         }
- 
+
         effect = {
             area_corprethar = {
                 add_permanent_claim = ROOT
@@ -120,15 +120,15 @@ P74_nerubian_column_2 = {
                 months = 300
             }
         }
- 
+
         ai_weight   = { factor = 1 }
     }
- 
+
     P74_fighting_on_the_surface = {
         icon = mission_nerub_nerubian_3
         position = 3
         required_missions = { P74_breach_the_surface }
- 
+
         trigger = {
             2357 = { country_or_non_sovereign_subject_holds = ROOT } # Sapphire Hive
             2361 = { country_or_non_sovereign_subject_holds = ROOT } # Battlescar Spire
@@ -141,13 +141,13 @@ P74_nerubian_column_2 = {
             }
             NOT = { country_or_non_sovereign_subject_holds = ROOT }
         }
- 
+
         effect = {
             add_country_modifier = {
                 name = nerubian_war_on_surface
                 duration = 9125
             }
-            
+
             area_naxxanar = {
                 add_permanent_claim = ROOT
             }
@@ -179,19 +179,19 @@ P74_nerubian_column_2 = {
                 add_permanent_claim = ROOT
             }
         }
- 
+
         ai_weight   = { factor = 1 }
     }
- 
+
     P74_encounter_the_dragons = {
         icon = mission_nerub_bluedragon
         position = 4
         required_missions = { P74_fighting_on_the_surface }
- 
+
         trigger = {
             calc_true_if = {
                 amount = 8
-                
+
                 all_owned_province = {
                     region = region_wintergrasp
                 }
@@ -205,57 +205,57 @@ P74_nerubian_column_2 = {
             region_wintergrasp = {
                 add_permanent_claim = ROOT
             }
-            
+
             custom_tooltip = P74_encounter_the_dragons_development_TT
-			
+
             hidden_effect = {
                 region_wintergrasp = {
                     limit = {
                         owned_by = ROOT
                     }
-                    
+
                     add_random_development = 1
                 }
-                
+
                 set_country_flag = cultural_dominantion_wintergrasp
             }
-            
+
             custom_tooltip = P74_encounter_the_dragons_cultural_domination_TT
-			
+
             hidden_effect = {
                 region_wintergrasp = {
                     limit = {
                         owned_by = ROOT
                     }
-                    add_permanent_province_modifier = { 
+                    add_permanent_province_modifier = {
                         name = nerubian_convert_culture
                         duration = -1
                     }
                 }
             }
         }
- 
+
         ai_weight   = { factor = 1 }
     }
- 
+
     P74_fall_of_wyrmrest_temple = {
         icon = mission_nerub_wyrmest
         position = 5
-        required_missions = { 
+        required_missions = {
             P74_encounter_the_vrykuls
             P74_encounter_the_dragons
             P74_encounter_the_tuskarrs
         }
- 
+
         trigger = {
             calc_true_if = {
                 amount = 12
-                
+
                 all_owned_province = {
                     region = region_dragonblight
                 }
             }
-            
+
             area_wyrmrest_temple = {
                 country_or_non_sovereign_subject_holds = ROOT
             }
@@ -268,55 +268,55 @@ P74_nerubian_column_2 = {
             region_dragonblight = {
                 add_permanent_claim = ROOT
             }
-        
+
 			custom_tooltip = P74_fall_of_wyrmrest_temple_development_TT
-			
+
             hidden_effect = {
                 region_dragonblight = {
                     limit = {
                         owned_by = ROOT
                     }
-                    
+
                     add_random_development = 1
                 }
-                
+
                 set_country_flag = cultural_dominantion_dragonblight
             }
-            
+
             custom_tooltip = P74_fall_of_wyrmrest_temple_cultural_domination_TT
-			
+
             hidden_effect = {
                 region_dragonblight = {
                     limit = {
                         owned_by = ROOT
                     }
-                    add_permanent_province_modifier = { 
+                    add_permanent_province_modifier = {
                         name = nerubian_convert_culture
                         duration = -1
                     }
                 }
             }
         }
- 
+
         ai_weight   = { factor = 1 }
     }
-	
+
     P74_the_nerubian_empire = {
         icon = mission_nerub_hadronox
         position = 6
-        required_missions = { 
+        required_missions = {
             P74_fall_of_wyrmrest_temple
             P74_throne_of_the_spider
         }
- 
+
         trigger = {
             grown_by_development = 800
 			NOT = { great_power_rank = 3 }
             adm_tech = 15
-            
+
             calc_true_if = {
                 amount = 120
-                
+
                 all_owned_province = {
                     superregion = northrend_superregion
                 }
@@ -326,43 +326,43 @@ P74_nerubian_column_2 = {
             superregion = northrend_superregion
             NOT = { owned_by = ROOT }
         }
-        
+
         effect = {
 			override_country_name = nerubian_empire
 			set_government_rank = 3
-            
+
             northrend_superregion = {
-                add_permanent_claim = ROOT 
+                add_permanent_claim = ROOT
             }
-            
+
 			custom_tooltip = P74_the_nerubian_empire_mercenary_company_TT
-            
+
             hidden_effect = {
                 set_country_flag = nerub_merc_1
             }
-            
+
             custom_tooltip = P74_the_nerubian_empire_development_TT
-			
+
             hidden_effect = {
                 northrend_superregion = {
                     limit = {
                         owned_by = ROOT
                     }
-                    
+
                     add_random_development = 1
                 }
-                
+
                 set_country_flag = cultural_dominantion_northrend
             }
-            
+
             custom_tooltip = P74_the_nerubian_empire_cultural_domination_TT
-			
+
             hidden_effect = {
                 northrend_superregion = {
                     limit = {
                         owned_by = ROOT
                     }
-                    add_permanent_province_modifier = { 
+                    add_permanent_province_modifier = {
                         name = nerubian_convert_culture
                         duration = -1
                     }
@@ -371,11 +371,11 @@ P74_nerubian_column_2 = {
             }
             custom_tooltip = P74_the_nerubian_empire_new_tunnels_TT
         }
- 
+
         ai_weight   = { factor = 1 }
-    }	
+    }
 }
- 
+
 #--------------------------------------
 # Column 3
 #--------------------------------------
@@ -383,22 +383,22 @@ P74_nerubian_column_3 = {
     slot = 3
     generic = no
     ai = yes
- 
+
     potential = {
         tag = P74
         has_personal_tab_active = yes
     }
     has_country_shield = yes
- 
+
     P74_repairing_the_tunnel_network = {
         icon = mission_nerub_nerubian_1
         position = 1
         required_missions = {  }
- 
+
         trigger = {
             region_azjol_nerub = {
                 type = all
-                
+
                 development = 5
                 country_or_non_sovereign_subject_holds = ROOT
             }
@@ -407,26 +407,26 @@ P74_nerubian_column_3 = {
             region = region_azjol_nerub
             NOT = { country_or_non_sovereign_subject_holds = ROOT }
         }
- 
+
         effect = {
             custom_tooltip = IMPROVE_TUNNEL_DECISION_UNLOCKED_TT
-            
+
             hidden_effect = {
                 set_country_flag = nerubian_open_upgrade_province
             }
         }
- 
+
         ai_weight   = { factor = 1 }
     }
- 
+
     P74_bolster_the_nests = {
         icon = mission_nerub_egg
         position = 3
         required_missions = { P74_the_endless_depths }
- 
+
         trigger = {
-            4789 = { 
-                country_or_non_sovereign_subject_holds = ROOT 
+            4789 = {
+                country_or_non_sovereign_subject_holds = ROOT
                 OR = {
                     has_province_modifier = nerubian_tunnel_6
                     has_province_modifier = nerubian_tunnel_7
@@ -440,32 +440,32 @@ P74_nerubian_column_3 = {
             province_id = 4789
             NOT = { country_or_non_sovereign_subject_holds = ROOT }
         }
- 
+
         effect = {
             4789 = {
                 add_permanent_province_modifier = {
                     name = nerubian_eggs
                     duration = -1
                 }
- 
+
                 add_base_tax = 1
                 add_base_production = 1
                 add_base_manpower = 1
             }
         }
- 
+
         ai_weight   = { factor = 1 }
     }
- 
+
     P74_encounter_the_tuskarrs = {
         icon = mission_nerub_tuskarr
         position = 4
         required_missions = { P74_fighting_on_the_surface }
- 
+
         trigger = {
             calc_true_if = {
                 amount = 10
-                
+
                 all_owned_province = {
                     region = region_borean_tundra
                 }
@@ -479,47 +479,47 @@ P74_nerubian_column_3 = {
             region_borean_tundra = {
                 add_permanent_claim = ROOT
             }
-        
+
 			custom_tooltip = P74_encounter_the_tuskarrs_development_TT
-			
+
             hidden_effect = {
                 region_borean_tundra = {
                     limit = {
                         owned_by = ROOT
                     }
-                    
+
                     add_random_development = 1
                 }
-                
+
                 set_country_flag = cultural_dominantion_borean_tundra
             }
-            
+
             custom_tooltip = P74_encounter_the_tuskarrs_cultural_domination_TT
-			
+
             hidden_effect = {
                 region_borean_tundra = {
                     limit = {
                         owned_by = ROOT
                     }
-                    add_permanent_province_modifier = { 
+                    add_permanent_province_modifier = {
                         name = nerubian_convert_culture
                         duration = -1
                     }
                 }
             }
         }
- 
+
         ai_weight   = { factor = 1 }
     }
- 
+
     P74_throne_of_the_spider = {
         icon = mission_nerub_anubarak
         position = 5
         required_missions = { P74_fortress_of_the_spider }
- 
+
         trigger = {
-            4788 = { 
-                country_or_non_sovereign_subject_holds = ROOT 
+            4788 = {
+                country_or_non_sovereign_subject_holds = ROOT
                 has_province_modifier = nerubian_tunnel_10
             }
         }
@@ -535,12 +535,12 @@ P74_nerubian_column_3 = {
             country_event = { id = wwu_azjol.9 }
             custom_tooltip = nerubian_event_1_TT
         }
- 
+
         ai_weight   = { factor = 1 }
     }
- 
+
 }
- 
+
 #--------------------------------------
 # Column 4
 #--------------------------------------
@@ -548,22 +548,22 @@ P74_nerubian_column_4 = {
     slot = 4
     generic = no
     ai = yes
- 
+
     potential = {
         tag = P74
         has_personal_tab_active = yes
     }
     has_country_shield = yes
- 
+
     P74_the_endless_depths = {
         icon = mission_nerub_azjol_1
         position = 2
         required_missions = { P74_repairing_the_tunnel_network }
- 
+
         trigger = {
             calc_true_if = {
                 amount = 3
-                
+
                 all_owned_province = {
                     OR = {
                     has_province_modifier = nerubian_tunnel_3
@@ -577,7 +577,7 @@ P74_nerubian_column_4 = {
                     }
                 }
             }
- 
+
             region_azjol_nerub = {
                 type = all
                 country_or_non_sovereign_subject_holds = ROOT
@@ -587,7 +587,7 @@ P74_nerubian_column_4 = {
             region = region_azjol_nerub
             NOT = { country_or_non_sovereign_subject_holds = ROOT }
         }
- 
+
         effect = {
             region_azjol_nerub = {
                 add_permanent_province_modifier = {
@@ -596,19 +596,19 @@ P74_nerubian_column_4 = {
                 }
             }
         }
- 
+
         ai_weight   = { factor = 1 }
     }
- 
+
     P74_temple_knowledge = {
         icon = mission_nerub_prophet_3
         position = 3
         required_missions = { P74_the_endless_depths }
- 
+
         trigger = {
             calc_true_if = {
                 amount = 5
-                
+
                 all_owned_province = {
                     OR = {
                         has_province_modifier = nerubian_tunnel_4
@@ -627,13 +627,13 @@ P74_nerubian_column_4 = {
             province_id = 4792
             NOT = { owned_by = ROOT }
         }
- 
+
         effect = {
             custom_tooltip = P74_temple_knowledge_mercenary_company_TT
             hidden_effect = {
                 set_country_flag = nerub_merc_2a
             }
- 
+
             if = {
                 limit = {
                     NOT = {
@@ -675,10 +675,10 @@ P74_nerubian_column_4 = {
                 }
             }
         }
- 
+
         ai_weight = { factor = 1 }
     }
- 
+
     P74_fortress_of_the_spider = {
         icon = mission_nerub_azjol_2
         position = 4
@@ -687,11 +687,11 @@ P74_nerubian_column_4 = {
             P74_temple_knowledge
             P74_the_royal_archives
         }
- 
+
         trigger = {
             calc_true_if = {
                 amount = 8
-                
+
                 all_owned_province = {
                     OR = {
                         has_province_modifier = nerubian_tunnel_5
@@ -703,7 +703,7 @@ P74_nerubian_column_4 = {
                     }
                 }
             }
- 
+
             region_azjol_nerub = {
                 type = all
                 country_or_non_sovereign_subject_holds = ROOT
@@ -713,7 +713,7 @@ P74_nerubian_column_4 = {
             region = region_azjol_nerub
             NOT = { country_or_non_sovereign_subject_holds = ROOT }
         }
- 
+
         effect = {
             region_azjol_nerub = {
                 add_permanent_province_modifier = {
@@ -722,11 +722,11 @@ P74_nerubian_column_4 = {
                 }
             }
         }
- 
+
         ai_weight   = { factor = 1 }
     }
 }
- 
+
 #--------------------------------------
 # Column 5
 #--------------------------------------
@@ -734,21 +734,21 @@ P74_nerubian_column_5 = {
     slot = 5
     generic = no
     ai = yes
- 
+
     potential = {
         tag = P74
         has_personal_tab_active = yes
     }
     has_country_shield = yes
- 
+
     P74_the_royal_archives = {
         icon = mission_nerub_prophet_1
         position = 3
         required_missions = { P74_the_endless_depths }
- 
+
 		trigger = {
-            4787 = { 
-                owned_by = ROOT 
+            4787 = {
+                owned_by = ROOT
                 OR = {
                     has_province_modifier = nerubian_tunnel_6
                     has_province_modifier = nerubian_tunnel_7
@@ -762,13 +762,13 @@ P74_nerubian_column_5 = {
             province_id = 4787
             NOT = { owned_by = ROOT }
         }
- 
+
         effect = {
             custom_tooltip = P74_the_royal_archives_mercenary_company_TT
             hidden_effect = {
                 set_country_flag = nerub_merc_2b
             }
- 
+
             if = {
                 limit = {
                     NOT = {
@@ -810,22 +810,22 @@ P74_nerubian_column_5 = {
                 }
             }
         }
- 
+
         ai_weight   = { factor = 1 }
     }
- 
+
     P74_power_of_nerubian_wisdom = {
         icon = mission_nerub_prophet_2
         position = 5
         required_missions = { P74_the_royal_archives }
- 
+
 		trigger = {
             adm_tech = 15
             dip_tech = 15
             mil_tech = 15
-            
-            4787 = { 
-                country_or_non_sovereign_subject_holds = ROOT 
+
+            4787 = {
+                country_or_non_sovereign_subject_holds = ROOT
                 has_province_modifier = nerubian_tunnel_10
             }
         }
@@ -837,7 +837,27 @@ P74_nerubian_column_5 = {
             country_event = { id = wwu_azjol.10 }
             custom_tooltip = nerubian_event_2_TT
         }
- 
+
         ai_weight   = { factor = 1 }
+    }
+
+    P74_an_embassy_to_azj_kahet = {
+        icon = mission_nerub_prophet_1
+        position = 2
+        required_missions = { P74_repairing_the_tunnel_network }
+        trigger = {
+            exists = AKT
+            NOT = { war_with = AKT }
+            NOT = { has_global_flag = wwu_kaheti_tunnels_sealed }
+            AKT = { has_opinion = { who = ROOT value = 100 } }
+            dip_power = 100
+        }
+        effect = {
+            add_dip_power = -100
+            add_prestige = 10
+            set_country_flag = wwu_kaheti_embassy
+            custom_tooltip = WWU_KAHETI_EMBASSY_TT
+        }
+        ai_weight = { factor = 10 }
     }
 }

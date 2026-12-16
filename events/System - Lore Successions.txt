@@ -1,0 +1,302 @@
+namespace = wwu_lore_successions
+
+country_event = {
+    id = wwu_lore_successions.1
+    title = wwu_lore_successions.1.title
+    desc = wwu_lore_successions.1.desc
+    picture = ROYAL_TOMB_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+    immediate = {
+        clr_country_flag = lore_family_update_pending
+        lore_succession_maintain = yes
+    }
+    option = { name = OK }
+}
+
+# Resolve the native succession before showing the report to the player.
+# The outcome was committed at the instant of the military death: turning
+# the setting off while the one-day callback is queued cannot strand a family.
+country_event = {
+    id = wwu_lore_successions.2
+    title = wwu_lore_successions.2.title
+    desc = wwu_lore_successions.2.desc
+    picture = ROYAL_TOMB_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_military_rescue_pending }
+    immediate = { lore_military_restore_family = yes }
+    option = {
+        name = wwu_lore_successions.2.a
+        ai_chance = { factor = 100 }
+    }
+}
+
+country_event = {
+    id = wwu_lore_successions.10
+    title = wwu_lore_successions.10.title
+    desc = wwu_lore_successions.10.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_heir_proposal_llane }
+    option = {
+        name = wwu_lore_successions.10.a
+        trigger = { lore_heir_eligible_llane = yes }
+        ai_chance = { factor = 100 }
+        if = {
+            limit = { lore_heir_eligible_llane = yes }
+            lore_heir_install_llane = yes
+        }
+        clr_country_flag = lore_heir_proposal_llane
+        clr_country_flag = lore_heir_proposal_pending
+    }
+    option = {
+        name = wwu_lore_successions.keep_succession
+        ai_chance = {
+            factor = 100
+            modifier = { factor = 0 lore_heir_eligible_llane = yes }
+        }
+        set_country_flag = lore_heir_declined_llane
+        clr_country_flag = lore_heir_proposal_llane
+        clr_country_flag = lore_heir_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_successions.11
+    title = wwu_lore_successions.11.title
+    desc = wwu_lore_successions.11.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_heir_proposal_varian }
+    option = {
+        name = wwu_lore_successions.11.a
+        trigger = { lore_heir_eligible_varian = yes }
+        ai_chance = { factor = 100 }
+        if = {
+            limit = { lore_heir_eligible_varian = yes }
+            lore_heir_install_varian = yes
+        }
+        clr_country_flag = lore_heir_proposal_varian
+        clr_country_flag = lore_heir_proposal_pending
+    }
+    option = {
+        name = wwu_lore_successions.keep_succession
+        ai_chance = {
+            factor = 100
+            modifier = { factor = 0 lore_heir_eligible_varian = yes }
+        }
+        set_country_flag = lore_heir_declined_varian
+        clr_country_flag = lore_heir_proposal_varian
+        clr_country_flag = lore_heir_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_successions.12
+    title = wwu_lore_successions.12.title
+    desc = wwu_lore_successions.12.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_heir_proposal_anduin }
+    option = {
+        name = wwu_lore_successions.12.a
+        trigger = { lore_heir_eligible_anduin = yes }
+        ai_chance = { factor = 100 }
+        if = {
+            limit = { lore_heir_eligible_anduin = yes }
+            lore_heir_install_anduin = yes
+        }
+        clr_country_flag = lore_heir_proposal_anduin
+        clr_country_flag = lore_heir_proposal_pending
+    }
+    option = {
+        name = wwu_lore_successions.keep_succession
+        ai_chance = {
+            factor = 100
+            modifier = { factor = 0 lore_heir_eligible_anduin = yes }
+        }
+        set_country_flag = lore_heir_declined_anduin
+        clr_country_flag = lore_heir_proposal_anduin
+        clr_country_flag = lore_heir_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_successions.13
+    title = wwu_lore_successions.13.title
+    desc = wwu_lore_successions.13.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_heir_proposal_genn }
+    option = {
+        name = wwu_lore_successions.13.a
+        trigger = { lore_heir_eligible_genn = yes }
+        ai_chance = { factor = 100 }
+        if = {
+            limit = { lore_heir_eligible_genn = yes }
+            lore_heir_install_genn = yes
+        }
+        clr_country_flag = lore_heir_proposal_genn
+        clr_country_flag = lore_heir_proposal_pending
+    }
+    option = {
+        name = wwu_lore_successions.keep_succession
+        ai_chance = {
+            factor = 100
+            modifier = { factor = 0 lore_heir_eligible_genn = yes }
+        }
+        set_country_flag = lore_heir_declined_genn
+        clr_country_flag = lore_heir_proposal_genn
+        clr_country_flag = lore_heir_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_successions.14
+    title = wwu_lore_successions.14.title
+    desc = wwu_lore_successions.14.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_heir_proposal_liam }
+    option = {
+        name = wwu_lore_successions.14.a
+        trigger = { lore_heir_eligible_liam = yes }
+        ai_chance = { factor = 100 }
+        if = {
+            limit = { lore_heir_eligible_liam = yes }
+            lore_heir_install_liam = yes
+        }
+        clr_country_flag = lore_heir_proposal_liam
+        clr_country_flag = lore_heir_proposal_pending
+    }
+    option = {
+        name = wwu_lore_successions.keep_succession
+        ai_chance = {
+            factor = 100
+            modifier = { factor = 0 lore_heir_eligible_liam = yes }
+        }
+        set_country_flag = lore_heir_declined_liam
+        clr_country_flag = lore_heir_proposal_liam
+        clr_country_flag = lore_heir_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_successions.15
+    title = wwu_lore_successions.15.title
+    desc = wwu_lore_successions.15.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_heir_proposal_tess }
+    option = {
+        name = wwu_lore_successions.15.a
+        trigger = { lore_heir_eligible_tess = yes }
+        ai_chance = { factor = 100 }
+        if = {
+            limit = { lore_heir_eligible_tess = yes }
+            lore_heir_install_tess = yes
+        }
+        clr_country_flag = lore_heir_proposal_tess
+        clr_country_flag = lore_heir_proposal_pending
+    }
+    option = {
+        name = wwu_lore_successions.keep_succession
+        ai_chance = {
+            factor = 100
+            modifier = { factor = 0 lore_heir_eligible_tess = yes }
+        }
+        set_country_flag = lore_heir_declined_tess
+        clr_country_flag = lore_heir_proposal_tess
+        clr_country_flag = lore_heir_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_successions.16
+    title = wwu_lore_successions.16.title
+    desc = wwu_lore_successions.16.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_heir_proposal_terenas_ii }
+    option = {
+        name = wwu_lore_successions.16.a
+        trigger = { lore_heir_eligible_terenas_ii = yes }
+        ai_chance = { factor = 100 }
+        if = {
+            limit = { lore_heir_eligible_terenas_ii = yes }
+            lore_heir_install_terenas_ii = yes
+        }
+        clr_country_flag = lore_heir_proposal_terenas_ii
+        clr_country_flag = lore_heir_proposal_pending
+    }
+    option = {
+        name = wwu_lore_successions.keep_succession
+        ai_chance = {
+            factor = 100
+            modifier = { factor = 0 lore_heir_eligible_terenas_ii = yes }
+        }
+        set_country_flag = lore_heir_declined_terenas_ii
+        clr_country_flag = lore_heir_proposal_terenas_ii
+        clr_country_flag = lore_heir_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_successions.17
+    title = wwu_lore_successions.17.title
+    desc = wwu_lore_successions.17.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_heir_proposal_arthas }
+    option = {
+        name = wwu_lore_successions.17.a
+        trigger = { lore_heir_eligible_arthas = yes }
+        ai_chance = { factor = 100 }
+        if = {
+            limit = { lore_heir_eligible_arthas = yes }
+            lore_heir_install_arthas = yes
+        }
+        clr_country_flag = lore_heir_proposal_arthas
+        clr_country_flag = lore_heir_proposal_pending
+    }
+    option = {
+        name = wwu_lore_successions.keep_succession
+        ai_chance = {
+            factor = 100
+            modifier = { factor = 0 lore_heir_eligible_arthas = yes }
+        }
+        set_country_flag = lore_heir_declined_arthas
+        clr_country_flag = lore_heir_proposal_arthas
+        clr_country_flag = lore_heir_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_successions.18
+    title = wwu_lore_successions.18.title
+    desc = wwu_lore_successions.18.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_heir_proposal_calia }
+    option = {
+        name = wwu_lore_successions.18.a
+        trigger = { lore_heir_eligible_calia = yes }
+        ai_chance = { factor = 100 }
+        if = {
+            limit = { lore_heir_eligible_calia = yes }
+            lore_heir_install_calia = yes
+        }
+        clr_country_flag = lore_heir_proposal_calia
+        clr_country_flag = lore_heir_proposal_pending
+    }
+    option = {
+        name = wwu_lore_successions.keep_succession
+        ai_chance = {
+            factor = 100
+            modifier = { factor = 0 lore_heir_eligible_calia = yes }
+        }
+        set_country_flag = lore_heir_declined_calia
+        clr_country_flag = lore_heir_proposal_calia
+        clr_country_flag = lore_heir_proposal_pending
+    }
+}

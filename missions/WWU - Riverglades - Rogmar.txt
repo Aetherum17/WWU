@@ -47,7 +47,7 @@ RGM_riverglades_column_3 = {
         position = 3
         required_missions = { RGM_rg_bolderok RGM_rg_forges }
         trigger = {
-            num_of_owned_provinces = 3
+            num_of_cities = 3
             6458 = { owned_by = ROOT }
         }
         effect = {

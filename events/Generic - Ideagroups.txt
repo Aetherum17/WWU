@@ -2127,6 +2127,8 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+
 		is_espionage_ideagroup = yes
 		government = monarchy
 		is_lesser_in_union = no
@@ -2150,13 +2152,13 @@ country_event = {
 	}
 	option = {
 		name = ideagroups.506.b
-		define_heir = {
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } define_heir = {
 			dynasty = ROOT
 			claim = 10
 			adm = 3
 			dip = 3
 			mil = 3
-		}
+		} }
 	}
 }
 

@@ -1,29 +1,78 @@
 #--------------------------------------
 # Changelog - Cryo
 #--------------------------------------
-# Country :
 
-# Scourge :
+UNIT MODELS:
+- Reworked racial and faction unit models, animations, weapons and mounts.
+- Added distinct infantry, cavalry and artillery models for many factions.
+- Updated mercenary company models and unit appearances after racial changes.
+- Separated Kalimdor and Maruuk centaur models, technology and units.
+- Added a separate culture for the Hallowfall Arathi.
 
-# Great Project :
+RIVERGLADES:
+- Added the Riverglades from WoW Forever, with provinces, rivers, lakes,
+  forests, mountain ranges and passes based on the region's topography.
+- Added Farholde, Rog'mar, Bolder'ok, Powderfuse, Krol'dok, Eastsea Pirates,
+  Cinderscale, Mudfin and Eastwind, with flags and country histories.
+- Added regional missions, events, settlement histories and trade integration.
+- Added Farholde's model, settlements, mines and the Krol'dok entrance.
+- Revised the Badlands and Redridge connections and removed Ashen Shore.
 
-# Updated Portrait :
+GILNEAS:
+- Added a mission tree covering isolation, the worgen curse, the civil war,
+  the Alliance and Gilnean communities abroad.
+- Added events for Ur, Arugal, Krennan's antidote and the Ritual of Taldoren.
+- Added the Northgate Rebellion, Darius Crowley's capture and the choice
+  to recruit or execute him, with consequences for the rebellion.
+- Added Godfrey's revolt when the ruler becomes worgen, ruler exile and
+  restoration, and the later Forsaken and Shadowfang events.
+- Added assassination decisions against Ashbury and Walden and updated
+  the Lords of the East missions.
+- Added overseas community negotiations, old-faith flavor and a possible
+  heir death during war against the Forsaken.
+- Renamed Shadowfang Keep to Silverlaine Keep before Arugal's fall.
+- Added Greymane Manor and Shadowfang map models and conditional landmark display.
+- Added Great Project rewards, AI helpers and alternative DLC requirements.
+- Added postwar reconstruction, permanent Tal'doren rewards and a stronger final reward.
+- Added dated AI mission alternatives with basic development and military requirements;
+  helpers and shortcuts are disabled when a player is nearby.
 
-# New Content # Not included
- # Small Mission tree for :
- - Bloodfang
- - Shadowfang
- - Hillsbrad
+WORGEN:
+- Reworked outbreaks and Shadowfang's release, including undead Silverpine cases.
+- Added contagion events, investigations, treatments and organized hunts.
+- Added two-year target cooldowns and six-month source cooldowns for contagion.
+- Added ruler, heir and consort infection and penalties for uncontrolled rulers.
+- Added a toggleable infectious policy with devastation and diplomatic penalties;
+  stable worgen countries do not spread the curse.
+- Added curse music and corrected worgen units and rebel flags.
 
+LORE SUCCESSIONS:
+- Added historical successions for 141 major countries across Azeroth and Draenor.
+- Enabled by default, with a toggle in the starting configuration menu.
+- Players may accept historical candidates or keep their current successor;
+  AI countries choose the historical candidate.
+- Added non-stacking rewards and protection against premature deaths, including
+  battle survival, while preserving scripted deaths and character departures.
+- Adjusted existing succession and story events to work with the system.
+- Fixed a succession script crash and reduced its loading overhead.
 
-#----------------------------------------------------------------------------
-# TODO
-#----------------------------------------------------------------------------
--Silverpine (Tag: @X03): Currently unused but planned as a new formable for Bloodfang or other Worgen factions.
--Mission tree for :
-	- Bloodfang
-	- New Lordaeron
-	- Darnassus
-	- Alliance Faction
-	- Horde Faction 
-- Scourge and Scarlet nation will no longer get Eternal Damnation problem until the next major update
+WAR OF THE SPIDER:
+- Added an appeal to Azj-Kahet when Azjol-Nerub reaches -60 warscore.
+- Added linked Deep Tunnel Great Projects in Northrend and Khaz Algar,
+  sealed if the Kaheti refuse assistance.
+- Added an embassy mission to improve the chances of Kaheti intervention.
+- Kept Nerubian siege occupations from being annexed during the War of the Spider.
+- Moved tunnel control to Azj-Kahet and prevented mutual AI rivalries.
+
+AI AND FIXES:
+- Added opening-war support for AI Stormwind and Ironforge, and a helper
+  for Lordaeron's eastern seigneuries and existing missions.
+- These helpers are disabled if a player owns land in the relevant part
+  of the Eastern Kingdoms: north for Lordaeron, south for Stormwind and Ironforge.
+- Fixed Stormwind's mission-tree transition after the Gnoll War and its
+  manpower recovery reward.
+- Removed obsolete area references from Stormwind, Kul Tiras and Zem'lan content.
+- Corrected invalid Riverglades mission conditions and a missing gnoll reward reference.
+- Corrected Darkshire's capital and revised Defias diplomacy.
+- Added crossings between 618-784 and 3170-3328; removed Ru'theran Path.
+- Added Manor Mistmantle as a Great Project and thirteen music tracks.

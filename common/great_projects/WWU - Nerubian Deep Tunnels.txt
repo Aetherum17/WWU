@@ -1,0 +1,42 @@
+nerubian_deep_tunnels = {
+    type = canal
+    start = 6160
+    date = 500.1.1
+    can_be_moved = no
+    move_days_per_unit_distance = 10
+    build_cost = 1000
+    time = { months = 24 }
+    starting_tier = 1
+    build_trigger = { always = no }
+    on_built = {
+        if = { limit = { NOT = { has_global_flag = wwu_kaheti_tunnels_sealed } } add_canal = nerubian_deep_tunnels }
+    }
+    on_destroyed = { remove_canal = nerubian_deep_tunnels }
+    can_use_modifiers_trigger = { always = yes }
+    can_upgrade_trigger = { always = no }
+    keep_trigger = { NOT = { has_global_flag = wwu_kaheti_tunnels_sealed } }
+    tier_0 = { upgrade_time = { months = 24 } cost_to_upgrade = { factor = 1000 } province_modifiers = {} }
+    tier_1 = { upgrade_time = { months = 24 } cost_to_upgrade = { factor = 1000 } province_modifiers = {} }
+    tier_2 = { upgrade_time = { months = 24 } cost_to_upgrade = { factor = 1000 } province_modifiers = {} }
+    tier_3 = { upgrade_time = { months = 24 } cost_to_upgrade = { factor = 1000 } province_modifiers = {} }
+}
+
+# The northern entrance marks the same passage; the Kaheti end controls it.
+nerubian_deep_tunnels_northrend = {
+    type = monument
+    start = 4788
+    date = 500.1.1
+    can_be_moved = no
+    move_days_per_unit_distance = 10
+    build_cost = 1000
+    time = { months = 24 }
+    starting_tier = 1
+    build_trigger = { always = no }
+    can_use_modifiers_trigger = { always = yes }
+    can_upgrade_trigger = { always = no }
+    keep_trigger = { NOT = { has_global_flag = wwu_kaheti_tunnels_sealed } }
+    tier_0 = { upgrade_time = { months = 24 } cost_to_upgrade = { factor = 1000 } province_modifiers = {} }
+    tier_1 = { upgrade_time = { months = 24 } cost_to_upgrade = { factor = 1000 } province_modifiers = {} }
+    tier_2 = { upgrade_time = { months = 24 } cost_to_upgrade = { factor = 1000 } province_modifiers = {} }
+    tier_3 = { upgrade_time = { months = 24 } cost_to_upgrade = { factor = 1000 } province_modifiers = {} }
+}

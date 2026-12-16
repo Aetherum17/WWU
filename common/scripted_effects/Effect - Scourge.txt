@@ -189,7 +189,7 @@ destroy_helm_of_domination = {
     
     hidden_effect = {
         P11 = {
-            kill_ruler = yes
+            lore_succession_scripted_ruler_death = yes
             
         }
         every_country = {

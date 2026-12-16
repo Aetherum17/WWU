@@ -128,7 +128,7 @@ country_event = {
 		
 		override_country_name = AZSHARAN_REMNANTS
         
-        kill_ruler = yes
+        lore_succession_scripted_ruler_death = yes
         
         hidden_effect = {
             every_owned_province = {

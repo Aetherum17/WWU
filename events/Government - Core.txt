@@ -10,6 +10,12 @@ country_event = {
 	is_triggered_only = yes
 
 	trigger = {
+        NOT = { has_country_flag = lore_family_scripted_absence }
+        NOT = { has_country_flag = lore_family_update_in_progress }
+
+        NOT = { has_country_flag = lore_military_rescue_pending }
+        NOT = { has_country_flag = lore_military_restoring }
+
 		government = republic
         NOT = { has_states_general_mechanic = yes }
 		#NOT = { has_government_attribute = lottery_election }
@@ -24,12 +30,12 @@ country_event = {
             set_country_flag = skip_next_succession_event
         }
         
-		define_ruler = {
+		if = { limit = { NOT = { lore_key_protects_ruler = yes } NOT = { has_country_flag = lore_family_scripted_absence } } define_ruler = {
 			adm = 4
 			dip = 1
 			mil = 1
 			hide_skills = yes
-		}
+		} }
 		
         add_republican_tradition = 5
         
@@ -55,12 +61,12 @@ country_event = {
             set_country_flag = skip_next_succession_event
         }
         
-		define_ruler = {
+		if = { limit = { NOT = { lore_key_protects_ruler = yes } NOT = { has_country_flag = lore_family_scripted_absence } } define_ruler = {
 			adm = 1
 			dip = 4
 			mil = 1
 			hide_skills = yes
-		}
+		} }
 
         add_republican_tradition = 5
         
@@ -86,12 +92,12 @@ country_event = {
             set_country_flag = skip_next_succession_event
         }
         
-		define_ruler = {
+		if = { limit = { NOT = { lore_key_protects_ruler = yes } NOT = { has_country_flag = lore_family_scripted_absence } } define_ruler = {
 			adm = 1
 			dip = 1
 			mil = 4
 			hide_skills = yes
-		}
+		} }
 		
         add_republican_tradition = 5
         
@@ -122,7 +128,7 @@ country_event = {
             set_country_flag = skip_next_succession_event
         }
         
-        define_ruler = {
+        if = { limit = { NOT = { lore_key_protects_ruler = yes } NOT = { has_country_flag = lore_family_scripted_absence } } define_ruler = {
             mil = -2
             adm = -2
             dip = -2
@@ -130,7 +136,7 @@ country_event = {
             max_age = 50
             name = "lastname"
             random_gender = yes # Allows random gender for republics
-        }
+        } }
 	}
     
     after = {
@@ -162,6 +168,13 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
+        NOT = { has_country_flag = lore_family_scripted_absence }
+        NOT = { has_country_flag = lore_family_update_in_progress }
+
+        NOT = { has_country_flag = lore_military_rescue_pending }
+        NOT = { has_country_flag = lore_military_restoring }
+        NOT = { lore_key_protects_ruler = yes }
+
 		government = republic
         NOT = { has_states_general_mechanic = yes }
 		#NOT = { has_government_attribute = lottery_election }
@@ -177,12 +190,12 @@ country_event = {
             set_country_flag = skip_next_succession_event
         }
         
-		define_ruler = {
+		if = { limit = { NOT = { lore_key_protects_ruler = yes } NOT = { has_country_flag = lore_family_scripted_absence } } define_ruler = {
 			adm = 4
 			dip = 1
 			mil = 1
 			hide_skills = yes
-		}
+		} }
         
         add_republican_tradition = 5
         
@@ -203,12 +216,12 @@ country_event = {
             set_country_flag = skip_next_succession_event
         }
         
-		define_ruler = {
+		if = { limit = { NOT = { lore_key_protects_ruler = yes } NOT = { has_country_flag = lore_family_scripted_absence } } define_ruler = {
 			adm = 1
 			dip = 4
 			mil = 1
 			hide_skills = yes
-		}
+		} }
 
         add_republican_tradition = 5
         
@@ -229,12 +242,12 @@ country_event = {
             set_country_flag = skip_next_succession_event
         }
         
-		define_ruler = {
+		if = { limit = { NOT = { lore_key_protects_ruler = yes } NOT = { has_country_flag = lore_family_scripted_absence } } define_ruler = {
 			adm = 1
 			dip = 1
 			mil = 4
 			hide_skills = yes
-		}
+		} }
         
         add_republican_tradition = 5
         
@@ -315,7 +328,7 @@ country_event = {
             set_country_flag = skip_next_succession_event
         }
         
-        define_ruler = {
+        if = { limit = { NOT = { lore_key_protects_ruler = yes } NOT = { has_country_flag = lore_family_scripted_absence } } define_ruler = {
             mil = -2
             adm = -2
             dip = -2
@@ -323,7 +336,7 @@ country_event = {
             max_age = 50
             name = "lastname"
             random_gender = yes # Allows random gender for republics
-        }
+        } }
         
         if = {
             limit = {
@@ -508,6 +521,12 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
+        NOT = { has_country_flag = lore_family_scripted_absence }
+        NOT = { has_country_flag = lore_family_update_in_progress }
+
+        NOT = { has_country_flag = lore_military_rescue_pending }
+        NOT = { has_country_flag = lore_military_restoring }
+
 		#has_government_attribute = lottery_election This attribute is not set anywhere in gov reforms folder
 		has_reform = trade_coalition_reform # Replace with a more suitable reform or add lottery_election gov attribute
 	}
@@ -558,7 +577,7 @@ country_event = {
             set_country_flag = skip_next_succession_event
         }
         
-		set_ruler = lottery_candidate_a_@ROOT
+		if = { limit = { NOT = { lore_key_protects_ruler = yes } NOT = { has_country_flag = lore_family_scripted_absence } } set_ruler = lottery_candidate_a_@ROOT }
 		add_republican_tradition = -25
 		custom_tooltip = lottery_candidate_bonus_one
 	}
@@ -573,7 +592,7 @@ country_event = {
             set_country_flag = skip_next_succession_event
         }
         
-		set_ruler = lottery_candidate_b_@ROOT
+		if = { limit = { NOT = { lore_key_protects_ruler = yes } NOT = { has_country_flag = lore_family_scripted_absence } } set_ruler = lottery_candidate_b_@ROOT }
 		add_republican_tradition = -25
 		custom_tooltip = lottery_candidate_bonus_one
 	}
@@ -588,7 +607,7 @@ country_event = {
             set_country_flag = skip_next_succession_event
         }
         
-		set_ruler = lottery_candidate_c_@ROOT
+		if = { limit = { NOT = { lore_key_protects_ruler = yes } NOT = { has_country_flag = lore_family_scripted_absence } } set_ruler = lottery_candidate_c_@ROOT }
 		add_republican_tradition = -25
 		custom_tooltip = lottery_candidate_bonus_one
 	}
@@ -605,13 +624,13 @@ country_event = {
         
 		random_list = {
 			33 = { 
-				set_ruler = lottery_candidate_a_@ROOT 
+				if = { limit = { NOT = { lore_key_protects_ruler = yes } NOT = { has_country_flag = lore_family_scripted_absence } } set_ruler = lottery_candidate_a_@ROOT }
 			}
 			33 = { 
-				set_ruler = lottery_candidate_b_@ROOT 
+				if = { limit = { NOT = { lore_key_protects_ruler = yes } NOT = { has_country_flag = lore_family_scripted_absence } } set_ruler = lottery_candidate_b_@ROOT }
 			}
 			33 = { 
-				set_ruler = lottery_candidate_c_@ROOT 
+				if = { limit = { NOT = { lore_key_protects_ruler = yes } NOT = { has_country_flag = lore_family_scripted_absence } } set_ruler = lottery_candidate_c_@ROOT }
 			}
 		}
 		custom_tooltip = lottery_candidate_bonus_plural
@@ -630,7 +649,7 @@ country_event = {
             set_country_flag = skip_next_succession_event
         }
         
-		define_ruler = {
+		if = { limit = { NOT = { lore_key_protects_ruler = yes } NOT = { has_country_flag = lore_family_scripted_absence } } define_ruler = {
             min_age = 30
             max_age = 50
             mil = -1
@@ -638,7 +657,7 @@ country_event = {
             dip = -1
             name = "lastname"
             random_gender = yes
-        }
+        } }
 	}
     
     after = {
@@ -934,6 +953,12 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
+        NOT = { has_country_flag = lore_family_scripted_absence }
+        NOT = { has_country_flag = lore_family_update_in_progress }
+
+        NOT = { has_country_flag = lore_military_rescue_pending }
+        NOT = { has_country_flag = lore_military_restoring }
+
 		has_government_attribute = enables_heir_apparent_event
 	}
 
@@ -967,6 +992,12 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
+        NOT = { has_country_flag = lore_family_scripted_absence }
+        NOT = { has_country_flag = lore_family_update_in_progress }
+
+        NOT = { has_country_flag = lore_military_rescue_pending }
+        NOT = { has_country_flag = lore_military_restoring }
+
 		has_government_attribute = enables_gavelkind_succession_event
 	}
 
@@ -1014,6 +1045,12 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
+        NOT = { has_country_flag = lore_family_scripted_absence }
+        NOT = { has_country_flag = lore_family_update_in_progress }
+
+        NOT = { has_country_flag = lore_military_rescue_pending }
+        NOT = { has_country_flag = lore_military_restoring }
+
 		has_government_attribute = enables_puppet_event
 	}
 

@@ -12,46 +12,46 @@ country_event = {
 
     major = yes
     is_triggered_only = yes
-    
+
 	trigger = {
         NOT = { has_global_flag = nerzhul_arrived }
-        
+
         ai = no
-        
+
         current_age = age_frozen_throne
 	}
-	
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	immediate = {
 		hidden_effect = { set_global_flag = nerzhul_arrived }
     }
-	
+
 	option = {
 		name = wwu_scourge.1.option.a
-		
+
         custom_tooltip = SCOURGE_APPEARS_TT
-        
+
         hidden_effect = {
             # Icecrown Citadel
             1268 = {
                 cede_province = P11
                 add_core = P11
-                
+
                 add_base_tax = 8
                 add_base_production = 8
                 add_base_manpower = 8
-                
+
                 add_building = wow_fort_5
-                
+
                 change_religion = cult_of_the_damned
                 change_culture = culture_scourge
                 change_trade_goods = resource_rare_ores
-    
+
                 add_province_triggered_modifier = seat_of_the_lich_king
-                
+
                 spawn_infantry = {
                     AMOUNT = 22
                     TAG = P11
@@ -65,7 +65,7 @@ country_event = {
                     TAG = P11
                 }
             }
-            
+
             area_icecrown_interior = {
                 cede_province = P11
                 add_core = P11
@@ -73,7 +73,7 @@ country_event = {
                 change_culture = culture_scourge
                 change_trade_goods = resource_rare_ores
             }
-            
+
             # Frozen Passage
             3223 = {
                 cede_province = P11
@@ -81,7 +81,7 @@ country_event = {
                 change_religion = cult_of_the_damned
                 change_culture = culture_scourge
             }
-            
+
             # Corp'rethar
             1267 = {
                 cede_province = P11
@@ -100,46 +100,79 @@ country_event = {
                 hidden_effect = {
                     set_country_flag = skip_next_succession_event
                 }
-                
-                define_ruler = {
-                    name = "Ner'zhul"
-                    dynasty = "Shadowmoon" 	
-                    adm = 6
-                    dip = 6	
-                    mil = 6	
-                    age = 80
-                    claim = 100
+
+                if = {
+            limit = { has_global_flag = enabled_lore_successions }
+            clr_global_flag = lore_d_nerzhul_dead
+            clr_global_flag = lore_d_nerzhul_unavailable
+        }
+                if = {
+                    limit = { NOT = { has_global_flag = enabled_lore_successions } }
+                    define_ruler = {
+                        name = "Ner'zhul"
+                        dynasty = "Shadowmoon"
+                        adm = 6
+                        dip = 6
+                        mil = 6
+                        age = 80
+                        claim = 100
+                    }
+                    set_ruler_flag = is_immortal
+                    set_ruler_flag = warlock_personality
+                    set_ruler_flag = ruler_portrait_nerzhul
+
+                    setup_spellcaster_history = {
+                        APTITUDE = 4
+                        FINESSE = 4
+                        CONCENTRATION = 5
+                        MANA = 5
+                        necromancy = yes
+                    }
                 }
-                set_ruler_flag = is_immortal
-                set_ruler_flag = warlock_personality
-                set_ruler_flag = ruler_portrait_nerzhul
-    
-                setup_spellcaster_history = {
-                    APTITUDE = 4
-                    FINESSE = 4
-                    CONCENTRATION = 5
-                    MANA = 5
-                    necromancy = yes
+                else_if = {
+                    limit = { lore_azeroth_can_seat_p11_d_nerzhul = yes }
+                    lore_azeroth_seat_p11_d_nerzhul = yes
+
+                    set_ruler_flag = is_immortal
+                    set_ruler_flag = warlock_personality
+                    set_ruler_flag = ruler_portrait_nerzhul
+
+                    setup_spellcaster_history = {
+                        APTITUDE = 4
+                        FINESSE = 4
+                        CONCENTRATION = 5
+                        MANA = 5
+                        necromancy = yes
+                    }
                 }
-                
+                else_if = {
+                    limit = { has_global_flag = enabled_lore_successions lore_key_ruler_d_nerzhul = yes }
+                    set_country_flag = lore_family_scripted_absence
+                    set_country_flag = skip_next_succession_event
+                    define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                    clr_country_flag = skip_next_succession_event
+                    clr_country_flag = lore_family_scripted_absence
+                }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
+
                 set_capital = 1268
-                
+
                 add_adm_power = 800
                 add_dip_power = 800
                 add_mil_power = 800
                 add_treasury = 5000
                 add_manpower = 100
-                
+
                 add_country_modifier = {
                     name = helm_of_domination
                     duration = -1
                 }
-                
+
                 add_country_modifier = {
                     name = nathrezim_jailors
                     duration = -1
                 }
-            
+
                 add_country_modifier = {
                     name = nerzhuls_fervor
                     duration = 10950
@@ -151,12 +184,12 @@ country_event = {
                         duration = 9125
                     }
                 }
-                
+
                 add_nation_boost_3 = yes
             }
         }
 	}
-    
+
     after = {
         hidden_effect = {
             set_global_flag = scourge_has_spawned
@@ -172,24 +205,24 @@ country_event = {
 	picture = UNDEAD_ASSAULT_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_scourge.2.option.a
-		
+
         hidden_effect = {
             set_country_flag = scourge_invasion
         }
-        
+
         # Help the AI with the Kil'Jaeden's Invasion Plan mission
         if = {
             limit = {
                 ai = yes
             }
-            
+
             country_event = { id = wwu_scourge.200 days = 90 }
         }
 	}
@@ -204,18 +237,18 @@ country_event = {
 #	picture = CULT_APOTHECARY_eventPicture
 #
 #    is_triggered_only = yes
-#    
-#	mean_time_to_happen = { 
+#
+#	mean_time_to_happen = {
 #        days = 1
 #    }
-#    
+#
 #	option = {
 #		name = wwu_scourge.3.option.a
-#		
+#
 #        change_adm = 2
 #        change_dip = 2
 #        change_mil = 2
-#        
+#
 #        add_stability = 1
 #	}
 #}
@@ -228,22 +261,22 @@ province_event = {
 	picture = ICECROWN_CITADEL_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_scourge.13.option.a
-		
+
         center_of_trade = 1
-        
+
         add_base_production = 5
         add_base_manpower = 5
-        
+
         add_building = wow_fort_2
-        
-        add_permanent_province_modifier = { 
+
+        add_permanent_province_modifier = {
             name = icecrown_province
             duration = -1
         }
@@ -258,20 +291,20 @@ province_event = {
 	picture = ICECROWN_CITADEL_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_scourge.15.option.a
-		
+
         add_base_manpower = 3
-        
+
         add_or_improve_arsenal = yes
         add_or_improve_barracks = yes
-        
-        add_permanent_province_modifier = { 
+
+        add_permanent_province_modifier = {
             name = scourge_fortification_province
             duration = -1
         }
@@ -286,24 +319,24 @@ province_event = {
 	picture = ICECROWN_CITADEL_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_scourge.16.option.a
-		
+
         add_base_tax = 2
         add_base_production = 2
         add_base_manpower = 2
-        
+
         add_or_improve_arsenal = yes
         add_or_improve_barracks = yes
         add_or_improve_temple = yes
-        
+
         change_trade_goods = resource_ground_mounts
-        
+
         change_culture = culture_death_knight
         change_religion = cult_of_the_damned
 	}
@@ -317,23 +350,23 @@ province_event = {
 	picture = ICECROWN_CITADEL_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_scourge.17.option.a
-		
+
         add_or_improve_arsenal = yes
         add_or_improve_barracks = yes
-        
+
         change_culture = culture_scourge
         change_religion = cult_of_the_damned
-        
-        add_permanent_province_modifier = { 
+
+        add_permanent_province_modifier = {
             name = scourge_fortification_province
-            duration = -1 
+            duration = -1
         }
 	}
 }
@@ -346,19 +379,19 @@ province_event = {
 	picture = ICECROWN_CITADEL_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_scourge.18.option.a
-		
+
         add_base_production = 8
-        
+
         add_building = wow_manufactory
         add_or_improve_mine = yes
-        
+
         change_trade_goods = resource_beasts_of_burden
         change_culture = culture_scourge
 	}
@@ -372,22 +405,22 @@ province_event = {
 	picture = ICECROWN_CITADEL_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_scourge.19.option.a
-		
+
         add_base_manpower = 4
         add_or_improve_arsenal = yes
         add_or_improve_barracks = yes
         change_culture = culture_scourge
         change_religion = cult_of_the_damned
         change_trade_goods = resource_rare_ores
-        
-        add_permanent_province_modifier = { 
+
+        add_permanent_province_modifier = {
             name = scourge_fortification_province
             duration = -1
         }
@@ -402,28 +435,28 @@ province_event = {
 	picture = LICH_KING_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_scourge.20.option.a
-		
+
         add_base_tax = 1
         add_base_production = 1
         add_base_manpower = 4
-        
+
         add_or_improve_fort = yes
         add_or_improve_arsenal = yes
         add_or_improve_barracks = yes
-        
+
         change_culture = culture_scourge
         change_religion = cult_of_the_damned
-        
+
         change_trade_goods = resource_rare_ores
-        
-        add_permanent_province_modifier = { 
+
+        add_permanent_province_modifier = {
             name = scourge_fortification_province
             duration = -1
         }
@@ -438,14 +471,14 @@ country_event = {
 	picture = ANCIENT_MAGE_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_scourge.30.option.a
-		
+
         add_adm_power = 250
         add_church_power = 100
         add_prestige = 25
@@ -460,14 +493,14 @@ country_event = {
 	picture = ANCIENT_MAGE_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_scourge.31.option.a
-		
+
         add_stability = -1
 	}
 }
@@ -481,14 +514,14 @@ country_event = {
 
     is_triggered_only = yes
     major = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_scourge.32.option.a
-		
+
         # Scholomance
         6356 = {
             cede_province = P12 # Cult of the Damned
@@ -499,7 +532,7 @@ country_event = {
             add_or_improve_barracks = yes
             add_or_improve_farm = yes
             add_or_improve_fort = yes
-        
+
             change_trade_goods = resource_fel
             add_base_tax = 4
             add_base_production = 4
@@ -512,12 +545,12 @@ country_event = {
             change_religion = cult_of_the_damned
             change_culture = culture_cultist
         }
-        
+
         # AI Boost: only apply if player is not in north EK
         if = {
             limit = {
                 NOT = {
-                    any_country = { 
+                    any_country = {
                         ai = no
                         any_owned_province = {
                             is_north_eastern_kingdoms = yes
@@ -525,15 +558,15 @@ country_event = {
                     }
                 }
             }
-            
+
             region_western_plaguelands = {
                 cede_province = P12
                 add_core = P12
-                change_religion = cult_of_the_damned  
+                change_religion = cult_of_the_damned
             }
         }
 	}
-    
+
     after = {
         hidden_effect = {
             P12 = {
@@ -551,52 +584,81 @@ country_event = {
 	picture = SCHOLOMANCE_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_scourge.33.option.a
-		
+
         add_government_reform = scourge_domain_reform
         set_capital = 790
-        
+
         # This prevents the normal succession event from occuring
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
-        
-        define_ruler = {
-            name = "Kel'Thuzad"
-            adm = 6
-            dip = 5
-            mil = 5
-            age = 75
-            claim = 100
+
+        if = {
+            limit = { NOT = { has_global_flag = enabled_lore_successions } }
+            define_ruler = {
+                name = "Kel'Thuzad"
+                adm = 6
+                dip = 5
+                mil = 5
+                age = 75
+                claim = 100
+            }
+            set_ruler_flag = is_immortal
+            set_ruler_flag = mage_personality
+
+            set_ruler_flag = ruler_portrait_portrait_kelthuzad
+
+            setup_spellcaster_history = {
+                APTITUDE = 5
+                FINESSE = 5
+                CONCENTRATION = 5
+                MANA = 5
+                necromancy = yes
+            }
         }
-        set_ruler_flag = is_immortal
-        set_ruler_flag = mage_personality
-        
-        set_ruler_flag = ruler_portrait_portrait_kelthuzad
-    
-        setup_spellcaster_history = {
-            APTITUDE = 5
-            FINESSE = 5
-            CONCENTRATION = 5
-            MANA = 5
-            necromancy = yes
+        else_if = {
+            limit = { lore_azeroth_can_seat_p12_a_kel_thuzad_of_dalaran = yes }
+            lore_azeroth_seat_p12_a_kel_thuzad_of_dalaran = yes
+
+            set_ruler_flag = is_immortal
+            set_ruler_flag = mage_personality
+
+            set_ruler_flag = ruler_portrait_portrait_kelthuzad
+
+            setup_spellcaster_history = {
+                APTITUDE = 5
+                FINESSE = 5
+                CONCENTRATION = 5
+                MANA = 5
+                necromancy = yes
+            }
         }
-        
+        else_if = {
+            limit = { has_global_flag = enabled_lore_successions lore_key_ruler_a_kel_thuzad_of_dalaran = yes }
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+        }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
+
         add_nation_boost_2 = yes
-        
+
         P11 = {
             create_subject = {
                 subject_type = scourge_vassal
                 subject = ROOT
             }
         }
-        
+
         hidden_effect = {
             set_global_flag = scourge_presence_in_lordaeron
         }
@@ -612,14 +674,14 @@ province_event = {
 	picture = POISON_SEEDS_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_scourge.34.option.a
-		
+
         spawn_rebels = {
             type = scourge_cultist_rebels
             size = 2
@@ -636,12 +698,12 @@ province_event = {
 
     trigger = {
         has_global_flag = undead_plague_active
-        
+
         NOT = { owner = { dominant_religion = cult_of_the_damned } }
         NOT = { owner = { has_harmonized_with = cult_of_the_damned } }
         NOT = { owner = { secondary_religion = cult_of_the_damned } }
         NOT = { religion = cult_of_the_damned }
-        
+
         OR = {
             owned_by = A08
             owner = {
@@ -649,37 +711,37 @@ province_event = {
             }
         }
     }
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         months = 120
-        
+
         modifier = {
             factor = 3
-            
+
             owner = {
                 tag = A08
                 has_country_modifier = mission_uthers_investigations
             }
         }
-        
+
         modifier = {
             factor = 1.5
-            
+
             owner = {
                 tag = A08
                 stability = 3
             }
         }
-        
+
         modifier = {
             factor = 0.5
-            
+
             owner = {
                 tag = A08
-                
+
                 num_of_owned_provinces_with = {
                     value = 10
-                    
+
                     OR = {
                         trade_goods = resource_artifacts
                         trade_goods = resource_fossils
@@ -688,7 +750,7 @@ province_event = {
             }
         }
     }
-    
+
     immediate = {
         hidden_effect = {
             if = {
@@ -700,7 +762,7 @@ province_event = {
                         }
                     }
                 }
-                
+
                 clr_global_flag = undead_plague_active
             }
             else = {
@@ -713,38 +775,38 @@ province_event = {
             }
         }
     }
-    
+
 	option = {
 		name = wwu_scourge.35.option.a
-		
+
         spawn_rebels = {
             type = scourge_cultist_rebels
             size = 3
         }
 	}
-    
+
     option = {
 		name = wwu_scourge.35.option.b
-        
+
         trigger = {
             owner = { adm_power = 25 }
         }
-		
+
         owner = { add_adm_power = -25 }
-        
+
         spawn_rebels = {
             type = scourge_cultist_rebels
             size = 1
         }
 	}
-    
+
     option = {
 		name = wwu_scourge.35.option.c
-        
+
         trigger = {
             owner = { mil_power = 100 }
         }
-		
+
         owner = { add_mil_power = -100 }
 	}
 }
@@ -757,32 +819,61 @@ country_event = {
 	picture = ARTHAS_MENETHIL_eventPicture
 
     is_triggered_only = yes
-    
+
     trigger = {
         has_global_flag = undead_plague_active
-        
+
         tag = A08
 
         NOT = { has_heir = "Arthas" }
+        NOT = { has_global_flag = lore_arthas_dead }
+        NOT = { has_global_flag = lore_arthas_unavailable }
+        NOT = { has_global_flag = lore_arthas_introduced }
+        NOT = { has_country_flag = lore_heir_declined_arthas }
+        NOT = { has_country_flag = lore_heir_proposal_pending }
+        NOT = { has_global_flag = valgarde_spawned }
+        NOT = { has_global_flag = lich_king_is_arthas }
+        OR = {
+            NOT = { has_global_flag = enabled_lore_successions }
+            AND = {
+                lore_succession_can_guide = yes
+                has_ruler = "Terenas II"
+            }
+        }
     }
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
 
 	option = {
 		name = wwu_scourge.36.option.a
-		
-        define_heir = { 
-            name = "Arthas"
-            dynasty = "Menethil" 
-            adm = 4
-            dip = 2
-            mil = 6 
-            age = 20
-            claim = 100
+
+        if = {
+            limit = { has_global_flag = enabled_lore_successions }
+            lore_succession_maintain = yes
         }
-	}
+        else_if = {
+            limit = {
+                NOT = { has_global_flag = lore_arthas_dead }
+                NOT = { has_global_flag = lore_arthas_unavailable }
+                NOT = { has_global_flag = lore_arthas_introduced }
+                NOT = { has_global_flag = valgarde_spawned }
+                NOT = { has_global_flag = lich_king_is_arthas }
+            }
+            define_heir = {
+                name = "Arthas"
+                dynasty = "Menethil"
+                adm = 4
+                dip = 2
+                mil = 6
+                age = 20
+                claim = 100
+            }
+            set_heir_flag = lore_character_arthas
+            set_global_flag = lore_arthas_introduced
+        }
+    }
 }
 
 # Fall of Kel'Thuzad
@@ -793,18 +884,18 @@ country_event = {
 	picture = KELTHUZAD_CLOSEUP_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
 
 	option = {
 		name = wwu_scourge.37.option.a
-		
+
         P12 = {
-            kill_ruler = yes
+            lore_succession_scripted_ruler_death = yes
         }
-        
+
         hidden_effect = {
             set_global_flag = kelthuzad_human_dead
         }
@@ -819,18 +910,18 @@ province_event = {
 	picture = STRATHOLME_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_scourge.38.option.a
-		
+
         add_or_improve_temple = yes
         add_or_improve_fort = yes
-        
-        add_permanent_province_modifier = { 
+
+        add_permanent_province_modifier = {
             name = necropolis_province
             duration = -1
         }
@@ -845,34 +936,56 @@ country_event = {
 	picture = DEMONIC_PRESENCE_eventPicture
 
     is_triggered_only = yes
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_scourge.39.option.a
-        
+
         set_capital = 642
-            
+
         # This prevents the normal succession event from occuring
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
-        
-        define_ruler = {
-            name = "Mal'Ganis"
-            adm = 6
-            dip = 5
-            mil = 4
-            age = 500
-            claim = 100
+
+        if = {
+            limit = { NOT = { has_global_flag = enabled_lore_successions } }
+            define_ruler = {
+                name = "Mal'Ganis"
+                adm = 6
+                dip = 5
+                mil = 4
+                age = 500
+                claim = 100
+            }
+
+            set_ruler_flag = is_immortal
+            set_ruler_flag = mage_personality
+            set_ruler_religion = cult_of_the_damned
+            set_ruler_culture = culture_dreadlord
         }
-        
-        set_ruler_flag = is_immortal
-        set_ruler_flag = mage_personality
-        set_ruler_religion = cult_of_the_damned
-        set_ruler_culture = culture_dreadlord
+        else_if = {
+            limit = { lore_azeroth_can_seat_p52_a_mal_ganis_the_nathrezim = yes }
+            lore_azeroth_seat_p52_a_mal_ganis_the_nathrezim = yes
+
+
+            set_ruler_flag = is_immortal
+            set_ruler_flag = mage_personality
+            set_ruler_religion = cult_of_the_damned
+            set_ruler_culture = culture_dreadlord
+        }
+        else_if = {
+            limit = { has_global_flag = enabled_lore_successions lore_key_ruler_a_mal_ganis_the_nathrezim = yes }
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+        }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
 	}
 }
 
@@ -885,11 +998,11 @@ country_event = {
 
 	hidden = yes
 	fire_only_once = yes
-	
+
 	mean_time_to_happen = {
 		days = 1
 	}
-	
+
 	trigger = {
 		any_owned_province = {
 			has_great_project = {
@@ -901,10 +1014,10 @@ country_event = {
 			start_date = 622.1.1
 			start_date = 625.1.1
 		}
-		
+
 		NOT = { has_global_flag = naxxramas_moved_above_stratholme }
 	}
-	
+
 	immediate = {
 		599 = { # The Carrion Fields
 			move_great_project = {
@@ -917,25 +1030,25 @@ country_event = {
 			add_base_tax = 5
 			add_base_production = 5
 			add_base_manpower = 5
-            
+
 			change_trade_goods = resource_melee_weaponry
-            
+
 			change_culture = culture_scourge
             change_religion = cult_of_the_damned
-            
+
 			change_province_name = "Naxxramas"
 			rename_capital = "Naxxramas"
 		}
 		set_country_flag = naxxramas_is_in_stratholme
 		clr_country_flag = naxxramas_is_in_dragonblight
-		
+
 		set_global_flag = naxxramas_moved_above_stratholme
 		play_sound = pick_up_cloth
 	}
-    
+
 	option = {
 		name = wwu_scourge.40.option.a
-        
+
 	}
 }
 
@@ -951,18 +1064,18 @@ country_event = {
 
     hidden = yes
     is_triggered_only = yes
-    
+
     trigger = {
         ai = yes
     }
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_scourge.200.option.a
-		
+
         2413 = {
             cede_province = ROOT
         }
@@ -981,13 +1094,13 @@ country_event = {
 
     hidden = yes
     is_triggered_only = yes
-    
+
     trigger = {
         NOT = { has_global_flag = ai_helper_spawn_scourge_of_lordaeron }
         ai = yes
         tag = P11
         has_country_flag = scourge_invasion # Only do this if Scourge has entered the EK invasion stage
-        
+
         NOT = {
             any_province = {
                 is_north_eastern_kingdoms = yes
@@ -995,20 +1108,20 @@ country_event = {
             }
         }
     }
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
     immediate = {
         hidden_effect = {
             set_global_flag = ai_helper_spawn_scourge_of_lordaeron
         }
     }
-    
+
 	option = {
 		name = wwu_scourge.201.option.a
-		
+
         complete_mission = P11_kiljaedens_invasion_plan
         complete_mission = P11_recruit_kelthuzad
         complete_mission = P11_create_cult_of_the_damned
@@ -1017,17 +1130,17 @@ country_event = {
         complete_mission = P11_poison_stratholme_granary
         complete_mission = P11_compendium_of_the_fallen
         complete_mission = P11_scourge_of_lordaeron
-        
+
         set_global_flag = scourge_of_lordaeron_flag
         clr_global_flag = undead_plague_active
-        
+
         # Scourge of Lordaeron
         642 = {
             cede_province = P52
             add_core = P52
             change_culture = culture_scourge
             change_religion = cult_of_the_damned
-            
+
             province_event = { id = wwu_scourge.38 }
         }
         region_eastern_plaguelands = {
@@ -1036,7 +1149,7 @@ country_event = {
             change_culture = culture_scourge
             change_religion = cult_of_the_damned
         }
-        
+
         # Cult of the Damned
         6356 = {
             cede_province = P12 # Cult of the Damned
@@ -1047,7 +1160,7 @@ country_event = {
             add_or_improve_barracks = yes
             add_or_improve_farm = yes
             add_or_improve_fort = yes
-        
+
             change_trade_goods = resource_fel
             add_base_tax = 4
             add_base_production = 4
@@ -1060,12 +1173,12 @@ country_event = {
             change_religion = cult_of_the_damned
             change_culture = culture_cultist
         }
-        
+
         # AI Boost: only apply if player is not in north EK
         if = {
             limit = {
                 NOT = {
-                    any_country = { 
+                    any_country = {
                         ai = no
                         any_owned_province = {
                             is_north_eastern_kingdoms = yes
@@ -1073,7 +1186,7 @@ country_event = {
                     }
                 }
             }
-            
+
             region_western_plaguelands = {
                 cede_province = P12
                 add_core = P12
@@ -1081,12 +1194,12 @@ country_event = {
             }
         }
 	}
-    
+
     after = {
         hidden_effect = {
             P52 = {
                 country_event = { id = wwu_scourge.300 }
-            }   
+            }
             P12 = {
                 country_event = { id = wwu_scourge.33 }
                 country_event = { id = wwu_scourge.300 }
@@ -1110,18 +1223,18 @@ country_event = {
 
     hidden = yes
     is_triggered_only = yes
-    
+
     trigger = {
         ai = yes
     }
-    
-	mean_time_to_happen = { 
+
+	mean_time_to_happen = {
         days = 1
     }
-    
+
 	option = {
 		name = wwu_scourge.200.option.a
-		
+
         reveal_all_discovery = yes
 	}
 }

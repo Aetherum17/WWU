@@ -968,7 +968,7 @@ country_event = {
             has_ruler = Vincent
             dynasty = "Godfrey"
         }
-        kill_ruler = yes
+        lore_succession_scripted_ruler_death = yes
         kill_leader = {
             type = "Vincent Godfrey"
         }

@@ -9,35 +9,35 @@ country_event = {
 	title = rise_of_the_horde.1.title
 	desc = rise_of_the_horde.1.desc
 	picture = HORDE_BATTLE_CRY_eventPicture
-    
+
     is_triggered_only = yes
-    
+
     mean_time_to_happen = {
 		days = 1
 	}
-    
+
 	option = {
 		name = rise_of_the_horde.1.option.a
-        
+
         add_country_modifier = {
             name = kiljaedens_favour
             duration = -1
         }
-        
+
         ai_chance = {
             factor = 100
         }
     }
     option = {
 		name = rise_of_the_horde.1.option.b
-        
+
         add_stability = -1
-        
+
         add_country_modifier = {
             name = integrity_of_the_shamans
             duration = -1
         }
-        
+
         ai_chance = {
             factor = 0
         }
@@ -55,15 +55,15 @@ country_event = {
 	picture = HORDE_BATTLE_CRY_eventPicture
 
 	is_triggered_only = yes
-    
+
     mean_time_to_happen = {
 		days = 1
 	}
-    
+
     # Join
 	option = {
 		name = rise_of_the_horde.2.option.a
-		
+
         # Opinion Boost
         A34 = {
             add_opinion = {
@@ -75,28 +75,28 @@ country_event = {
             who = A34
             modifier = allies_of_nerzhul
         }
-        
+
         # Modifier
         add_country_modifier = {
             name = mission_nerzhul_advocates
             duration = -1
         }
-        
+
         ai_chance = {
             factor = 80
-            
+
             modifier = {
                 factor = 0
-                
+
                 tag = A46 # Frostwolf
             }
         }
     }
-    
+
     # Reject
     option = {
 		name = rise_of_the_horde.2.option.b
-		
+
         # Opinion Loss
         A34 = {
             add_opinion = {
@@ -130,37 +130,70 @@ country_event = {
 	title = rise_of_the_horde.3.title
 	desc = rise_of_the_horde.3.desc
 	picture = HORDE_BATTLE_CRY_eventPicture
-    
+
     is_triggered_only = yes
-	
+
     mean_time_to_happen = {
 		days = 1
 	}
-    
+
 	option = {
 		name = rise_of_the_horde.3.option.a
-		
+
         # This prevents the normal succession event from occuring
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
-        
-        define_ruler = {
-            name = "Teron'gor"
-            dynasty = "the Death Knight"
-			age = 18
-            adm = 5
-            dip = 4
-            mil = 6
+
+        if = {
+            limit = { NOT = { has_global_flag = enabled_lore_successions } }
+            define_ruler = {
+                name = "Teron'gor"
+                dynasty = "the Death Knight"
+                age = 18
+                adm = 5
+                dip = 4
+                mil = 6
+            }
+            set_ruler_flag = ruler_portrait_terongor
+
+            setup_spellcaster_history = {
+                APTITUDE = 2
+                FINESSE = 2
+                CONCENTRATION = 2
+                MANA = 5
+                fel = yes
+            }
         }
-        set_ruler_flag = ruler_portrait_terongor
-        
-        setup_spellcaster_history = {
-            APTITUDE = 2
-            FINESSE = 2
-            CONCENTRATION = 2
-            MANA = 5
-            fel = yes
+        else_if = {
+            limit = { lore_draenor_can_seat_a34_d_terongor = yes }
+            if = {
+                limit = { lore_key_ruler_d_nerzhul = yes }
+                exile_ruler_as = { name = exiled_nerzhul kill_monarch = no }
+            }
+            lore_draenor_seat_a34_d_terongor = yes
+
+            set_ruler_flag = ruler_portrait_terongor
+
+            setup_spellcaster_history = {
+                APTITUDE = 2
+                FINESSE = 2
+                CONCENTRATION = 2
+                MANA = 5
+                fel = yes
+            }
+        }
+        else_if = {
+            limit = { has_global_flag = enabled_lore_successions lore_key_ruler_d_terongor = yes }
+            set_country_flag = lore_family_scripted_absence
+            set_country_flag = skip_next_succession_event
+            define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+            clr_country_flag = skip_next_succession_event
+            clr_country_flag = lore_family_scripted_absence
+        }
+        if = {
+            limit = { has_global_flag = enabled_lore_successions }
+            clr_country_flag = skip_next_succession_event
         }
     }
 }
@@ -176,15 +209,15 @@ country_event = {
 	picture = HORDE_BATTLE_CRY_eventPicture
 
 	is_triggered_only = yes
-    
+
     mean_time_to_happen = {
 		days = 1
 	}
-    
+
     # Join
 	option = {
 		name = rise_of_the_horde.4.option.a
-		
+
         A34 = {
             add_opinion = {
                 who = ROOT
@@ -195,19 +228,19 @@ country_event = {
             who = A34
             modifier = allies_of_guldan
         }
-        
+
         add_ruler_modifier = {
             name = kiljaedens_favour
             duration = -1
         }
-        
+
         capital_scope = {
             change_religion = fel
         }
         random_owned_province = {
             change_religion = fel
         }
-		
+
 		every_country = {
 			limit = {
 				capital_scope = { superregion = draenor_superregion }
@@ -217,28 +250,28 @@ country_event = {
 				add_permanent_claim = ROOT
 			}
 		}
-        
+
         # Modifier
         add_country_modifier = {
             name = mission_acceptance_of_warlocks
             duration = -1
         }
-        
+
         ai_chance = {
             factor = 50
-            
+
             modifier = {
                 factor = 0
-                
+
                 has_country_modifier = mission_nerzhul_dissidents
             }
         }
     }
-    
+
     # Reject
     option = {
 		name = rise_of_the_horde.4.option.b
-		
+
         A34 = {
             add_opinion = {
                 who = ROOT
@@ -249,31 +282,31 @@ country_event = {
             who = A34
             modifier = enemies_of_guldan
         }
-        
+
         add_prestige = 25
-        
+
         add_ruler_modifier = {
             name = draenor_traditions
             duration = -1
         }
-        
+
         # Modifier
         add_country_modifier = {
             name = mission_rejection_of_warlocks
             duration = -1
         }
-        
+
         ai_chance = {
             factor = 50
-            
+
             modifier = {
                 factor = 0
-                
+
                 has_country_modifier = mission_nerzhul_advocates
             }
         }
     }
-    
+
     after = {
         hidden_effect = {
             remove_country_modifier = mission_nerzhul_advocates
@@ -291,9 +324,9 @@ country_event = {
 	title = rise_of_the_horde.5.title
 	desc = rise_of_the_horde.5.desc
 	picture = HORDE_BATTLE_CRY_eventPicture
-    
+
 	is_triggered_only = yes
-    
+
     mean_time_to_happen = {
 		days = 1
     }
@@ -301,7 +334,7 @@ country_event = {
     # Join
 	option = {
 		name = rise_of_the_horde.5.option.a
-		
+
         A34 = {
             add_opinion = {
                 who = ROOT
@@ -312,30 +345,30 @@ country_event = {
             who = A34
             modifier = accepted_the_demonsblood
         }
-        
+
         change_primary_culture = culture_fel_orc
         change_religion = fel
-        
+
         every_owned_province = {
             change_religion = fel
             change_culture = culture_fel_orc
         }
-        
+
         ai_chance = {
             factor = 50
-            
+
             modifier = {
                 factor = 0
-                
+
                 has_country_modifier = mission_rejection_of_warlocks
             }
         }
     }
-    
+
     # Reject
     option = {
 		name = rise_of_the_horde.5.option.b
-		
+
         A34 = {
             add_opinion = {
                 who = ROOT
@@ -346,15 +379,15 @@ country_event = {
             who = A34
             modifier = rejected_the_demonsblood
         }
-        
+
         add_stability_or_adm_power = yes
-        
+
         ai_chance = {
             factor = 50
-            
+
             modifier = {
                 factor = 0
-                
+
                 has_country_modifier = mission_acceptance_of_warlocks
             }
         }
@@ -370,20 +403,20 @@ country_event = {
 	title = rise_of_the_horde.6.title
 	desc = rise_of_the_horde.6.desc
 	picture = HORDE_BATTLE_CRY_eventPicture
-    
+
     is_triggered_only = yes
-	
+
     mean_time_to_happen = {
 		days = 1
     }
-    
+
 	option = {
 		name = rise_of_the_horde.6.option.a
-		
-        hidden_effect = { 
-			set_global_flag = contact_with_medivh 
+
+        hidden_effect = {
+			set_global_flag = contact_with_medivh
 		}
-        
+
         if = {
             limit = {
                 3792 = {
@@ -417,18 +450,18 @@ country_event = {
 	title = rise_of_the_horde.7.title
 	desc = rise_of_the_horde.7.desc
 	picture = HORDE_BATTLE_CRY_eventPicture
-    
+
     major = yes
-    
+
     is_triggered_only = yes
-	
+
     mean_time_to_happen = {
 		days = 1
     }
-    
+
 	option = {
 		name = rise_of_the_horde.7.option.a
-		
+
         set_head_of_faction = {
             faction = horde
         }
@@ -443,59 +476,59 @@ country_event = {
 	title = rise_of_the_horde.10.title
 	desc = rise_of_the_horde.10.desc
 	picture = DEMONIC_PRESENCE_eventPicture
-    
+
     is_triggered_only = yes
-	
+
     mean_time_to_happen = {
 		days = 1
     }
-    
+
 	option = {
 		name = rise_of_the_horde.10.option.a
-		
+
         capital_scope = {
             spawn_rebels = {
                 type = pretender_rebels
                 size = 1
             }
         }
-    
+
         change_religion = fel
-        
+
         every_owned_province = {
             change_religion = fel
         }
-        
+
         ai_chance = {
             factor = 90
-            
+
             modifier = {
                 factor = 2
-                
+
                 dominant_religion = fel
             }
-            
+
             modifier = {
                 factor = 0
-                
+
                 tag = A46 # Frostwolf
             }
         }
     }
     option = {
 		name = rise_of_the_horde.10.option.b
-		
+
         add_country_modifier = {
             name = cleansing_waters
             duration = 10950
         }
-        
+
         ai_chance = {
             factor = 10
-            
+
             modifier = {
                 factor = 0
-                
+
                 OR = {
                     tag = B88 # Shadow Council
                     tag = A34 # Shadowmoon

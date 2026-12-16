@@ -1,0 +1,67 @@
+namespace = wwu_kaheti_appeal
+country_event = {
+    id = wwu_kaheti_appeal.1
+    title = wwu_kaheti_appeal.1.title
+    desc = wwu_kaheti_appeal.1.desc
+    picture = SCHOLOMANCE_eventPicture
+    is_triggered_only = yes
+    trigger = { tag = P74 NOT = { has_country_flag = wwu_spider_appeal_seen } }
+    immediate = { set_country_flag = wwu_spider_appeal_seen }
+    option = {
+        name = wwu_kaheti_appeal.1.a
+        trigger = { wwu_kaheti_appeal_open = yes }
+        custom_tooltip = WWU_KAHETI_APPEAL_CHANCES_TT
+        set_country_flag = wwu_spider_appeal_pending
+        AKT = { country_event = { id = wwu_kaheti_appeal.2 days = 1 } }
+        ai_chance = { factor = 100 }
+    }
+    option = { name = wwu_kaheti_appeal.1.b ai_chance = { factor = 0 } }
+}
+country_event = {
+    id = wwu_kaheti_appeal.2
+    title = wwu_kaheti_appeal.2.title
+    desc = wwu_kaheti_appeal.2.desc
+    picture = SCHOLOMANCE_eventPicture
+    is_triggered_only = yes
+    trigger = { tag = AKT P74 = { exists = yes has_country_flag = wwu_spider_appeal_pending } }
+    option = {
+        name = wwu_kaheti_appeal.2.a
+        trigger = { wwu_kaheti_appeal_open = yes }
+        custom_tooltip = WWU_KAHETI_MILITARY_AID_TT
+        wwu_kaheti_expedition = yes
+        ai_chance = { factor = 5 modifier = { factor = 5 P74 = { has_country_flag = wwu_kaheti_embassy } } }
+    }
+    option = {
+        name = wwu_kaheti_appeal.2.b
+        trigger = { wwu_kaheti_appeal_open = yes }
+        custom_tooltip = WWU_KAHETI_SEALED_TUNNELS_TT
+        wwu_seal_kaheti_tunnels = yes
+        P74 = { clr_country_flag = wwu_spider_appeal_pending country_event = { id = wwu_kaheti_appeal.4 } }
+        ai_chance = { factor = 95 }
+    }
+    option = {
+        name = wwu_kaheti_appeal.2.c
+        trigger = { NOT = { wwu_kaheti_appeal_open = yes } }
+        P74 = { clr_country_flag = wwu_spider_appeal_pending }
+        ai_chance = { factor = 100 }
+    }
+}
+country_event = {
+    id = wwu_kaheti_appeal.3
+    title = wwu_kaheti_appeal.3.title
+    desc = wwu_kaheti_appeal.3.desc
+    picture = SCHOLOMANCE_eventPicture
+    is_triggered_only = yes
+    option = { name = wwu_kaheti_appeal.3.a }
+}
+country_event = {
+    id = wwu_kaheti_appeal.4
+    title = wwu_kaheti_appeal.4.title
+    desc = wwu_kaheti_appeal.4.desc
+    picture = SCHOLOMANCE_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_kaheti_appeal.4.a
+        add_opinion = { who = AKT modifier = wwu_kaheti_abandonment }
+    }
+}

@@ -48,7 +48,7 @@ KDK_riverglades_column_3 = {
         position = 3
         required_missions = { KDK_rg_treasure_vaults KDK_rg_gates_and_hills }
         trigger = {
-            num_of_owned_provinces = 6
+            num_of_cities = 6
             stability = 1
             6452 = { owned_by = ROOT }
         }

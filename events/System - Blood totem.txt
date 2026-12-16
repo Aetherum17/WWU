@@ -277,7 +277,7 @@ country_event = {
           }
           custom_tooltip = wwu_blood_totem_1_a_6a
           hidden_effect = {
-            kill_ruler = yes
+            lore_succession_scripted_ruler_death = yes
             add_country_modifier = {
               name = "easy_sacrificial_cd"
               duration = 730
@@ -810,7 +810,7 @@ country_event = {
           }
           custom_tooltip = wwu_blood_totem_1_b_6a
           hidden_effect = {
-            kill_ruler = yes
+            lore_succession_scripted_ruler_death = yes
             add_country_modifier = {
               name = "medium_sacrificial_cd"
               duration = 730
@@ -1355,7 +1355,7 @@ country_event = {
           }
           custom_tooltip = wwu_blood_totem_1_c_6a
           hidden_effect = {
-            kill_ruler = yes
+            lore_succession_scripted_ruler_death = yes
             add_country_modifier = {
               name = "hard_sacrificial_cd"
               duration = 730

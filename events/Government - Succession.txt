@@ -6,13 +6,13 @@ country_event = {
 	title = wwu_government_succession.10.title
 	desc = wwu_government_succession.10.desc
 	picture = TOME_OF_INTELLECT_eventPicture
-	
+
 	is_triggered_only = yes
 
 	trigger = {
 		has_government_attribute = succession_zanchuli_council
 	}
-    
+
     immediate = {
         hidden_effect = {
             set_country_flag = skip_next_succession_event
@@ -36,7 +36,7 @@ country_event = {
 			remove_country_modifier = powerful_zandalar_loa_blessing
         }
     }
-	
+
     # A Prophet shall lead us!
 	option = {
 		name = wwu_government_succession.10.option.a
@@ -47,16 +47,16 @@ country_event = {
             hide_skills = yes
             random_gender = yes
         }
-		
+
 		hidden_effect = {
 		    country_event = { id = wwu_zandalar.50 }
 			}
-			
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # A High Priestess shall lead us!
 	option = {
 		name = wwu_government_succession.10.option.b
@@ -67,16 +67,16 @@ country_event = {
             hide_skills = yes
             female = yes
         }
-		
+
 		hidden_effect = {
 		    country_event = { id = wwu_zandalar.50 }
 			}
-			
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # A Champion shall lead us!
 	option = {
 		name = wwu_government_succession.10.option.c
@@ -87,16 +87,16 @@ country_event = {
             hide_skills = yes
             random_gender = yes
         }
-		
+
 		hidden_effect = {
 		    country_event = { id = wwu_zandalar.50 }
 			}
-			
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # A Hexlord shall lead us!
 	option = {
 		name = wwu_government_succession.10.option.d
@@ -108,16 +108,16 @@ country_event = {
             hide_skills = yes
             random_gender = yes
         }
-		
+
 		hidden_effect = {
 		    country_event = { id = wwu_zandalar.50 }
 			}
-			
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # A High Prelate shall lead us!
 	option = {
 		name = wwu_government_succession.10.option.e
@@ -130,16 +130,16 @@ country_event = {
             hide_skills = yes
             random_gender = yes
         }
-		
+
 		hidden_effect = {
 		    country_event = { id = wwu_zandalar.50 }
 			}
-			
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # Spawn pretenders if legitimacy is low
     after = {
         ruler_succession_rebel_spawn_legitimacy = yes
@@ -152,19 +152,19 @@ country_event = {
 	title = wwu_government_succession.11.title
 	desc = wwu_government_succession.11.desc
 	picture = ULDIR_eventPicture
-	
+
 	is_triggered_only = yes
 
 	trigger = {
         has_government_attribute = succession_ghuuns_chosen
 	}
-	
+
     immediate = {
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
     }
-    
+
     # An Elder shall lead us!
 	option = {
 		name = wwu_government_succession.11.option.a
@@ -176,12 +176,12 @@ country_event = {
             hide_skills = yes
             female = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # A High Priestess shall lead us!
 	option = {
 		name = wwu_government_succession.11.option.b
@@ -193,12 +193,12 @@ country_event = {
             hide_skills = yes
             female = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # A Warmother shall lead us!
 	option = {
 		name = wwu_government_succession.11.option.c
@@ -210,12 +210,12 @@ country_event = {
             hide_skills = yes
             female = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # Spawn pretenders if legitimacy is low
     after = {
         ruler_succession_rebel_spawn_devotion = yes
@@ -230,19 +230,19 @@ country_event = {
 	title = wwu_government_succession.12.title
 	desc = wwu_government_succession.12.desc
 	picture = HOLY_BOOK_eventPicture
-	
+
 	is_triggered_only = yes
 
 	trigger = {
         has_government_attribute = succession_theocracy
 	}
-	
+
     immediate = {
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
     }
-    
+
     # An administrator shall lead us
 	option = {
 		name = wwu_government_succession.12.option.a
@@ -253,12 +253,12 @@ country_event = {
             mil = -1
             hide_skills = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # A diplomat shall lead us
 	option = {
 		name = wwu_government_succession.12.option.b
@@ -269,12 +269,12 @@ country_event = {
             mil = -1
             hide_skills = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # A commander shall lead us
 	option = {
 		name = wwu_government_succession.12.option.c
@@ -285,18 +285,18 @@ country_event = {
             dip = -1
             hide_skills = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # Let fate decide
     option = {
 		name = wwu_government_succession.12.option.d
 
         custom_tooltip = FATE_RULER_TT
-        
+
         hidden_effect = {
             random_list = {
                 30 = {
@@ -341,12 +341,12 @@ country_event = {
                 }
             }
         }
-		
+
 		ai_chance = {
 			factor = 10
 		}
 	}
-    
+
     # Spawn pretenders if legitimacy is low
     after = {
         ruler_succession_rebel_spawn_devotion = yes
@@ -359,19 +359,19 @@ country_event = {
 	title = wwu_government_succession.13.title
 	desc = wwu_government_succession.13.desc
 	picture = NAGA_SEA_WITCH_eventPicture
-	
+
 	is_triggered_only = yes
 
 	trigger = {
         has_government_attribute = succession_naga
 	}
-	
+
     immediate = {
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
     }
-    
+
     # An tidemistress shall lead us
 	option = {
 		name = wwu_government_succession.13.option.a
@@ -383,12 +383,12 @@ country_event = {
             hide_skills = yes
             female = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # A sea witch shall lead us
 	option = {
 		name = wwu_government_succession.13.option.b
@@ -400,12 +400,12 @@ country_event = {
             hide_skills = yes
             female = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # A tidelord shall lead us
 	option = {
 		name = wwu_government_succession.13.option.c
@@ -416,12 +416,12 @@ country_event = {
             dip = -1
             hide_skills = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # A puppet of N'Zoth shall lead us
 	option = {
 		name = wwu_government_succession.13.option.d
@@ -436,17 +436,17 @@ country_event = {
             dip = -2
             hide_skills = yes
         }
-        
+
         add_ruler_modifier = {
             name = nzoth_fervor
             duration = -1
         }
-        
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # Spawn pretenders if legitimacy is low
     after = {
         ruler_succession_rebel_spawn_legitimacy = yes
@@ -459,19 +459,19 @@ country_event = {
 	title = wwu_government_succession.14.title
 	desc = wwu_government_succession.14.desc
 	picture = MANTID_QUEEN_eventPicture
-	
+
 	is_triggered_only = yes
 
 	trigger = {
         has_government_attribute = succession_mantid
 	}
-	
+
     immediate = {
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
     }
-    
+
     # A vizier shall lead us
 	option = {
 		name = wwu_government_succession.14.option.a
@@ -482,12 +482,12 @@ country_event = {
             mil = -1
             hide_skills = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # An amber-shaper shall lead us
 	option = {
 		name = wwu_government_succession.14.option.b
@@ -498,12 +498,12 @@ country_event = {
             mil = -1
             hide_skills = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # A blade lord shall lead us
 	option = {
 		name = wwu_government_succession.14.option.c
@@ -514,12 +514,12 @@ country_event = {
             dip = -1
             hide_skills = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # A disciple of Y'Shaarj shall lead us
 	option = {
 		name = wwu_government_succession.14.option.d
@@ -534,17 +534,17 @@ country_event = {
             dip = -2
             hide_skills = yes
         }
-        
+
         add_ruler_modifier = {
             name = yshaarj_fervor
             duration = -1
         }
-        
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # Spawn pretenders if legitimacy is low
     after = {
         ruler_succession_rebel_spawn_legitimacy = yes
@@ -557,19 +557,19 @@ country_event = {
 	title = wwu_government_succession.15.title
 	desc = wwu_government_succession.15.desc
 	picture = AZJOL_NERUB_eventPicture
-	
+
 	is_triggered_only = yes
 
 	trigger = {
         has_government_attribute = succession_nerubian
 	}
-	
+
     immediate = {
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
     }
-    
+
     # An administrative vizier shall lead us
 	option = {
 		name = wwu_government_succession.15.option.a
@@ -580,12 +580,12 @@ country_event = {
             mil = -1
             hide_skills = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # A diplomatic vizier shall lead us
 	option = {
 		name = wwu_government_succession.15.option.b
@@ -596,12 +596,12 @@ country_event = {
             mil = -1
             hide_skills = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # A commander shall lead us
 	option = {
 		name = wwu_government_succession.15.option.c
@@ -612,12 +612,12 @@ country_event = {
             dip = -1
             hide_skills = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # Spawn pretenders if legitimacy is low
     after = {
         ruler_succession_rebel_spawn_legitimacy = yes
@@ -630,23 +630,23 @@ country_event = {
 	title = wwu_government_succession.16.title
 	desc = wwu_government_succession.16.desc
 	picture = TEMPLE_OF_AHN_QIRAJ_eventPicture
-	
+
 	is_triggered_only = yes
 
 	trigger = {
 		has_government_attribute = succession_qiraji
-        
+
         # Ignore if the Twin Emperors still exist
         NOT = { has_ruler = "Vek'nilash" }
         NOT = { has_ruler = "Vek'lor" }
 	}
-	
+
     immediate = {
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
     }
-    
+
     # Focus on the kingdom internals
 	option = {
 		name = wwu_government_succession.16.option.a
@@ -657,17 +657,17 @@ country_event = {
             mil = -4
             hide_skills = yes
         }
-		
+
         add_ruler_modifier = {
             name = aqir_internal_focus
             duration = -1
         }
-        
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # Focus on expanding the empire
 	option = {
 		name = wwu_government_succession.16.option.b
@@ -678,17 +678,17 @@ country_event = {
             dip = -3
             hide_skills = yes
         }
-		
+
         add_ruler_modifier = {
             name = aqir_external_focus
             duration = -1
         }
-        
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # Spawn pretenders if legitimacy is low
     after = {
         ruler_succession_rebel_spawn_legitimacy = yes
@@ -701,19 +701,19 @@ country_event = {
 	title = wwu_government_succession.17.title
 	desc = wwu_government_succession.17.desc
 	picture = LOST_CITY_OF_TOLVIR_eventPicture
-	
+
 	is_triggered_only = yes
 
 	trigger = {
 		has_government_attribute = succession_tolvir
 	}
-	
+
     immediate = {
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
     }
-    
+
     # Arise, Sun King
 	option = {
 		name = wwu_government_succession.17.option.a
@@ -724,17 +724,17 @@ country_event = {
             mil = -4
             hide_skills = yes
         }
-		
+
         add_ruler_modifier = {
             name = tolvir_sun_king
             duration = -1
         }
-        
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # Arise, Moon King
 	option = {
 		name = wwu_government_succession.17.option.b
@@ -745,17 +745,17 @@ country_event = {
             dip = -3
             hide_skills = yes
         }
-		
+
         add_ruler_modifier = {
             name = tolvir_moon_king
             duration = -1
         }
-        
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # Spawn pretenders if legitimacy is low
     after = {
         ruler_succession_rebel_spawn_legitimacy = yes
@@ -768,19 +768,19 @@ country_event = {
 	title = wwu_government_succession.18.title
 	desc = wwu_government_succession.18.desc
 	picture = ULDAMAN_eventPicture
-	
+
 	is_triggered_only = yes
 
 	trigger = {
 		has_government_attribute = succession_titan
 	}
-	
+
     immediate = {
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
     }
-    
+
     # Alas
 	option = {
 		name = wwu_government_succession.18.option.a
@@ -788,12 +788,12 @@ country_event = {
 		define_ruler = {
             hide_skills = yes
         }
-		
+
         add_ruler_modifier = {
             name = titanic_rigor
             duration = 3650
         }
-        
+
 		ai_chance = {
 			factor = 25
 		}
@@ -811,19 +811,19 @@ country_event = {
 	title = wwu_government_succession.19.title
 	desc = wwu_government_succession.19.desc
 	picture = DRAGON_CONSORT_eventPicture
-	
+
 	is_triggered_only = yes
 
 	trigger = {
 		has_government_attribute = succession_dragon
 	}
-	
+
     immediate = {
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
     }
-    
+
     # ADM
 	option = {
 		name = wwu_government_succession.19.option.a
@@ -834,12 +834,12 @@ country_event = {
             mil = -1
             hide_skills = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # DIP
 	option = {
 		name = wwu_government_succession.19.option.b
@@ -850,12 +850,12 @@ country_event = {
             mil = -1
             hide_skills = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # MIL
 	option = {
 		name = wwu_government_succession.19.option.c
@@ -866,12 +866,12 @@ country_event = {
             dip = -1
             hide_skills = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # Spawn pretenders if legitimacy is low
     after = {
         ruler_succession_rebel_spawn_devotion = yes
@@ -884,19 +884,19 @@ country_event = {
 	title = wwu_government_succession.20.title
 	desc = wwu_government_succession.20.desc
 	picture = HAKKAR_eventPicture
-	
+
 	is_triggered_only = yes
 
 	trigger = {
 		has_government_attribute = succession_hakkar
 	}
-	
+
     immediate = {
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
     }
-    
+
     # Alas
 	option = {
 		name = wwu_government_succession.20.option.a
@@ -904,12 +904,12 @@ country_event = {
 		define_ruler = {
             hide_skills = yes
         }
-		
+
         add_ruler_modifier = {
             name = hakkar_favour
             duration = 3650
         }
-        
+
 		ai_chance = {
 			factor = 25
 		}
@@ -927,19 +927,19 @@ country_event = {
 	title = wwu_government_succession.21.title
 	desc = wwu_government_succession.21.desc
 	picture = SPAWN_OF_SHADOWS_eventPicture
-	
+
 	is_triggered_only = yes
 
 	trigger = {
 		has_government_attribute = succession_shadow
 	}
-	
+
     immediate = {
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
     }
-    
+
     # Favour the composed, eloquent disciple
 	option = {
 		name = wwu_government_succession.21.option.a
@@ -950,12 +950,12 @@ country_event = {
             mil = -3
             hide_skills = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # Favour the rabid, fanatical disciple
 	option = {
 		name = wwu_government_succession.21.option.b
@@ -966,12 +966,12 @@ country_event = {
             dip = -3
             hide_skills = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # Spawn pretenders if legitimacy is low
     after = {
         ruler_succession_rebel_spawn_devotion = yes
@@ -983,10 +983,10 @@ country_event = {
 	id = wwu_government_succession.22
 	title = wwu_government_succession.22.title
 	desc = wwu_government_succession.22.desc
-    
+
     picture = {
 		picture = RAGNAROS_eventPicture
-        
+
 		trigger = {
             OR = {
                 culture_group = culture_group_fire
@@ -996,7 +996,7 @@ country_event = {
 	}
 	picture = {
 		picture = THERAZANE_eventPicture
-        
+
 		trigger = {
             OR = {
                 culture_group = culture_group_earth
@@ -1006,7 +1006,7 @@ country_event = {
 	}
     picture = {
 		picture = NEPTULON_eventPicture
-        
+
 		trigger = {
             OR = {
                 culture_group = culture_group_water
@@ -1016,7 +1016,7 @@ country_event = {
 	}
     picture = {
 		picture = ALAKIR_THE_WINDLORD_eventPicture
-        
+
 		trigger = {
             OR = {
                 culture_group = culture_group_air
@@ -1026,7 +1026,7 @@ country_event = {
 	}
     picture = {
         picture = BESTIARY_eventPicture
-        
+
 		trigger = {
             NOT = {
                 OR = {
@@ -1054,27 +1054,27 @@ country_event = {
             }
         }
 	}
-	
+
 	is_triggered_only = yes
 
 	trigger = {
 		has_government_attribute = succession_elemental
 	}
-	
+
     immediate = {
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
     }
-    
-    # 
+
+    #
 	option = {
 		name = wwu_government_succession.22.option.a
 
 		define_ruler = {
             hide_skills = yes
         }
-        
+
         if = {
             limit = {
                 OR = {
@@ -1082,7 +1082,7 @@ country_event = {
                     religion = flame
                 }
             }
-            
+
             add_ruler_modifier = {
                 name = elemental_ragnaros_favour
                 duration = 3650
@@ -1095,7 +1095,7 @@ country_event = {
                     religion = earth
                 }
             }
-            
+
             add_ruler_modifier = {
                 name = elemental_therazane_favour
                 duration = 3650
@@ -1108,7 +1108,7 @@ country_event = {
                     religion = water
                 }
             }
-            
+
             add_ruler_modifier = {
                 name = elemental_neptulon_favour
                 duration = 3650
@@ -1121,13 +1121,13 @@ country_event = {
                     religion = wind
                 }
             }
-            
+
             add_ruler_modifier = {
                 name = elemental_alakir_favour
                 duration = 3650
             }
         }
-        
+
 		ai_chance = {
 			factor = 25
 		}
@@ -1145,19 +1145,19 @@ country_event = {
 	title = wwu_government_succession.23.title
 	desc = wwu_government_succession.23.desc
 	picture = DRUID_OF_THE_CLAW_eventPicture
-	
+
 	is_triggered_only = yes
 
 	trigger = {
 		has_government_attribute = succession_druidic
 	}
-	
+
     immediate = {
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
     }
-    
+
     # ADM
 	option = {
 		name = wwu_government_succession.23.option.a
@@ -1169,12 +1169,12 @@ country_event = {
             hide_skills = yes
             female = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # DIP
 	option = {
 		name = wwu_government_succession.23.option.b
@@ -1185,12 +1185,12 @@ country_event = {
             mil = -1
             hide_skills = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # MIL
 	option = {
 		name = wwu_government_succession.23.option.c
@@ -1201,12 +1201,12 @@ country_event = {
             dip = -1
             hide_skills = yes
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # Spawn pretenders if legitimacy is low
     after = {
         ruler_succession_rebel_spawn_devotion = yes
@@ -1219,19 +1219,19 @@ country_event = {
 	title = wwu_government_succession.24.title
 	desc = wwu_government_succession.24.desc
 	picture = INNER_DEMON_eventPicture
-	
+
 	is_triggered_only = yes
 
 	trigger = {
 		has_government_attribute = succession_demonic
 	}
-	
+
     immediate = {
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
     }
-    
+
     # Alas
 	option = {
 		name = wwu_government_succession.24.option.a
@@ -1239,12 +1239,12 @@ country_event = {
 		define_ruler = {
             hide_skills = yes
         }
-		
+
         add_ruler_modifier = {
             name = demonic_favour
             duration = 3650
         }
-        
+
 		ai_chance = {
 			factor = 25
 		}
@@ -1264,7 +1264,7 @@ country_event = {
 	picture = ELISE_STARSEEKER_eventPicture
 
 	is_triggered_only = yes
-	
+
 	trigger = {
 		has_government_attribute = succession_new_rulership
 	}
@@ -1274,10 +1274,10 @@ country_event = {
             set_country_flag = skip_next_succession_event
         }
     }
-    
+
 	option = {
 		name = wwu_government_succession.25.option.a
-        
+
 		trigger = {
 			has_adm_advisor = yes
 		}
@@ -1299,15 +1299,15 @@ country_event = {
 			claim = 75
 		}
 	}
-	
+
 	option = {
 		name = wwu_government_succession.25.option.b
-        
+
 		trigger = {
 			has_dip_advisor = yes
 		}
 		use_dip_talent_on_country = yes
-		
+
 		hidden_effect = {
 			export_to_variable = {
 				which = adv_rel
@@ -1325,15 +1325,15 @@ country_event = {
 			claim = 75
 		}
 	}
-	
+
 	option = {
 		name = wwu_government_succession.25.option.c
-        
+
 		trigger = {
 			has_mil_advisor = yes
 		}
 		use_mil_talent_on_country = yes
-		
+
 		hidden_effect = {
 			export_to_variable = {
 				which = adv_rel
@@ -1351,16 +1351,16 @@ country_event = {
 			claim = 75
 		}
 	}
-	
+
 	option = {
 		name = wwu_government_succession.25.option.d
-        
+
 		trigger = {
 			NOT = { has_adm_advisor = yes }
 			NOT = { has_dip_advisor = yes }
 			NOT = { has_mil_advisor = yes }
 		}
-        
+
 		define_ruler = {
 			adm = 2
 			dip = 2
@@ -1376,99 +1376,183 @@ country_event = {
 	title = wwu_government_succession.26.title
 	desc = wwu_government_succession.26.desc
 	picture = LICH_KING_eventPicture
-	
+
 	is_triggered_only = yes
 
 	trigger = {
+        NOT = { has_country_flag = lore_key_served_a_bolvar_fordragon }
+        NOT = { has_country_flag = lore_military_rescue_pending }
+        NOT = { has_country_flag = lore_military_restoring }
+        NOT = { has_country_flag = lore_family_update_in_progress }
 		has_government_attribute = succession_scourge
         OR = {
             has_country_flag = ruler_is_nerzhul
             has_country_flag = ruler_is_arthas
         }
 	}
-	
+
     immediate = {
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
     }
-    
+
     # Resurrect the Lich King
 	option = {
 		name = wwu_government_succession.26.option.a
+        trigger = { NOT = { has_country_flag = lore_key_served_a_bolvar_fordragon }
+        NOT = { has_country_flag = lore_military_rescue_pending }
+        NOT = { has_country_flag = lore_military_restoring }
+        NOT = { has_country_flag = lore_family_update_in_progress } }
 
         add_mil_power = -250
-        
+
         add_country_modifier = {
             name = lich_king_weakness
             duration = 3650
         }
-        
+
 		if = {
             limit = {
                 has_global_flag = lich_king_is_arthas
             }
-            define_ruler = {
-                name = "Arthas" 
-                dynasty = "Menethil" 	
-                adm = 6
-                dip = 6
-                mil = 6
-            }
-            
-            hidden_effect = {
-                set_ruler_flag = ruler_portrait_lich_king
-    
-                setup_spellcaster_history = {
-                    APTITUDE = 3
-                    FINESSE = 3
-                    CONCENTRATION = 2
-                    MANA = 3
-                    necromancy = yes
+            if = {
+            limit = { has_global_flag = enabled_lore_successions }
+            clr_global_flag = lore_arthas_dead
+            clr_global_flag = lore_arthas_unavailable
+        }
+            if = {
+                limit = { NOT = { has_global_flag = enabled_lore_successions } }
+                define_ruler = {
+                    name = "Arthas"
+                    dynasty = "Menethil"
+                    adm = 6
+                    dip = 6
+                    mil = 6
                 }
-                set_ruler_flag = is_immortal
-                set_ruler_flag = death_knight_personality
-                add_ruler_personality = ruthless_personality
-                set_country_flag = ruler_is_arthas
+
+                hidden_effect = {
+                    set_ruler_flag = ruler_portrait_lich_king
+
+                    setup_spellcaster_history = {
+                        APTITUDE = 3
+                        FINESSE = 3
+                        CONCENTRATION = 2
+                        MANA = 3
+                        necromancy = yes
+                    }
+                    set_ruler_flag = is_immortal
+                    set_ruler_flag = death_knight_personality
+                    add_ruler_personality = ruthless_personality
+                    set_country_flag = ruler_is_arthas
+                }
             }
+            else_if = {
+                limit = { lore_azeroth_can_seat_p11_arthas = yes }
+                lore_azeroth_seat_p11_arthas = yes
+
+
+                hidden_effect = {
+                    set_ruler_flag = ruler_portrait_lich_king
+
+                    setup_spellcaster_history = {
+                        APTITUDE = 3
+                        FINESSE = 3
+                        CONCENTRATION = 2
+                        MANA = 3
+                        necromancy = yes
+                    }
+                    set_ruler_flag = is_immortal
+                    set_ruler_flag = death_knight_personality
+                    add_ruler_personality = ruthless_personality
+                    set_country_flag = ruler_is_arthas
+                }
+            }
+            else_if = {
+                limit = { has_global_flag = enabled_lore_successions lore_key_ruler_arthas = yes }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+            }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
         }
         else = {
-            define_ruler = {
-                name = "Ner'zhul"
-                dynasty = "Shadowmoon" 	
-                adm = 6
-                dip = 6	
-                mil = 6	
-            }
-            
-            hidden_effect = {
-                set_ruler_flag = ruler_portrait_nerzhul
-                
-                setup_spellcaster_history = {
-                    APTITUDE = 4
-                    FINESSE = 4
-                    CONCENTRATION = 5
-                    MANA = 5
-                    necromancy = yes
-                }
-                set_ruler_flag = is_immortal
-                set_ruler_flag = warlock_personality
-                add_ruler_personality = ruthless_personality
-                set_country_flag = ruler_is_nerzhul
-            }
+            if = {
+            limit = { has_global_flag = enabled_lore_successions }
+            clr_global_flag = lore_d_nerzhul_dead
+            clr_global_flag = lore_d_nerzhul_unavailable
         }
-        
+            if = {
+                limit = { NOT = { has_global_flag = enabled_lore_successions } }
+                define_ruler = {
+                    name = "Ner'zhul"
+                    dynasty = "Shadowmoon"
+                    adm = 6
+                    dip = 6
+                    mil = 6
+                }
+
+                hidden_effect = {
+                    set_ruler_flag = ruler_portrait_nerzhul
+
+                    setup_spellcaster_history = {
+                        APTITUDE = 4
+                        FINESSE = 4
+                        CONCENTRATION = 5
+                        MANA = 5
+                        necromancy = yes
+                    }
+                    set_ruler_flag = is_immortal
+                    set_ruler_flag = warlock_personality
+                    add_ruler_personality = ruthless_personality
+                    set_country_flag = ruler_is_nerzhul
+                }
+            }
+            else_if = {
+                limit = { lore_azeroth_can_seat_p11_d_nerzhul = yes }
+                lore_azeroth_seat_p11_d_nerzhul = yes
+
+
+                hidden_effect = {
+                    set_ruler_flag = ruler_portrait_nerzhul
+
+                    setup_spellcaster_history = {
+                        APTITUDE = 4
+                        FINESSE = 4
+                        CONCENTRATION = 5
+                        MANA = 5
+                        necromancy = yes
+                    }
+                    set_ruler_flag = is_immortal
+                    set_ruler_flag = warlock_personality
+                    add_ruler_personality = ruthless_personality
+                    set_country_flag = ruler_is_nerzhul
+                }
+            }
+            else_if = {
+                limit = { has_global_flag = enabled_lore_successions lore_key_ruler_d_nerzhul = yes }
+                set_country_flag = lore_family_scripted_absence
+                set_country_flag = skip_next_succession_event
+                define_ruler = { name = "The Governing Council" adm = 3 dip = 3 mil = 3 age = 40 }
+                clr_country_flag = skip_next_succession_event
+                clr_country_flag = lore_family_scripted_absence
+            }
+        if = { limit = { has_global_flag = enabled_lore_successions } clr_country_flag = skip_next_succession_event }
+        }
+
 		ai_chance = {
 			factor = 100
 		}
 	}
-    
+
     # A Scourge Champion shall succeed him
 	option = {
 		name = wwu_government_succession.26.option.b
-        
+
         add_mil_power = 100
-        
+
         ai_chance = {
 			factor = 0
 		}
@@ -1481,41 +1565,41 @@ country_event = {
 	title = wwu_government_succession.27.title
 	desc = wwu_government_succession.27.desc
 	picture = BATTLE_AXE_eventPicture
-	
+
 	is_triggered_only = yes
-	
+
 	hidden = yes
-	
+
 	immediate = {
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
     }
-	
+
 	trigger = {
 		has_government_attribute = succession_worgen
 		OR = {
 			AND = {
-				tag = X05  
+				tag = X05
 				is_subject_of = A13
 			}
 			AND = {
-				tag = BOO  
+				tag = BOO
 				is_subject_of = A13
 			}
 			AND = {
-				tag = F53  
+				tag = F53
 				is_subject_of = A13
 			}
 			AND = {
-				tag = X06  
+				tag = X06
 				is_subject_of = A13
 			}
 		}
 	}
 	option = {
 		name = wwu_government_succession.27.option.a
-		
+
 		define_ruler = {
 			name = "Son of Arugal"
 			adm = -1
@@ -1534,26 +1618,26 @@ country_event = {
 #	title = wwu_government_succession.28.title
 #	desc = wwu_government_succession.28.desc
 #	picture = BATTLE_AXE_eventPicture
-#	
+#
 #	is_triggered_only = yes
-#	
+#
 #	immediate = {
 #        hidden_effect = {
 #            set_country_flag = skip_next_succession_event
 #        }
 #    }
-#	
+#
 #	trigger = {
 #		has_government_attribute = succession_silverpine_worgen
 #	}
-#	
+#
 #	option = {
 #		name = wwu_government_succession.28.option.a
 #		if = { #Worgen Pack
 #			limit = { has_reform = silverpine_pack_reform }
 #			add_mil_power = 100
 #			change_mil = 1
-#			
+#
 #			random_list = {
 #				33 = { add_adm_power = 100 }
 #				33 = { change_adm = 1 }
@@ -1564,19 +1648,19 @@ country_event = {
 #			limit = { has_reform = silverpine_monarchy_reform }
 #			add_mil_power = 100
 #			change_mil = 1
-#			
+#
 #			random_list = {
 #				33 = { add_dip_power = 100 }
 #				33 = { change_dip = 1 }
 #				33 = { change_mil = 1 }
 #			}
 #		}
-#		if = { #Iron Crown Silverpine 
+#		if = { #Iron Crown Silverpine
 #			limit = { has_country_flag = iron_crown_silverpine }
 #			custom_tooltip = no_tooltip
-#			
+#
 #			add_ruler_personality = ambitious_personality
-#			
+#
 #			random_list = {
 #				33 = { change_adm = 3 }
 #				33 = { change_dip = 3 }
@@ -1597,19 +1681,19 @@ country_event = {
 	title = wwu_government_succession.30.title
 	desc = wwu_government_succession.30.desc
 	picture = AZJOL_NERUB_eventPicture
-	
+
 	is_triggered_only = yes
 
 	trigger = {
         has_government_attribute = succession_kaheti
 	}
-	
+
     immediate = {
         hidden_effect = {
             set_country_flag = skip_next_succession_event
         }
     }
-    
+
     # The spawn of the current [Root.Monarch.GetTitle] shall ascend
 	option = {
 		name = wwu_government_succession.29.option.a
@@ -1619,12 +1703,12 @@ country_event = {
             claim = 100
             min_age = 50
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # A member of the Sureki shall ascend
 	option = {
 		name = wwu_government_succession.29.option.b
@@ -1637,12 +1721,12 @@ country_event = {
             claim = 75
             min_age = 100
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # A member of the Direweb shall ascend
 	option = {
 		name = wwu_government_succession.29.option.c
@@ -1655,12 +1739,12 @@ country_event = {
             claim = 75
             min_age = 100
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # A member of the Dreadstrike shall ascend
 	option = {
 		name = wwu_government_succession.29.option.d
@@ -1673,12 +1757,12 @@ country_event = {
             claim = 75
             min_age = 100
         }
-		
+
 		ai_chance = {
 			factor = 25
 		}
 	}
-    
+
     # Spawn pretenders if legitimacy is low
     after = {
         ruler_succession_rebel_spawn_legitimacy = yes

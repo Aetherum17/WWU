@@ -884,6 +884,8 @@ country_event = {
 	is_triggered_only = yes	
 
 	trigger = {
+        NOT = { lore_succession_protects_heir = yes }
+
 		OR = {
             has_reform = orc_clan_reform
             has_reform = tribal_federation_reform
@@ -909,7 +911,7 @@ country_event = {
 		name = "wwu_tribes.19.option.a"
 		ai_chance = { factor = 100 }	
 		add_prestige = -10
-		kill_heir = { }
+		if = { limit = { NOT = { lore_succession_protects_heir = yes } } kill_heir = { } }
 	}
 }
 

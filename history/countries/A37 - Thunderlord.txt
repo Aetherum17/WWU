@@ -9,19 +9,22 @@ religion			= shamanism
 capital 			= 3856
 
 # Draenor
-546.1.1 = { 
-	monarch = { 
-		name = "Fenris" 
-		dynasty = "Wolfbrother" 
+546.1.1 = {
+	monarch = {
+		name = "Fenris"
+		dynasty = "Wolfbrother"
 		adm = 3
 		dip = 2
 		mil = 5
         birth_date = 525.1.1
 
-		add_ruler_personality = inferiority_complex_personality
-		set_ruler_flag = warrior_personality
-		set_ruler_flag = is_long_lived
-	} 
+
+
+
+	}
+    add_ruler_personality = inferiority_complex_personality
+    set_ruler_flag = warrior_personality
+    set_ruler_flag = is_long_lived
 }
 
 # Fel Conversion
@@ -46,17 +49,17 @@ capital 			= 3856
     capital = 1687
 }
 
-617.1.1 = { 
-	monarch = { 
-		name = "Garm" 
-		dynasty = "Wolfbrother" 
+617.1.1 = {
+	monarch = {
+		name = "Garm"
+		dynasty = "Wolfbrother"
 		adm = 3
 		dip = 3
 		mil = 3
         birth_date = 575.1.1
-	} 
+	}
 }
 
-622.1.1 = { 
+622.1.1 = {
     remove_country_modifier = member_of_horde
 }

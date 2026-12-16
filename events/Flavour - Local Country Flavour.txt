@@ -5942,7 +5942,7 @@ country_event = {
 		}
 		random_list = {
 			1 = {
-				kill_heir = { }
+				if = { limit = { NOT = { lore_succession_protects_heir = yes } } kill_heir = { } }
 			}
 			2 = {
 				add_prestige = 30

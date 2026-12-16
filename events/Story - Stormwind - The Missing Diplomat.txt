@@ -29,9 +29,13 @@ country_event = {
 	option = {
 		name = wwu_the_missing_diplomat.1.option.a
 		
+        lore_succession_observe = yes
+        set_country_flag = lore_family_scripted_absence
 		exile_ruler_as = { 
             name = missing_ruler 
         }
+        clr_country_flag = lore_family_scripted_absence
+        set_country_flag = lore_stormwind_ruler_missing
         
         custom_tooltip = MISSING_DIPLOMAT_INVESTIGATION_TT
         
@@ -403,7 +407,10 @@ country_event = {
 	option = {
 		name = wwu_the_missing_diplomat.6.option.a
 		
+        set_country_flag = lore_family_scripted_absence
 		set_ruler = missing_ruler
+        clr_country_flag = lore_family_scripted_absence
+        clr_country_flag = lore_stormwind_ruler_missing
         
 		add_prestige = 25
 		
@@ -474,7 +481,7 @@ country_event = {
 	option = {
 		name = wwu_the_missing_diplomat.7.option.c
 		
-		kill_ruler_or_debuff_immortal_ruler = yes
+		kill_ruler_or_debuff_immortal_ruler_story = yes
 		add_prestige = -25
 	}
 }

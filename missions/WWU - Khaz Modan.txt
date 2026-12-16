@@ -11,12 +11,12 @@ A29_ironforge_column_1 = {
         has_personal_tab_active = yes
 	}
 	has_country_shield = yes
-	
+
 	A29_reestablishing_relations_a_a29 = {
         icon = mission_wildhammer_tabard
 		required_missions = { A29_securing_the_borders_a29 }
 		position = 4
-		
+
 	    trigger = {
             A28 = {
                 has_opinion = {
@@ -28,7 +28,7 @@ A29_ironforge_column_1 = {
         provinces_to_highlight = {
             is_capital_of = A28
         }
-        
+
 		effect = {
 			add_dip_power = 100
 			add_prestige = 10
@@ -43,7 +43,7 @@ A29_ironforge_column_1 = {
         icon = mission_dark_iron_crest
 		required_missions = { A29_reestablishing_relations_a_a29 }
 		position = 5
-		
+
 	    trigger = {
             A30 = {
                 has_opinion = {
@@ -55,7 +55,7 @@ A29_ironforge_column_1 = {
         provinces_to_highlight = {
             is_capital_of = A30
         }
-        
+
 		effect = {
 			add_dip_power = 100
 			add_prestige = 10
@@ -80,20 +80,21 @@ A29_ironforge_column_2 = {
         has_personal_tab_active = yes
 	}
 	has_country_shield = yes
-	
+
 	A29_strengthen_the_nobility_a29 = {
 		icon = mission_stratholme_emblem
 		required_missions = {  }
-		
+
 		ai_weight = {
 			factor = 3
 		}
-		
+
 		trigger = {
 			is_subject = no
 			if = {
 				limit = {
 					has_estate = estate_nobility
+                    OR = { ai = no wwu_player_in_southern_eastern_kingdoms = yes }
 				}
 				estate_influence = {
 					estate = estate_nobility
@@ -106,7 +107,7 @@ A29_ironforge_column_2 = {
 			}
 			num_of_generals = 1
 		}
-		effect = { 
+		effect = {
 		    add_adm_power = 100
 			add_mil_power = 100
 			add_country_modifier = {
@@ -126,7 +127,9 @@ A29_ironforge_column_2 = {
 				add_permanent_claim = ROOT
 			}
 
-			define_general = {
+			if = {
+                limit = { NOT = { has_leader = "Grim Thunderbrew, The Mountain King" } }
+                define_general = {
 				shock = 5
 				fire = 1
 				manuever = 2
@@ -134,13 +137,14 @@ A29_ironforge_column_2 = {
 				name = "Grim Thunderbrew, The Mountain King"
 				female = no
 			}
+            }
 		}
 	}
 	A29_dealing_with_the_frost_troll_threat_a29 = {
 	    icon = mission_troll_hexxer
 		required_missions = { A29_strengthen_the_nobility_a29 }
 		position = 2
-		
+
 		trigger = {
 		    area_kharanos = {
 				type = all
@@ -179,7 +183,7 @@ A29_ironforge_column_2 = {
 	    icon = mission_force_shield
 		position = 3
 		required_missions = { A29_dealing_with_the_frost_troll_threat_a29 }
-		
+
 		trigger = {
 			515 = {
                 country_or_non_sovereign_subject_holds = ROOT
@@ -231,12 +235,12 @@ A29_ironforge_column_2 = {
 			}
 		}
 	}
-	
+
 	A29_meeting_the_gnomes_a29 = {
         icon = mission_gnome_male
 		required_missions = { A29_securing_the_borders_a29 }
 		position = 4
-		
+
 	    trigger = {
 			OR = {
 				A32 = {
@@ -246,13 +250,13 @@ A29_ironforge_column_2 = {
                 	}
             	}
 				NOT = { exists = A32 }
-			} 
+			}
 		}
 
         provinces_to_highlight = {
             is_capital_of = A32
         }
-        
+
 		effect = {
 			add_dip_power = 100
 			add_prestige = 10
@@ -270,7 +274,7 @@ A29_ironforge_column_2 = {
                 name = mission_relations_gnomes_a29
                 duration = -1
             }
-            
+
             custom_tooltip = ENABLE_FALL_OF_GNOMEREGAN_DISASTER_TT
             hidden_effect = {
                 set_global_flag = dwarf_gnome_downfall
@@ -281,7 +285,7 @@ A29_ironforge_column_2 = {
 	    icon = mission_gnome_male
 		required_missions = { A29_meeting_the_gnomes_a29 }
 		position = 5
-		
+
 	    trigger = {
             NOT = { exists = P57 }
 
@@ -310,7 +314,7 @@ A29_ironforge_column_2 = {
 	    icon = mission_dwarf
 		position = 6
 		required_missions = { A29_friends_in_need_a29 A29_reestablishing_relations_b_a29}
-		
+
 		trigger = {
 			tag = THC
 			NOT = { tag = B74 }
@@ -323,7 +327,7 @@ A29_ironforge_column_2 = {
                 duration = -1
             }
 		}
-	}	
+	}
 }
 
 A29_ironforge_column_3 = {
@@ -335,12 +339,12 @@ A29_ironforge_column_3 = {
         has_personal_tab_active = yes
 	}
 	has_country_shield = yes
-	
+
 	A29_expand_into_loch_modan_a29 = {
 	    icon = mission_map_eastern_kingdoms
 		required_missions = { }
 		position = 1
-		
+
 		trigger = {
 		    area_valley_of_kings = {
 				type = all
@@ -372,7 +376,7 @@ A29_ironforge_column_3 = {
 	    icon = mission_gnoll
 		required_missions = { A29_expand_into_loch_modan_a29 }
 		position = 2
-		
+
 		trigger = {
 		    area_thelsamar = {
 				type = all
@@ -408,7 +412,7 @@ A29_ironforge_column_3 = {
 	    icon = mission_gnoll_head
 		required_missions = { A29_axis_of_awful_a29 }
 		position = 3
-		
+
 		trigger = {
 		    area_dun_algaz = {
 				type = all
@@ -454,7 +458,7 @@ A29_ironforge_column_3 = {
 	    icon = mission_headquarters
 		required_missions = { A29_destroy_axis_of_awful_a29 }
 		position = 4
-		
+
 		trigger = {
 		    area_dun_modr = {
 				type = all
@@ -487,7 +491,7 @@ A29_ironforge_column_3 = {
 	    icon = mission_wildhammer_tabard
 		required_missions = { A29_secure_wetlands_a29 }
 		position = 5
-		
+
 		trigger = {
 		    area_thundermar = {
 				type = all
@@ -513,7 +517,7 @@ A29_ironforge_column_3 = {
                 name = mission_control_wildhammer_a29
                 duration = -1
             }
-            
+
             if = {
                 limit = {
                     exists = A28
@@ -526,7 +530,7 @@ A29_ironforge_column_3 = {
 	    icon = mission_dwarf_stone_avatar
 		position = 6
 		required_missions = { A29_control_the_wildhammer_clan_a29 A29_strike_the_iron_a29}
-		
+
 		trigger = {
 			tag = ANM
 			NOT = { tag = B74 }
@@ -551,12 +555,12 @@ A29_ironforge_column_4 = {
         has_personal_tab_active = yes
 	}
 	has_country_shield = yes
-	
+
 	A29_expand_into_searing_gorge_a29 = {
 	    icon = mission_treasure_map
 		required_missions = { }
 		position = 1
-		
+
 		trigger = {
 		    area_thorium_point = {
 				type = all
@@ -584,7 +588,7 @@ A29_ironforge_column_4 = {
 	    icon = mission_trading_outpost
 		required_missions = { A29_expand_into_searing_gorge_a29 }
 		position = 2
-		
+
 		trigger = {
 		    area_the_cauldron = {
 				type = all
@@ -618,7 +622,7 @@ A29_ironforge_column_4 = {
 		icon = mission_titan_spirits
 		required_missions = { A29_integrating_thorium_production_line_a29 }
 		position = 3
-		
+
 		trigger = {
 			area_uldaman = {
 				type = all
@@ -644,7 +648,7 @@ A29_ironforge_column_4 = {
 		icon = mission_blackrock_mountain
 		required_missions = { A29_dwarvish_origins_a29 }
 		position = 4
-		
+
 		trigger = {
 			area_blackrock_valley = {
 				type = all
@@ -675,7 +679,7 @@ A29_ironforge_column_4 = {
 		icon = mission_blackrock_mountain
 		required_missions = { A29_encircle_the_black_mountain_a29 }
 		position = 5
-		
+
 		trigger = {
 			area_blackrock_mountain = {
 				type = all
@@ -707,11 +711,11 @@ A29_ironforge_column_5 = {
         has_personal_tab_active = yes
 	}
 	has_country_shield = yes
-	
+
 	A29_thandol_span_a29 = {
 	    icon = mission_blueprint
 		required_missions = { }
-		
+
 		trigger = {
 			1933 = { owned_by = ROOT }
 		}
@@ -737,9 +741,9 @@ A29_ironforge_column_5 = {
 	    icon = mission_volkhan
 		required_missions = { }
 		position = 2
-		
+
 		trigger = {
-			792 = { 
+			792 = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
 			3033 = {
@@ -760,7 +764,7 @@ A29_ironforge_column_5 = {
             NOT = { country_or_non_sovereign_subject_holds = ROOT }
         }
 		effect = {
-			country_event = { 
+			country_event = {
 				id = wwu_mission_a29_uldaman.1
             }
 		}
@@ -769,11 +773,11 @@ A29_ironforge_column_5 = {
 	    icon = mission_volkhan
 		required_missions = { A29_ironbands_excavation_a29 }
 		position = 3
-		
+
 		trigger = {
-			6449 = { 
+			6449 = {
 				country_or_non_sovereign_subject_holds = ROOT
-				development = 30 
+				development = 30
 			}
 		}
         provinces_to_highlight = {
@@ -792,7 +796,7 @@ A29_ironforge_column_5 = {
   	    icon = mission_paladin_shield_of_the_templar
 		required_missions = { A29_restore_the_facilities_of_uldaman_a29 }
 		position = 4
-		
+
 		trigger = {
 			adm_tech = 15
 			dip_tech = 15
@@ -815,7 +819,7 @@ A29_ironforge_column_5 = {
 		icon = mission_volkhan
 		required_missions = { A29_decrypt_the_discs_of_norgannon_a29 }
 		position = 5
-		
+
 		provinces_to_highlight = {
 		    AND = {
 				OR = {
@@ -824,7 +828,7 @@ A29_ironforge_column_5 = {
 				}
 			    NOT = { country_or_non_sovereign_subject_holds = ROOT }
 			}
-		}	
+		}
 		trigger = {
 			culture_group = culture_group_earthen
 			NOT = { mission_completed = A29_glory_of_dwarvendom_a29 }
@@ -855,7 +859,7 @@ A29_ironforge_column_5 = {
 	A29_glory_of_dwarvendom_a29 = {
 	    icon = mission_dwarf
 		position = 6
-		
+
 		trigger = {
 		    accepted_culture = culture_wildhammer
 			accepted_culture = culture_dark_iron
@@ -870,7 +874,7 @@ A29_ironforge_column_5 = {
 				mission_completed = A29_decrypt_the_discs_of_norgannon_a29
 			}
 		}
-		
+
 		effect = {
 		    add_stability = 1
 		    add_country_modifier = {

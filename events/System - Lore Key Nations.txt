@@ -1,0 +1,898 @@
+namespace = wwu_lore_key_nations
+
+country_event = {
+    id = wwu_lore_key_nations.1
+    title = wwu_lore_key_nations.1.title
+    desc = wwu_lore_key_nations.1.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a14_k_walter_heir }
+    option = {
+        name = wwu_lore_key_nations.1.a
+        trigger = { lore_key_eligible_a14_k_walter_heir = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a14_k_walter_heir = yes } lore_key_install_a14_k_walter_heir = yes }
+        clr_country_flag = lore_key_pending_a14_k_walter_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_heir
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a14_k_walter_heir = yes } }
+        set_country_flag = lore_key_declined_a14_k_walter_heir
+        clr_country_flag = lore_key_pending_a14_k_walter_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.2
+    title = wwu_lore_key_nations.2.title
+    desc = wwu_lore_key_nations.2.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a14_k_daelin_heir }
+    option = {
+        name = wwu_lore_key_nations.2.a
+        trigger = { lore_key_eligible_a14_k_daelin_heir = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a14_k_daelin_heir = yes } lore_key_install_a14_k_daelin_heir = yes }
+        clr_country_flag = lore_key_pending_a14_k_daelin_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_heir
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a14_k_daelin_heir = yes } }
+        set_country_flag = lore_key_declined_a14_k_daelin_heir
+        clr_country_flag = lore_key_pending_a14_k_daelin_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.3
+    title = wwu_lore_key_nations.3.title
+    desc = wwu_lore_key_nations.3.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a14_k_derek_heir }
+    option = {
+        name = wwu_lore_key_nations.3.a
+        trigger = { lore_key_eligible_a14_k_derek_heir = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a14_k_derek_heir = yes } lore_key_install_a14_k_derek_heir = yes }
+        clr_country_flag = lore_key_pending_a14_k_derek_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_heir
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a14_k_derek_heir = yes } }
+        set_country_flag = lore_key_declined_a14_k_derek_heir
+        clr_country_flag = lore_key_pending_a14_k_derek_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.4
+    title = wwu_lore_key_nations.4.title
+    desc = wwu_lore_key_nations.4.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a14_k_tandred_heir }
+    option = {
+        name = wwu_lore_key_nations.4.a
+        trigger = { lore_key_eligible_a14_k_tandred_heir = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a14_k_tandred_heir = yes } lore_key_install_a14_k_tandred_heir = yes }
+        clr_country_flag = lore_key_pending_a14_k_tandred_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_heir
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a14_k_tandred_heir = yes } }
+        set_country_flag = lore_key_declined_a14_k_tandred_heir
+        clr_country_flag = lore_key_pending_a14_k_tandred_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.5
+    title = wwu_lore_key_nations.5.title
+    desc = wwu_lore_key_nations.5.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a14_k_katherine_ruler }
+    option = {
+        name = wwu_lore_key_nations.5.a
+        trigger = { lore_key_eligible_a14_k_katherine_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a14_k_katherine_ruler = yes } lore_key_install_a14_k_katherine_ruler = yes }
+        clr_country_flag = lore_key_pending_a14_k_katherine_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a14_k_katherine_ruler = yes } }
+        set_country_flag = lore_key_declined_a14_k_katherine_ruler
+        clr_country_flag = lore_key_pending_a14_k_katherine_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.6
+    title = wwu_lore_key_nations.6.title
+    desc = wwu_lore_key_nations.6.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a14_k_jaina_ruler }
+    option = {
+        name = wwu_lore_key_nations.6.a
+        trigger = { lore_key_eligible_a14_k_jaina_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a14_k_jaina_ruler = yes } lore_key_install_a14_k_jaina_ruler = yes }
+        clr_country_flag = lore_key_pending_a14_k_jaina_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a14_k_jaina_ruler = yes } }
+        set_country_flag = lore_key_declined_a14_k_jaina_ruler
+        clr_country_flag = lore_key_pending_a14_k_jaina_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.7
+    title = wwu_lore_key_nations.7.title
+    desc = wwu_lore_key_nations.7.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a14_k_tandred_heir_under_jaina }
+    option = {
+        name = wwu_lore_key_nations.7.a
+        trigger = { lore_key_eligible_a14_k_tandred_heir_under_jaina = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a14_k_tandred_heir_under_jaina = yes } lore_key_install_a14_k_tandred_heir_under_jaina = yes }
+        clr_country_flag = lore_key_pending_a14_k_tandred_heir_under_jaina
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_heir
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a14_k_tandred_heir_under_jaina = yes } }
+        set_country_flag = lore_key_declined_a14_k_tandred_heir_under_jaina
+        clr_country_flag = lore_key_pending_a14_k_tandred_heir_under_jaina
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.8
+    title = wwu_lore_key_nations.8.title
+    desc = wwu_lore_key_nations.8.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a16_k_galen_heir }
+    option = {
+        name = wwu_lore_key_nations.8.a
+        trigger = { lore_key_eligible_a16_k_galen_heir = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a16_k_galen_heir = yes } lore_key_install_a16_k_galen_heir = yes }
+        clr_country_flag = lore_key_pending_a16_k_galen_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_heir
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a16_k_galen_heir = yes } }
+        set_country_flag = lore_key_declined_a16_k_galen_heir
+        clr_country_flag = lore_key_pending_a16_k_galen_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.9
+    title = wwu_lore_key_nations.9.title
+    desc = wwu_lore_key_nations.9.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a17_k_aiden_heir }
+    option = {
+        name = wwu_lore_key_nations.9.a
+        trigger = { lore_key_eligible_a17_k_aiden_heir = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a17_k_aiden_heir = yes } lore_key_install_a17_k_aiden_heir = yes }
+        clr_country_flag = lore_key_pending_a17_k_aiden_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_heir
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a17_k_aiden_heir = yes } }
+        set_country_flag = lore_key_declined_a17_k_aiden_heir
+        clr_country_flag = lore_key_pending_a17_k_aiden_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.10
+    title = wwu_lore_key_nations.10.title
+    desc = wwu_lore_key_nations.10.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a17_k_aliden_heir }
+    option = {
+        name = wwu_lore_key_nations.10.a
+        trigger = { lore_key_eligible_a17_k_aliden_heir = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a17_k_aliden_heir = yes } lore_key_install_a17_k_aliden_heir = yes }
+        clr_country_flag = lore_key_pending_a17_k_aliden_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_heir
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a17_k_aliden_heir = yes } }
+        set_country_flag = lore_key_declined_a17_k_aliden_heir
+        clr_country_flag = lore_key_pending_a17_k_aliden_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.11
+    title = wwu_lore_key_nations.11.title
+    desc = wwu_lore_key_nations.11.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a26_k_aliden_ruler }
+    option = {
+        name = wwu_lore_key_nations.11.a
+        trigger = { lore_key_eligible_a26_k_aliden_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a26_k_aliden_ruler = yes } lore_key_install_a26_k_aliden_ruler = yes }
+        clr_country_flag = lore_key_pending_a26_k_aliden_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a26_k_aliden_ruler = yes } }
+        set_country_flag = lore_key_declined_a26_k_aliden_ruler
+        clr_country_flag = lore_key_pending_a26_k_aliden_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.12
+    title = wwu_lore_key_nations.12.title
+    desc = wwu_lore_key_nations.12.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a18_k_ansirem_ruler }
+    option = {
+        name = wwu_lore_key_nations.12.a
+        trigger = { lore_key_eligible_a18_k_ansirem_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a18_k_ansirem_ruler = yes } lore_key_install_a18_k_ansirem_ruler = yes }
+        clr_country_flag = lore_key_pending_a18_k_ansirem_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a18_k_ansirem_ruler = yes } }
+        set_country_flag = lore_key_declined_a18_k_ansirem_ruler
+        clr_country_flag = lore_key_pending_a18_k_ansirem_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.13
+    title = wwu_lore_key_nations.13.title
+    desc = wwu_lore_key_nations.13.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a18_k_rhonin_ruler }
+    option = {
+        name = wwu_lore_key_nations.13.a
+        trigger = { lore_key_eligible_a18_k_rhonin_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a18_k_rhonin_ruler = yes } lore_key_install_a18_k_rhonin_ruler = yes }
+        clr_country_flag = lore_key_pending_a18_k_rhonin_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a18_k_rhonin_ruler = yes } }
+        set_country_flag = lore_key_declined_a18_k_rhonin_ruler
+        clr_country_flag = lore_key_pending_a18_k_rhonin_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.14
+    title = wwu_lore_key_nations.14.title
+    desc = wwu_lore_key_nations.14.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a18_k_jaina_ruler }
+    option = {
+        name = wwu_lore_key_nations.14.a
+        trigger = { lore_key_eligible_a18_k_jaina_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a18_k_jaina_ruler = yes } lore_key_install_a18_k_jaina_ruler = yes }
+        clr_country_flag = lore_key_pending_a18_k_jaina_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a18_k_jaina_ruler = yes } }
+        set_country_flag = lore_key_declined_a18_k_jaina_ruler
+        clr_country_flag = lore_key_pending_a18_k_jaina_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.15
+    title = wwu_lore_key_nations.15.title
+    desc = wwu_lore_key_nations.15.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a18_k_khadgar_ruler }
+    option = {
+        name = wwu_lore_key_nations.15.a
+        trigger = { lore_key_eligible_a18_k_khadgar_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a18_k_khadgar_ruler = yes } lore_key_install_a18_k_khadgar_ruler = yes }
+        clr_country_flag = lore_key_pending_a18_k_khadgar_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a18_k_khadgar_ruler = yes } }
+        set_country_flag = lore_key_declined_a18_k_khadgar_ruler
+        clr_country_flag = lore_key_pending_a18_k_khadgar_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.16
+    title = wwu_lore_key_nations.16.title
+    desc = wwu_lore_key_nations.16.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_thc_k_three_hammers_ruler }
+    option = {
+        name = wwu_lore_key_nations.16.a
+        trigger = { lore_key_eligible_thc_k_three_hammers_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_thc_k_three_hammers_ruler = yes } lore_key_install_thc_k_three_hammers_ruler = yes }
+        clr_country_flag = lore_key_pending_thc_k_three_hammers_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_thc_k_three_hammers_ruler = yes } }
+        set_country_flag = lore_key_declined_thc_k_three_hammers_ruler
+        clr_country_flag = lore_key_pending_thc_k_three_hammers_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.17
+    title = wwu_lore_key_nations.17.title
+    desc = wwu_lore_key_nations.17.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a28_k_falstad_ruler }
+    option = {
+        name = wwu_lore_key_nations.17.a
+        trigger = { lore_key_eligible_a28_k_falstad_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a28_k_falstad_ruler = yes } lore_key_install_a28_k_falstad_ruler = yes }
+        clr_country_flag = lore_key_pending_a28_k_falstad_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a28_k_falstad_ruler = yes } }
+        set_country_flag = lore_key_declined_a28_k_falstad_ruler
+        clr_country_flag = lore_key_pending_a28_k_falstad_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.18
+    title = wwu_lore_key_nations.18.title
+    desc = wwu_lore_key_nations.18.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a30_k_moira_ruler }
+    option = {
+        name = wwu_lore_key_nations.18.a
+        trigger = { lore_key_eligible_a30_k_moira_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a30_k_moira_ruler = yes } lore_key_install_a30_k_moira_ruler = yes }
+        clr_country_flag = lore_key_pending_a30_k_moira_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a30_k_moira_ruler = yes } }
+        set_country_flag = lore_key_declined_a30_k_moira_ruler
+        clr_country_flag = lore_key_pending_a30_k_moira_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.19
+    title = wwu_lore_key_nations.19.title
+    desc = wwu_lore_key_nations.19.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a90_k_kaelthas_ruler }
+    option = {
+        name = wwu_lore_key_nations.19.a
+        trigger = { lore_key_eligible_a90_k_kaelthas_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a90_k_kaelthas_ruler = yes } lore_key_install_a90_k_kaelthas_ruler = yes }
+        clr_country_flag = lore_key_pending_a90_k_kaelthas_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a90_k_kaelthas_ruler = yes } }
+        set_country_flag = lore_key_declined_a90_k_kaelthas_ruler
+        clr_country_flag = lore_key_pending_a90_k_kaelthas_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.20
+    title = wwu_lore_key_nations.20.title
+    desc = wwu_lore_key_nations.20.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a91_k_lorthemar_ruler }
+    option = {
+        name = wwu_lore_key_nations.20.a
+        trigger = { lore_key_eligible_a91_k_lorthemar_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a91_k_lorthemar_ruler = yes } lore_key_install_a91_k_lorthemar_ruler = yes }
+        clr_country_flag = lore_key_pending_a91_k_lorthemar_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a91_k_lorthemar_ruler = yes } }
+        set_country_flag = lore_key_declined_a91_k_lorthemar_ruler
+        clr_country_flag = lore_key_pending_a91_k_lorthemar_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.21
+    title = wwu_lore_key_nations.21.title
+    desc = wwu_lore_key_nations.21.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a46_k_thrall_ruler }
+    option = {
+        name = wwu_lore_key_nations.21.a
+        trigger = { lore_key_eligible_a46_k_thrall_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a46_k_thrall_ruler = yes } lore_key_install_a46_k_thrall_ruler = yes }
+        clr_country_flag = lore_key_pending_a46_k_thrall_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a46_k_thrall_ruler = yes } }
+        set_country_flag = lore_key_declined_a46_k_thrall_ruler
+        clr_country_flag = lore_key_pending_a46_k_thrall_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.22
+    title = wwu_lore_key_nations.22.title
+    desc = wwu_lore_key_nations.22.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a46_k_drekthar_ruler }
+    option = {
+        name = wwu_lore_key_nations.22.a
+        trigger = { lore_key_eligible_a46_k_drekthar_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a46_k_drekthar_ruler = yes } lore_key_install_a46_k_drekthar_ruler = yes }
+        clr_country_flag = lore_key_pending_a46_k_drekthar_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a46_k_drekthar_ruler = yes } }
+        set_country_flag = lore_key_declined_a46_k_drekthar_ruler
+        clr_country_flag = lore_key_pending_a46_k_drekthar_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.23
+    title = wwu_lore_key_nations.23.title
+    desc = wwu_lore_key_nations.23.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a35_k_gargok_ruler }
+    option = {
+        name = wwu_lore_key_nations.23.a
+        trigger = { lore_key_eligible_a35_k_gargok_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a35_k_gargok_ruler = yes } lore_key_install_a35_k_gargok_ruler = yes }
+        clr_country_flag = lore_key_pending_a35_k_gargok_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a35_k_gargok_ruler = yes } }
+        set_country_flag = lore_key_declined_a35_k_gargok_ruler
+        clr_country_flag = lore_key_pending_a35_k_gargok_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.24
+    title = wwu_lore_key_nations.24.title
+    desc = wwu_lore_key_nations.24.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a35_k_garrosh_ruler }
+    option = {
+        name = wwu_lore_key_nations.24.a
+        trigger = { lore_key_eligible_a35_k_garrosh_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a35_k_garrosh_ruler = yes } lore_key_install_a35_k_garrosh_ruler = yes }
+        clr_country_flag = lore_key_pending_a35_k_garrosh_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a35_k_garrosh_ruler = yes } }
+        set_country_flag = lore_key_declined_a35_k_garrosh_ruler
+        clr_country_flag = lore_key_pending_a35_k_garrosh_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.25
+    title = wwu_lore_key_nations.25.title
+    desc = wwu_lore_key_nations.25.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a35_k_azhar_ruler }
+    option = {
+        name = wwu_lore_key_nations.25.a
+        trigger = { lore_key_eligible_a35_k_azhar_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a35_k_azhar_ruler = yes } lore_key_install_a35_k_azhar_ruler = yes }
+        clr_country_flag = lore_key_pending_a35_k_azhar_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a35_k_azhar_ruler = yes } }
+        set_country_flag = lore_key_declined_a35_k_azhar_ruler
+        clr_country_flag = lore_key_pending_a35_k_azhar_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.26
+    title = wwu_lore_key_nations.26.title
+    desc = wwu_lore_key_nations.26.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a48_k_garrosh_ruler }
+    option = {
+        name = wwu_lore_key_nations.26.a
+        trigger = { lore_key_eligible_a48_k_garrosh_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a48_k_garrosh_ruler = yes } lore_key_install_a48_k_garrosh_ruler = yes }
+        clr_country_flag = lore_key_pending_a48_k_garrosh_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a48_k_garrosh_ruler = yes } }
+        set_country_flag = lore_key_declined_a48_k_garrosh_ruler
+        clr_country_flag = lore_key_pending_a48_k_garrosh_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.27
+    title = wwu_lore_key_nations.27.title
+    desc = wwu_lore_key_nations.27.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a48_k_voljin_ruler }
+    option = {
+        name = wwu_lore_key_nations.27.a
+        trigger = { lore_key_eligible_a48_k_voljin_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a48_k_voljin_ruler = yes } lore_key_install_a48_k_voljin_ruler = yes }
+        clr_country_flag = lore_key_pending_a48_k_voljin_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a48_k_voljin_ruler = yes } }
+        set_country_flag = lore_key_declined_a48_k_voljin_ruler
+        clr_country_flag = lore_key_pending_a48_k_voljin_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.28
+    title = wwu_lore_key_nations.28.title
+    desc = wwu_lore_key_nations.28.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a70_k_senjin_ruler }
+    option = {
+        name = wwu_lore_key_nations.28.a
+        trigger = { lore_key_eligible_a70_k_senjin_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a70_k_senjin_ruler = yes } lore_key_install_a70_k_senjin_ruler = yes }
+        clr_country_flag = lore_key_pending_a70_k_senjin_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a70_k_senjin_ruler = yes } }
+        set_country_flag = lore_key_declined_a70_k_senjin_ruler
+        clr_country_flag = lore_key_pending_a70_k_senjin_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.29
+    title = wwu_lore_key_nations.29.title
+    desc = wwu_lore_key_nations.29.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a70_k_voljin_ruler }
+    option = {
+        name = wwu_lore_key_nations.29.a
+        trigger = { lore_key_eligible_a70_k_voljin_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a70_k_voljin_ruler = yes } lore_key_install_a70_k_voljin_ruler = yes }
+        clr_country_flag = lore_key_pending_a70_k_voljin_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a70_k_voljin_ruler = yes } }
+        set_country_flag = lore_key_declined_a70_k_voljin_ruler
+        clr_country_flag = lore_key_pending_a70_k_voljin_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.30
+    title = wwu_lore_key_nations.30.title
+    desc = wwu_lore_key_nations.30.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a70_k_rokhan_ruler }
+    option = {
+        name = wwu_lore_key_nations.30.a
+        trigger = { lore_key_eligible_a70_k_rokhan_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a70_k_rokhan_ruler = yes } lore_key_install_a70_k_rokhan_ruler = yes }
+        clr_country_flag = lore_key_pending_a70_k_rokhan_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a70_k_rokhan_ruler = yes } }
+        set_country_flag = lore_key_declined_a70_k_rokhan_ruler
+        clr_country_flag = lore_key_pending_a70_k_rokhan_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.31
+    title = wwu_lore_key_nations.31.title
+    desc = wwu_lore_key_nations.31.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_thb_k_cairne_ruler }
+    option = {
+        name = wwu_lore_key_nations.31.a
+        trigger = { lore_key_eligible_thb_k_cairne_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_thb_k_cairne_ruler = yes } lore_key_install_thb_k_cairne_ruler = yes }
+        clr_country_flag = lore_key_pending_thb_k_cairne_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_thb_k_cairne_ruler = yes } }
+        set_country_flag = lore_key_declined_thb_k_cairne_ruler
+        clr_country_flag = lore_key_pending_thb_k_cairne_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.32
+    title = wwu_lore_key_nations.32.title
+    desc = wwu_lore_key_nations.32.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_thb_k_baine_ruler }
+    option = {
+        name = wwu_lore_key_nations.32.a
+        trigger = { lore_key_eligible_thb_k_baine_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_thb_k_baine_ruler = yes } lore_key_install_thb_k_baine_ruler = yes }
+        clr_country_flag = lore_key_pending_thb_k_baine_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_thb_k_baine_ruler = yes } }
+        set_country_flag = lore_key_declined_thb_k_baine_ruler
+        clr_country_flag = lore_key_pending_thb_k_baine_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.33
+    title = wwu_lore_key_nations.33.title
+    desc = wwu_lore_key_nations.33.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a78_k_talanji_heir }
+    option = {
+        name = wwu_lore_key_nations.33.a
+        trigger = { lore_key_eligible_a78_k_talanji_heir = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a78_k_talanji_heir = yes } lore_key_install_a78_k_talanji_heir = yes }
+        clr_country_flag = lore_key_pending_a78_k_talanji_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_heir
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a78_k_talanji_heir = yes } }
+        set_country_flag = lore_key_declined_a78_k_talanji_heir
+        clr_country_flag = lore_key_pending_a78_k_talanji_heir
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.34
+    title = wwu_lore_key_nations.34.title
+    desc = wwu_lore_key_nations.34.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a78_k_talanji_ruler }
+    option = {
+        name = wwu_lore_key_nations.34.a
+        trigger = { lore_key_eligible_a78_k_talanji_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a78_k_talanji_ruler = yes } lore_key_install_a78_k_talanji_ruler = yes }
+        clr_country_flag = lore_key_pending_a78_k_talanji_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a78_k_talanji_ruler = yes } }
+        set_country_flag = lore_key_declined_a78_k_talanji_ruler
+        clr_country_flag = lore_key_pending_a78_k_talanji_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.35
+    title = wwu_lore_key_nations.35.title
+    desc = wwu_lore_key_nations.35.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a79_k_gallywix_ruler }
+    option = {
+        name = wwu_lore_key_nations.35.a
+        trigger = { lore_key_eligible_a79_k_gallywix_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a79_k_gallywix_ruler = yes } lore_key_install_a79_k_gallywix_ruler = yes }
+        clr_country_flag = lore_key_pending_a79_k_gallywix_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a79_k_gallywix_ruler = yes } }
+        set_country_flag = lore_key_declined_a79_k_gallywix_ruler
+        clr_country_flag = lore_key_pending_a79_k_gallywix_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.36
+    title = wwu_lore_key_nations.36.title
+    desc = wwu_lore_key_nations.36.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_a23_k_jaina_ruler }
+    option = {
+        name = wwu_lore_key_nations.36.a
+        trigger = { lore_key_eligible_a23_k_jaina_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_a23_k_jaina_ruler = yes } lore_key_install_a23_k_jaina_ruler = yes }
+        clr_country_flag = lore_key_pending_a23_k_jaina_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_a23_k_jaina_ruler = yes } }
+        set_country_flag = lore_key_declined_a23_k_jaina_ruler
+        clr_country_flag = lore_key_pending_a23_k_jaina_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.37
+    title = wwu_lore_key_nations.37.title
+    desc = wwu_lore_key_nations.37.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_country_flag = lore_key_pending_sol_k_danath_ruler }
+    option = {
+        name = wwu_lore_key_nations.37.a
+        trigger = { lore_key_eligible_sol_k_danath_ruler = yes }
+        ai_chance = { factor = 100 }
+        if = { limit = { lore_key_eligible_sol_k_danath_ruler = yes } lore_key_install_sol_k_danath_ruler = yes }
+        clr_country_flag = lore_key_pending_sol_k_danath_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+    option = {
+        name = lore_key_keep_ruler
+        ai_chance = { factor = 100 modifier = { factor = 0 lore_key_eligible_sol_k_danath_ruler = yes } }
+        set_country_flag = lore_key_declined_sol_k_danath_ruler
+        clr_country_flag = lore_key_pending_sol_k_danath_ruler
+        clr_country_flag = lore_key_proposal_pending
+    }
+}
+
+country_event = {
+    id = wwu_lore_key_nations.90
+    picture = ROYAL_DATE_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+    immediate = { lore_key_observe_now = yes }
+    option = { name = OK }
+}

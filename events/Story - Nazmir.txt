@@ -1470,7 +1470,7 @@ country_event = {
 	option = {
 		name = wwu_nazmir.11.op1
 		
-		kill_ruler = yes
+		lore_succession_scripted_ruler_death = yes
     blood_add_5 = yes
 		
 		
@@ -1536,4 +1536,3 @@ country_event = {
 	}
     
 }
-	

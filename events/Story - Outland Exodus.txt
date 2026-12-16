@@ -128,6 +128,15 @@ country_event = {
     is_triggered_only = yes
     
 	trigger = {
+        NOT = { has_global_flag = lore_k_kaelthas_dead }
+        NOT = {
+            any_country = {
+                NOT = { tag = ROOT }
+                ai = no
+                OR = { lore_key_ruler_k_kaelthas = yes lore_key_heir_k_kaelthas = yes }
+            }
+        }
+
         has_global_flag = kaelthas_garithos_betrayal
         NOT = { has_global_flag = kaelthas_exodus_to_outland }
         
@@ -154,7 +163,12 @@ country_event = {
     }
 	
 	option = {
-		name = wwu_outland_exodus.3.option.a
+        name = wwu_outland_exodus.3.option.a
+        trigger = { NOT = { has_global_flag = lore_k_kaelthas_dead } }
+        if = {
+            limit = { NOT = { has_global_flag = lore_k_kaelthas_dead } }
+            set_country_flag = lore_key_exodus_authorized
+
         
         hidden_effect = {
             break_alliance = NJZ
@@ -186,8 +200,15 @@ country_event = {
             change_religion = arcane
             change_culture = culture_blood_elf
         }
-	}
+	        }
+    }
     
+    option = {
+        name = lore_key_prince_unavailable
+        trigger = { has_global_flag = lore_k_kaelthas_dead }
+        ai_chance = { factor = 100 }
+    }
+
     after = {
         A93 = {
             country_event = { id = wwu_outland_exodus.4 days = 3 }
@@ -205,6 +226,7 @@ country_event = {
 	picture = UNSTABLE_PORTAL_eventPicture
 
 	is_triggered_only = yes
+    trigger = { exists = yes }
 	
 	mean_time_to_happen = { 
         days = 1
@@ -221,7 +243,19 @@ country_event = {
             set_country_flag = skip_next_succession_event
         }
         
-        define_ruler = {
+        set_country_flag = lore_family_scripted_absence
+        lore_key_prepare_sunfury_prince = yes
+        if = {
+            limit = { has_global_flag = lore_k_kaelthas_dead }
+            define_ruler = { name = "Sunfury Council" adm = 3 dip = 3 mil = 4 age = 40 }
+        }
+        else_if = {
+            limit = { has_global_flag = lore_key_saved_k_kaelthas }
+            set_ruler = lore_key_actor_k_kaelthas
+            set_ruler_flag = lore_character_k_kaelthas
+        }
+        else = {
+            define_ruler = {
             name = "Kael'thas"
             dynasty = "Sunstrider"
             adm = 6
@@ -230,6 +264,9 @@ country_event = {
             age = 26
             claim = 100
         }
+            set_ruler_flag = lore_character_k_kaelthas
+        }
+        clr_country_flag = lore_family_scripted_absence
         set_ruler_flag = is_immortal
         set_ruler_flag = mage_personality
         

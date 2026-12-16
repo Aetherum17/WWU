@@ -1339,3 +1339,19 @@ custom_button = {
     }
 }
 
+
+# Lore Successions
+custom_button = {
+    name = button_lore_successions_OFF
+    tooltip = lore_successions_TT
+    potential = { NOT = { has_global_flag = enabled_lore_successions } }
+    trigger = { hidden_trigger = { always = yes } }
+    effect = { toggle_lore_successions = yes }
+}
+custom_button = {
+    name = button_lore_successions_ON
+    tooltip = lore_successions_TT
+    potential = { has_global_flag = enabled_lore_successions }
+    trigger = { hidden_trigger = { always = yes } }
+    effect = { toggle_lore_successions = yes }
+}
