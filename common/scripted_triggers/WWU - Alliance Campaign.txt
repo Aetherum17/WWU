@@ -1,0 +1,120 @@
+wwu_alliance_campaign_province_secured = {
+    wwu_faction_campaign_province_secured = { FACTION = alliance }
+}
+
+wwu_alliance_campaign_elwynn_held = {
+    region_elwynn_forest = {
+        type = all
+        wwu_alliance_campaign_province_secured = yes
+    }
+}
+
+wwu_alliance_campaign_elwynn_ready = {
+    wwu_alliance_campaign_elwynn_held = yes
+}
+
+wwu_alliance_campaign_durotar_held = {
+    region_durotar = {
+        type = all
+        wwu_alliance_campaign_province_secured = yes
+    }
+}
+
+wwu_alliance_campaign_durotar_ready = {
+    wwu_alliance_campaign_durotar_held = yes
+}
+
+wwu_alliance_campaign_borean_held = {
+    region_borean_tundra = {
+        type = all
+        wwu_alliance_campaign_province_secured = yes
+    }
+}
+
+wwu_alliance_campaign_borean_ready = {
+    wwu_alliance_campaign_borean_held = yes
+}
+
+wwu_alliance_campaign_jade_held = {
+    region_jade_forest = {
+        type = all
+        wwu_alliance_campaign_province_secured = yes
+    }
+}
+
+wwu_alliance_campaign_jade_ready = {
+    wwu_alliance_campaign_jade_held = yes
+}
+
+wwu_alliance_campaign_kul_tiras_held = {
+    region_kul_tiras = {
+        type = all
+        wwu_alliance_campaign_province_secured = yes
+    }
+}
+
+wwu_alliance_campaign_kul_tiras_ready = {
+    wwu_alliance_campaign_kul_tiras_held = yes
+}
+
+wwu_alliance_campaign_eastern_kingdoms_held = {
+    wwu_faction_campaign_eastern_kingdoms_held = { FACTION = alliance }
+}
+
+wwu_alliance_campaign_eastern_kingdoms_ready = {
+    has_global_flag = wwu_alliance_campaign_elwynn_completed
+    wwu_alliance_campaign_eastern_kingdoms_held = yes
+}
+
+wwu_alliance_campaign_kalimdor_held = {
+    wwu_faction_campaign_kalimdor_held = { FACTION = alliance }
+}
+
+wwu_alliance_campaign_kalimdor_ready = {
+    has_global_flag = wwu_alliance_campaign_durotar_completed
+    wwu_alliance_campaign_kalimdor_held = yes
+}
+
+wwu_alliance_campaign_northrend_held = {
+    wwu_faction_campaign_northrend_held = { FACTION = alliance }
+}
+
+wwu_alliance_campaign_northrend_ready = {
+    has_global_flag = wwu_alliance_campaign_borean_completed
+    wwu_alliance_campaign_northrend_held = yes
+}
+
+wwu_alliance_campaign_pandaria_held = {
+    wwu_faction_campaign_pandaria_held = { FACTION = alliance }
+}
+
+wwu_alliance_campaign_pandaria_ready = {
+    has_global_flag = wwu_alliance_campaign_jade_completed
+    wwu_alliance_campaign_pandaria_held = yes
+}
+
+wwu_alliance_campaign_great_sea_held = {
+    wwu_faction_campaign_great_sea_held = { FACTION = alliance }
+}
+
+wwu_alliance_campaign_great_sea_ready = {
+    has_global_flag = wwu_alliance_campaign_kul_tiras_completed
+    wwu_alliance_campaign_great_sea_held = yes
+}
+
+wwu_alliance_campaign_azeroth_held = {
+    wwu_alliance_campaign_eastern_kingdoms_held = yes
+    wwu_alliance_campaign_kalimdor_held = yes
+    wwu_alliance_campaign_northrend_held = yes
+    wwu_alliance_campaign_pandaria_held = yes
+    wwu_alliance_campaign_great_sea_held = yes
+}
+
+wwu_alliance_campaign_azeroth_ready = {
+    has_global_flag = wwu_alliance_campaign_eastern_kingdoms_completed
+    has_global_flag = wwu_alliance_campaign_kalimdor_completed
+    has_global_flag = wwu_alliance_campaign_northrend_completed
+    has_global_flag = wwu_alliance_campaign_pandaria_completed
+    has_global_flag = wwu_alliance_campaign_great_sea_completed
+    wwu_alliance_campaign_azeroth_held = yes
+}

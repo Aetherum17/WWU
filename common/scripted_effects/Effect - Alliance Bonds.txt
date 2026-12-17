@@ -1,0 +1,48 @@
+wwu_alliance_bonds_sync = {
+    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_bonds_roads }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_bonds_harbours }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_bonds_markets }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_bonds_charter }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_bonds_congress }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_bonds_mutual_aid }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_bonds_institutions }
+}
+
+wwu_alliance_bonds_ai_progress = {
+    if = {
+        limit = { ai = yes }
+        wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_bonds_roads SITE = 2142 REWARD = bonds_roads DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_bonds_harbours SITE = 2141 REWARD = bonds_harbours DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_bonds_markets SITE = 2202 REWARD = bonds_markets DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_bonds_charter SITE = 2203 REWARD = bonds_charter DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_bonds_congress SITE = 2149 REWARD = bonds_congress DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_bonds_mutual_aid SITE = 1943 REWARD = bonds_mutual_aid DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_bonds_institutions SITE = 3052 REWARD = bonds_institutions DURATION = 3650 }
+    }
+}
+
+wwu_alliance_bonds_clear_rewards = {
+    if = {
+        limit = {
+            NOT = { wwu_faction_common_member = { FACTION = alliance } }
+            OR = {
+                has_country_modifier = wwu_alliance_bonds_roads
+                has_country_modifier = wwu_alliance_bonds_harbours
+                has_country_modifier = wwu_alliance_bonds_markets
+                has_country_modifier = wwu_alliance_bonds_charter
+                has_country_modifier = wwu_alliance_bonds_congress
+                has_country_modifier = wwu_alliance_bonds_mutual_aid
+                has_country_modifier = wwu_alliance_bonds_institutions
+                has_country_modifier = wwu_alliance_convoy_charter
+            }
+        }
+        remove_country_modifier = wwu_alliance_bonds_roads
+        remove_country_modifier = wwu_alliance_bonds_harbours
+        remove_country_modifier = wwu_alliance_bonds_markets
+        remove_country_modifier = wwu_alliance_bonds_charter
+        remove_country_modifier = wwu_alliance_bonds_congress
+        remove_country_modifier = wwu_alliance_bonds_mutual_aid
+        remove_country_modifier = wwu_alliance_bonds_institutions
+        remove_country_modifier = wwu_alliance_convoy_charter
+    }
+}

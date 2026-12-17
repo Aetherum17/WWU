@@ -1,0 +1,15 @@
+A12_gilneas_taldoren_transfer_valid = {
+    A12 = { exists = yes is_at_war = no treasury = 200 }
+    A94 = { exists = yes is_at_war = no }
+    3021 = { is_city = yes owned_by = A94 controlled_by = A94 is_capital = no }
+}
+A12_gilneas_taldoren_can_request = {
+    tag = A12
+    A12_gilneas_taldoren_transfer_valid = yes
+    NOT = { has_country_flag = A12_gilneas_taldoren_request_pending }
+    A94 = { has_opinion = { who = A12 value = 50 } }
+    OR = {
+        NOT = { has_country_flag = A12_gilneas_taldoren_last_request }
+        had_country_flag = { flag = A12_gilneas_taldoren_last_request days = 1825 }
+    }
+}

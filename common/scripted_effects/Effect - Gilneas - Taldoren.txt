@@ -1,0 +1,51 @@
+A12_gilneas_taldoren_send_request = {
+    set_country_flag = A12_gilneas_taldoren_offer_seen
+    set_country_flag = A12_gilneas_taldoren_request_pending
+    clr_country_flag = A12_gilneas_taldoren_last_request
+    set_country_flag = A12_gilneas_taldoren_last_request
+    A94 = { country_event = { id = wwu_gilneas_taldoren.2 } }
+}
+A12_gilneas_taldoren_restore = {
+    if = {
+        limit = {
+            A12 = { has_country_flag = A12_gilneas_taldoren_request_pending }
+            A12_gilneas_taldoren_transfer_valid = yes
+        }
+        A12 = {
+            add_treasury = -200
+            clr_country_flag = A12_gilneas_taldoren_request_pending
+        }
+        A94 = {
+            add_treasury = 200
+            add_opinion = { who = A12 modifier = A12_gilneas_taldoren_agreement }
+        }
+        3021 = {
+            cede_province = A12
+            add_core = A12
+            remove_core = A94
+            if = {
+                limit = { A12 = { culture_group = culture_group_worgen } }
+                change_culture = culture_gilnean_worgen
+            }
+            else = { change_culture = culture_gilnean }
+            change_religion = A12
+        }
+        A12 = {
+            add_opinion = { who = A94 modifier = A12_gilneas_taldoren_agreement }
+            country_event = { id = wwu_gilneas_taldoren.3 }
+        }
+    }
+}
+on_pulse__gilneas_taldoren = {
+    if = {
+        limit = {
+            tag = A12
+            has_country_flag = A12_gilneas_taldoren_request_pending
+            OR = {
+                A94 = { exists = no }
+                NOT = { 3021 = { owned_by = A94 } }
+            }
+        }
+        clr_country_flag = A12_gilneas_taldoren_request_pending
+    }
+}

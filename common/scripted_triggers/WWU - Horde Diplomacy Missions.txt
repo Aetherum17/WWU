@@ -1,0 +1,106 @@
+wwu_horde_diplomacy_envoys_ready = {
+    any_country = { has_country_modifier = head_of_horde is_at_war = no num_of_allies = 2 }
+}
+
+wwu_horde_diplomacy_bilgewater_ready = {
+    has_global_flag = wwu_horde_diplomacy_envoys_completed
+    OR = {
+        A79 = { exists = yes is_at_war = no wwu_faction_common_member = { FACTION = horde } }
+        AND = {
+            NOT = { exists = A79 }
+            4085 = { is_city = yes owner = { wwu_faction_common_member = { FACTION = horde } } }
+        }
+    }
+}
+
+wwu_horde_diplomacy_silvermoon_ready = {
+    has_global_flag = wwu_horde_diplomacy_bilgewater_completed
+    OR = {
+        A91 = { exists = yes is_at_war = no wwu_faction_common_member = { FACTION = horde } }
+        AND = {
+            NOT = { exists = A91 }
+            660 = { is_city = yes owner = { wwu_faction_common_member = { FACTION = horde } } }
+        }
+    }
+}
+
+wwu_horde_diplomacy_council_ready = {
+    has_global_flag = wwu_horde_diplomacy_silvermoon_completed
+    any_country = { has_country_modifier = head_of_horde is_at_war = no num_of_allies = 4 }
+}
+
+wwu_horde_diplomacy_zandalar_ready = {
+    has_global_flag = wwu_horde_diplomacy_council_completed
+    OR = {
+        A78 = { exists = yes is_at_war = no wwu_faction_common_member = { FACTION = horde } }
+        AND = {
+            NOT = { exists = A78 }
+            2469 = { is_city = yes owner = { wwu_faction_common_member = { FACTION = horde } } }
+        }
+    }
+}
+
+wwu_horde_diplomacy_suramar_ready = {
+    has_global_flag = wwu_horde_diplomacy_council_completed
+    OR = {
+        SUR = { exists = yes is_at_war = no wwu_faction_common_member = { FACTION = horde } }
+        AND = {
+            NOT = { exists = SUR }
+            3182 = { is_city = yes owner = { wwu_faction_common_member = { FACTION = horde } } }
+        }
+    }
+}
+
+wwu_horde_diplomacy_highmountain_ready = {
+    has_global_flag = wwu_horde_diplomacy_envoys_completed
+    OR = {
+        I01 = { exists = yes is_at_war = no wwu_faction_common_member = { FACTION = horde } }
+        AND = {
+            NOT = { exists = I01 }
+            2642 = { is_city = yes owner = { wwu_faction_common_member = { FACTION = horde } } }
+        }
+    }
+}
+
+wwu_horde_diplomacy_vulpera_ready = {
+    has_global_flag = wwu_horde_diplomacy_highmountain_completed
+    OR = {
+        VLC = { exists = yes is_at_war = no wwu_faction_common_member = { FACTION = horde } }
+        AND = {
+            NOT = { exists = VLC }
+            2627 = { is_city = yes owner = { wwu_faction_common_member = { FACTION = horde } } }
+        }
+    }
+}
+
+wwu_horde_diplomacy_huojin_ready = {
+    has_global_flag = wwu_horde_diplomacy_vulpera_completed
+    OR = {
+        P35 = { exists = yes is_at_war = no wwu_faction_common_member = { FACTION = horde } }
+        AND = {
+            NOT = { exists = P35 }
+            3241 = { is_city = yes owner = { wwu_faction_common_member = { FACTION = horde } } }
+        }
+    }
+}
+
+wwu_horde_diplomacy_invitation_eligible = {
+    exists = yes
+    is_at_war = no
+    has_global_flag = enabled_faction_mechanics
+    NOT = { has_global_flag = horde_dismantled }
+    is_not_member_of_faction = yes
+    is_any_faction_head = no
+    is_allowed_horde_member = yes
+    NOT = { has_country_modifier = recent_faction_interaction }
+    OR = {
+        is_subject = no
+        overlord = { wwu_faction_common_member = { FACTION = horde } }
+    }
+    event_target:wwu_horde_inviting_leader = {
+        exists = yes
+        has_country_modifier = head_of_horde
+        is_at_war = no
+    }
+    has_opinion = { who = event_target:wwu_horde_inviting_leader value = 125 }
+}

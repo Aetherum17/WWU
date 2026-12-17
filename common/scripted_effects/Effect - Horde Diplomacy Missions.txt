@@ -1,0 +1,98 @@
+wwu_horde_diplomacy_complete = {
+    wwu_faction_shared_complete = { FACTION = horde MISSION = $MISSION$ SITE = $SITE$ REWARD = $REWARD$ DURATION = 3650 }
+}
+
+wwu_horde_diplomacy_sync = {
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_diplomacy_envoys }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_diplomacy_bilgewater }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_diplomacy_silvermoon }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_diplomacy_council }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_diplomacy_zandalar }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_diplomacy_suramar }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_diplomacy_highmountain }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_diplomacy_vulpera }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_diplomacy_huojin }
+}
+
+wwu_horde_diplomacy_ai_progress = {
+    if = {
+        limit = { ai = yes }
+        wwu_horde_diplomacy_complete = { MISSION = wwu_horde_diplomacy_envoys SITE = 1473 REWARD = diplomacy_envoys }
+        wwu_horde_diplomacy_complete = { MISSION = wwu_horde_diplomacy_bilgewater SITE = 4085 REWARD = diplomacy_bilgewater }
+        wwu_horde_diplomacy_complete = { MISSION = wwu_horde_diplomacy_silvermoon SITE = 676 REWARD = diplomacy_silvermoon }
+        wwu_horde_diplomacy_complete = { MISSION = wwu_horde_diplomacy_council SITE = 3396 REWARD = diplomacy_council }
+        wwu_horde_diplomacy_complete = { MISSION = wwu_horde_diplomacy_zandalar SITE = 2469 REWARD = diplomacy_zandalar }
+        wwu_horde_diplomacy_complete = { MISSION = wwu_horde_diplomacy_suramar SITE = 3182 REWARD = diplomacy_suramar }
+        wwu_horde_diplomacy_complete = { MISSION = wwu_horde_diplomacy_highmountain SITE = 2642 REWARD = diplomacy_highmountain }
+        wwu_horde_diplomacy_complete = { MISSION = wwu_horde_diplomacy_vulpera SITE = 2627 REWARD = diplomacy_vulpera }
+        wwu_horde_diplomacy_complete = { MISSION = wwu_horde_diplomacy_huojin SITE = 3241 REWARD = diplomacy_huojin }
+    }
+}
+
+wwu_horde_diplomacy_clear_rewards = {
+    if = {
+        limit = {
+            NOT = { wwu_faction_common_member = { FACTION = horde } }
+            OR = {
+                has_country_modifier = wwu_horde_diplomacy_envoys
+                has_country_modifier = wwu_horde_diplomacy_bilgewater
+                has_country_modifier = wwu_horde_diplomacy_silvermoon
+                has_country_modifier = wwu_horde_diplomacy_council
+                has_country_modifier = wwu_horde_diplomacy_zandalar
+                has_country_modifier = wwu_horde_diplomacy_suramar
+                has_country_modifier = wwu_horde_diplomacy_highmountain
+                has_country_modifier = wwu_horde_diplomacy_vulpera
+                has_country_modifier = wwu_horde_diplomacy_huojin
+            }
+        }
+        remove_country_modifier = wwu_horde_diplomacy_envoys
+        remove_country_modifier = wwu_horde_diplomacy_bilgewater
+        remove_country_modifier = wwu_horde_diplomacy_silvermoon
+        remove_country_modifier = wwu_horde_diplomacy_council
+        remove_country_modifier = wwu_horde_diplomacy_zandalar
+        remove_country_modifier = wwu_horde_diplomacy_suramar
+        remove_country_modifier = wwu_horde_diplomacy_highmountain
+        remove_country_modifier = wwu_horde_diplomacy_vulpera
+        remove_country_modifier = wwu_horde_diplomacy_huojin
+    }
+}
+
+wwu_horde_diplomacy_invite = {
+    if = {
+        limit = {
+            has_global_flag = $PREREQUISITE$_completed
+            NOT = { has_global_flag = $MISSION$_completed }
+            $PARTNER$ = {
+                wwu_horde_diplomacy_invitation_eligible = yes
+                OR = {
+                    NOT = { has_country_flag = wwu_horde_mission_invitation_sent }
+                    had_country_flag = { flag = wwu_horde_mission_invitation_sent days = 1825 }
+                }
+            }
+        }
+        $PARTNER$ = {
+            clr_country_flag = wwu_horde_mission_invitation_sent
+            set_country_flag = wwu_horde_mission_invitation_sent
+            country_event = { id = wwu_horde_diplomacy.1 }
+        }
+    }
+}
+
+wwu_horde_diplomacy_send_invitations = {
+    if = {
+        limit = {
+            has_country_modifier = head_of_horde
+            has_global_flag = enabled_faction_mechanics
+            NOT = { has_global_flag = horde_dismantled }
+            is_at_war = no
+        }
+        save_event_target_as = wwu_horde_inviting_leader
+        wwu_horde_diplomacy_invite = { PARTNER = A79 PREREQUISITE = wwu_horde_diplomacy_envoys MISSION = wwu_horde_diplomacy_bilgewater }
+        wwu_horde_diplomacy_invite = { PARTNER = A91 PREREQUISITE = wwu_horde_diplomacy_bilgewater MISSION = wwu_horde_diplomacy_silvermoon }
+        wwu_horde_diplomacy_invite = { PARTNER = A78 PREREQUISITE = wwu_horde_diplomacy_council MISSION = wwu_horde_diplomacy_zandalar }
+        wwu_horde_diplomacy_invite = { PARTNER = SUR PREREQUISITE = wwu_horde_diplomacy_council MISSION = wwu_horde_diplomacy_suramar }
+        wwu_horde_diplomacy_invite = { PARTNER = I01 PREREQUISITE = wwu_horde_diplomacy_envoys MISSION = wwu_horde_diplomacy_highmountain }
+        wwu_horde_diplomacy_invite = { PARTNER = VLC PREREQUISITE = wwu_horde_diplomacy_highmountain MISSION = wwu_horde_diplomacy_vulpera }
+        wwu_horde_diplomacy_invite = { PARTNER = P35 PREREQUISITE = wwu_horde_diplomacy_vulpera MISSION = wwu_horde_diplomacy_huojin }
+    }
+}

@@ -1,0 +1,77 @@
+namespace = wwu_gilneas_taldoren
+
+country_event = {
+    id = wwu_gilneas_taldoren.1
+    title = wwu_gilneas_taldoren.1.title
+    desc = wwu_gilneas_taldoren.1.desc
+    picture = ROYAL_DATE_eventPicture
+    fire_only_once = yes
+    trigger = {
+        A12_gilneas_taldoren_can_request = yes
+        NOT = { has_country_flag = A12_gilneas_taldoren_offer_seen }
+    }
+    mean_time_to_happen = { months = 3 }
+    immediate = { set_country_flag = A12_gilneas_taldoren_offer_seen }
+    option = {
+        name = wwu_gilneas_taldoren.1.a
+        trigger = { A12_gilneas_taldoren_can_request = yes }
+        ai_chance = { factor = 90 }
+        custom_tooltip = A12_GIL_TALDOREN_OFFER_TT
+        hidden_effect = { A12_gilneas_taldoren_send_request = yes }
+    }
+    option = {
+        name = wwu_gilneas_taldoren.1.b
+        ai_chance = { factor = 10 }
+    }
+}
+country_event = {
+    id = wwu_gilneas_taldoren.2
+    title = wwu_gilneas_taldoren.2.title
+    desc = wwu_gilneas_taldoren.2.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_gilneas_taldoren.2.a
+        trigger = {
+            tag = A94
+            A12 = { has_country_flag = A12_gilneas_taldoren_request_pending }
+            A12_gilneas_taldoren_transfer_valid = yes
+        }
+        ai_chance = {
+            factor = 80
+            modifier = { factor = 2 alliance_with = A12 }
+            modifier = { factor = 2 has_opinion = { who = A12 value = 100 } }
+        }
+        custom_tooltip = A12_GIL_TALDOREN_ACCEPT_TT
+        hidden_effect = { A12_gilneas_taldoren_restore = yes }
+    }
+    option = {
+        name = wwu_gilneas_taldoren.2.b
+        ai_chance = { factor = 20 }
+        hidden_effect = {
+            if = {
+                limit = { A12 = { exists = yes has_country_flag = A12_gilneas_taldoren_request_pending } }
+                A12 = {
+                    clr_country_flag = A12_gilneas_taldoren_request_pending
+                    country_event = { id = wwu_gilneas_taldoren.4 }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = wwu_gilneas_taldoren.3
+    title = wwu_gilneas_taldoren.3.title
+    desc = wwu_gilneas_taldoren.3.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    option = { name = wwu_gilneas_taldoren.3.a }
+}
+country_event = {
+    id = wwu_gilneas_taldoren.4
+    title = wwu_gilneas_taldoren.4.title
+    desc = wwu_gilneas_taldoren.4.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    option = { name = wwu_gilneas_taldoren.4.a }
+}

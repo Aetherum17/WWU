@@ -1,0 +1,1134 @@
+# The first three rows mirror the Horde objectives in Faction Common.
+# EU4 needs a single non-generic series per slot, so diplomacy follows in the same columns.
+
+wwu_alliance_common_column_1 = {
+    slot = 1
+    generic = no
+    ai = yes
+    has_country_shield = yes
+    potential = {
+        is_in_mission_tab__alliance = yes
+        wwu_faction_common_member = { FACTION = alliance }
+    }
+    wwu_alliance_common_shadowfang_keep = {
+        icon = mission_instance_portal
+        position = 1
+        required_missions = { }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_common_shadowfang_keep_completed
+                custom_trigger_tooltip = {
+                    tooltip = WWU_FACTION_COMMON_DUNGEON_REQUIREMENT_TT
+                    wwu_faction_common_shadowfang_keep_ready = { FACTION = alliance }
+                }
+            }
+        }
+        provinces_to_highlight = {
+            OR = { province_id = 686 }
+        }
+        effect = {
+            custom_tooltip = WWU_FACTION_COMMON_DUNGEON_REWARD_TT
+            hidden_effect = {
+                wwu_faction_common_complete = { FACTION = alliance OBJECTIVE = shadowfang_keep CATEGORY = dungeon SITE = 686 }
+            }
+        }
+        ai_weight = { factor = 1 }
+    }
+    wwu_alliance_common_arathi_basin = {
+        icon = mission_instance_portal_pvp
+        position = 2
+        required_missions = { }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_common_arathi_basin_completed
+                custom_trigger_tooltip = {
+                    tooltip = WWU_FACTION_COMMON_BATTLEGROUND_REQUIREMENT_TT
+                    wwu_faction_common_arathi_basin_ready = { FACTION = alliance }
+                }
+            }
+        }
+        provinces_to_highlight = {
+            OR = { province_id = 3047 province_id = 1000 province_id = 3007 }
+        }
+        effect = {
+            custom_tooltip = WWU_FACTION_COMMON_BATTLEGROUND_REWARD_TT
+            hidden_effect = {
+                wwu_faction_common_complete = { FACTION = alliance OBJECTIVE = arathi_basin CATEGORY = battleground SITE = 3047 }
+            }
+        }
+        ai_weight = { factor = 1 }
+    }
+    wwu_alliance_common_molten_core = {
+        icon = mission_instance_portal_raid
+        position = 3
+        required_missions = { }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_common_molten_core_completed
+                custom_trigger_tooltip = {
+                    tooltip = WWU_FACTION_COMMON_RAID_REQUIREMENT_TT
+                    wwu_faction_common_molten_core_ready = { FACTION = alliance }
+                }
+            }
+        }
+        provinces_to_highlight = {
+            OR = { province_id = 3155 }
+        }
+        effect = {
+            custom_tooltip = WWU_FACTION_COMMON_RAID_REWARD_TT
+            hidden_effect = {
+                wwu_faction_common_complete = { FACTION = alliance OBJECTIVE = molten_core CATEGORY = raid SITE = 3155 }
+            }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+    wwu_alliance_campaign_elwynn = {
+        icon = mission_stormwind_entrance
+        position = 4
+        required_missions = { }
+        provinces_to_highlight = {
+            region = region_elwynn_forest
+            NOT = { wwu_alliance_campaign_province_secured = yes }
+        }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_campaign_elwynn_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_alliance_campaign_elwynn_tt
+                    wwu_alliance_campaign_elwynn_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_alliance_campaign_elwynn_reward_tt
+            hidden_effect = { wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_elwynn SITE = 603 REWARD = campaign_elwynn DURATION = 3650 } }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+    wwu_alliance_campaign_eastern_kingdoms = {
+        icon = mission_map_eastern_kingdoms
+        position = 5
+        required_missions = { wwu_alliance_campaign_elwynn }
+        provinces_to_highlight = {
+            OR = {
+                superregion = ek_lordaeron_superregion
+                superregion = ek_khaz_modan_superregion
+                superregion = ek_azeroth_superregion
+            }
+            NOT = { wwu_alliance_campaign_province_secured = yes }
+        }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_campaign_eastern_kingdoms_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_alliance_campaign_eastern_kingdoms_tt
+                    wwu_alliance_campaign_eastern_kingdoms_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_alliance_campaign_eastern_kingdoms_reward_tt
+            hidden_effect = { wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_eastern_kingdoms SITE = 2139 REWARD = campaign_eastern_kingdoms DURATION = 3650 } }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+    wwu_alliance_bonds_roads = {
+        icon = mission_blueprint
+        position = 6
+        required_missions = { }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_bonds_roads_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_alliance_bonds_roads_tt
+                    wwu_alliance_bonds_roads_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_alliance_bonds_roads_reward_tt
+            hidden_effect = { wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_bonds_roads SITE = 2142 REWARD = bonds_roads DURATION = 3650 } }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+    wwu_alliance_bonds_harbours = {
+        icon = mission_human_shipyardwc3r
+        position = 7
+        required_missions = { wwu_alliance_bonds_roads }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_bonds_harbours_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_alliance_bonds_harbours_tt
+                    wwu_alliance_bonds_harbours_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_alliance_bonds_harbours_reward_tt
+            hidden_effect = { wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_bonds_harbours SITE = 2141 REWARD = bonds_harbours DURATION = 3650 } }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+    wwu_alliance_bonds_markets = {
+        icon = mission_gold_pile
+        position = 8
+        required_missions = { wwu_alliance_bonds_harbours }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_bonds_markets_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_alliance_bonds_markets_tt
+                    wwu_alliance_bonds_markets_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_alliance_bonds_markets_reward_tt
+            hidden_effect = { wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_bonds_markets SITE = 2202 REWARD = bonds_markets DURATION = 3650 } }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+    wwu_alliance_bonds_charter = {
+        icon = mission_lordaeron_crown
+        position = 9
+        required_missions = { wwu_alliance_bonds_markets }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_bonds_charter_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_alliance_bonds_charter_tt
+                    wwu_alliance_bonds_charter_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_alliance_bonds_charter_reward_tt
+            hidden_effect = { wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_bonds_charter SITE = 2203 REWARD = bonds_charter DURATION = 3650 } }
+        }
+        ai_weight = { factor = 1 }
+    }
+}
+
+wwu_alliance_common_column_2 = {
+    slot = 2
+    generic = no
+    ai = yes
+    has_country_shield = yes
+    potential = {
+        is_in_mission_tab__alliance = yes
+        wwu_faction_common_member = { FACTION = alliance }
+    }
+    wwu_alliance_common_stratholme = {
+        icon = mission_instance_portal
+        position = 1
+        required_missions = { }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_common_stratholme_completed
+                custom_trigger_tooltip = {
+                    tooltip = WWU_FACTION_COMMON_DUNGEON_REQUIREMENT_TT
+                    wwu_faction_common_stratholme_ready = { FACTION = alliance }
+                }
+            }
+        }
+        provinces_to_highlight = {
+            OR = { province_id = 4748 province_id = 4751 province_id = 4752 }
+        }
+        effect = {
+            custom_tooltip = WWU_FACTION_COMMON_DUNGEON_REWARD_TT
+            hidden_effect = {
+                wwu_faction_common_complete = { FACTION = alliance OBJECTIVE = stratholme CATEGORY = dungeon SITE = 4748 }
+            }
+        }
+        ai_weight = { factor = 1 }
+    }
+    wwu_alliance_common_alterac_valley = {
+        icon = mission_instance_portal_pvp
+        position = 2
+        required_missions = { }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_common_alterac_valley_completed
+                custom_trigger_tooltip = {
+                    tooltip = WWU_FACTION_COMMON_BATTLEGROUND_REQUIREMENT_TT
+                    wwu_faction_common_alterac_valley_ready = { FACTION = alliance }
+                }
+            }
+        }
+        provinces_to_highlight = {
+            OR = { province_id = 3060 province_id = 3064 province_id = 3065 province_id = 3061 province_id = 3063 province_id = 3062 }
+        }
+        effect = {
+            custom_tooltip = WWU_FACTION_COMMON_BATTLEGROUND_REWARD_TT
+            hidden_effect = {
+                wwu_faction_common_complete = { FACTION = alliance OBJECTIVE = alterac_valley CATEGORY = battleground SITE = 3060 }
+            }
+        }
+        ai_weight = { factor = 1 }
+    }
+    wwu_alliance_common_onyxia = {
+        icon = mission_instance_portal_raid
+        position = 3
+        required_missions = { }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_common_onyxia_completed
+                custom_trigger_tooltip = {
+                    tooltip = WWU_FACTION_COMMON_RAID_REQUIREMENT_TT
+                    wwu_faction_common_onyxia_ready = { FACTION = alliance }
+                }
+            }
+        }
+        provinces_to_highlight = {
+            OR = { province_id = 3488 province_id = 3492 }
+        }
+        effect = {
+            custom_tooltip = WWU_FACTION_COMMON_RAID_REWARD_TT
+            hidden_effect = {
+                wwu_faction_common_complete = { FACTION = alliance OBJECTIVE = onyxia CATEGORY = raid SITE = 3488 }
+            }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+    wwu_alliance_campaign_durotar = {
+        icon = mission_horde_banner
+        position = 4
+        required_missions = { }
+        provinces_to_highlight = {
+            region = region_durotar
+            NOT = { wwu_alliance_campaign_province_secured = yes }
+        }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_campaign_durotar_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_alliance_campaign_durotar_tt
+                    wwu_alliance_campaign_durotar_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_alliance_campaign_durotar_reward_tt
+            hidden_effect = { wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_durotar SITE = 1381 REWARD = campaign_durotar DURATION = 3650 } }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+    wwu_alliance_campaign_kalimdor = {
+        icon = mission_map_kalimdor
+        position = 5
+        required_missions = { wwu_alliance_campaign_durotar }
+        provinces_to_highlight = {
+            OR = {
+                superregion = northern_kalimdor_superregion
+                superregion = central_kalimdor_superregion
+                superregion = southern_kalimdor_superregion
+            }
+            NOT = { wwu_alliance_campaign_province_secured = yes }
+        }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_campaign_kalimdor_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_alliance_campaign_kalimdor_tt
+                    wwu_alliance_campaign_kalimdor_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_alliance_campaign_kalimdor_reward_tt
+            hidden_effect = { wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_kalimdor SITE = 3395 REWARD = campaign_kalimdor DURATION = 3650 } }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+
+
+
+    wwu_alliance_bonds_congress = {
+        icon = mission_alliance_mission
+        position = 7
+        required_missions = { }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_bonds_congress_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_alliance_bonds_congress_tt
+                    wwu_alliance_bonds_congress_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_alliance_bonds_congress_reward_tt
+            hidden_effect = { wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_bonds_congress SITE = 2149 REWARD = bonds_congress DURATION = 3650 } }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+    wwu_alliance_bonds_mutual_aid = {
+        icon = mission_paladin
+        position = 8
+        required_missions = { wwu_alliance_bonds_congress }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_bonds_mutual_aid_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_alliance_bonds_mutual_aid_tt
+                    wwu_alliance_bonds_mutual_aid_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_alliance_bonds_mutual_aid_reward_tt
+            hidden_effect = { wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_bonds_mutual_aid SITE = 1943 REWARD = bonds_mutual_aid DURATION = 3650 } }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+    wwu_alliance_bonds_institutions = {
+        icon = mission_ancient_tome
+        position = 9
+        required_missions = { wwu_alliance_bonds_mutual_aid }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_bonds_institutions_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_alliance_bonds_institutions_tt
+                    wwu_alliance_bonds_institutions_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_alliance_bonds_institutions_reward_tt
+            hidden_effect = { wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_bonds_institutions SITE = 3052 REWARD = bonds_institutions DURATION = 3650 } }
+        }
+        ai_weight = { factor = 1 }
+    }
+}
+
+wwu_alliance_common_column_3 = {
+    slot = 3
+    generic = no
+    ai = yes
+    has_country_shield = yes
+    potential = {
+        is_in_mission_tab__alliance = yes
+        wwu_faction_common_member = { FACTION = alliance }
+    }
+    wwu_alliance_common_deadmines = {
+        icon = mission_instance_portal
+        position = 1
+        required_missions = { }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_common_deadmines_completed
+                custom_trigger_tooltip = {
+                    tooltip = WWU_FACTION_COMMON_DUNGEON_REQUIREMENT_TT
+                    wwu_faction_common_deadmines_ready = { FACTION = alliance }
+                }
+            }
+        }
+        provinces_to_highlight = {
+            OR = { province_id = 1999 }
+        }
+        effect = {
+            custom_tooltip = WWU_FACTION_COMMON_DUNGEON_REWARD_TT
+            hidden_effect = {
+                wwu_faction_common_complete = { FACTION = alliance OBJECTIVE = deadmines CATEGORY = dungeon SITE = 1999 }
+            }
+        }
+        ai_weight = { factor = 1 }
+    }
+    wwu_alliance_common_crystalvein_mine = {
+        icon = mission_instance_portal_pvp
+        position = 2
+        required_missions = { }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_common_crystalvein_mine_completed
+                custom_trigger_tooltip = {
+                    tooltip = WWU_FACTION_COMMON_BATTLEGROUND_REQUIREMENT_TT
+                    wwu_faction_common_crystalvein_mine_ready = { FACTION = alliance }
+                }
+            }
+        }
+        provinces_to_highlight = {
+            OR = { province_id = 984 }
+        }
+        effect = {
+            custom_tooltip = WWU_FACTION_COMMON_BATTLEGROUND_REWARD_TT
+            hidden_effect = {
+                wwu_faction_common_complete = { FACTION = alliance OBJECTIVE = crystalvein_mine CATEGORY = battleground SITE = 984 }
+            }
+        }
+        ai_weight = { factor = 1 }
+    }
+    wwu_alliance_common_black_temple = {
+        icon = mission_instance_portal_raid
+        position = 3
+        required_missions = { }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_common_black_temple_completed
+                custom_trigger_tooltip = {
+                    tooltip = WWU_FACTION_COMMON_RAID_REQUIREMENT_TT
+                    wwu_faction_common_black_temple_ready = { FACTION = alliance }
+                }
+            }
+        }
+        provinces_to_highlight = {
+            OR = { province_id = 1671 }
+        }
+        effect = {
+            custom_tooltip = WWU_FACTION_COMMON_RAID_REWARD_TT
+            hidden_effect = {
+                wwu_faction_common_complete = { FACTION = alliance OBJECTIVE = black_temple CATEGORY = raid SITE = 1671 }
+            }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+    
+
+    
+
+    
+
+    wwu_alliance_campaign_borean = {
+        icon = mission_ship_sailing
+        position = 4
+        required_missions = { }
+        provinces_to_highlight = {
+            region = region_borean_tundra
+            NOT = { wwu_alliance_campaign_province_secured = yes }
+        }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_campaign_borean_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_alliance_campaign_borean_tt
+                    wwu_alliance_campaign_borean_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_alliance_campaign_borean_reward_tt
+            hidden_effect = { wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_borean SITE = 968 REWARD = campaign_borean DURATION = 3650 } }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+    wwu_alliance_campaign_northrend = {
+        icon = mission_arthas
+        position = 5
+        required_missions = { wwu_alliance_campaign_borean }
+        provinces_to_highlight = {
+            superregion = northrend_superregion
+            NOT = { wwu_alliance_campaign_province_secured = yes }
+        }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_campaign_northrend_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_alliance_campaign_northrend_tt
+                    wwu_alliance_campaign_northrend_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_alliance_campaign_northrend_reward_tt
+            hidden_effect = { wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_northrend SITE = 919 REWARD = campaign_northrend DURATION = 3650 } }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+    wwu_alliance_campaign_azeroth = {
+        icon = mission_alliance_mission
+        position = 6
+        required_missions = { wwu_alliance_campaign_eastern_kingdoms wwu_alliance_campaign_kalimdor wwu_alliance_campaign_northrend wwu_alliance_campaign_pandaria wwu_alliance_campaign_great_sea }
+        provinces_to_highlight = {
+            OR = {
+                superregion = ek_lordaeron_superregion
+                superregion = ek_khaz_modan_superregion
+                superregion = ek_azeroth_superregion
+                superregion = northern_kalimdor_superregion
+                superregion = central_kalimdor_superregion
+                superregion = southern_kalimdor_superregion
+                superregion = northrend_superregion
+                superregion = pandaria_superregion
+                superregion = kul_tiras_superregion
+                superregion = broken_isles_superregion
+                superregion = zandalar_superregion
+                superregion = dragon_isles_superregion
+                superregion = south_seas_superregion
+                superregion = plunder_isle_superregion
+                superregion = paradise_isles_superregion
+                superregion = khaz_algar_superregion
+                superregion = underwater_superregion
+            }
+            NOT = { wwu_alliance_campaign_province_secured = yes }
+        }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_campaign_azeroth_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_alliance_campaign_azeroth_tt
+                    wwu_alliance_campaign_azeroth_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_alliance_campaign_azeroth_reward_tt
+            hidden_effect = { wwu_alliance_campaign_finish = yes }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+
+
+    wwu_dalaran = {
+        icon = mission_dalaran_rises
+        position = 11
+        required_missions = {
+            wwu_expand_members
+}
+        provinces_to_highlight = { province_id = 3281 }
+        trigger = {
+            OR = {
+                has_global_flag = wwu_dalaran_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_dalaran_tt
+                    wwu_dalaran_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_dalaran_reward_tt
+            hidden_effect = { wwu_alliance_diplomacy_complete = { MISSION = wwu_dalaran SITE = 3281 REWARD = kirin_tor_exchange } }
+        }
+        ai_weight = { factor = 1 }
+}
+}
+
+wwu_alliance_common_column_4 = {
+    slot = 4
+    generic = no
+    ai = yes
+    has_country_shield = yes
+    potential = {
+        is_in_mission_tab__alliance = yes
+        wwu_faction_common_member = { FACTION = alliance }
+    }
+    wwu_alliance_common_wailing_caverns = {
+        icon = mission_instance_portal
+        position = 1
+        required_missions = { }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_common_wailing_caverns_completed
+                custom_trigger_tooltip = {
+                    tooltip = WWU_FACTION_COMMON_DUNGEON_REQUIREMENT_TT
+                    wwu_faction_common_wailing_caverns_ready = { FACTION = alliance }
+                }
+            }
+        }
+        provinces_to_highlight = {
+            OR = { province_id = 1374 }
+        }
+        effect = {
+            custom_tooltip = WWU_FACTION_COMMON_DUNGEON_REWARD_TT
+            hidden_effect = {
+                wwu_faction_common_complete = { FACTION = alliance OBJECTIVE = wailing_caverns CATEGORY = dungeon SITE = 1374 }
+            }
+        }
+        ai_weight = { factor = 1 }
+    }
+    wwu_alliance_common_wintergrasp = {
+        icon = mission_instance_portal_pvp
+        position = 2
+        required_missions = { }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_common_wintergrasp_completed
+                custom_trigger_tooltip = {
+                    tooltip = WWU_FACTION_COMMON_BATTLEGROUND_REQUIREMENT_TT
+                    wwu_faction_common_wintergrasp_ready = { FACTION = alliance }
+                }
+            }
+        }
+        provinces_to_highlight = {
+            OR = { province_id = 1282 province_id = 708 province_id = 834 province_id = 862 province_id = 2129 province_id = 2126 province_id = 2128 province_id = 2127 province_id = 3231 }
+        }
+        effect = {
+            custom_tooltip = WWU_FACTION_COMMON_BATTLEGROUND_REWARD_TT
+            hidden_effect = {
+                wwu_faction_common_complete = { FACTION = alliance OBJECTIVE = wintergrasp CATEGORY = battleground SITE = 834 }
+            }
+        }
+        ai_weight = { factor = 1 }
+    }
+    wwu_alliance_common_ulduar = {
+        icon = mission_instance_portal_raid
+        position = 3
+        required_missions = { }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_common_ulduar_completed
+                custom_trigger_tooltip = {
+                    tooltip = WWU_FACTION_COMMON_RAID_REQUIREMENT_TT
+                    wwu_faction_common_ulduar_ready = { FACTION = alliance }
+                }
+            }
+        }
+        provinces_to_highlight = {
+            OR = { province_id = 2495 province_id = 2496 province_id = 2500 }
+        }
+        effect = {
+            custom_tooltip = WWU_FACTION_COMMON_RAID_REWARD_TT
+            hidden_effect = {
+                wwu_faction_common_complete = { FACTION = alliance OBJECTIVE = ulduar CATEGORY = raid SITE = 2495 }
+            }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+    
+
+    
+
+    
+
+    wwu_alliance_campaign_jade = {
+        icon = mission_pandaria
+        position = 4
+        required_missions = { }
+        provinces_to_highlight = {
+            region = region_jade_forest
+            NOT = { wwu_alliance_campaign_province_secured = yes }
+        }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_campaign_jade_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_alliance_campaign_jade_tt
+                    wwu_alliance_campaign_jade_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_alliance_campaign_jade_reward_tt
+            hidden_effect = { wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_jade SITE = 1720 REWARD = campaign_jade DURATION = 3650 } }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+    wwu_alliance_campaign_pandaria = {
+        icon = mission_pandaria
+        position = 5
+        required_missions = { wwu_alliance_campaign_jade }
+        provinces_to_highlight = {
+            superregion = pandaria_superregion
+            NOT = { wwu_alliance_campaign_province_secured = yes }
+        }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_campaign_pandaria_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_alliance_campaign_pandaria_tt
+                    wwu_alliance_campaign_pandaria_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_alliance_campaign_pandaria_reward_tt
+            hidden_effect = { wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_pandaria SITE = 4431 REWARD = campaign_pandaria DURATION = 3650 } }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+
+
+
+
+
+
+
+    wwu_invite_kultiras = {
+        icon = mission_zan_kultiras_1
+        position = 7
+        required_missions = {
+            wwu_new_allies
+}
+        provinces_to_highlight = { province_id = 6423 }
+        trigger = {
+            OR = {
+                has_global_flag = wwu_invite_kultiras_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_invite_kultiras_tt
+                    wwu_invite_kultiras_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_invite_kultiras_reward_tt
+            hidden_effect = { wwu_alliance_diplomacy_complete = { MISSION = wwu_invite_kultiras SITE = 6423 REWARD = admiralty_shipwrights } }
+        }
+        ai_weight = { factor = 1 }
+}
+
+    wwu_invite_dark_iron = {
+        icon = mission_human_lumbermillwc3r
+        position = 8
+        required_missions = {
+            wwu_invite_kultiras wwu_invite_mechagon
+}
+        provinces_to_highlight = { province_id = 1962 }
+        trigger = {
+            OR = {
+                has_global_flag = wwu_invite_dark_iron_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_invite_dark_iron_tt
+                    wwu_invite_dark_iron_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_invite_dark_iron_reward_tt
+            hidden_effect = { wwu_alliance_diplomacy_complete = { MISSION = wwu_invite_dark_iron SITE = 1962 REWARD = shadowforge_foundries } }
+        }
+        ai_weight = { factor = 1 }
+}
+
+    wwu_invite_jinyu_and_pandaren = {
+        icon = mission_jinyu_1
+        position = 9
+        required_missions = {
+            wwu_invite_dark_iron
+}
+        provinces_to_highlight = { province_id = 1719 }
+        trigger = {
+            OR = {
+                has_global_flag = wwu_invite_jinyu_and_pandaren_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_invite_jinyu_and_pandaren_tt
+                    wwu_invite_jinyu_and_pandaren_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_invite_jinyu_and_pandaren_reward_tt
+            hidden_effect = { wwu_alliance_diplomacy_complete = { MISSION = wwu_invite_jinyu_and_pandaren SITE = 1719 REWARD = pandaria_trade } }
+        }
+        ai_weight = { factor = 1 }
+}
+
+    wwu_expand_members = {
+        icon = mission_alliance_mission
+        position = 10
+        required_missions = {
+            wwu_invite_jinyu_and_pandaren
+}
+        provinces_to_highlight = { province_id = 941 }
+        trigger = {
+            OR = {
+                has_global_flag = wwu_expand_members_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_expand_members_tt
+                    wwu_expand_members_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_expand_members_reward_tt
+            hidden_effect = { wwu_alliance_diplomacy_complete = { MISSION = wwu_expand_members SITE = 941 REWARD = diplomatic_council } }
+        }
+        ai_weight = { factor = 1 }
+}
+
+    wwu_convince_silvermoon = {
+        icon = mission_ancient_tome
+        position = 11
+        required_missions = {
+            wwu_expand_members
+}
+        provinces_to_highlight = { province_id = 660 }
+        trigger = {
+            OR = {
+                has_global_flag = wwu_convince_silvermoon_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_convince_silvermoon_tt
+                    wwu_convince_silvermoon_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_convince_silvermoon_reward_tt
+            hidden_effect = { wwu_alliance_diplomacy_complete = { MISSION = wwu_convince_silvermoon SITE = 660 REWARD = elven_mediation } }
+        }
+        ai_weight = { factor = 1 }
+}
+}
+
+wwu_alliance_common_column_5 = {
+    slot = 5
+    generic = no
+    ai = yes
+    has_country_shield = yes
+    potential = {
+        is_in_mission_tab__alliance = yes
+        wwu_faction_common_member = { FACTION = alliance }
+    }
+    wwu_alliance_common_dire_maul = {
+        icon = mission_instance_portal
+        position = 1
+        required_missions = { }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_common_dire_maul_completed
+                custom_trigger_tooltip = {
+                    tooltip = WWU_FACTION_COMMON_DUNGEON_REQUIREMENT_TT
+                    wwu_faction_common_dire_maul_ready = { FACTION = alliance }
+                }
+            }
+        }
+        provinces_to_highlight = {
+            OR = { province_id = 1252 province_id = 1253 province_id = 4456 }
+        }
+        effect = {
+            custom_tooltip = WWU_FACTION_COMMON_DUNGEON_REWARD_TT
+            hidden_effect = {
+                wwu_faction_common_complete = { FACTION = alliance OBJECTIVE = dire_maul CATEGORY = dungeon SITE = 1252 }
+            }
+        }
+        ai_weight = { factor = 1 }
+    }
+    wwu_alliance_common_warsong_gulch = {
+        icon = mission_instance_portal_pvp
+        position = 2
+        required_missions = { }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_common_warsong_gulch_completed
+                custom_trigger_tooltip = {
+                    tooltip = WWU_FACTION_COMMON_BATTLEGROUND_REQUIREMENT_TT
+                    wwu_faction_common_warsong_gulch_ready = { FACTION = alliance }
+                }
+            }
+        }
+        provinces_to_highlight = {
+            OR = { province_id = 1349 province_id = 1351 province_id = 2231 province_id = 2235 province_id = 4642 province_id = 4643 }
+        }
+        effect = {
+            custom_tooltip = WWU_FACTION_COMMON_BATTLEGROUND_REWARD_TT
+            hidden_effect = {
+                wwu_faction_common_complete = { FACTION = alliance OBJECTIVE = warsong_gulch CATEGORY = battleground SITE = 2231 }
+            }
+        }
+        ai_weight = { factor = 1 }
+    }
+    wwu_alliance_common_icecrown_citadel = {
+        icon = mission_instance_portal_raid
+        position = 3
+        required_missions = { }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_common_icecrown_citadel_completed
+                custom_trigger_tooltip = {
+                    tooltip = WWU_FACTION_COMMON_RAID_REQUIREMENT_TT
+                    wwu_faction_common_icecrown_citadel_ready = { FACTION = alliance }
+                }
+            }
+        }
+        provinces_to_highlight = {
+            OR = { province_id = 3220 province_id = 3222 province_id = 3226 province_id = 3227 province_id = 1268 }
+        }
+        effect = {
+            custom_tooltip = WWU_FACTION_COMMON_RAID_REWARD_TT
+            hidden_effect = {
+                wwu_faction_common_complete = { FACTION = alliance OBJECTIVE = icecrown_citadel CATEGORY = raid SITE = 3220 }
+            }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+    
+
+    
+
+    
+
+    wwu_alliance_campaign_kul_tiras = {
+        icon = mission_boralus
+        position = 4
+        required_missions = { }
+        provinces_to_highlight = {
+            region = region_kul_tiras
+            NOT = { wwu_alliance_campaign_province_secured = yes }
+        }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_campaign_kul_tiras_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_alliance_campaign_kul_tiras_tt
+                    wwu_alliance_campaign_kul_tiras_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_alliance_campaign_kul_tiras_reward_tt
+            hidden_effect = { wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_kul_tiras SITE = 6427 REWARD = campaign_kul_tiras DURATION = 3650 } }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+    wwu_alliance_campaign_great_sea = {
+        icon = mission_ship_8
+        position = 5
+        required_missions = { wwu_alliance_campaign_kul_tiras }
+        provinces_to_highlight = {
+            OR = {
+                superregion = kul_tiras_superregion
+                superregion = broken_isles_superregion
+                superregion = zandalar_superregion
+                superregion = dragon_isles_superregion
+                superregion = south_seas_superregion
+                superregion = plunder_isle_superregion
+                superregion = paradise_isles_superregion
+                superregion = khaz_algar_superregion
+                superregion = underwater_superregion
+            }
+            NOT = { wwu_alliance_campaign_province_secured = yes }
+        }
+        trigger = {
+            wwu_faction_common_member = { FACTION = alliance }
+            OR = {
+                has_global_flag = wwu_alliance_campaign_great_sea_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_alliance_campaign_great_sea_tt
+                    wwu_alliance_campaign_great_sea_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_alliance_campaign_great_sea_reward_tt
+            hidden_effect = { wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_great_sea SITE = 5119 REWARD = campaign_great_sea DURATION = 3650 } }
+        }
+        ai_weight = { factor = 1 }
+    }
+
+
+
+
+
+
+
+
+
+    wwu_new_allies = {
+        icon = mission_alliance_mission
+        position = 6
+        required_missions = {
+}
+        provinces_to_highlight = { province_id = 1022 }
+        trigger = {
+            OR = {
+                has_global_flag = wwu_new_allies_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_new_allies_tt
+                    wwu_new_allies_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_new_allies_reward_tt
+            hidden_effect = { wwu_alliance_diplomacy_complete = { MISSION = wwu_new_allies SITE = 1022 REWARD = envoy_network } }
+        }
+        ai_weight = { factor = 1 }
+}
+
+    wwu_invite_mechagon = {
+        icon = mission_mechagnome
+        position = 7
+        required_missions = {
+            wwu_new_allies
+}
+        provinces_to_highlight = { province_id = 246 }
+        trigger = {
+            OR = {
+                has_global_flag = wwu_invite_mechagon_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_invite_mechagon_tt
+                    wwu_invite_mechagon_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_invite_mechagon_reward_tt
+            hidden_effect = { wwu_alliance_diplomacy_complete = { MISSION = wwu_invite_mechagon SITE = 246 REWARD = rustbolt_engineers } }
+        }
+        ai_weight = { factor = 1 }
+}
+
+    wwu_argent_crusade = {
+        icon = mission_ashbringer
+        position = 11
+        required_missions = {
+            wwu_expand_members
+}
+        provinces_to_highlight = { province_id = 775 }
+        trigger = {
+            OR = {
+                has_global_flag = wwu_argent_crusade_completed
+                custom_trigger_tooltip = {
+                    tooltip = wwu_argent_crusade_tt
+                    wwu_argent_crusade_ready = yes
+                }
+            }
+        }
+        effect = {
+            custom_tooltip = wwu_argent_crusade_reward_tt
+            hidden_effect = { wwu_alliance_diplomacy_complete = { MISSION = wwu_argent_crusade SITE = 775 REWARD = argent_field_medicine } }
+        }
+        ai_weight = { factor = 1 }
+}
+}

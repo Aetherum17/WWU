@@ -22,6 +22,8 @@ on_startup = {
     lore_military_save_commander = yes
     on_pulse__spider_and_early_kingdoms = yes
     on_pulse__gilneas_progression = yes
+    on_pulse__gilneas_taldoren = yes
+    on_pulse__faction_common = yes
 }
 
 # ROOT = Country
@@ -674,6 +676,7 @@ on_siberian_pulse = {
 on_monthly_pulse = {
     on_pulse__spider_and_early_kingdoms = yes
     on_pulse__gilneas_progression = yes
+    on_pulse__gilneas_taldoren = yes
     on_monthly_pulse__lore_successions = yes
     # Run only once (on the player).
     if = {
@@ -696,6 +699,7 @@ on_monthly_pulse = {
     on_monthly_pulse__racial_system = yes
     on_monthly_pulse__civilization = yes
     on_monthly_pulse__faction = yes
+    on_pulse__faction_common = yes
     on_monthly_pulse__estate = yes
     on_monthly_pulse__modifier_update = yes
     on_monthly_pulse__nightfallen = yes
@@ -2686,6 +2690,7 @@ on_convert_by_trade_policy = {
 
 # ROOT = Province, FROM = Previous Owner, OWNER = Current Owner
 on_province_owner_change = {
+    on_province_owner_change__faction_relations = yes
     # Effects
 	on_province_owner_change__statistics = yes
     on_province_owner_change__terrain_affinity = yes
@@ -3472,6 +3477,7 @@ on_royal_marriage_broken = {
 
 # ROOT = Host Country, FROM = Allied Country
 on_alliance_created = {
+    on_alliance_created__faction_relations = yes
 
 }
 

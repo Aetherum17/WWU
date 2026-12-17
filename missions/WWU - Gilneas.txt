@@ -924,43 +924,6 @@ A12_gilneas_column_3 = {
             custom_tooltip = A12_GIL_COMMUNITY_BRANCHES_TT
         }
     }
-    A12_gilneas_stromgarde_settlement = {
-        icon = mission_humancastlewc3r
-        position = 14
-        required_missions = {
-            A12_gilneas_kultiran_question
-            A12_gilneas_alterac_question
-            A12_gilneas_forsaken_front
-        }
-        trigger = {
-            OR = {
-                area_stromgarde = {
-                    country_or_non_sovereign_subject_holds = ROOT
-                }
-                A16 = {
-                    exists = yes
-                    OR = {
-                        is_subject_of = ROOT
-                        AND = {
-                            alliance_with = ROOT
-                            has_opinion = {
-                                who = ROOT
-                                value = 150
-                            }
-                        }
-                    }
-                }
-            }
-        }
-        provinces_to_highlight = {
-            area = area_stromgarde
-        }
-        effect = {
-            country_event = {
-                id = wwu_gilneas_story.13
-            }
-        }
-    }
     A12_gilneas_forsaken_front = {
         icon = mission_forsaken_flag
         position = 13
@@ -999,6 +962,43 @@ A12_gilneas_column_3 = {
             }
             add_army_tradition = 15
             add_prestige = 15
+        }
+    }
+    A12_gilneas_stromgarde_settlement = {
+        icon = mission_humancastlewc3r
+        position = 14
+        required_missions = {
+            A12_gilneas_kultiran_question
+            A12_gilneas_alterac_question
+            A12_gilneas_forsaken_front
+        }
+        trigger = {
+            OR = {
+                area_stromgarde = {
+                    country_or_non_sovereign_subject_holds = ROOT
+                }
+                A16 = {
+                    exists = yes
+                    OR = {
+                        is_subject_of = ROOT
+                        AND = {
+                            alliance_with = ROOT
+                            has_opinion = {
+                                who = ROOT
+                                value = 150
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        provinces_to_highlight = {
+            area = area_stromgarde
+        }
+        effect = {
+            country_event = {
+                id = wwu_gilneas_story.13
+            }
         }
     }
 }
@@ -1290,8 +1290,8 @@ A12_gilneas_column_4 = {
             add_dip_power = 50
         }
         required_missions = {
-            A12_gilneas_new_identity
-        }
+			A12_gilneas_bloodfang
+		}
     }
 }
 A12_gilneas_column_5 = {

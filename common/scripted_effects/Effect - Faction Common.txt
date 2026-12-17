@@ -1,0 +1,601 @@
+wwu_faction_common_reward_dungeon = {
+    add_prestige = 5
+    add_adm_power = 25
+}
+wwu_faction_common_reward_battleground = {
+    add_prestige = 5
+    add_mil_power = 25
+}
+wwu_faction_common_reward_raid = {
+    add_prestige = 5
+    add_adm_power = 25
+    add_mil_power = 25
+}
+wwu_faction_common_clear_rank = {
+    remove_country_modifier = wwu_faction_common_$CATEGORY$_1
+    remove_country_modifier = wwu_faction_common_$CATEGORY$_2
+    remove_country_modifier = wwu_faction_common_$CATEGORY$_3
+    remove_country_modifier = wwu_faction_common_$CATEGORY$_4
+    remove_country_modifier = wwu_faction_common_$CATEGORY$_5
+}
+wwu_faction_common_sync_dungeon_rank = {
+    if = {
+        limit = {
+            calc_true_if = {
+                amount = 5
+                has_global_flag = wwu_$FACTION$_common_shadowfang_keep_completed
+                has_global_flag = wwu_$FACTION$_common_stratholme_completed
+                has_global_flag = wwu_$FACTION$_common_deadmines_completed
+                has_global_flag = wwu_$FACTION$_common_wailing_caverns_completed
+                has_global_flag = wwu_$FACTION$_common_dire_maul_completed
+            }
+        }
+        if = {
+            limit = { NOT = { has_country_modifier = wwu_faction_common_dungeon_5 } }
+            wwu_faction_common_clear_rank = { CATEGORY = dungeon }
+            add_country_modifier = { name = wwu_faction_common_dungeon_5 duration = -1 }
+        }
+    }
+    else_if = {
+        limit = {
+            calc_true_if = {
+                amount = 4
+                has_global_flag = wwu_$FACTION$_common_shadowfang_keep_completed
+                has_global_flag = wwu_$FACTION$_common_stratholme_completed
+                has_global_flag = wwu_$FACTION$_common_deadmines_completed
+                has_global_flag = wwu_$FACTION$_common_wailing_caverns_completed
+                has_global_flag = wwu_$FACTION$_common_dire_maul_completed
+            }
+        }
+        if = {
+            limit = { NOT = { has_country_modifier = wwu_faction_common_dungeon_4 } }
+            wwu_faction_common_clear_rank = { CATEGORY = dungeon }
+            add_country_modifier = { name = wwu_faction_common_dungeon_4 duration = -1 }
+        }
+    }
+    else_if = {
+        limit = {
+            calc_true_if = {
+                amount = 3
+                has_global_flag = wwu_$FACTION$_common_shadowfang_keep_completed
+                has_global_flag = wwu_$FACTION$_common_stratholme_completed
+                has_global_flag = wwu_$FACTION$_common_deadmines_completed
+                has_global_flag = wwu_$FACTION$_common_wailing_caverns_completed
+                has_global_flag = wwu_$FACTION$_common_dire_maul_completed
+            }
+        }
+        if = {
+            limit = { NOT = { has_country_modifier = wwu_faction_common_dungeon_3 } }
+            wwu_faction_common_clear_rank = { CATEGORY = dungeon }
+            add_country_modifier = { name = wwu_faction_common_dungeon_3 duration = -1 }
+        }
+    }
+    else_if = {
+        limit = {
+            calc_true_if = {
+                amount = 2
+                has_global_flag = wwu_$FACTION$_common_shadowfang_keep_completed
+                has_global_flag = wwu_$FACTION$_common_stratholme_completed
+                has_global_flag = wwu_$FACTION$_common_deadmines_completed
+                has_global_flag = wwu_$FACTION$_common_wailing_caverns_completed
+                has_global_flag = wwu_$FACTION$_common_dire_maul_completed
+            }
+        }
+        if = {
+            limit = { NOT = { has_country_modifier = wwu_faction_common_dungeon_2 } }
+            wwu_faction_common_clear_rank = { CATEGORY = dungeon }
+            add_country_modifier = { name = wwu_faction_common_dungeon_2 duration = -1 }
+        }
+    }
+    else_if = {
+        limit = {
+            calc_true_if = {
+                amount = 1
+                has_global_flag = wwu_$FACTION$_common_shadowfang_keep_completed
+                has_global_flag = wwu_$FACTION$_common_stratholme_completed
+                has_global_flag = wwu_$FACTION$_common_deadmines_completed
+                has_global_flag = wwu_$FACTION$_common_wailing_caverns_completed
+                has_global_flag = wwu_$FACTION$_common_dire_maul_completed
+            }
+        }
+        if = {
+            limit = { NOT = { has_country_modifier = wwu_faction_common_dungeon_1 } }
+            wwu_faction_common_clear_rank = { CATEGORY = dungeon }
+            add_country_modifier = { name = wwu_faction_common_dungeon_1 duration = -1 }
+        }
+    }
+    else = { wwu_faction_common_clear_rank = { CATEGORY = dungeon } }
+}
+wwu_faction_common_sync_battleground_rank = {
+    if = {
+        limit = {
+            calc_true_if = {
+                amount = 5
+                has_global_flag = wwu_$FACTION$_common_arathi_basin_completed
+                has_global_flag = wwu_$FACTION$_common_alterac_valley_completed
+                has_global_flag = wwu_$FACTION$_common_crystalvein_mine_completed
+                has_global_flag = wwu_$FACTION$_common_wintergrasp_completed
+                has_global_flag = wwu_$FACTION$_common_warsong_gulch_completed
+            }
+        }
+        if = {
+            limit = { NOT = { has_country_modifier = wwu_faction_common_battleground_5 } }
+            wwu_faction_common_clear_rank = { CATEGORY = battleground }
+            add_country_modifier = { name = wwu_faction_common_battleground_5 duration = -1 }
+        }
+    }
+    else_if = {
+        limit = {
+            calc_true_if = {
+                amount = 4
+                has_global_flag = wwu_$FACTION$_common_arathi_basin_completed
+                has_global_flag = wwu_$FACTION$_common_alterac_valley_completed
+                has_global_flag = wwu_$FACTION$_common_crystalvein_mine_completed
+                has_global_flag = wwu_$FACTION$_common_wintergrasp_completed
+                has_global_flag = wwu_$FACTION$_common_warsong_gulch_completed
+            }
+        }
+        if = {
+            limit = { NOT = { has_country_modifier = wwu_faction_common_battleground_4 } }
+            wwu_faction_common_clear_rank = { CATEGORY = battleground }
+            add_country_modifier = { name = wwu_faction_common_battleground_4 duration = -1 }
+        }
+    }
+    else_if = {
+        limit = {
+            calc_true_if = {
+                amount = 3
+                has_global_flag = wwu_$FACTION$_common_arathi_basin_completed
+                has_global_flag = wwu_$FACTION$_common_alterac_valley_completed
+                has_global_flag = wwu_$FACTION$_common_crystalvein_mine_completed
+                has_global_flag = wwu_$FACTION$_common_wintergrasp_completed
+                has_global_flag = wwu_$FACTION$_common_warsong_gulch_completed
+            }
+        }
+        if = {
+            limit = { NOT = { has_country_modifier = wwu_faction_common_battleground_3 } }
+            wwu_faction_common_clear_rank = { CATEGORY = battleground }
+            add_country_modifier = { name = wwu_faction_common_battleground_3 duration = -1 }
+        }
+    }
+    else_if = {
+        limit = {
+            calc_true_if = {
+                amount = 2
+                has_global_flag = wwu_$FACTION$_common_arathi_basin_completed
+                has_global_flag = wwu_$FACTION$_common_alterac_valley_completed
+                has_global_flag = wwu_$FACTION$_common_crystalvein_mine_completed
+                has_global_flag = wwu_$FACTION$_common_wintergrasp_completed
+                has_global_flag = wwu_$FACTION$_common_warsong_gulch_completed
+            }
+        }
+        if = {
+            limit = { NOT = { has_country_modifier = wwu_faction_common_battleground_2 } }
+            wwu_faction_common_clear_rank = { CATEGORY = battleground }
+            add_country_modifier = { name = wwu_faction_common_battleground_2 duration = -1 }
+        }
+    }
+    else_if = {
+        limit = {
+            calc_true_if = {
+                amount = 1
+                has_global_flag = wwu_$FACTION$_common_arathi_basin_completed
+                has_global_flag = wwu_$FACTION$_common_alterac_valley_completed
+                has_global_flag = wwu_$FACTION$_common_crystalvein_mine_completed
+                has_global_flag = wwu_$FACTION$_common_wintergrasp_completed
+                has_global_flag = wwu_$FACTION$_common_warsong_gulch_completed
+            }
+        }
+        if = {
+            limit = { NOT = { has_country_modifier = wwu_faction_common_battleground_1 } }
+            wwu_faction_common_clear_rank = { CATEGORY = battleground }
+            add_country_modifier = { name = wwu_faction_common_battleground_1 duration = -1 }
+        }
+    }
+    else = { wwu_faction_common_clear_rank = { CATEGORY = battleground } }
+}
+wwu_faction_common_sync_raid_rank = {
+    if = {
+        limit = {
+            calc_true_if = {
+                amount = 5
+                has_global_flag = wwu_$FACTION$_common_molten_core_completed
+                has_global_flag = wwu_$FACTION$_common_onyxia_completed
+                has_global_flag = wwu_$FACTION$_common_black_temple_completed
+                has_global_flag = wwu_$FACTION$_common_ulduar_completed
+                has_global_flag = wwu_$FACTION$_common_icecrown_citadel_completed
+            }
+        }
+        if = {
+            limit = { NOT = { has_country_modifier = wwu_faction_common_raid_5 } }
+            wwu_faction_common_clear_rank = { CATEGORY = raid }
+            add_country_modifier = { name = wwu_faction_common_raid_5 duration = -1 }
+        }
+    }
+    else_if = {
+        limit = {
+            calc_true_if = {
+                amount = 4
+                has_global_flag = wwu_$FACTION$_common_molten_core_completed
+                has_global_flag = wwu_$FACTION$_common_onyxia_completed
+                has_global_flag = wwu_$FACTION$_common_black_temple_completed
+                has_global_flag = wwu_$FACTION$_common_ulduar_completed
+                has_global_flag = wwu_$FACTION$_common_icecrown_citadel_completed
+            }
+        }
+        if = {
+            limit = { NOT = { has_country_modifier = wwu_faction_common_raid_4 } }
+            wwu_faction_common_clear_rank = { CATEGORY = raid }
+            add_country_modifier = { name = wwu_faction_common_raid_4 duration = -1 }
+        }
+    }
+    else_if = {
+        limit = {
+            calc_true_if = {
+                amount = 3
+                has_global_flag = wwu_$FACTION$_common_molten_core_completed
+                has_global_flag = wwu_$FACTION$_common_onyxia_completed
+                has_global_flag = wwu_$FACTION$_common_black_temple_completed
+                has_global_flag = wwu_$FACTION$_common_ulduar_completed
+                has_global_flag = wwu_$FACTION$_common_icecrown_citadel_completed
+            }
+        }
+        if = {
+            limit = { NOT = { has_country_modifier = wwu_faction_common_raid_3 } }
+            wwu_faction_common_clear_rank = { CATEGORY = raid }
+            add_country_modifier = { name = wwu_faction_common_raid_3 duration = -1 }
+        }
+    }
+    else_if = {
+        limit = {
+            calc_true_if = {
+                amount = 2
+                has_global_flag = wwu_$FACTION$_common_molten_core_completed
+                has_global_flag = wwu_$FACTION$_common_onyxia_completed
+                has_global_flag = wwu_$FACTION$_common_black_temple_completed
+                has_global_flag = wwu_$FACTION$_common_ulduar_completed
+                has_global_flag = wwu_$FACTION$_common_icecrown_citadel_completed
+            }
+        }
+        if = {
+            limit = { NOT = { has_country_modifier = wwu_faction_common_raid_2 } }
+            wwu_faction_common_clear_rank = { CATEGORY = raid }
+            add_country_modifier = { name = wwu_faction_common_raid_2 duration = -1 }
+        }
+    }
+    else_if = {
+        limit = {
+            calc_true_if = {
+                amount = 1
+                has_global_flag = wwu_$FACTION$_common_molten_core_completed
+                has_global_flag = wwu_$FACTION$_common_onyxia_completed
+                has_global_flag = wwu_$FACTION$_common_black_temple_completed
+                has_global_flag = wwu_$FACTION$_common_ulduar_completed
+                has_global_flag = wwu_$FACTION$_common_icecrown_citadel_completed
+            }
+        }
+        if = {
+            limit = { NOT = { has_country_modifier = wwu_faction_common_raid_1 } }
+            wwu_faction_common_clear_rank = { CATEGORY = raid }
+            add_country_modifier = { name = wwu_faction_common_raid_1 duration = -1 }
+        }
+    }
+    else = { wwu_faction_common_clear_rank = { CATEGORY = raid } }
+}
+wwu_faction_common_complete = {
+    if = {
+        limit = {
+            wwu_faction_common_member = { FACTION = $FACTION$ }
+            NOT = { has_global_flag = wwu_$FACTION$_common_$OBJECTIVE$_completed }
+            wwu_faction_common_$OBJECTIVE$_ready = { FACTION = $FACTION$ }
+        }
+        $SITE$ = { save_event_target_as = wwu_faction_common_site }
+        set_global_flag = wwu_$FACTION$_common_$OBJECTIVE$_completed
+        every_country = {
+            limit = { wwu_faction_common_member = { FACTION = $FACTION$ } }
+            set_country_flag = wwu_faction_common_participated
+            if = {
+                limit = { NOT = { has_country_flag = wwu_faction_common_$OBJECTIVE$_rewarded } }
+                set_country_flag = wwu_faction_common_$OBJECTIVE$_rewarded
+                wwu_faction_common_reward_$CATEGORY$ = yes
+            }
+            if = {
+                limit = {
+                    has_mission = wwu_$FACTION$_common_$OBJECTIVE$
+                    NOT = { mission_completed = wwu_$FACTION$_common_$OBJECTIVE$ }
+                }
+                complete_mission = wwu_$FACTION$_common_$OBJECTIVE$
+            }
+            wwu_faction_common_sync_$CATEGORY$_rank = { FACTION = $FACTION$ }
+            if = {
+                limit = {
+                    ai = no
+                    NOT = { tag = ROOT }
+                }
+                country_event = { id = wwu_faction_common.1 }
+            }
+        }
+    }
+}
+wwu_faction_common_sync = {
+    set_country_flag = wwu_faction_common_participated
+    if = {
+        limit = { has_global_flag = wwu_$FACTION$_common_shadowfang_keep_completed }
+        set_country_flag = wwu_faction_common_shadowfang_keep_rewarded
+        if = {
+            limit = {
+                has_mission = wwu_$FACTION$_common_shadowfang_keep
+                NOT = { mission_completed = wwu_$FACTION$_common_shadowfang_keep }
+            }
+            complete_mission = wwu_$FACTION$_common_shadowfang_keep
+        }
+    }
+    if = {
+        limit = { has_global_flag = wwu_$FACTION$_common_stratholme_completed }
+        set_country_flag = wwu_faction_common_stratholme_rewarded
+        if = {
+            limit = {
+                has_mission = wwu_$FACTION$_common_stratholme
+                NOT = { mission_completed = wwu_$FACTION$_common_stratholme }
+            }
+            complete_mission = wwu_$FACTION$_common_stratholme
+        }
+    }
+    if = {
+        limit = { has_global_flag = wwu_$FACTION$_common_deadmines_completed }
+        set_country_flag = wwu_faction_common_deadmines_rewarded
+        if = {
+            limit = {
+                has_mission = wwu_$FACTION$_common_deadmines
+                NOT = { mission_completed = wwu_$FACTION$_common_deadmines }
+            }
+            complete_mission = wwu_$FACTION$_common_deadmines
+        }
+    }
+    if = {
+        limit = { has_global_flag = wwu_$FACTION$_common_wailing_caverns_completed }
+        set_country_flag = wwu_faction_common_wailing_caverns_rewarded
+        if = {
+            limit = {
+                has_mission = wwu_$FACTION$_common_wailing_caverns
+                NOT = { mission_completed = wwu_$FACTION$_common_wailing_caverns }
+            }
+            complete_mission = wwu_$FACTION$_common_wailing_caverns
+        }
+    }
+    if = {
+        limit = { has_global_flag = wwu_$FACTION$_common_dire_maul_completed }
+        set_country_flag = wwu_faction_common_dire_maul_rewarded
+        if = {
+            limit = {
+                has_mission = wwu_$FACTION$_common_dire_maul
+                NOT = { mission_completed = wwu_$FACTION$_common_dire_maul }
+            }
+            complete_mission = wwu_$FACTION$_common_dire_maul
+        }
+    }
+    if = {
+        limit = { has_global_flag = wwu_$FACTION$_common_arathi_basin_completed }
+        set_country_flag = wwu_faction_common_arathi_basin_rewarded
+        if = {
+            limit = {
+                has_mission = wwu_$FACTION$_common_arathi_basin
+                NOT = { mission_completed = wwu_$FACTION$_common_arathi_basin }
+            }
+            complete_mission = wwu_$FACTION$_common_arathi_basin
+        }
+    }
+    if = {
+        limit = { has_global_flag = wwu_$FACTION$_common_alterac_valley_completed }
+        set_country_flag = wwu_faction_common_alterac_valley_rewarded
+        if = {
+            limit = {
+                has_mission = wwu_$FACTION$_common_alterac_valley
+                NOT = { mission_completed = wwu_$FACTION$_common_alterac_valley }
+            }
+            complete_mission = wwu_$FACTION$_common_alterac_valley
+        }
+    }
+    if = {
+        limit = { has_global_flag = wwu_$FACTION$_common_crystalvein_mine_completed }
+        set_country_flag = wwu_faction_common_crystalvein_mine_rewarded
+        if = {
+            limit = {
+                has_mission = wwu_$FACTION$_common_crystalvein_mine
+                NOT = { mission_completed = wwu_$FACTION$_common_crystalvein_mine }
+            }
+            complete_mission = wwu_$FACTION$_common_crystalvein_mine
+        }
+    }
+    if = {
+        limit = { has_global_flag = wwu_$FACTION$_common_wintergrasp_completed }
+        set_country_flag = wwu_faction_common_wintergrasp_rewarded
+        if = {
+            limit = {
+                has_mission = wwu_$FACTION$_common_wintergrasp
+                NOT = { mission_completed = wwu_$FACTION$_common_wintergrasp }
+            }
+            complete_mission = wwu_$FACTION$_common_wintergrasp
+        }
+    }
+    if = {
+        limit = { has_global_flag = wwu_$FACTION$_common_warsong_gulch_completed }
+        set_country_flag = wwu_faction_common_warsong_gulch_rewarded
+        if = {
+            limit = {
+                has_mission = wwu_$FACTION$_common_warsong_gulch
+                NOT = { mission_completed = wwu_$FACTION$_common_warsong_gulch }
+            }
+            complete_mission = wwu_$FACTION$_common_warsong_gulch
+        }
+    }
+    if = {
+        limit = { has_global_flag = wwu_$FACTION$_common_molten_core_completed }
+        set_country_flag = wwu_faction_common_molten_core_rewarded
+        if = {
+            limit = {
+                has_mission = wwu_$FACTION$_common_molten_core
+                NOT = { mission_completed = wwu_$FACTION$_common_molten_core }
+            }
+            complete_mission = wwu_$FACTION$_common_molten_core
+        }
+    }
+    if = {
+        limit = { has_global_flag = wwu_$FACTION$_common_onyxia_completed }
+        set_country_flag = wwu_faction_common_onyxia_rewarded
+        if = {
+            limit = {
+                has_mission = wwu_$FACTION$_common_onyxia
+                NOT = { mission_completed = wwu_$FACTION$_common_onyxia }
+            }
+            complete_mission = wwu_$FACTION$_common_onyxia
+        }
+    }
+    if = {
+        limit = { has_global_flag = wwu_$FACTION$_common_black_temple_completed }
+        set_country_flag = wwu_faction_common_black_temple_rewarded
+        if = {
+            limit = {
+                has_mission = wwu_$FACTION$_common_black_temple
+                NOT = { mission_completed = wwu_$FACTION$_common_black_temple }
+            }
+            complete_mission = wwu_$FACTION$_common_black_temple
+        }
+    }
+    if = {
+        limit = { has_global_flag = wwu_$FACTION$_common_ulduar_completed }
+        set_country_flag = wwu_faction_common_ulduar_rewarded
+        if = {
+            limit = {
+                has_mission = wwu_$FACTION$_common_ulduar
+                NOT = { mission_completed = wwu_$FACTION$_common_ulduar }
+            }
+            complete_mission = wwu_$FACTION$_common_ulduar
+        }
+    }
+    if = {
+        limit = { has_global_flag = wwu_$FACTION$_common_icecrown_citadel_completed }
+        set_country_flag = wwu_faction_common_icecrown_citadel_rewarded
+        if = {
+            limit = {
+                has_mission = wwu_$FACTION$_common_icecrown_citadel
+                NOT = { mission_completed = wwu_$FACTION$_common_icecrown_citadel }
+            }
+            complete_mission = wwu_$FACTION$_common_icecrown_citadel
+        }
+    }
+    wwu_faction_common_sync_dungeon_rank = { FACTION = $FACTION$ }
+    wwu_faction_common_sync_battleground_rank = { FACTION = $FACTION$ }
+    wwu_faction_common_sync_raid_rank = { FACTION = $FACTION$ }
+}
+wwu_faction_common_ai_progress = {
+    if = {
+        limit = { ai = yes }
+        wwu_faction_common_complete = { FACTION = $FACTION$ OBJECTIVE = shadowfang_keep CATEGORY = dungeon SITE = 686 }
+        wwu_faction_common_complete = { FACTION = $FACTION$ OBJECTIVE = stratholme CATEGORY = dungeon SITE = 4748 }
+        wwu_faction_common_complete = { FACTION = $FACTION$ OBJECTIVE = deadmines CATEGORY = dungeon SITE = 1999 }
+        wwu_faction_common_complete = { FACTION = $FACTION$ OBJECTIVE = wailing_caverns CATEGORY = dungeon SITE = 1374 }
+        wwu_faction_common_complete = { FACTION = $FACTION$ OBJECTIVE = dire_maul CATEGORY = dungeon SITE = 1252 }
+        wwu_faction_common_complete = { FACTION = $FACTION$ OBJECTIVE = arathi_basin CATEGORY = battleground SITE = 3047 }
+        wwu_faction_common_complete = { FACTION = $FACTION$ OBJECTIVE = alterac_valley CATEGORY = battleground SITE = 3060 }
+        wwu_faction_common_complete = { FACTION = $FACTION$ OBJECTIVE = crystalvein_mine CATEGORY = battleground SITE = 984 }
+        wwu_faction_common_complete = { FACTION = $FACTION$ OBJECTIVE = wintergrasp CATEGORY = battleground SITE = 834 }
+        wwu_faction_common_complete = { FACTION = $FACTION$ OBJECTIVE = warsong_gulch CATEGORY = battleground SITE = 2231 }
+        wwu_faction_common_complete = { FACTION = $FACTION$ OBJECTIVE = molten_core CATEGORY = raid SITE = 3155 }
+        wwu_faction_common_complete = { FACTION = $FACTION$ OBJECTIVE = onyxia CATEGORY = raid SITE = 3488 }
+        wwu_faction_common_complete = { FACTION = $FACTION$ OBJECTIVE = black_temple CATEGORY = raid SITE = 1671 }
+        wwu_faction_common_complete = { FACTION = $FACTION$ OBJECTIVE = ulduar CATEGORY = raid SITE = 2495 }
+        wwu_faction_common_complete = { FACTION = $FACTION$ OBJECTIVE = icecrown_citadel CATEGORY = raid SITE = 3220 }
+    }
+}
+on_pulse__faction_common = {
+    wwu_faction_remove_internal_rivalries = yes
+    wwu_alliance_diplomacy_clear_rewards = yes
+    wwu_alliance_bonds_clear_rewards = yes
+    wwu_alliance_campaign_clear_rewards = yes
+    wwu_horde_campaign_clear_rewards = yes
+    wwu_horde_diplomacy_clear_rewards = yes
+    wwu_horde_bonds_clear_rewards = yes
+    if = {
+        limit = {
+            is_in_mission_tab__alliance = yes
+            NOT = { wwu_faction_common_member = { FACTION = alliance } }
+        }
+        switch_mission_set__personal = yes
+    }
+    if = {
+        limit = {
+            is_in_mission_tab__horde = yes
+            NOT = { wwu_faction_common_member = { FACTION = horde } }
+        }
+        switch_mission_set__personal = yes
+    }
+    if = {
+        limit = { wwu_faction_common_member = { FACTION = alliance } }
+        set_country_flag = wwu_faction_common_participated
+        if = {
+            limit = {
+                is_in_mission_tab__alliance = yes
+                NOT = {
+                    AND = {
+                        has_mission = wwu_alliance_common_shadowfang_keep
+                        has_mission = wwu_alliance_common_deadmines
+                        has_mission = wwu_alliance_common_wailing_caverns
+                        has_mission = wwu_alliance_common_dire_maul
+                        has_mission = wwu_new_allies
+                        has_mission = wwu_invite_mechagon
+                        has_mission = wwu_invite_kultiras
+                        has_mission = wwu_alliance_campaign_azeroth
+                        has_mission = wwu_alliance_bonds_roads
+                        has_mission = wwu_alliance_bonds_institutions
+                    }
+                }
+            }
+            swap_non_generic_missions = yes
+        }
+        wwu_faction_common_sync = { FACTION = alliance }
+        wwu_alliance_diplomacy_sync = yes
+        wwu_alliance_campaign_sync = yes
+        wwu_faction_common_ai_progress = { FACTION = alliance }
+        wwu_alliance_diplomacy_ai_progress = yes
+        wwu_alliance_bonds_sync = yes
+        wwu_alliance_bonds_ai_progress = yes
+        wwu_alliance_diplomacy_send_invitations = yes
+        wwu_alliance_campaign_ai_progress = yes
+    }
+    else_if = {
+        limit = { wwu_faction_common_member = { FACTION = horde } }
+        set_country_flag = wwu_faction_common_participated
+        if = {
+            limit = {
+                is_in_mission_tab__horde = yes
+                NOT = {
+                    AND = {
+                        has_mission = wwu_horde_common_shadowfang_keep
+                        has_mission = wwu_horde_campaign_azeroth
+                        has_mission = wwu_horde_diplomacy_envoys
+                        has_mission = wwu_horde_bonds_markets
+                        has_mission = wwu_horde_bonds_solidarity
+                    }
+                }
+            }
+            swap_non_generic_missions = yes
+        }
+        wwu_faction_common_sync = { FACTION = horde }
+        wwu_faction_common_ai_progress = { FACTION = horde }
+        wwu_horde_campaign_sync = yes
+        wwu_horde_campaign_ai_progress = yes
+        wwu_horde_diplomacy_sync = yes
+        wwu_horde_diplomacy_ai_progress = yes
+        wwu_horde_bonds_sync = yes
+        wwu_horde_bonds_ai_progress = yes
+        wwu_horde_diplomacy_send_invitations = yes
+    }
+    else_if = {
+        limit = { has_country_flag = wwu_faction_common_participated }
+        wwu_faction_common_clear_rank = { CATEGORY = dungeon }
+        wwu_faction_common_clear_rank = { CATEGORY = battleground }
+        wwu_faction_common_clear_rank = { CATEGORY = raid }
+        clr_country_flag = wwu_faction_common_participated
+    }
+}

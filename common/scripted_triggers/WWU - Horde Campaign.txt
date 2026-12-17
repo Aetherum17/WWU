@@ -1,0 +1,57 @@
+wwu_horde_campaign_arathi_ready = {
+    wwu_faction_campaign_hold_scope = { SCOPE = region_arathi_highlands FACTION = horde }
+}
+
+wwu_horde_campaign_ashenvale_ready = {
+    wwu_faction_campaign_hold_scope = { SCOPE = region_ashenvale FACTION = horde }
+}
+
+wwu_horde_campaign_dragonblight_ready = {
+    wwu_faction_campaign_hold_scope = { SCOPE = region_dragonblight FACTION = horde }
+}
+
+wwu_horde_campaign_krasarang_ready = {
+    wwu_faction_campaign_hold_scope = { SCOPE = region_krasarang_wilds FACTION = horde }
+}
+
+wwu_horde_campaign_zuldazar_ready = {
+    wwu_faction_campaign_hold_scope = { SCOPE = region_zuldazar FACTION = horde }
+}
+
+wwu_horde_campaign_eastern_kingdoms_ready = {
+    has_global_flag = wwu_horde_campaign_arathi_completed
+    wwu_faction_campaign_eastern_kingdoms_held = { FACTION = horde }
+}
+
+wwu_horde_campaign_kalimdor_ready = {
+    has_global_flag = wwu_horde_campaign_ashenvale_completed
+    wwu_faction_campaign_kalimdor_held = { FACTION = horde }
+}
+
+wwu_horde_campaign_northrend_ready = {
+    has_global_flag = wwu_horde_campaign_dragonblight_completed
+    wwu_faction_campaign_northrend_held = { FACTION = horde }
+}
+
+wwu_horde_campaign_pandaria_ready = {
+    has_global_flag = wwu_horde_campaign_krasarang_completed
+    wwu_faction_campaign_pandaria_held = { FACTION = horde }
+}
+
+wwu_horde_campaign_great_sea_ready = {
+    has_global_flag = wwu_horde_campaign_zuldazar_completed
+    wwu_faction_campaign_great_sea_held = { FACTION = horde }
+}
+
+wwu_horde_campaign_azeroth_ready = {
+    has_global_flag = wwu_horde_campaign_eastern_kingdoms_completed
+    has_global_flag = wwu_horde_campaign_kalimdor_completed
+    has_global_flag = wwu_horde_campaign_northrend_completed
+    has_global_flag = wwu_horde_campaign_pandaria_completed
+    has_global_flag = wwu_horde_campaign_great_sea_completed
+    wwu_faction_campaign_eastern_kingdoms_held = { FACTION = horde }
+    wwu_faction_campaign_kalimdor_held = { FACTION = horde }
+    wwu_faction_campaign_northrend_held = { FACTION = horde }
+    wwu_faction_campaign_pandaria_held = { FACTION = horde }
+    wwu_faction_campaign_great_sea_held = { FACTION = horde }
+}

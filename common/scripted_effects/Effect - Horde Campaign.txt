@@ -1,0 +1,59 @@
+wwu_horde_campaign_sync = {
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_arathi }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_ashenvale }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_dragonblight }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_krasarang }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_zuldazar }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_eastern_kingdoms }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_kalimdor }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_northrend }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_pandaria }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_great_sea }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_azeroth }
+}
+
+wwu_horde_campaign_ai_progress = {
+    if = {
+        limit = { ai = yes has_country_modifier = head_of_horde }
+        wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_arathi SITE = 606 REWARD = campaign_arathi DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_ashenvale SITE = 4634 REWARD = campaign_ashenvale DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_dragonblight SITE = 2407 REWARD = campaign_dragonblight DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_krasarang SITE = 1787 REWARD = campaign_krasarang DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_zuldazar SITE = 2750 REWARD = campaign_zuldazar DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_eastern_kingdoms SITE = 3007 REWARD = campaign_eastern_kingdoms DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_kalimdor SITE = 4640 REWARD = campaign_kalimdor DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_northrend SITE = 3231 REWARD = campaign_northrend DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_pandaria SITE = 1892 REWARD = campaign_pandaria DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_great_sea SITE = 2619 REWARD = campaign_great_sea DURATION = 3650 }
+        wwu_horde_campaign_finish = yes
+    }
+}
+
+wwu_horde_campaign_finish = {
+    if = {
+        limit = { NOT = { has_global_flag = wwu_horde_campaign_azeroth_completed } }
+        wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_azeroth SITE = 3397 REWARD = campaign_azeroth DURATION = -1 }
+        if = {
+            limit = { has_global_flag = wwu_horde_campaign_azeroth_completed }
+            destroy_faction = { FACTION = alliance }
+            set_global_flag = alliance_dismantled
+        }
+    }
+}
+
+wwu_horde_campaign_clear_rewards = {
+    if = {
+        limit = { NOT = { wwu_faction_common_member = { FACTION = horde } } }
+        remove_country_modifier = wwu_horde_campaign_arathi
+        remove_country_modifier = wwu_horde_campaign_ashenvale
+        remove_country_modifier = wwu_horde_campaign_dragonblight
+        remove_country_modifier = wwu_horde_campaign_krasarang
+        remove_country_modifier = wwu_horde_campaign_zuldazar
+        remove_country_modifier = wwu_horde_campaign_eastern_kingdoms
+        remove_country_modifier = wwu_horde_campaign_kalimdor
+        remove_country_modifier = wwu_horde_campaign_northrend
+        remove_country_modifier = wwu_horde_campaign_pandaria
+        remove_country_modifier = wwu_horde_campaign_great_sea
+        remove_country_modifier = wwu_horde_campaign_azeroth
+    }
+}

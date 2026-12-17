@@ -34,6 +34,8 @@ GILNEAS:
 - Added Greymane Manor and Shadowfang map models and conditional landmark display.
 - Added Great Project rewards, AI helpers and alternative DLC requirements.
 - Added postwar reconstruction, permanent Tal'doren rewards and a stronger final reward.
+- Corrected mission ordering and arrows in the overseas branch.
+- Corrected Duskhaven ownership and added negotiations with Darnassus for Tal'doren.
 - Added dated AI mission alternatives with basic development and military requirements;
   helpers and shortcuts are disabled when a player is nearby.
 
@@ -76,3 +78,23 @@ AI AND FIXES:
 - Corrected Darkshire's capital and revised Defias diplomacy.
 - Added crossings between 618-784 and 3170-3328; removed Ru'theran Path.
 - Added Manor Mistmantle as a Great Project and thirteen music tracks.
+
+FACTION MISSIONS:
+- Added shared Alliance and Horde objectives for dungeons, battlegrounds and raids.
+- Added shared Alliance diplomacy missions, opinion-based invitations and rewards tied to each agreement.
+- Added shared Alliance and Horde conquest campaigns culminating in the dissolution of the opposing faction.
+- Added faction-wide progression and rewards, including inheritance by new members.
+- Added member completion notifications and current shared bonuses in mission tooltips.
+- Required ownership and control of the entire battlefield for battleground objectives.
+- Added friendly faction relations and rivalry cleanup, with betrayal penalties and withdrawal after internal aggression.
+- Locked faction attitudes, with war and betrayal exceptions, and blocked Alliance-Horde diplomatic alliances.
+- Prevented faction opinion bonuses from stacking and cleaned up bonuses after faction changes.
+- Added Scarlet and Scourge diplomatic attitudes toward outsiders and their own kind.
+
+DUN MOROGH:
+- Closed the Frostmane Village and Coldridge Banks coastline with the adjoining mountains.
+- Added Coldridge Pass cave terrain and entrances, and Rockjaw control for the Classic start.
+
+DWARVEN HISTORY:
+- Added Moira to the Dark Iron bookmark history and replaced the Khaz Modan union with an alliance.
+- Ended Thaurissan's tribute to the Firelands before its Alliance membership.

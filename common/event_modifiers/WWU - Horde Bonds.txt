@@ -1,0 +1,12 @@
+wwu_horde_bonds_markets = { global_tax_modifier = 0.05 }
+wwu_horde_bonds_workshops = { production_efficiency = 0.05 }
+wwu_horde_bonds_garrisons = { global_manpower_modifier = 0.05 }
+wwu_horde_bonds_fund = { development_cost = -0.05 }
+wwu_horde_bonds_council = { improve_relation_modifier = 0.10 }
+wwu_horde_bonds_oaths = { manpower_recovery_speed = 0.05 }
+wwu_horde_bonds_solidarity = { diplomatic_reputation = 1 }
+wwu_horde_town_fund = { }
+wwu_horde_shared_workshops = {
+    build_cost = -0.10
+    production_efficiency = 0.10
+}

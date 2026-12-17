@@ -1,0 +1,74 @@
+wwu_alliance_bonds_roads_ready = {
+    calc_true_if = {
+        amount = 2
+        all_country = {
+            wwu_faction_common_member = { FACTION = alliance }
+            capital_scope = { has_road_building_trigger = yes }
+        }
+    }
+}
+
+wwu_alliance_bonds_harbours_ready = {
+    has_global_flag = wwu_alliance_bonds_roads_completed
+    calc_true_if = {
+        amount = 2
+        all_country = {
+            wwu_faction_common_member = { FACTION = alliance }
+            any_owned_province = { is_city = yes has_dock_building_trigger = yes }
+        }
+    }
+}
+
+wwu_alliance_bonds_markets_ready = {
+    has_global_flag = wwu_alliance_bonds_harbours_completed
+    calc_true_if = {
+        amount = 3
+        all_country = {
+            wwu_faction_common_member = { FACTION = alliance }
+            capital_scope = { has_trade_building_trigger = yes }
+        }
+    }
+}
+
+wwu_alliance_bonds_charter_ready = {
+    has_global_flag = wwu_alliance_bonds_markets_completed
+    calc_true_if = {
+        amount = 4
+        all_country = {
+            wwu_faction_common_member = { FACTION = alliance }
+            capital_scope = { development = 15 }
+        }
+    }
+}
+
+wwu_alliance_bonds_congress_ready = {
+    calc_true_if = {
+        amount = 2
+        all_country = {
+            wwu_faction_common_member = { FACTION = alliance }
+            is_at_war = no stability = 1
+        }
+    }
+}
+
+wwu_alliance_bonds_mutual_aid_ready = {
+    has_global_flag = wwu_alliance_bonds_congress_completed
+    calc_true_if = {
+        amount = 3
+        all_country = {
+            wwu_faction_common_member = { FACTION = alliance }
+            has_faction_renown_15 = yes
+        }
+    }
+}
+
+wwu_alliance_bonds_institutions_ready = {
+    has_global_flag = wwu_alliance_bonds_mutual_aid_completed
+    calc_true_if = {
+        amount = 4
+        all_country = {
+            wwu_faction_common_member = { FACTION = alliance }
+            has_faction_renown_25 = yes
+        }
+    }
+}

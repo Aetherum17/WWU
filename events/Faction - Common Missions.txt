@@ -1,0 +1,11 @@
+namespace = wwu_faction_common
+
+country_event = {
+    id = wwu_faction_common.1
+    title = WWU_FACTION_COMMON_COMPLETED_TITLE
+    desc = WWU_FACTION_COMMON_COMPLETED_DESC
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_saved_event_target = wwu_faction_common_site }
+    option = { name = WWU_FACTION_COMMON_COMPLETED_OK }
+}

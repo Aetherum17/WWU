@@ -1,0 +1,50 @@
+wwu_faction_campaign_province_secured = {
+    OR = {
+        is_sea = yes
+        is_wasteland = yes
+        is_empty = yes
+        AND = {
+            owner = { wwu_faction_common_member = { FACTION = $FACTION$ } }
+            controller = { wwu_faction_common_member = { FACTION = $FACTION$ } }
+        }
+    }
+}
+
+wwu_faction_campaign_hold_scope = {
+    $SCOPE$ = {
+        type = all
+        wwu_faction_campaign_province_secured = { FACTION = $FACTION$ }
+    }
+}
+
+wwu_faction_campaign_eastern_kingdoms_held = {
+    wwu_faction_campaign_hold_scope = { SCOPE = ek_lordaeron_superregion FACTION = $FACTION$ }
+    wwu_faction_campaign_hold_scope = { SCOPE = ek_khaz_modan_superregion FACTION = $FACTION$ }
+    wwu_faction_campaign_hold_scope = { SCOPE = ek_azeroth_superregion FACTION = $FACTION$ }
+}
+
+wwu_faction_campaign_kalimdor_held = {
+    wwu_faction_campaign_hold_scope = { SCOPE = northern_kalimdor_superregion FACTION = $FACTION$ }
+    wwu_faction_campaign_hold_scope = { SCOPE = central_kalimdor_superregion FACTION = $FACTION$ }
+    wwu_faction_campaign_hold_scope = { SCOPE = southern_kalimdor_superregion FACTION = $FACTION$ }
+}
+
+wwu_faction_campaign_northrend_held = {
+    wwu_faction_campaign_hold_scope = { SCOPE = northrend_superregion FACTION = $FACTION$ }
+}
+
+wwu_faction_campaign_pandaria_held = {
+    wwu_faction_campaign_hold_scope = { SCOPE = pandaria_superregion FACTION = $FACTION$ }
+}
+
+wwu_faction_campaign_great_sea_held = {
+    wwu_faction_campaign_hold_scope = { SCOPE = kul_tiras_superregion FACTION = $FACTION$ }
+    wwu_faction_campaign_hold_scope = { SCOPE = broken_isles_superregion FACTION = $FACTION$ }
+    wwu_faction_campaign_hold_scope = { SCOPE = zandalar_superregion FACTION = $FACTION$ }
+    wwu_faction_campaign_hold_scope = { SCOPE = dragon_isles_superregion FACTION = $FACTION$ }
+    wwu_faction_campaign_hold_scope = { SCOPE = south_seas_superregion FACTION = $FACTION$ }
+    wwu_faction_campaign_hold_scope = { SCOPE = plunder_isle_superregion FACTION = $FACTION$ }
+    wwu_faction_campaign_hold_scope = { SCOPE = paradise_isles_superregion FACTION = $FACTION$ }
+    wwu_faction_campaign_hold_scope = { SCOPE = khaz_algar_superregion FACTION = $FACTION$ }
+    wwu_faction_campaign_hold_scope = { SCOPE = underwater_superregion FACTION = $FACTION$ }
+}

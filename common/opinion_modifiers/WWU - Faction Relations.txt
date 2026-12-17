@@ -1,0 +1,26 @@
+wwu_faction_comrades = {
+    opinion = 25
+    min = 0
+    max = 25
+    years = 1
+    yearly_decay = 0
+}
+wwu_faction_betrayal = {
+    opinion = -150
+    years = 20
+    yearly_decay = 3
+}
+wwu_faction_enemies = {
+    opinion = -25
+    min = -25
+    max = 0
+    years = 1
+    yearly_decay = 0
+}
+wwu_faction_kindred = {
+    opinion = 25
+    min = 0
+    max = 25
+    years = 1
+    yearly_decay = 0
+}

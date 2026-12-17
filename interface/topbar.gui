@@ -5922,6 +5922,46 @@ guiTypes = {
             }
             
             guiButtonType = {
+                name = "warcraft_faction_horde_town_fund"
+                quadTextureSprite = "GFX_short_button_icon"
+                position = { x = 440 y = 250 }
+                Orientation = "UPPER_LEFT"
+                buttonText = "warcraft_faction_horde_town_fund_label"
+                buttonFont = "vic_18"
+                clicksound = click
+                scripted = yes
+            }
+            guiButtonType = {
+                name = "warcraft_faction_alliance_public_works"
+                quadTextureSprite = "GFX_short_button_icon"
+                position = { x = 440 y = 250 }
+                Orientation = "UPPER_LEFT"
+                buttonText = "warcraft_faction_alliance_public_works_label"
+                buttonFont = "vic_18"
+                clicksound = click
+                scripted = yes
+            }
+            guiButtonType = {
+                name = "warcraft_faction_horde_workshops"
+                quadTextureSprite = "GFX_short_button_icon"
+                position = { x = 440 y = 290 }
+                Orientation = "UPPER_LEFT"
+                buttonText = "warcraft_faction_horde_workshops_label"
+                buttonFont = "vic_18"
+                clicksound = click
+                scripted = yes
+            }
+            guiButtonType = {
+                name = "warcraft_faction_alliance_convoy_charter"
+                quadTextureSprite = "GFX_short_button_icon"
+                position = { x = 440 y = 290 }
+                Orientation = "UPPER_LEFT"
+                buttonText = "warcraft_faction_alliance_convoy_charter_label"
+                buttonFont = "vic_18"
+                clicksound = click
+                scripted = yes
+            }
+            guiButtonType = {
                 name ="warcraft_faction_leader_shield"
                 quadTextureSprite = "GFX_shield_fancy"
                 position = { x= 244 y = 128 }

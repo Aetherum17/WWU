@@ -102,6 +102,9 @@ switch_mission_set__rise_of_the_horde = {
     custom_tooltip = SHOW_RISE_OF_THE_HORDE_TT
     
     hidden_effect = {
+        clr_country_flag = display_missions_frozen_throne
+        clr_country_flag = display_missions_alliance
+        clr_country_flag = display_missions_horde
         set_country_flag = display_missions_rise_of_the_horde
     }
     
@@ -113,6 +116,9 @@ switch_mission_set__frozen_throne = {
     custom_tooltip = SHOW_FROZEN_THRONE_TT
     
     hidden_effect = {
+        clr_country_flag = display_missions_rise_of_the_horde
+        clr_country_flag = display_missions_alliance
+        clr_country_flag = display_missions_horde
         set_country_flag = display_missions_frozen_throne
     }
     
@@ -124,10 +130,17 @@ switch_mission_set__alliance = {
     custom_tooltip = SHOW_ALLIANCE_TT
     
     hidden_effect = {
+        clr_country_flag = display_missions_rise_of_the_horde
+        clr_country_flag = display_missions_frozen_throne
+        clr_country_flag = display_missions_horde
         set_country_flag = display_missions_alliance
     }
     
     swap_non_generic_missions = yes
+    wwu_faction_common_sync = { FACTION = alliance }
+    wwu_alliance_diplomacy_sync = yes
+    wwu_alliance_bonds_sync = yes
+    wwu_alliance_campaign_sync = yes
 }
 
 # Faction: Horde
@@ -135,8 +148,15 @@ switch_mission_set__horde = {
     custom_tooltip = SHOW_HORDE_TT
     
     hidden_effect = {
+        clr_country_flag = display_missions_rise_of_the_horde
+        clr_country_flag = display_missions_frozen_throne
+        clr_country_flag = display_missions_alliance
         set_country_flag = display_missions_horde
     }
     
     swap_non_generic_missions = yes
+    wwu_faction_common_sync = { FACTION = horde }
+    wwu_horde_campaign_sync = yes
+    wwu_horde_diplomacy_sync = yes
+    wwu_horde_bonds_sync = yes
 }

@@ -12,6 +12,7 @@ country_event = {
     
     trigger = {
         has_global_flag = enabled_faction_mechanics
+        NOT = { has_global_flag = wwu_horde_campaign_azeroth_completed }
     }
     
     mean_time_to_happen = {
@@ -36,6 +37,7 @@ country_event = {
     
 	option = {
 		name = wwu_faction_system_leader_assignment.10.option.a
+        trigger = { NOT = { has_global_flag = wwu_horde_campaign_azeroth_completed } }
         
         set_head_of_faction = {
             faction = alliance

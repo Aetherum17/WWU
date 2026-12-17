@@ -1,0 +1,47 @@
+namespace = wwu_faction_relations
+
+country_event = {
+    id = wwu_faction_relations.1
+    title = wwu_faction_relations.1.title
+    desc = wwu_faction_relations.1.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = {
+        is_any_faction_member = yes
+        is_any_faction_head = no
+        is_subject = no
+    }
+    option = {
+        name = wwu_faction_relations.1.a
+        ai_chance = { factor = 95 }
+        if = {
+            limit = { has_country_modifier = member_of_alliance }
+            set_country_flag = clear_alliance_homeland
+        }
+        if = {
+            limit = { has_country_modifier = member_of_horde }
+            set_country_flag = clear_horde_homeland
+        }
+        if = {
+            limit = { has_country_modifier = member_of_trade_coalition }
+            set_country_flag = clear_trade_coalition_homeland
+        }
+        if = {
+            limit = { has_country_modifier = member_of_dragon_aspects }
+            set_country_flag = clear_dragon_aspects_homeland
+        }
+        remove_country_modifier = member_of_alliance
+        remove_country_modifier = member_of_horde
+        remove_country_modifier = member_of_trade_coalition
+        remove_country_modifier = member_of_dragon_aspects
+        hidden_effect = {
+            wwu_faction_end_comradeship = yes
+            on_pulse__faction_common = yes
+        }
+    }
+    option = {
+        name = wwu_faction_relations.1.b
+        ai_chance = { factor = 5 }
+        add_prestige = -5
+    }
+}

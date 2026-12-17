@@ -1,0 +1,30 @@
+wwu_faction_shared_mark_mission = {
+    if = {
+        limit = {
+            has_global_flag = $MISSION$_completed
+            has_mission = $MISSION$
+            NOT = { mission_completed = $MISSION$ }
+        }
+        complete_mission = $MISSION$
+    }
+}
+wwu_faction_shared_complete = {
+    if = {
+        limit = {
+            wwu_faction_common_member = { FACTION = $FACTION$ }
+            NOT = { has_global_flag = $MISSION$_completed }
+            $MISSION$_ready = yes
+        }
+        $SITE$ = { save_event_target_as = wwu_faction_common_site }
+        set_global_flag = $MISSION$_completed
+        every_country = {
+            limit = { wwu_faction_common_member = { FACTION = $FACTION$ } }
+            add_country_modifier = { name = wwu_$FACTION$_$REWARD$ duration = $DURATION$ }
+            wwu_faction_shared_mark_mission = { MISSION = $MISSION$ }
+            if = {
+                limit = { ai = no NOT = { tag = ROOT } }
+                country_event = { id = wwu_faction_common.1 }
+            }
+        }
+    }
+}

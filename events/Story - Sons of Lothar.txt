@@ -158,8 +158,9 @@ country_event = {
         set_ruler_flag = mage_personality
         
         SOL = {
-            set_member_of_faction = {
-                faction = alliance
+            if = {
+                limit = { NOT = { has_global_flag = wwu_horde_campaign_azeroth_completed } }
+                set_member_of_faction = { faction = alliance }
             }
         }
         

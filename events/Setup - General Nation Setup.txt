@@ -103,14 +103,12 @@ country_event = {
 
             set_country_flag = ignore_horde_vote
 
-            set_global_flag = setup_the_horde
-            set_global_flag = horde_exists
-
-            set_head_of_faction = {
-                faction = horde
-            }
-            set_member_of_faction = {
-                faction = horde
+            if = {
+                limit = { NOT = { has_global_flag = wwu_alliance_campaign_azeroth_completed } }
+                set_global_flag = setup_the_horde
+                set_global_flag = horde_exists
+                set_head_of_faction = { faction = horde }
+                set_member_of_faction = { faction = horde }
             }
 
             if = {

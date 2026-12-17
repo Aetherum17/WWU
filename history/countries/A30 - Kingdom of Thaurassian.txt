@@ -36,6 +36,21 @@ government_rank	= 3
 	capital = 1962
 } 
  
+# Dagran's death and Moira's regency for the Dark Iron clan
+622.1.1 = {
+    monarch = {
+        name = "Moira"
+        dynasty = "Thaurissan"
+        female = yes
+        adm = 4
+        dip = 4
+        mil = 3
+        birth_date = 587.1.1
+    }
+    clr_ruler_flag = ruler_portrait_dagran_thaurissan
+    set_ruler_flag = lore_character_k_moira
+}
+
 631.1.1 = { 
 	religion = arcane
     

@@ -135,6 +135,16 @@ custom_button = {
         }
         
         boost_faction_renown = yes
+        if = {
+            limit = { wwu_faction_common_member = { FACTION = alliance } has_global_flag = wwu_alliance_bonds_institutions_completed }
+            boost_faction_renown_small = yes
+            boost_faction_renown_small = yes
+        }
+        if = {
+            limit = { wwu_faction_common_member = { FACTION = horde } has_global_flag = wwu_horde_bonds_solidarity_completed }
+            boost_faction_renown_small = yes
+            boost_faction_renown_small = yes
+        }
     }
 }
 
@@ -163,6 +173,14 @@ custom_button = {
         add_yearly_manpower = -2
         
         boost_faction_renown_small = yes
+        if = {
+            limit = { wwu_faction_common_member = { FACTION = alliance } has_global_flag = wwu_alliance_bonds_institutions_completed }
+            boost_faction_renown_small = yes
+        }
+        if = {
+            limit = { wwu_faction_common_member = { FACTION = horde } has_global_flag = wwu_horde_bonds_solidarity_completed }
+            boost_faction_renown_small = yes
+        }
     }
 }
 
@@ -1014,5 +1032,83 @@ custom_button = {
     
     effect = { 
         dragon_aspects_decision_effect_5 = yes
+    }
+}
+custom_button = {
+    name = warcraft_faction_horde_town_fund
+    tooltip = warcraft_faction_horde_town_fund_tt
+    potential = {
+        is_viewing_own_faction = yes
+        wwu_faction_common_member = { FACTION = horde }
+        has_global_flag = wwu_horde_bonds_fund_completed
+    }
+    trigger = {
+        has_faction_renown_20 = yes
+        NOT = { has_country_modifier = wwu_horde_town_fund }
+        years_of_income = 0.5
+    }
+    effect = {
+        reduce_faction_renown_20 = yes
+        add_years_of_income = -0.5
+        capital_scope = { add_base_tax = 1 add_base_production = 1 }
+        add_country_modifier = { name = wwu_horde_town_fund duration = 3650 }
+    }
+}
+
+custom_button = {
+    name = warcraft_faction_horde_workshops
+    tooltip = warcraft_faction_horde_workshops_tt
+    potential = {
+        is_viewing_own_faction = yes
+        wwu_faction_common_member = { FACTION = horde }
+        has_global_flag = wwu_horde_bonds_fund_completed
+    }
+    trigger = {
+        has_faction_renown_15 = yes
+        NOT = { has_country_modifier = wwu_horde_shared_workshops }
+    }
+    effect = {
+        reduce_faction_renown_15 = yes
+        add_country_modifier = { name = wwu_horde_shared_workshops duration = 1825 }
+    }
+}
+
+custom_button = {
+    name = warcraft_faction_alliance_public_works
+    tooltip = warcraft_faction_alliance_public_works_tt
+    potential = {
+        is_viewing_own_faction = yes
+        wwu_faction_common_member = { FACTION = alliance }
+        has_global_flag = wwu_alliance_bonds_charter_completed
+    }
+    trigger = {
+        has_faction_renown_20 = yes
+        NOT = { has_country_modifier = wwu_alliance_public_works }
+        years_of_income = 0.5
+    }
+    effect = {
+        reduce_faction_renown_20 = yes
+        add_years_of_income = -0.5
+        capital_scope = { add_base_production = 1 add_base_manpower = 1 }
+        add_country_modifier = { name = wwu_alliance_public_works duration = 3650 }
+    }
+}
+
+custom_button = {
+    name = warcraft_faction_alliance_convoy_charter
+    tooltip = warcraft_faction_alliance_convoy_charter_tt
+    potential = {
+        is_viewing_own_faction = yes
+        wwu_faction_common_member = { FACTION = alliance }
+        has_global_flag = wwu_alliance_bonds_charter_completed
+    }
+    trigger = {
+        has_faction_renown_15 = yes
+        NOT = { has_country_modifier = wwu_alliance_convoy_charter }
+        any_owned_province = { is_city = yes has_port = yes }
+    }
+    effect = {
+        reduce_faction_renown_15 = yes
+        add_country_modifier = { name = wwu_alliance_convoy_charter duration = 1825 }
     }
 }

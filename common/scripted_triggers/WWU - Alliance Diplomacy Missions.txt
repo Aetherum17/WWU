@@ -1,0 +1,128 @@
+wwu_alliance_enrolled_partner = {
+    exists = yes
+    is_at_war = no
+    wwu_faction_common_member = { FACTION = alliance }
+}
+wwu_alliance_diplomacy_entente = {
+    exists = yes
+    is_at_war = no
+    NOT = { wwu_faction_common_member = { FACTION = horde } }
+    any_country = {
+        wwu_faction_common_member = { FACTION = alliance }
+        is_at_war = no
+        NOT = { tag = PREV }
+        has_opinion = { who = PREV value = 100 }
+        PREV = { has_opinion = { who = PREV value = 100 } }
+    }
+}
+
+wwu_new_allies_ready = {
+    any_country = { has_country_modifier = head_of_alliance is_at_war = no num_of_allies = 2 }
+}
+
+wwu_invite_mechagon_ready = {
+    has_global_flag = wwu_new_allies_completed
+    OR = {
+        RBR = { wwu_alliance_enrolled_partner = yes }
+        AND = {
+            RBR = { exists = no }
+            246 = { is_city = yes owner = { wwu_faction_common_member = { FACTION = alliance } } }
+        }
+    }
+}
+
+wwu_invite_kultiras_ready = {
+    has_global_flag = wwu_new_allies_completed
+    OR = {
+        A14 = { wwu_alliance_enrolled_partner = yes }
+        AND = {
+            A14 = { exists = no }
+            6423 = { is_city = yes owner = { wwu_faction_common_member = { FACTION = alliance } } }
+        }
+    }
+}
+
+wwu_invite_dark_iron_ready = {
+    has_global_flag = wwu_invite_mechagon_completed
+    has_global_flag = wwu_invite_kultiras_completed
+    OR = {
+        A30 = { wwu_alliance_enrolled_partner = yes }
+        AND = {
+            A30 = { exists = no }
+            1962 = { is_city = yes owner = { wwu_faction_common_member = { FACTION = alliance } } }
+        }
+    }
+}
+
+wwu_invite_jinyu_and_pandaren_ready = {
+    has_global_flag = wwu_invite_dark_iron_completed
+    OR = {
+        P70 = { wwu_alliance_enrolled_partner = yes }
+        AND = {
+            P70 = { exists = no }
+            1719 = { is_city = yes owner = { wwu_faction_common_member = { FACTION = alliance } } }
+        }
+    }
+    OR = {
+        P36 = { wwu_alliance_enrolled_partner = yes }
+        AND = {
+            P36 = { exists = no }
+            1720 = { is_city = yes owner = { wwu_faction_common_member = { FACTION = alliance } } }
+        }
+    }
+}
+
+wwu_expand_members_ready = {
+    has_global_flag = wwu_invite_jinyu_and_pandaren_completed
+    any_country = { has_country_modifier = head_of_alliance is_at_war = no num_of_allies = 4 }
+}
+
+wwu_argent_crusade_ready = {
+    has_global_flag = wwu_expand_members_completed
+    AGC = { wwu_alliance_diplomacy_entente = yes }
+}
+
+wwu_dalaran_ready = {
+    has_global_flag = wwu_expand_members_completed
+    A18 = { wwu_alliance_diplomacy_entente = yes }
+}
+
+wwu_convince_silvermoon_ready = {
+    has_global_flag = wwu_expand_members_completed
+    A91 = {
+        exists = yes
+        is_at_war = no
+        NOT = { wwu_faction_common_member = { FACTION = horde } }
+        OR = {
+            wwu_alliance_enrolled_partner = yes
+            any_country = {
+                wwu_faction_common_member = { FACTION = alliance }
+                is_at_war = no
+                alliance_with = A91
+                has_opinion = { who = A91 value = 100 }
+                A91 = { has_opinion = { who = PREV value = 100 } }
+            }
+        }
+    }
+}
+
+wwu_alliance_diplomacy_invitation_eligible = {
+    exists = yes
+    is_at_war = no
+    has_global_flag = enabled_faction_mechanics
+    NOT = { has_global_flag = alliance_dismantled }
+    is_not_member_of_faction = yes
+    is_any_faction_head = no
+    is_allowed_alliance_member = yes
+    NOT = { has_country_modifier = recent_faction_interaction }
+    OR = {
+        is_subject = no
+        overlord = { wwu_faction_common_member = { FACTION = alliance } }
+    }
+    event_target:wwu_alliance_inviting_leader = {
+        exists = yes
+        has_country_modifier = head_of_alliance
+        is_at_war = no
+    }
+    has_opinion = { who = event_target:wwu_alliance_inviting_leader value = 125 }
+}

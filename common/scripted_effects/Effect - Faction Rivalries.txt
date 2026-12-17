@@ -1,0 +1,249 @@
+wwu_faction_remove_internal_rivalries = {
+    wwu_faction_opposition_sync = yes
+    wwu_faction_friendship_for = { FACTION = alliance }
+    wwu_faction_friendship_for = { FACTION = horde }
+    wwu_faction_friendship_for = { FACTION = trade_coalition }
+    wwu_faction_friendship_for = { FACTION = dragon_aspects }
+ }
+wwu_faction_friendship_for = {
+    if = {
+        limit = { wwu_faction_common_member = { FACTION = $FACTION$ } }
+        save_event_target_as = wwu_faction_friend
+        every_country = {
+            limit = {
+                wwu_faction_common_member = { FACTION = $FACTION$ }
+                NOT = { tag = event_target:wwu_faction_friend }
+            }
+            if = {
+                limit = {
+                    is_in_war = {
+                        attacker_leader = event_target:wwu_faction_friend
+                        defender_leader = THIS
+                    }
+                }
+                wwu_faction_record_betrayal = yes
+            }
+            if = {
+                limit = {
+                    NOT = { war_with = event_target:wwu_faction_friend }
+                    NOT = { wwu_faction_hostile_outlook = { OTHER = event_target:wwu_faction_friend } }
+                    NOT = { event_target:wwu_faction_friend = { wwu_faction_hostile_outlook = { OTHER = PREV } } }
+                    NOT = { has_opinion_modifier = { who = event_target:wwu_faction_friend modifier = wwu_faction_betrayal } }
+                    NOT = { reverse_has_opinion_modifier = { who = event_target:wwu_faction_friend modifier = wwu_faction_betrayal } }
+                    NOT = { has_opinion_modifier = { who = event_target:wwu_faction_friend modifier = aggressive_expansion value = 50 } }
+                }
+                remove_rival = event_target:wwu_faction_friend
+                event_target:wwu_faction_friend = { remove_rival = PREV }
+                if = {
+                    limit = { NOT = { wwu_faction_same_outlook = { OTHER = event_target:wwu_faction_friend } } }
+                    remove_opinion = { who = event_target:wwu_faction_friend modifier = wwu_faction_comrades }
+                    add_opinion = { who = event_target:wwu_faction_friend modifier = wwu_faction_comrades }
+                }
+                if = {
+                    limit = { ai = yes }
+                    set_ai_attitude = { who = event_target:wwu_faction_friend attitude = attitude_friendly locked = yes }
+                    set_country_flag = wwu_faction_attitude_locked_@event_target:wwu_faction_friend
+                }
+            }
+            else = {
+                remove_opinion = { who = event_target:wwu_faction_friend modifier = wwu_faction_comrades }
+                if = {
+                    limit = { ai = yes has_opinion_modifier = { who = event_target:wwu_faction_friend modifier = wwu_faction_betrayal } }
+                    set_ai_attitude = { who = event_target:wwu_faction_friend attitude = attitude_hostile locked = no }
+                }
+            }
+        }
+    }
+}
+wwu_faction_record_betrayal = {
+    if = {
+        limit = { NOT = { has_opinion_modifier = { who = event_target:wwu_faction_friend modifier = wwu_faction_betrayal } } }
+        add_opinion = { who = event_target:wwu_faction_friend modifier = wwu_faction_betrayal }
+        remove_opinion = { who = event_target:wwu_faction_friend modifier = wwu_faction_comrades }
+        save_event_target_as = wwu_faction_victim
+        event_target:wwu_faction_friend = {
+            remove_opinion = { who = event_target:wwu_faction_victim modifier = wwu_faction_comrades }
+        }
+        if = {
+            limit = { is_any_faction_head = no is_subject = no }
+            country_event = { id = wwu_faction_relations.1 }
+        }
+    }
+}
+wwu_faction_end_comradeship = {
+    every_country = {
+        limit = { has_opinion_modifier = { who = ROOT modifier = wwu_faction_comrades } }
+        remove_opinion = { who = ROOT modifier = wwu_faction_comrades }
+        ROOT = { remove_opinion = { who = PREV modifier = wwu_faction_comrades } }
+    }
+}
+wwu_faction_remove_internal_rivalries_for = {
+    wwu_faction_friendship_for = { FACTION = $FACTION$ }
+}
+
+on_province_owner_change__faction_relations = {
+    wwu_faction_conquest_betrayal = { FACTION = alliance }
+    wwu_faction_conquest_betrayal = { FACTION = horde }
+    wwu_faction_conquest_betrayal = { FACTION = trade_coalition }
+    wwu_faction_conquest_betrayal = { FACTION = dragon_aspects }
+ }
+wwu_faction_conquest_betrayal = {
+    owner = { save_event_target_as = wwu_faction_conqueror }
+    if = {
+        limit = {
+            owner = { wwu_faction_common_member = { FACTION = $FACTION$ } }
+            FROM = {
+                exists = yes
+                wwu_faction_common_member = { FACTION = $FACTION$ }
+                war_with = event_target:wwu_faction_conqueror
+            }
+        }
+        owner = { save_event_target_as = wwu_faction_friend }
+        FROM = { wwu_faction_record_betrayal = yes }
+    }
+}
+
+wwu_faction_opposition_sync = {
+    save_event_target_as = wwu_faction_opposition_member
+    every_country = {
+        limit = {
+            NOT = { tag = event_target:wwu_faction_opposition_member }
+            OR = {
+                has_opinion_modifier = { who = event_target:wwu_faction_opposition_member modifier = wwu_faction_comrades }
+                reverse_has_opinion_modifier = { who = event_target:wwu_faction_opposition_member modifier = wwu_faction_comrades }
+                has_opinion_modifier = { who = event_target:wwu_faction_opposition_member modifier = omod_member_of_alliance }
+                reverse_has_opinion_modifier = { who = event_target:wwu_faction_opposition_member modifier = omod_member_of_alliance }
+                has_opinion_modifier = { who = event_target:wwu_faction_opposition_member modifier = omod_member_of_horde }
+                reverse_has_opinion_modifier = { who = event_target:wwu_faction_opposition_member modifier = omod_member_of_horde }
+                has_opinion_modifier = { who = event_target:wwu_faction_opposition_member modifier = omod_member_of_trade_coalition }
+                reverse_has_opinion_modifier = { who = event_target:wwu_faction_opposition_member modifier = omod_member_of_trade_coalition }
+                has_opinion_modifier = { who = event_target:wwu_faction_opposition_member modifier = omod_member_of_dragon_aspects }
+                reverse_has_opinion_modifier = { who = event_target:wwu_faction_opposition_member modifier = omod_member_of_dragon_aspects }
+                wwu_faction_hostile_outlook = { OTHER = event_target:wwu_faction_opposition_member }
+                wwu_faction_same_outlook = { OTHER = event_target:wwu_faction_opposition_member }
+                event_target:wwu_faction_opposition_member = { wwu_faction_hostile_outlook = { OTHER = PREV } }
+                has_country_flag = wwu_faction_attitude_locked_@event_target:wwu_faction_opposition_member
+                event_target:wwu_faction_opposition_member = { has_country_flag = wwu_faction_attitude_locked_@PREV }
+                has_opinion_modifier = { who = event_target:wwu_faction_opposition_member modifier = wwu_faction_enemies }
+                reverse_has_opinion_modifier = { who = event_target:wwu_faction_opposition_member modifier = wwu_faction_enemies }
+                has_opinion_modifier = { who = event_target:wwu_faction_opposition_member modifier = wwu_faction_kindred }
+                reverse_has_opinion_modifier = { who = event_target:wwu_faction_opposition_member modifier = wwu_faction_kindred }
+            }
+        }
+        wwu_faction_clear_old_friendship = { OTHER = event_target:wwu_faction_opposition_member }
+        event_target:wwu_faction_opposition_member = { wwu_faction_clear_old_friendship = { OTHER = PREV } }
+        wwu_faction_release_attitude = { OTHER = event_target:wwu_faction_opposition_member }
+        event_target:wwu_faction_opposition_member = { wwu_faction_release_attitude = { OTHER = PREV } }
+        wwu_faction_apply_outlook = { OTHER = event_target:wwu_faction_opposition_member }
+        event_target:wwu_faction_opposition_member = { wwu_faction_apply_outlook = { OTHER = PREV } }
+    }
+}
+wwu_faction_apply_outlook = {
+    if = {
+        limit = {
+            wwu_faction_opposite_camp = { OTHER = $OTHER$ }
+            alliance_with = $OTHER$
+        }
+        break_alliance = $OTHER$
+    }
+    if = {
+        limit = { wwu_faction_hostile_outlook = { OTHER = $OTHER$ } }
+        remove_opinion = { who = $OTHER$ modifier = wwu_faction_comrades }
+        remove_opinion = { who = $OTHER$ modifier = wwu_faction_kindred }
+        remove_opinion = { who = $OTHER$ modifier = wwu_faction_enemies }
+        add_opinion = { who = $OTHER$ modifier = wwu_faction_enemies }
+        if = {
+            limit = { ai = yes }
+            set_ai_attitude = { who = $OTHER$ attitude = attitude_hostile locked = yes }
+            set_country_flag = wwu_faction_attitude_locked_@$OTHER$
+        }
+    }
+    else = {
+        if = {
+            limit = {
+                OR = {
+                    has_opinion_modifier = { who = $OTHER$ modifier = wwu_faction_enemies }
+                    has_opinion_modifier = { who = $OTHER$ modifier = wwu_faction_kindred }
+                }
+                ai = yes
+                NOT = { war_with = $OTHER$ }
+                NOT = { has_opinion_modifier = { who = $OTHER$ modifier = wwu_faction_betrayal } }
+            }
+            set_ai_attitude = { who = $OTHER$ attitude = attitude_neutral locked = no }
+        }
+        remove_opinion = { who = $OTHER$ modifier = wwu_faction_enemies }
+        remove_opinion = { who = $OTHER$ modifier = wwu_faction_kindred }
+        if = {
+            limit = {
+                wwu_faction_same_outlook = { OTHER = $OTHER$ }
+                NOT = { war_with = $OTHER$ }
+                NOT = { has_opinion_modifier = { who = $OTHER$ modifier = wwu_faction_betrayal } }
+                NOT = { reverse_has_opinion_modifier = { who = $OTHER$ modifier = wwu_faction_betrayal } }
+            }
+            remove_rival = $OTHER$
+            remove_opinion = { who = $OTHER$ modifier = wwu_faction_comrades }
+            remove_opinion = { who = $OTHER$ modifier = wwu_faction_kindred }
+            add_opinion = { who = $OTHER$ modifier = wwu_faction_kindred }
+            if = {
+                limit = { ai = yes }
+                set_ai_attitude = { who = $OTHER$ attitude = attitude_friendly locked = yes }
+                set_country_flag = wwu_faction_attitude_locked_@$OTHER$
+            }
+        }
+    }
+}
+
+wwu_faction_release_attitude = {
+    if = {
+        limit = {
+            has_country_flag = wwu_faction_attitude_locked_@$OTHER$
+            NOT = { wwu_faction_hostile_outlook = { OTHER = $OTHER$ } }
+            NOT = {
+                AND = {
+                    NOT = { war_with = $OTHER$ }
+                    NOT = { has_opinion_modifier = { who = $OTHER$ modifier = wwu_faction_betrayal } }
+                    NOT = { reverse_has_opinion_modifier = { who = $OTHER$ modifier = wwu_faction_betrayal } }
+                    OR = {
+                        wwu_faction_same_outlook = { OTHER = $OTHER$ }
+                        AND = {
+                            wwu_faction_same_camp = { OTHER = $OTHER$ }
+                            NOT = { $OTHER$ = { wwu_faction_hostile_outlook = { OTHER = PREV } } }
+                            NOT = { has_opinion_modifier = { who = $OTHER$ modifier = aggressive_expansion value = 50 } }
+                        }
+                    }
+                }
+            }
+        }
+        if = {
+            limit = { ai = yes }
+            if = {
+                limit = {
+                    OR = {
+                        war_with = $OTHER$
+                        has_opinion_modifier = { who = $OTHER$ modifier = wwu_faction_betrayal }
+                    }
+                }
+                set_ai_attitude = { who = $OTHER$ attitude = attitude_hostile locked = no }
+            }
+            else = { set_ai_attitude = { who = $OTHER$ attitude = attitude_neutral locked = no } }
+        }
+        clr_country_flag = wwu_faction_attitude_locked_@$OTHER$
+    }
+}
+on_alliance_created__faction_relations = {
+    if = {
+        limit = { wwu_faction_opposite_camp = { OTHER = FROM } }
+        break_alliance = FROM
+    }
+}
+
+wwu_faction_clear_old_friendship = {
+    if = {
+        limit = { NOT = { wwu_faction_same_camp = { OTHER = $OTHER$ } } }
+        remove_opinion = { who = $OTHER$ modifier = wwu_faction_comrades }
+    }
+    remove_opinion = { who = $OTHER$ modifier = omod_member_of_alliance }
+    remove_opinion = { who = $OTHER$ modifier = omod_member_of_horde }
+    remove_opinion = { who = $OTHER$ modifier = omod_member_of_trade_coalition }
+    remove_opinion = { who = $OTHER$ modifier = omod_member_of_dragon_aspects }
+}

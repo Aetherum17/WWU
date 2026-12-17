@@ -6800,3 +6800,30 @@ type={
         rotation={ 0.000 0.000 0.000 }
     }
 }
+
+type={
+    type="cave_entrance_1_entity"
+    use_animation=no
+    scale=0.075000
+    time_duration=300.000000
+    always_visible=yes
+    visible_in_all_map_modes=yes
+    object={
+        name="coldridge_pass_cave_1"
+        hidden_on_start=no
+        position={ 4251.000 -0.800 774.000 }
+        rotation={ 3.000 200.000 3.000 }
+    }
+    object={
+        name="coldridge_pass_cave_2"
+        hidden_on_start=no
+        position={ 4290.000 -0.800 768.000 }
+        rotation={ 3.000 20.000 3.000 }
+    }
+    object={
+        name="coldridge_pass_cave_3"
+        hidden_on_start=no
+        position={ 4282.000 -0.800 779.000 }
+        rotation={ 3.000 150.000 3.000 }
+    }
+}

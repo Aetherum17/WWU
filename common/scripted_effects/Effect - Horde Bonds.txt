@@ -1,0 +1,48 @@
+wwu_horde_bonds_sync = {
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_bonds_markets }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_bonds_workshops }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_bonds_garrisons }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_bonds_fund }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_bonds_council }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_bonds_oaths }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_bonds_solidarity }
+}
+
+wwu_horde_bonds_ai_progress = {
+    if = {
+        limit = { ai = yes }
+        wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_bonds_markets SITE = 1375 REWARD = bonds_markets DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_bonds_workshops SITE = 1373 REWARD = bonds_workshops DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_bonds_garrisons SITE = 3465 REWARD = bonds_garrisons DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_bonds_fund SITE = 3400 REWARD = bonds_fund DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_bonds_council SITE = 3952 REWARD = bonds_council DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_bonds_oaths SITE = 3464 REWARD = bonds_oaths DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_bonds_solidarity SITE = 3441 REWARD = bonds_solidarity DURATION = 3650 }
+    }
+}
+
+wwu_horde_bonds_clear_rewards = {
+    if = {
+        limit = {
+            NOT = { wwu_faction_common_member = { FACTION = horde } }
+            OR = {
+                has_country_modifier = wwu_horde_bonds_markets
+                has_country_modifier = wwu_horde_bonds_workshops
+                has_country_modifier = wwu_horde_bonds_garrisons
+                has_country_modifier = wwu_horde_bonds_fund
+                has_country_modifier = wwu_horde_bonds_council
+                has_country_modifier = wwu_horde_bonds_oaths
+                has_country_modifier = wwu_horde_bonds_solidarity
+                has_country_modifier = wwu_horde_shared_workshops
+            }
+        }
+        remove_country_modifier = wwu_horde_bonds_markets
+        remove_country_modifier = wwu_horde_bonds_workshops
+        remove_country_modifier = wwu_horde_bonds_garrisons
+        remove_country_modifier = wwu_horde_bonds_fund
+        remove_country_modifier = wwu_horde_bonds_council
+        remove_country_modifier = wwu_horde_bonds_oaths
+        remove_country_modifier = wwu_horde_bonds_solidarity
+        remove_country_modifier = wwu_horde_shared_workshops
+    }
+}

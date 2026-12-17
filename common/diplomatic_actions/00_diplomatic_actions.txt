@@ -297,6 +297,12 @@ support_independence_action = {
 }
 
 allianceaction = {  
+    condition = {
+        tooltip = WWU_FACTION_OPPOSING_ALLIANCE_BLOCKED
+        potential = { wwu_faction_opposite_camp = { OTHER = FROM } }
+        allow = { always = no }
+    }
+
     effect = {
         if = { 
             limit = { has_global_flag = enable_diplomacy_logging }

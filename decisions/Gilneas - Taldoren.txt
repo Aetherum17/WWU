@@ -1,0 +1,14 @@
+country_decisions = {
+    A12_gilneas_request_taldoren = {
+        potential = {
+            tag = A12
+            3021 = { owned_by = A94 }
+        }
+        allow = { A12_gilneas_taldoren_can_request = yes }
+        effect = {
+            custom_tooltip = A12_GIL_TALDOREN_OFFER_TT
+            hidden_effect = { A12_gilneas_taldoren_send_request = yes }
+        }
+        ai_will_do = { factor = 0.1 }
+    }
+}

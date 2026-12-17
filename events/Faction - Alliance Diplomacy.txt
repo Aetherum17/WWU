@@ -1,0 +1,52 @@
+namespace = wwu_alliance_diplomacy
+
+country_event = {
+    id = wwu_alliance_diplomacy.1
+    title = wwu_alliance_diplomacy.1.title
+    desc = wwu_alliance_diplomacy.1.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_saved_event_target = wwu_alliance_inviting_leader }
+
+    option = {
+        name = wwu_alliance_diplomacy.1.a
+        trigger = { wwu_alliance_diplomacy_invitation_eligible = yes }
+        ai_chance = {
+            factor = 70
+            modifier = {
+                factor = 2
+                has_opinion = { who = event_target:wwu_alliance_inviting_leader value = 150 }
+            }
+        }
+        custom_tooltip = WWU_ALLIANCE_DIPLOMACY_JOIN_TT
+        hidden_effect = {
+            set_member_of_faction = { faction = alliance }
+            add_country_modifier = { name = recent_faction_interaction duration = 365 }
+            add_country_modifier = { name = recently_joined_faction duration = 3650 hidden = yes }
+            reset_faction_renown = yes
+            save_event_target_as = wwu_alliance_new_member
+            event_target:wwu_alliance_inviting_leader = {
+                if = {
+                    limit = { ai = no }
+                    country_event = { id = wwu_alliance_diplomacy.2 }
+                }
+            }
+        }
+    }
+
+    option = {
+        name = wwu_alliance_diplomacy.1.b
+        ai_chance = { factor = 30 }
+    }
+}
+
+country_event = {
+    id = wwu_alliance_diplomacy.2
+    title = wwu_alliance_diplomacy.2.title
+    desc = wwu_alliance_diplomacy.2.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { has_saved_event_target = wwu_alliance_new_member }
+
+    option = { name = wwu_alliance_diplomacy.2.a }
+}

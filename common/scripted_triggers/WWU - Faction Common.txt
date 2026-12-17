@@ -1,0 +1,261 @@
+wwu_faction_common_member = {
+    OR = {
+        has_country_modifier = head_of_$FACTION$
+        has_country_modifier = member_of_$FACTION$
+    }
+}
+wwu_faction_common_controls = {
+    is_city = yes
+    controller = { wwu_faction_common_member = { FACTION = $FACTION$ } }
+}
+wwu_faction_common_owns = {
+    is_city = yes
+    owner = { wwu_faction_common_member = { FACTION = $FACTION$ } }
+}
+wwu_faction_common_shadowfang_keep_controlled = {
+    686 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+}
+wwu_faction_common_shadowfang_keep_ready = {
+    wwu_faction_common_shadowfang_keep_controlled = { FACTION = $FACTION$ }
+}
+wwu_faction_common_stratholme_controlled = {
+    4748 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    4751 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    4752 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+}
+wwu_faction_common_stratholme_ready = {
+    wwu_faction_common_stratholme_controlled = { FACTION = $FACTION$ }
+}
+wwu_faction_common_deadmines_controlled = {
+    1999 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+}
+wwu_faction_common_deadmines_ready = {
+    wwu_faction_common_deadmines_controlled = { FACTION = $FACTION$ }
+}
+wwu_faction_common_wailing_caverns_controlled = {
+    1374 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+}
+wwu_faction_common_wailing_caverns_ready = {
+    wwu_faction_common_wailing_caverns_controlled = { FACTION = $FACTION$ }
+}
+wwu_faction_common_dire_maul_controlled = {
+    1252 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    1253 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    4456 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+}
+wwu_faction_common_dire_maul_ready = {
+    wwu_faction_common_dire_maul_controlled = { FACTION = $FACTION$ }
+}
+wwu_faction_common_arathi_basin_controlled = {
+    3047 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    1000 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    3007 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+}
+wwu_faction_common_arathi_basin_ready = {
+    wwu_faction_common_arathi_basin_controlled = { FACTION = $FACTION$ }
+    wwu_faction_common_arathi_basin_owned = { FACTION = $FACTION$ }
+}
+wwu_faction_common_alterac_valley_controlled = {
+    3060 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    3064 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    3065 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    3061 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    3063 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    3062 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+}
+wwu_faction_common_alterac_valley_ready = {
+    wwu_faction_common_alterac_valley_controlled = { FACTION = $FACTION$ }
+    wwu_faction_common_alterac_valley_owned = { FACTION = $FACTION$ }
+}
+wwu_faction_common_crystalvein_mine_controlled = {
+    984 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+}
+wwu_faction_common_crystalvein_mine_ready = {
+    wwu_faction_common_crystalvein_mine_controlled = { FACTION = $FACTION$ }
+    wwu_faction_common_crystalvein_mine_owned = { FACTION = $FACTION$ }
+}
+wwu_faction_common_wintergrasp_controlled = {
+    1282 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    708 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    834 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    862 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    2129 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    2126 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    2128 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    2127 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    3231 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+}
+wwu_faction_common_wintergrasp_ready = {
+    wwu_faction_common_wintergrasp_controlled = { FACTION = $FACTION$ }
+    wwu_faction_common_wintergrasp_owned = { FACTION = $FACTION$ }
+}
+wwu_faction_common_warsong_gulch_controlled = {
+    1349 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    1351 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    2231 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    2235 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    4642 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    4643 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+}
+wwu_faction_common_warsong_gulch_ready = {
+    wwu_faction_common_warsong_gulch_controlled = { FACTION = $FACTION$ }
+    wwu_faction_common_warsong_gulch_owned = { FACTION = $FACTION$ }
+}
+wwu_faction_common_molten_core_controlled = {
+    3155 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+}
+wwu_faction_common_molten_core_ready = {
+    wwu_faction_common_molten_core_controlled = { FACTION = $FACTION$ }
+}
+wwu_faction_common_onyxia_controlled = {
+    3488 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    3492 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+}
+wwu_faction_common_onyxia_ready = {
+    wwu_faction_common_onyxia_controlled = { FACTION = $FACTION$ }
+}
+wwu_faction_common_black_temple_controlled = {
+    1671 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+}
+wwu_faction_common_black_temple_ready = {
+    wwu_faction_common_black_temple_controlled = { FACTION = $FACTION$ }
+}
+wwu_faction_common_ulduar_controlled = {
+    2495 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    2496 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    2500 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+}
+wwu_faction_common_ulduar_ready = {
+    wwu_faction_common_ulduar_controlled = { FACTION = $FACTION$ }
+}
+wwu_faction_common_icecrown_citadel_controlled = {
+    3220 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    3222 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    3226 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    3227 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+    1268 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
+}
+wwu_faction_common_icecrown_citadel_ready = {
+    wwu_faction_common_icecrown_citadel_controlled = { FACTION = $FACTION$ }
+}
+
+wwu_faction_common_arathi_basin_owned = {
+    3047 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+    1000 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+    3007 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+}
+
+wwu_faction_common_alterac_valley_owned = {
+    3060 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+    3064 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+    3065 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+    3061 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+    3063 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+    3062 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+}
+
+wwu_faction_common_crystalvein_mine_owned = {
+    984 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+}
+
+wwu_faction_common_wintergrasp_owned = {
+    1282 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+    708 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+    834 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+    862 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+    2129 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+    2126 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+    2128 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+    2127 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+    3231 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+}
+
+wwu_faction_common_warsong_gulch_owned = {
+    1349 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+    1351 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+    2231 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+    2235 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+    4642 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+    4643 = { wwu_faction_common_owns = { FACTION = $FACTION$ } }
+}
+
+wwu_faction_is_scarlet = {
+    OR = {
+        religion = scarlet_light
+        has_reform = scarlet_crusade_reform
+        has_reform = scarlet_monarchy_reform
+    }
+}
+wwu_faction_is_scourge = {
+    OR = {
+        religion = cult_of_the_damned
+        has_reform = scourge_reform
+        has_reform = scourge_domain_reform
+    }
+}
+wwu_faction_same_outlook = {
+    OR = {
+        AND = {
+            wwu_faction_is_scarlet = yes
+            $OTHER$ = { wwu_faction_is_scarlet = yes }
+        }
+        AND = {
+            wwu_faction_is_scourge = yes
+            $OTHER$ = { wwu_faction_is_scourge = yes }
+        }
+    }
+}
+wwu_faction_hostile_outlook = {
+    OR = {
+        AND = {
+            wwu_faction_common_member = { FACTION = alliance }
+            $OTHER$ = { wwu_faction_common_member = { FACTION = horde } }
+        }
+        AND = {
+            wwu_faction_common_member = { FACTION = horde }
+            $OTHER$ = { wwu_faction_common_member = { FACTION = alliance } }
+        }
+        AND = {
+            wwu_faction_is_scarlet = yes
+            NOT = { $OTHER$ = { wwu_faction_is_scarlet = yes } }
+        }
+        AND = {
+            wwu_faction_is_scourge = yes
+            NOT = { $OTHER$ = { wwu_faction_is_scourge = yes } }
+        }
+    }
+}
+
+wwu_faction_opposite_camp = {
+    OR = {
+        AND = {
+            wwu_faction_common_member = { FACTION = alliance }
+            $OTHER$ = { wwu_faction_common_member = { FACTION = horde } }
+        }
+        AND = {
+            wwu_faction_common_member = { FACTION = horde }
+            $OTHER$ = { wwu_faction_common_member = { FACTION = alliance } }
+        }
+    }
+}
+
+wwu_faction_same_camp = {
+    OR = {
+        AND = {
+            wwu_faction_common_member = { FACTION = alliance }
+            $OTHER$ = { wwu_faction_common_member = { FACTION = alliance } }
+        }
+        AND = {
+            wwu_faction_common_member = { FACTION = horde }
+            $OTHER$ = { wwu_faction_common_member = { FACTION = horde } }
+        }
+        AND = {
+            wwu_faction_common_member = { FACTION = trade_coalition }
+            $OTHER$ = { wwu_faction_common_member = { FACTION = trade_coalition } }
+        }
+        AND = {
+            wwu_faction_common_member = { FACTION = dragon_aspects }
+            $OTHER$ = { wwu_faction_common_member = { FACTION = dragon_aspects } }
+        }
+    }
+}

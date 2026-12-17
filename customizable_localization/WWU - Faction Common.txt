@@ -1,0 +1,384 @@
+defined_text = {
+    name = GetFactionDungeonProgress
+    text = {
+        trigger = { has_country_modifier = wwu_faction_common_dungeon_5 }
+        localisation_key = WWU_FACTION_COMMON_DUNGEON_RANK_5
+    }
+    text = {
+        trigger = { has_country_modifier = wwu_faction_common_dungeon_4 }
+        localisation_key = WWU_FACTION_COMMON_DUNGEON_RANK_4
+    }
+    text = {
+        trigger = { has_country_modifier = wwu_faction_common_dungeon_3 }
+        localisation_key = WWU_FACTION_COMMON_DUNGEON_RANK_3
+    }
+    text = {
+        trigger = { has_country_modifier = wwu_faction_common_dungeon_2 }
+        localisation_key = WWU_FACTION_COMMON_DUNGEON_RANK_2
+    }
+    text = {
+        trigger = { has_country_modifier = wwu_faction_common_dungeon_1 }
+        localisation_key = WWU_FACTION_COMMON_DUNGEON_RANK_1
+    }
+    text = { localisation_key = WWU_FACTION_COMMON_DUNGEON_RANK_0 }
+}
+
+defined_text = {
+    name = GetFactionBattlegroundProgress
+    text = {
+        trigger = { has_country_modifier = wwu_faction_common_battleground_5 }
+        localisation_key = WWU_FACTION_COMMON_BATTLEGROUND_RANK_5
+    }
+    text = {
+        trigger = { has_country_modifier = wwu_faction_common_battleground_4 }
+        localisation_key = WWU_FACTION_COMMON_BATTLEGROUND_RANK_4
+    }
+    text = {
+        trigger = { has_country_modifier = wwu_faction_common_battleground_3 }
+        localisation_key = WWU_FACTION_COMMON_BATTLEGROUND_RANK_3
+    }
+    text = {
+        trigger = { has_country_modifier = wwu_faction_common_battleground_2 }
+        localisation_key = WWU_FACTION_COMMON_BATTLEGROUND_RANK_2
+    }
+    text = {
+        trigger = { has_country_modifier = wwu_faction_common_battleground_1 }
+        localisation_key = WWU_FACTION_COMMON_BATTLEGROUND_RANK_1
+    }
+    text = { localisation_key = WWU_FACTION_COMMON_BATTLEGROUND_RANK_0 }
+}
+
+defined_text = {
+    name = GetFactionRaidProgress
+    text = {
+        trigger = { has_country_modifier = wwu_faction_common_raid_5 }
+        localisation_key = WWU_FACTION_COMMON_RAID_RANK_5
+    }
+    text = {
+        trigger = { has_country_modifier = wwu_faction_common_raid_4 }
+        localisation_key = WWU_FACTION_COMMON_RAID_RANK_4
+    }
+    text = {
+        trigger = { has_country_modifier = wwu_faction_common_raid_3 }
+        localisation_key = WWU_FACTION_COMMON_RAID_RANK_3
+    }
+    text = {
+        trigger = { has_country_modifier = wwu_faction_common_raid_2 }
+        localisation_key = WWU_FACTION_COMMON_RAID_RANK_2
+    }
+    text = {
+        trigger = { has_country_modifier = wwu_faction_common_raid_1 }
+        localisation_key = WWU_FACTION_COMMON_RAID_RANK_1
+    }
+    text = { localisation_key = WWU_FACTION_COMMON_RAID_RANK_0 }
+}
+
+defined_text = {
+    name = GetFactionCommonObjective
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 686 } }
+        localisation_key = wwu_alliance_common_shadowfang_keep_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 4748 } }
+        localisation_key = wwu_alliance_common_stratholme_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 1999 } }
+        localisation_key = wwu_alliance_common_deadmines_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 1374 } }
+        localisation_key = wwu_alliance_common_wailing_caverns_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 1252 } }
+        localisation_key = wwu_alliance_common_dire_maul_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 3047 } }
+        localisation_key = wwu_alliance_common_arathi_basin_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 3060 } }
+        localisation_key = wwu_alliance_common_alterac_valley_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 984 } }
+        localisation_key = wwu_alliance_common_crystalvein_mine_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 834 } }
+        localisation_key = wwu_alliance_common_wintergrasp_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 2231 } }
+        localisation_key = wwu_alliance_common_warsong_gulch_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 3155 } }
+        localisation_key = wwu_alliance_common_molten_core_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 3488 } }
+        localisation_key = wwu_alliance_common_onyxia_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 1671 } }
+        localisation_key = wwu_alliance_common_black_temple_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 2495 } }
+        localisation_key = wwu_alliance_common_ulduar_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 3220 } }
+        localisation_key = wwu_alliance_common_icecrown_citadel_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 1022 } }
+        localisation_key = wwu_new_allies_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 246 } }
+        localisation_key = wwu_invite_mechagon_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 6423 } }
+        localisation_key = wwu_invite_kultiras_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 1962 } }
+        localisation_key = wwu_invite_dark_iron_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 1719 } }
+        localisation_key = wwu_invite_jinyu_and_pandaren_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 941 } }
+        localisation_key = wwu_expand_members_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 775 } }
+        localisation_key = wwu_argent_crusade_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 3281 } }
+        localisation_key = wwu_dalaran_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 660 } }
+        localisation_key = wwu_convince_silvermoon_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 603 } }
+        localisation_key = wwu_alliance_campaign_elwynn_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 1381 } }
+        localisation_key = wwu_alliance_campaign_durotar_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 968 } }
+        localisation_key = wwu_alliance_campaign_borean_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 1720 } }
+        localisation_key = wwu_alliance_campaign_jade_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 6427 } }
+        localisation_key = wwu_alliance_campaign_kul_tiras_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 2139 } }
+        localisation_key = wwu_alliance_campaign_eastern_kingdoms_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 3395 } }
+        localisation_key = wwu_alliance_campaign_kalimdor_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 919 } }
+        localisation_key = wwu_alliance_campaign_northrend_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 4431 } }
+        localisation_key = wwu_alliance_campaign_pandaria_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 5119 } }
+        localisation_key = wwu_alliance_campaign_great_sea_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 991 } }
+        localisation_key = wwu_alliance_campaign_azeroth_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 606 } }
+        localisation_key = wwu_horde_campaign_arathi_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 4634 } }
+        localisation_key = wwu_horde_campaign_ashenvale_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 2407 } }
+        localisation_key = wwu_horde_campaign_dragonblight_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 1787 } }
+        localisation_key = wwu_horde_campaign_krasarang_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 2750 } }
+        localisation_key = wwu_horde_campaign_zuldazar_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 3007 } }
+        localisation_key = wwu_horde_campaign_eastern_kingdoms_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 4640 } }
+        localisation_key = wwu_horde_campaign_kalimdor_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 3231 } }
+        localisation_key = wwu_horde_campaign_northrend_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 1892 } }
+        localisation_key = wwu_horde_campaign_pandaria_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 2619 } }
+        localisation_key = wwu_horde_campaign_great_sea_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 3397 } }
+        localisation_key = wwu_horde_campaign_azeroth_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 1473 } }
+        localisation_key = wwu_horde_diplomacy_envoys_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 4085 } }
+        localisation_key = wwu_horde_diplomacy_bilgewater_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 676 } }
+        localisation_key = wwu_horde_diplomacy_silvermoon_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 3396 } }
+        localisation_key = wwu_horde_diplomacy_council_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 2469 } }
+        localisation_key = wwu_horde_diplomacy_zandalar_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 3182 } }
+        localisation_key = wwu_horde_diplomacy_suramar_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 2642 } }
+        localisation_key = wwu_horde_diplomacy_highmountain_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 2627 } }
+        localisation_key = wwu_horde_diplomacy_vulpera_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 3241 } }
+        localisation_key = wwu_horde_diplomacy_huojin_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 1375 } }
+        localisation_key = wwu_horde_bonds_markets_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 1373 } }
+        localisation_key = wwu_horde_bonds_workshops_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 3465 } }
+        localisation_key = wwu_horde_bonds_garrisons_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 3400 } }
+        localisation_key = wwu_horde_bonds_fund_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 3952 } }
+        localisation_key = wwu_horde_bonds_council_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 3464 } }
+        localisation_key = wwu_horde_bonds_oaths_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 3441 } }
+        localisation_key = wwu_horde_bonds_solidarity_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 2142 } }
+        localisation_key = wwu_alliance_bonds_roads_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 2141 } }
+        localisation_key = wwu_alliance_bonds_harbours_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 2202 } }
+        localisation_key = wwu_alliance_bonds_markets_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 2203 } }
+        localisation_key = wwu_alliance_bonds_charter_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 2149 } }
+        localisation_key = wwu_alliance_bonds_congress_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 1943 } }
+        localisation_key = wwu_alliance_bonds_mutual_aid_title
+    }
+    text = {
+        trigger = { event_target:wwu_faction_common_site = { province_id = 3052 } }
+        localisation_key = wwu_alliance_bonds_institutions_title
+    }
+    text = { localisation_key = WWU_FACTION_COMMON_OBJECTIVE_FALLBACK }
+}
+
+defined_text = {
+    name = GetFactionCommonProgress
+    text = {
+        trigger = {
+            event_target:wwu_faction_common_site = {
+                OR = { province_id = 686 province_id = 4748 province_id = 1999 province_id = 1374 province_id = 1252 }
+            }
+        }
+        localisation_key = WWU_FACTION_COMMON_DUNGEON_PROGRESS
+    }
+    text = {
+        trigger = {
+            event_target:wwu_faction_common_site = {
+                OR = { province_id = 3047 province_id = 3060 province_id = 984 province_id = 834 province_id = 2231 }
+            }
+        }
+        localisation_key = WWU_FACTION_COMMON_BATTLEGROUND_PROGRESS
+    }
+    text = {
+        trigger = {
+            event_target:wwu_faction_common_site = {
+                OR = { province_id = 3155 province_id = 3488 province_id = 1671 province_id = 2495 province_id = 3220 }
+            }
+        }
+        localisation_key = WWU_FACTION_COMMON_RAID_PROGRESS
+    }
+    text = { localisation_key = WWU_FACTION_COMMON_NO_PROGRESS }
+}

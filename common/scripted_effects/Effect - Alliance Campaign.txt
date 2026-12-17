@@ -1,0 +1,59 @@
+wwu_alliance_campaign_sync = {
+    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_campaign_elwynn }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_campaign_durotar }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_campaign_borean }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_campaign_jade }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_campaign_kul_tiras }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_campaign_eastern_kingdoms }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_campaign_kalimdor }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_campaign_northrend }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_campaign_pandaria }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_campaign_great_sea }
+    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_campaign_azeroth }
+}
+
+wwu_alliance_campaign_ai_progress = {
+    if = {
+        limit = { ai = yes has_country_modifier = head_of_alliance }
+        wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_elwynn SITE = 603 REWARD = campaign_elwynn DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_durotar SITE = 1381 REWARD = campaign_durotar DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_borean SITE = 968 REWARD = campaign_borean DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_jade SITE = 1720 REWARD = campaign_jade DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_kul_tiras SITE = 6427 REWARD = campaign_kul_tiras DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_eastern_kingdoms SITE = 2139 REWARD = campaign_eastern_kingdoms DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_kalimdor SITE = 3395 REWARD = campaign_kalimdor DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_northrend SITE = 919 REWARD = campaign_northrend DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_pandaria SITE = 4431 REWARD = campaign_pandaria DURATION = 3650 }
+        wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_great_sea SITE = 5119 REWARD = campaign_great_sea DURATION = 3650 }
+        wwu_alliance_campaign_finish = yes
+    }
+}
+
+wwu_alliance_campaign_finish = {
+    if = {
+        limit = { NOT = { has_global_flag = wwu_alliance_campaign_azeroth_completed } }
+        wwu_faction_shared_complete = { FACTION = alliance MISSION = wwu_alliance_campaign_azeroth SITE = 991 REWARD = campaign_azeroth DURATION = -1 }
+        if = {
+            limit = { has_global_flag = wwu_alliance_campaign_azeroth_completed }
+            destroy_faction = { FACTION = horde }
+            set_global_flag = horde_dismantled
+        }
+    }
+}
+
+wwu_alliance_campaign_clear_rewards = {
+    if = {
+        limit = { NOT = { wwu_faction_common_member = { FACTION = alliance } } }
+        remove_country_modifier = wwu_alliance_campaign_elwynn
+        remove_country_modifier = wwu_alliance_campaign_durotar
+        remove_country_modifier = wwu_alliance_campaign_borean
+        remove_country_modifier = wwu_alliance_campaign_jade
+        remove_country_modifier = wwu_alliance_campaign_kul_tiras
+        remove_country_modifier = wwu_alliance_campaign_eastern_kingdoms
+        remove_country_modifier = wwu_alliance_campaign_kalimdor
+        remove_country_modifier = wwu_alliance_campaign_northrend
+        remove_country_modifier = wwu_alliance_campaign_pandaria
+        remove_country_modifier = wwu_alliance_campaign_great_sea
+        remove_country_modifier = wwu_alliance_campaign_azeroth
+    }
+}
