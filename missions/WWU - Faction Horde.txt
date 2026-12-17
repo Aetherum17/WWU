@@ -25,7 +25,7 @@ wwu_horde_common_column_1 = {
             OR = { province_id = 686 }
         }
         effect = {
-            custom_tooltip = WWU_FACTION_COMMON_DUNGEON_REWARD_TT
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_common_shadowfang_keep TOOLTIP = WWU_FACTION_COMMON_DUNGEON_REWARD_TT }
             hidden_effect = {
                 wwu_faction_common_complete = { FACTION = horde OBJECTIVE = shadowfang_keep CATEGORY = dungeon SITE = 686 }
             }
@@ -50,7 +50,7 @@ wwu_horde_common_column_1 = {
             OR = { province_id = 3047 province_id = 1000 province_id = 3007 }
         }
         effect = {
-            custom_tooltip = WWU_FACTION_COMMON_BATTLEGROUND_REWARD_TT
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_common_arathi_basin TOOLTIP = WWU_FACTION_COMMON_BATTLEGROUND_REWARD_TT }
             hidden_effect = {
                 wwu_faction_common_complete = { FACTION = horde OBJECTIVE = arathi_basin CATEGORY = battleground SITE = 3047 }
             }
@@ -75,7 +75,7 @@ wwu_horde_common_column_1 = {
             OR = { province_id = 3155 }
         }
         effect = {
-            custom_tooltip = WWU_FACTION_COMMON_RAID_REWARD_TT
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_common_molten_core TOOLTIP = WWU_FACTION_COMMON_RAID_REWARD_TT }
             hidden_effect = {
                 wwu_faction_common_complete = { FACTION = horde OBJECTIVE = molten_core CATEGORY = raid SITE = 3155 }
             }
@@ -102,7 +102,7 @@ wwu_horde_common_column_1 = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_campaign_arathi_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_campaign_arathi TOOLTIP = wwu_horde_campaign_arathi_reward_tt }
             hidden_effect = { wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_arathi SITE = 606 REWARD = campaign_arathi DURATION = 3650 } }
         }
         ai_weight = { factor = 1 }
@@ -131,7 +131,7 @@ wwu_horde_common_column_1 = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_campaign_eastern_kingdoms_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_campaign_eastern_kingdoms TOOLTIP = wwu_horde_campaign_eastern_kingdoms_reward_tt }
             hidden_effect = { wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_eastern_kingdoms SITE = 3007 REWARD = campaign_eastern_kingdoms DURATION = 3650 } }
         }
         ai_weight = { factor = 1 }
@@ -152,7 +152,7 @@ wwu_horde_bonds_markets = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_bonds_markets_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_bonds_markets TOOLTIP = wwu_horde_bonds_markets_reward_tt }
             hidden_effect = { wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_bonds_markets SITE = 1375 REWARD = bonds_markets DURATION = 3650 } }
         }
         ai_weight = { factor = 1 }
@@ -173,7 +173,7 @@ wwu_horde_bonds_workshops = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_bonds_workshops_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_bonds_workshops TOOLTIP = wwu_horde_bonds_workshops_reward_tt }
             hidden_effect = { wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_bonds_workshops SITE = 1373 REWARD = bonds_workshops DURATION = 3650 } }
         }
         ai_weight = { factor = 1 }
@@ -194,7 +194,7 @@ wwu_horde_bonds_garrisons = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_bonds_garrisons_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_bonds_garrisons TOOLTIP = wwu_horde_bonds_garrisons_reward_tt }
             hidden_effect = { wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_bonds_garrisons SITE = 3465 REWARD = bonds_garrisons DURATION = 3650 } }
         }
         ai_weight = { factor = 1 }
@@ -215,7 +215,7 @@ wwu_horde_bonds_fund = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_bonds_fund_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_bonds_fund TOOLTIP = wwu_horde_bonds_fund_reward_tt }
             hidden_effect = { wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_bonds_fund SITE = 3400 REWARD = bonds_fund DURATION = 3650 } }
         }
         ai_weight = { factor = 1 }
@@ -250,7 +250,7 @@ wwu_horde_common_column_2 = {
             OR = { province_id = 4748 province_id = 4751 province_id = 4752 }
         }
         effect = {
-            custom_tooltip = WWU_FACTION_COMMON_DUNGEON_REWARD_TT
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_common_stratholme TOOLTIP = WWU_FACTION_COMMON_DUNGEON_REWARD_TT }
             hidden_effect = {
                 wwu_faction_common_complete = { FACTION = horde OBJECTIVE = stratholme CATEGORY = dungeon SITE = 4748 }
             }
@@ -275,7 +275,7 @@ wwu_horde_common_column_2 = {
             OR = { province_id = 3060 province_id = 3064 province_id = 3065 province_id = 3061 province_id = 3063 province_id = 3062 }
         }
         effect = {
-            custom_tooltip = WWU_FACTION_COMMON_BATTLEGROUND_REWARD_TT
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_common_alterac_valley TOOLTIP = WWU_FACTION_COMMON_BATTLEGROUND_REWARD_TT }
             hidden_effect = {
                 wwu_faction_common_complete = { FACTION = horde OBJECTIVE = alterac_valley CATEGORY = battleground SITE = 3060 }
             }
@@ -300,7 +300,7 @@ wwu_horde_common_column_2 = {
             OR = { province_id = 3488 province_id = 3492 }
         }
         effect = {
-            custom_tooltip = WWU_FACTION_COMMON_RAID_REWARD_TT
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_common_onyxia TOOLTIP = WWU_FACTION_COMMON_RAID_REWARD_TT }
             hidden_effect = {
                 wwu_faction_common_complete = { FACTION = horde OBJECTIVE = onyxia CATEGORY = raid SITE = 3488 }
             }
@@ -327,7 +327,7 @@ wwu_horde_common_column_2 = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_campaign_ashenvale_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_campaign_ashenvale TOOLTIP = wwu_horde_campaign_ashenvale_reward_tt }
             hidden_effect = { wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_ashenvale SITE = 4634 REWARD = campaign_ashenvale DURATION = 3650 } }
         }
         ai_weight = { factor = 1 }
@@ -356,7 +356,7 @@ wwu_horde_common_column_2 = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_campaign_kalimdor_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_campaign_kalimdor TOOLTIP = wwu_horde_campaign_kalimdor_reward_tt }
             hidden_effect = { wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_kalimdor SITE = 4640 REWARD = campaign_kalimdor DURATION = 3650 } }
         }
         ai_weight = { factor = 1 }
@@ -377,7 +377,7 @@ wwu_horde_bonds_council = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_bonds_council_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_bonds_council TOOLTIP = wwu_horde_bonds_council_reward_tt }
             hidden_effect = { wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_bonds_council SITE = 3952 REWARD = bonds_council DURATION = 3650 } }
         }
         ai_weight = { factor = 1 }
@@ -398,7 +398,7 @@ wwu_horde_bonds_oaths = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_bonds_oaths_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_bonds_oaths TOOLTIP = wwu_horde_bonds_oaths_reward_tt }
             hidden_effect = { wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_bonds_oaths SITE = 3464 REWARD = bonds_oaths DURATION = 3650 } }
         }
         ai_weight = { factor = 1 }
@@ -419,7 +419,7 @@ wwu_horde_bonds_solidarity = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_bonds_solidarity_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_bonds_solidarity TOOLTIP = wwu_horde_bonds_solidarity_reward_tt }
             hidden_effect = { wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_bonds_solidarity SITE = 3441 REWARD = bonds_solidarity DURATION = 3650 } }
         }
         ai_weight = { factor = 1 }
@@ -454,7 +454,7 @@ wwu_horde_common_column_3 = {
             OR = { province_id = 1999 }
         }
         effect = {
-            custom_tooltip = WWU_FACTION_COMMON_DUNGEON_REWARD_TT
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_common_deadmines TOOLTIP = WWU_FACTION_COMMON_DUNGEON_REWARD_TT }
             hidden_effect = {
                 wwu_faction_common_complete = { FACTION = horde OBJECTIVE = deadmines CATEGORY = dungeon SITE = 1999 }
             }
@@ -479,7 +479,7 @@ wwu_horde_common_column_3 = {
             OR = { province_id = 984 }
         }
         effect = {
-            custom_tooltip = WWU_FACTION_COMMON_BATTLEGROUND_REWARD_TT
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_common_crystalvein_mine TOOLTIP = WWU_FACTION_COMMON_BATTLEGROUND_REWARD_TT }
             hidden_effect = {
                 wwu_faction_common_complete = { FACTION = horde OBJECTIVE = crystalvein_mine CATEGORY = battleground SITE = 984 }
             }
@@ -504,7 +504,7 @@ wwu_horde_common_column_3 = {
             OR = { province_id = 1671 }
         }
         effect = {
-            custom_tooltip = WWU_FACTION_COMMON_RAID_REWARD_TT
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_common_black_temple TOOLTIP = WWU_FACTION_COMMON_RAID_REWARD_TT }
             hidden_effect = {
                 wwu_faction_common_complete = { FACTION = horde OBJECTIVE = black_temple CATEGORY = raid SITE = 1671 }
             }
@@ -531,7 +531,7 @@ wwu_horde_common_column_3 = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_campaign_dragonblight_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_campaign_dragonblight TOOLTIP = wwu_horde_campaign_dragonblight_reward_tt }
             hidden_effect = { wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_dragonblight SITE = 2407 REWARD = campaign_dragonblight DURATION = 3650 } }
         }
         ai_weight = { factor = 1 }
@@ -556,7 +556,7 @@ wwu_horde_common_column_3 = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_campaign_northrend_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_campaign_northrend TOOLTIP = wwu_horde_campaign_northrend_reward_tt }
             hidden_effect = { wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_northrend SITE = 3231 REWARD = campaign_northrend DURATION = 3650 } }
         }
         ai_weight = { factor = 1 }
@@ -599,7 +599,7 @@ wwu_horde_common_column_3 = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_campaign_azeroth_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_campaign_azeroth TOOLTIP = wwu_horde_campaign_azeroth_reward_tt }
             hidden_effect = { wwu_horde_campaign_finish = yes }
         }
         ai_weight = { factor = 1 }
@@ -633,7 +633,7 @@ wwu_horde_common_column_4 = {
             OR = { province_id = 1374 }
         }
         effect = {
-            custom_tooltip = WWU_FACTION_COMMON_DUNGEON_REWARD_TT
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_common_wailing_caverns TOOLTIP = WWU_FACTION_COMMON_DUNGEON_REWARD_TT }
             hidden_effect = {
                 wwu_faction_common_complete = { FACTION = horde OBJECTIVE = wailing_caverns CATEGORY = dungeon SITE = 1374 }
             }
@@ -658,7 +658,7 @@ wwu_horde_common_column_4 = {
             OR = { province_id = 1282 province_id = 708 province_id = 834 province_id = 862 province_id = 2129 province_id = 2126 province_id = 2128 province_id = 2127 province_id = 3231 }
         }
         effect = {
-            custom_tooltip = WWU_FACTION_COMMON_BATTLEGROUND_REWARD_TT
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_common_wintergrasp TOOLTIP = WWU_FACTION_COMMON_BATTLEGROUND_REWARD_TT }
             hidden_effect = {
                 wwu_faction_common_complete = { FACTION = horde OBJECTIVE = wintergrasp CATEGORY = battleground SITE = 834 }
             }
@@ -683,7 +683,7 @@ wwu_horde_common_column_4 = {
             OR = { province_id = 2495 province_id = 2496 province_id = 2500 }
         }
         effect = {
-            custom_tooltip = WWU_FACTION_COMMON_RAID_REWARD_TT
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_common_ulduar TOOLTIP = WWU_FACTION_COMMON_RAID_REWARD_TT }
             hidden_effect = {
                 wwu_faction_common_complete = { FACTION = horde OBJECTIVE = ulduar CATEGORY = raid SITE = 2495 }
             }
@@ -710,7 +710,7 @@ wwu_horde_common_column_4 = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_campaign_krasarang_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_campaign_krasarang TOOLTIP = wwu_horde_campaign_krasarang_reward_tt }
             hidden_effect = { wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_krasarang SITE = 1787 REWARD = campaign_krasarang DURATION = 3650 } }
         }
         ai_weight = { factor = 1 }
@@ -735,7 +735,7 @@ wwu_horde_common_column_4 = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_campaign_pandaria_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_campaign_pandaria TOOLTIP = wwu_horde_campaign_pandaria_reward_tt }
             hidden_effect = { wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_pandaria SITE = 1892 REWARD = campaign_pandaria DURATION = 3650 } }
         }
         ai_weight = { factor = 1 }
@@ -768,7 +768,7 @@ wwu_horde_common_column_4 = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_diplomacy_highmountain_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_diplomacy_highmountain TOOLTIP = wwu_horde_diplomacy_highmountain_reward_tt }
             hidden_effect = { wwu_horde_diplomacy_complete = { MISSION = wwu_horde_diplomacy_highmountain SITE = 2642 REWARD = diplomacy_highmountain } }
         }
         ai_weight = { factor = 1 }
@@ -792,7 +792,7 @@ wwu_horde_common_column_4 = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_diplomacy_vulpera_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_diplomacy_vulpera TOOLTIP = wwu_horde_diplomacy_vulpera_reward_tt }
             hidden_effect = { wwu_horde_diplomacy_complete = { MISSION = wwu_horde_diplomacy_vulpera SITE = 2627 REWARD = diplomacy_vulpera } }
         }
         ai_weight = { factor = 1 }
@@ -816,7 +816,7 @@ wwu_horde_common_column_4 = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_diplomacy_huojin_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_diplomacy_huojin TOOLTIP = wwu_horde_diplomacy_huojin_reward_tt }
             hidden_effect = { wwu_horde_diplomacy_complete = { MISSION = wwu_horde_diplomacy_huojin SITE = 3241 REWARD = diplomacy_huojin } }
         }
         ai_weight = { factor = 1 }
@@ -840,7 +840,7 @@ wwu_horde_common_column_4 = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_diplomacy_suramar_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_diplomacy_suramar TOOLTIP = wwu_horde_diplomacy_suramar_reward_tt }
             hidden_effect = { wwu_horde_diplomacy_complete = { MISSION = wwu_horde_diplomacy_suramar SITE = 3182 REWARD = diplomacy_suramar } }
         }
         ai_weight = { factor = 1 }
@@ -874,7 +874,7 @@ wwu_horde_common_column_5 = {
             OR = { province_id = 1252 province_id = 1253 province_id = 4456 }
         }
         effect = {
-            custom_tooltip = WWU_FACTION_COMMON_DUNGEON_REWARD_TT
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_common_dire_maul TOOLTIP = WWU_FACTION_COMMON_DUNGEON_REWARD_TT }
             hidden_effect = {
                 wwu_faction_common_complete = { FACTION = horde OBJECTIVE = dire_maul CATEGORY = dungeon SITE = 1252 }
             }
@@ -899,7 +899,7 @@ wwu_horde_common_column_5 = {
             OR = { province_id = 1349 province_id = 1351 province_id = 2231 province_id = 2235 province_id = 4642 province_id = 4643 }
         }
         effect = {
-            custom_tooltip = WWU_FACTION_COMMON_BATTLEGROUND_REWARD_TT
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_common_warsong_gulch TOOLTIP = WWU_FACTION_COMMON_BATTLEGROUND_REWARD_TT }
             hidden_effect = {
                 wwu_faction_common_complete = { FACTION = horde OBJECTIVE = warsong_gulch CATEGORY = battleground SITE = 2231 }
             }
@@ -924,7 +924,7 @@ wwu_horde_common_column_5 = {
             OR = { province_id = 3220 province_id = 3222 province_id = 3226 province_id = 3227 province_id = 1268 }
         }
         effect = {
-            custom_tooltip = WWU_FACTION_COMMON_RAID_REWARD_TT
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_common_icecrown_citadel TOOLTIP = WWU_FACTION_COMMON_RAID_REWARD_TT }
             hidden_effect = {
                 wwu_faction_common_complete = { FACTION = horde OBJECTIVE = icecrown_citadel CATEGORY = raid SITE = 3220 }
             }
@@ -951,7 +951,7 @@ wwu_horde_common_column_5 = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_campaign_zuldazar_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_campaign_zuldazar TOOLTIP = wwu_horde_campaign_zuldazar_reward_tt }
             hidden_effect = { wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_zuldazar SITE = 2750 REWARD = campaign_zuldazar DURATION = 3650 } }
         }
         ai_weight = { factor = 1 }
@@ -986,7 +986,7 @@ wwu_horde_common_column_5 = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_campaign_great_sea_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_campaign_great_sea TOOLTIP = wwu_horde_campaign_great_sea_reward_tt }
             hidden_effect = { wwu_faction_shared_complete = { FACTION = horde MISSION = wwu_horde_campaign_great_sea SITE = 2619 REWARD = campaign_great_sea DURATION = 3650 } }
         }
         ai_weight = { factor = 1 }
@@ -1019,7 +1019,7 @@ wwu_horde_common_column_5 = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_diplomacy_envoys_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_diplomacy_envoys TOOLTIP = wwu_horde_diplomacy_envoys_reward_tt }
             hidden_effect = { wwu_horde_diplomacy_complete = { MISSION = wwu_horde_diplomacy_envoys SITE = 1473 REWARD = diplomacy_envoys } }
         }
         ai_weight = { factor = 1 }
@@ -1043,7 +1043,7 @@ wwu_horde_common_column_5 = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_diplomacy_bilgewater_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_diplomacy_bilgewater TOOLTIP = wwu_horde_diplomacy_bilgewater_reward_tt }
             hidden_effect = { wwu_horde_diplomacy_complete = { MISSION = wwu_horde_diplomacy_bilgewater SITE = 4085 REWARD = diplomacy_bilgewater } }
         }
         ai_weight = { factor = 1 }
@@ -1067,7 +1067,7 @@ wwu_horde_common_column_5 = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_diplomacy_silvermoon_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_diplomacy_silvermoon TOOLTIP = wwu_horde_diplomacy_silvermoon_reward_tt }
             hidden_effect = { wwu_horde_diplomacy_complete = { MISSION = wwu_horde_diplomacy_silvermoon SITE = 676 REWARD = diplomacy_silvermoon } }
         }
         ai_weight = { factor = 1 }
@@ -1090,7 +1090,7 @@ wwu_horde_common_column_5 = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_diplomacy_council_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_diplomacy_council TOOLTIP = wwu_horde_diplomacy_council_reward_tt }
             hidden_effect = { wwu_horde_diplomacy_complete = { MISSION = wwu_horde_diplomacy_council SITE = 3396 REWARD = diplomacy_council } }
         }
         ai_weight = { factor = 1 }
@@ -1114,7 +1114,7 @@ wwu_horde_common_column_5 = {
             }
         }
         effect = {
-            custom_tooltip = wwu_horde_diplomacy_zandalar_reward_tt
+            wwu_faction_shared_reward_tooltip = { MISSION = wwu_horde_diplomacy_zandalar TOOLTIP = wwu_horde_diplomacy_zandalar_reward_tt }
             hidden_effect = { wwu_horde_diplomacy_complete = { MISSION = wwu_horde_diplomacy_zandalar SITE = 2469 REWARD = diplomacy_zandalar } }
         }
         ai_weight = { factor = 1 }

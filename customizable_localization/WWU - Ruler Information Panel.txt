@@ -400,14 +400,34 @@ defined_text = {
         }
     }
     text = {
+        localisation_key = portrait_genn_graymane_worgen
+
+        trigger = {
+            ruler_culture = culture_gilnean_worgen
+            OR = {
+                has_ruler_flag = ruler_portrait_genn_graymane
+                AND = {
+                    has_ruler = "Genn"
+                    OR = {
+                        dynasty = "Greymane"
+                        dynasty = "Graymane"
+                    }
+                }
+            }
+        }
+    }
+    text = {
         localisation_key = portrait_genn_graymane
-        
+
         trigger = {
             OR = {
                 has_ruler_flag = ruler_portrait_genn_graymane
                 AND = {
                     has_ruler = "Genn"
-                    dynasty = "Graymane"
+                    OR = {
+                        dynasty = "Greymane"
+                        dynasty = "Graymane"
+                    }
                 }
             }
         }

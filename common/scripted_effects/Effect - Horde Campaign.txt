@@ -1,17 +1,3 @@
-wwu_horde_campaign_sync = {
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_arathi }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_ashenvale }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_dragonblight }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_krasarang }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_zuldazar }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_eastern_kingdoms }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_kalimdor }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_northrend }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_pandaria }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_great_sea }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_campaign_azeroth }
-}
-
 wwu_horde_campaign_ai_progress = {
     if = {
         limit = { ai = yes has_country_modifier = head_of_horde }

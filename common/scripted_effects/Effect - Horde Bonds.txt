@@ -1,13 +1,3 @@
-wwu_horde_bonds_sync = {
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_bonds_markets }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_bonds_workshops }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_bonds_garrisons }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_bonds_fund }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_bonds_council }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_bonds_oaths }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_bonds_solidarity }
-}
-
 wwu_horde_bonds_ai_progress = {
     if = {
         limit = { ai = yes }

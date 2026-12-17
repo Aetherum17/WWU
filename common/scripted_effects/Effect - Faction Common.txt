@@ -299,13 +299,6 @@ wwu_faction_common_complete = {
                 set_country_flag = wwu_faction_common_$OBJECTIVE$_rewarded
                 wwu_faction_common_reward_$CATEGORY$ = yes
             }
-            if = {
-                limit = {
-                    has_mission = wwu_$FACTION$_common_$OBJECTIVE$
-                    NOT = { mission_completed = wwu_$FACTION$_common_$OBJECTIVE$ }
-                }
-                complete_mission = wwu_$FACTION$_common_$OBJECTIVE$
-            }
             wwu_faction_common_sync_$CATEGORY$_rank = { FACTION = $FACTION$ }
             if = {
                 limit = {
@@ -322,167 +315,62 @@ wwu_faction_common_sync = {
     if = {
         limit = { has_global_flag = wwu_$FACTION$_common_shadowfang_keep_completed }
         set_country_flag = wwu_faction_common_shadowfang_keep_rewarded
-        if = {
-            limit = {
-                has_mission = wwu_$FACTION$_common_shadowfang_keep
-                NOT = { mission_completed = wwu_$FACTION$_common_shadowfang_keep }
-            }
-            complete_mission = wwu_$FACTION$_common_shadowfang_keep
-        }
     }
     if = {
         limit = { has_global_flag = wwu_$FACTION$_common_stratholme_completed }
         set_country_flag = wwu_faction_common_stratholme_rewarded
-        if = {
-            limit = {
-                has_mission = wwu_$FACTION$_common_stratholme
-                NOT = { mission_completed = wwu_$FACTION$_common_stratholme }
-            }
-            complete_mission = wwu_$FACTION$_common_stratholme
-        }
     }
     if = {
         limit = { has_global_flag = wwu_$FACTION$_common_deadmines_completed }
         set_country_flag = wwu_faction_common_deadmines_rewarded
-        if = {
-            limit = {
-                has_mission = wwu_$FACTION$_common_deadmines
-                NOT = { mission_completed = wwu_$FACTION$_common_deadmines }
-            }
-            complete_mission = wwu_$FACTION$_common_deadmines
-        }
     }
     if = {
         limit = { has_global_flag = wwu_$FACTION$_common_wailing_caverns_completed }
         set_country_flag = wwu_faction_common_wailing_caverns_rewarded
-        if = {
-            limit = {
-                has_mission = wwu_$FACTION$_common_wailing_caverns
-                NOT = { mission_completed = wwu_$FACTION$_common_wailing_caverns }
-            }
-            complete_mission = wwu_$FACTION$_common_wailing_caverns
-        }
     }
     if = {
         limit = { has_global_flag = wwu_$FACTION$_common_dire_maul_completed }
         set_country_flag = wwu_faction_common_dire_maul_rewarded
-        if = {
-            limit = {
-                has_mission = wwu_$FACTION$_common_dire_maul
-                NOT = { mission_completed = wwu_$FACTION$_common_dire_maul }
-            }
-            complete_mission = wwu_$FACTION$_common_dire_maul
-        }
     }
     if = {
         limit = { has_global_flag = wwu_$FACTION$_common_arathi_basin_completed }
         set_country_flag = wwu_faction_common_arathi_basin_rewarded
-        if = {
-            limit = {
-                has_mission = wwu_$FACTION$_common_arathi_basin
-                NOT = { mission_completed = wwu_$FACTION$_common_arathi_basin }
-            }
-            complete_mission = wwu_$FACTION$_common_arathi_basin
-        }
     }
     if = {
         limit = { has_global_flag = wwu_$FACTION$_common_alterac_valley_completed }
         set_country_flag = wwu_faction_common_alterac_valley_rewarded
-        if = {
-            limit = {
-                has_mission = wwu_$FACTION$_common_alterac_valley
-                NOT = { mission_completed = wwu_$FACTION$_common_alterac_valley }
-            }
-            complete_mission = wwu_$FACTION$_common_alterac_valley
-        }
     }
     if = {
         limit = { has_global_flag = wwu_$FACTION$_common_crystalvein_mine_completed }
         set_country_flag = wwu_faction_common_crystalvein_mine_rewarded
-        if = {
-            limit = {
-                has_mission = wwu_$FACTION$_common_crystalvein_mine
-                NOT = { mission_completed = wwu_$FACTION$_common_crystalvein_mine }
-            }
-            complete_mission = wwu_$FACTION$_common_crystalvein_mine
-        }
     }
     if = {
         limit = { has_global_flag = wwu_$FACTION$_common_wintergrasp_completed }
         set_country_flag = wwu_faction_common_wintergrasp_rewarded
-        if = {
-            limit = {
-                has_mission = wwu_$FACTION$_common_wintergrasp
-                NOT = { mission_completed = wwu_$FACTION$_common_wintergrasp }
-            }
-            complete_mission = wwu_$FACTION$_common_wintergrasp
-        }
     }
     if = {
         limit = { has_global_flag = wwu_$FACTION$_common_warsong_gulch_completed }
         set_country_flag = wwu_faction_common_warsong_gulch_rewarded
-        if = {
-            limit = {
-                has_mission = wwu_$FACTION$_common_warsong_gulch
-                NOT = { mission_completed = wwu_$FACTION$_common_warsong_gulch }
-            }
-            complete_mission = wwu_$FACTION$_common_warsong_gulch
-        }
     }
     if = {
         limit = { has_global_flag = wwu_$FACTION$_common_molten_core_completed }
         set_country_flag = wwu_faction_common_molten_core_rewarded
-        if = {
-            limit = {
-                has_mission = wwu_$FACTION$_common_molten_core
-                NOT = { mission_completed = wwu_$FACTION$_common_molten_core }
-            }
-            complete_mission = wwu_$FACTION$_common_molten_core
-        }
     }
     if = {
         limit = { has_global_flag = wwu_$FACTION$_common_onyxia_completed }
         set_country_flag = wwu_faction_common_onyxia_rewarded
-        if = {
-            limit = {
-                has_mission = wwu_$FACTION$_common_onyxia
-                NOT = { mission_completed = wwu_$FACTION$_common_onyxia }
-            }
-            complete_mission = wwu_$FACTION$_common_onyxia
-        }
     }
     if = {
         limit = { has_global_flag = wwu_$FACTION$_common_black_temple_completed }
         set_country_flag = wwu_faction_common_black_temple_rewarded
-        if = {
-            limit = {
-                has_mission = wwu_$FACTION$_common_black_temple
-                NOT = { mission_completed = wwu_$FACTION$_common_black_temple }
-            }
-            complete_mission = wwu_$FACTION$_common_black_temple
-        }
     }
     if = {
         limit = { has_global_flag = wwu_$FACTION$_common_ulduar_completed }
         set_country_flag = wwu_faction_common_ulduar_rewarded
-        if = {
-            limit = {
-                has_mission = wwu_$FACTION$_common_ulduar
-                NOT = { mission_completed = wwu_$FACTION$_common_ulduar }
-            }
-            complete_mission = wwu_$FACTION$_common_ulduar
-        }
     }
     if = {
         limit = { has_global_flag = wwu_$FACTION$_common_icecrown_citadel_completed }
         set_country_flag = wwu_faction_common_icecrown_citadel_rewarded
-        if = {
-            limit = {
-                has_mission = wwu_$FACTION$_common_icecrown_citadel
-                NOT = { mission_completed = wwu_$FACTION$_common_icecrown_citadel }
-            }
-            complete_mission = wwu_$FACTION$_common_icecrown_citadel
-        }
     }
     wwu_faction_common_sync_dungeon_rank = { FACTION = $FACTION$ }
     wwu_faction_common_sync_battleground_rank = { FACTION = $FACTION$ }
@@ -554,11 +442,8 @@ on_pulse__faction_common = {
             swap_non_generic_missions = yes
         }
         wwu_faction_common_sync = { FACTION = alliance }
-        wwu_alliance_diplomacy_sync = yes
-        wwu_alliance_campaign_sync = yes
         wwu_faction_common_ai_progress = { FACTION = alliance }
         wwu_alliance_diplomacy_ai_progress = yes
-        wwu_alliance_bonds_sync = yes
         wwu_alliance_bonds_ai_progress = yes
         wwu_alliance_diplomacy_send_invitations = yes
         wwu_alliance_campaign_ai_progress = yes
@@ -583,11 +468,8 @@ on_pulse__faction_common = {
         }
         wwu_faction_common_sync = { FACTION = horde }
         wwu_faction_common_ai_progress = { FACTION = horde }
-        wwu_horde_campaign_sync = yes
         wwu_horde_campaign_ai_progress = yes
-        wwu_horde_diplomacy_sync = yes
         wwu_horde_diplomacy_ai_progress = yes
-        wwu_horde_bonds_sync = yes
         wwu_horde_bonds_ai_progress = yes
         wwu_horde_diplomacy_send_invitations = yes
     }

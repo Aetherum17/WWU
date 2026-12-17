@@ -1,13 +1,4 @@
-wwu_faction_shared_mark_mission = {
-    if = {
-        limit = {
-            has_global_flag = $MISSION$_completed
-            has_mission = $MISSION$
-            NOT = { mission_completed = $MISSION$ }
-        }
-        complete_mission = $MISSION$
-    }
-}
+# Shared progress is kept in faction flags. Only native mission clicks record personal completion.
 wwu_faction_shared_complete = {
     if = {
         limit = {
@@ -20,11 +11,18 @@ wwu_faction_shared_complete = {
         every_country = {
             limit = { wwu_faction_common_member = { FACTION = $FACTION$ } }
             add_country_modifier = { name = wwu_$FACTION$_$REWARD$ duration = $DURATION$ }
-            wwu_faction_shared_mark_mission = { MISSION = $MISSION$ }
             if = {
                 limit = { ai = no NOT = { tag = ROOT } }
                 country_event = { id = wwu_faction_common.1 }
             }
         }
     }
+}
+
+wwu_faction_shared_reward_tooltip = {
+    if = {
+        limit = { has_global_flag = $MISSION$_completed }
+        custom_tooltip = WWU_FACTION_OBJECTIVE_ALREADY_COMPLETED
+    }
+    else = { custom_tooltip = $TOOLTIP$ }
 }

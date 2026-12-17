@@ -1,13 +1,3 @@
-wwu_alliance_bonds_sync = {
-    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_bonds_roads }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_bonds_harbours }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_bonds_markets }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_bonds_charter }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_bonds_congress }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_bonds_mutual_aid }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_alliance_bonds_institutions }
-}
-
 wwu_alliance_bonds_ai_progress = {
     if = {
         limit = { ai = yes }

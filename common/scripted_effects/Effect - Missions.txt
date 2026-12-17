@@ -138,9 +138,6 @@ switch_mission_set__alliance = {
     
     swap_non_generic_missions = yes
     wwu_faction_common_sync = { FACTION = alliance }
-    wwu_alliance_diplomacy_sync = yes
-    wwu_alliance_bonds_sync = yes
-    wwu_alliance_campaign_sync = yes
 }
 
 # Faction: Horde
@@ -156,7 +153,4 @@ switch_mission_set__horde = {
     
     swap_non_generic_missions = yes
     wwu_faction_common_sync = { FACTION = horde }
-    wwu_horde_campaign_sync = yes
-    wwu_horde_diplomacy_sync = yes
-    wwu_horde_bonds_sync = yes
 }

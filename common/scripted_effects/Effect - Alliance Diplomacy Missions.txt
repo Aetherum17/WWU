@@ -1,17 +1,6 @@
 wwu_alliance_diplomacy_complete = {
     wwu_faction_shared_complete = { FACTION = alliance MISSION = $MISSION$ SITE = $SITE$ REWARD = $REWARD$ DURATION = 3650 }
 }
-wwu_alliance_diplomacy_sync = {
-    wwu_faction_shared_mark_mission = { MISSION = wwu_new_allies }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_invite_mechagon }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_invite_kultiras }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_invite_dark_iron }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_invite_jinyu_and_pandaren }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_expand_members }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_argent_crusade }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_dalaran }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_convince_silvermoon }
-}
 wwu_alliance_diplomacy_ai_progress = {
     if = {
         limit = { ai = yes }

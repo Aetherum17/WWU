@@ -2,18 +2,6 @@ wwu_horde_diplomacy_complete = {
     wwu_faction_shared_complete = { FACTION = horde MISSION = $MISSION$ SITE = $SITE$ REWARD = $REWARD$ DURATION = 3650 }
 }
 
-wwu_horde_diplomacy_sync = {
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_diplomacy_envoys }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_diplomacy_bilgewater }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_diplomacy_silvermoon }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_diplomacy_council }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_diplomacy_zandalar }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_diplomacy_suramar }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_diplomacy_highmountain }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_diplomacy_vulpera }
-    wwu_faction_shared_mark_mission = { MISSION = wwu_horde_diplomacy_huojin }
-}
-
 wwu_horde_diplomacy_ai_progress = {
     if = {
         limit = { ai = yes }
