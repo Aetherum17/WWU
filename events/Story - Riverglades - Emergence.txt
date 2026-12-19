@@ -127,10 +127,11 @@ country_event = {
     }
 }
 
-# Hidden event: no title needed in game
-# Audax Validator "." Ignore_NEXT
 country_event = {
     id = wwu_riverglades_births.100
+    title = wwu_riverglades_births.100.t
+    desc = wwu_riverglades_births.100.d
+    picture = QUESTING_ADVENTURER_eventPicture
     hidden = yes
     trigger = {
         OR = { tag = FHK tag = KDK tag = RGM }

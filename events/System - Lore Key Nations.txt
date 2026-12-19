@@ -889,10 +889,10 @@ country_event = {
     }
 }
 
-# Hidden event: no title needed in game
-# Audax Validator "." Ignore_NEXT
 country_event = {
     id = wwu_lore_key_nations.90
+    title = wwu_lore_key_nations.90.title
+    desc = wwu_lore_key_nations.90.desc
     picture = ROYAL_DATE_eventPicture
     hidden = yes
     is_triggered_only = yes
