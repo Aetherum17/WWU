@@ -1,3 +1,4 @@
+# Audax Validator EnableCommentMetadata
 namespace = wwu_riverglades_births
 
 # Historical appearance from 600; refusal also resolves this event permanently.
@@ -126,6 +127,8 @@ country_event = {
     }
 }
 
+# Hidden event: no title needed in game
+# Audax Validator "." Ignore_NEXT
 country_event = {
     id = wwu_riverglades_births.100
     hidden = yes

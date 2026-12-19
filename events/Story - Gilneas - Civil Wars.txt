@@ -1,3 +1,4 @@
+# Audax Validator EnableCommentMetadata
 namespace = wwu_gilneas_rework
 country_event = {
     id = wwu_gilneas_rework.10
@@ -290,6 +291,8 @@ country_event = {
             NOT = {
                 is_at_war = yes
             }
+            # Set in decisions/Gilneas - Overseas Communities.txt; the validator cannot follow the event chain
+            # Audax Validator "." Ignore_NEXT
             event_target:gilnean_transfer_province = {
                 owned_by = event_target:gilnean_transfer_host
                 is_capital = no

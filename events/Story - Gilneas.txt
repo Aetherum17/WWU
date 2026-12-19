@@ -1,3 +1,4 @@
+# Audax Validator EnableCommentMetadata
 namespace = wwu_gilneas_story
 country_event = {
     id = wwu_gilneas_story.1
@@ -488,6 +489,8 @@ country_event = {
             factor = 80
         }
         trigger = {
+            # Set in missions/WWU - Gilneas.txt; the validator cannot follow it
+            # Audax Validator "." Ignore_NEXT
             event_target:gilnean_settlement = {
                 owned_by = ROOT
             }

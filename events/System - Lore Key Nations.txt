@@ -1,3 +1,4 @@
+# Audax Validator EnableCommentMetadata
 namespace = wwu_lore_key_nations
 
 country_event = {
@@ -888,6 +889,8 @@ country_event = {
     }
 }
 
+# Hidden event: no title needed in game
+# Audax Validator "." Ignore_NEXT
 country_event = {
     id = wwu_lore_key_nations.90
     picture = ROYAL_DATE_eventPicture

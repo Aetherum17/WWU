@@ -1,3 +1,4 @@
+# Audax Validator EnableCommentMetadata
 namespace = wwu_teleport_system
 
 # Portal: Select Start Portal
@@ -8251,6 +8252,8 @@ country_event = {
             reset_teleport_selection = yes
             reset_teleport_type = yes
             
+            # Set in Effect - Invasion.txt / new_diplomatic_actions; the validator cannot follow it
+            # Audax Validator "." Ignore_NEXT
             event_target:hostile_country = {
                 reset_teleport_selection = yes
             }
