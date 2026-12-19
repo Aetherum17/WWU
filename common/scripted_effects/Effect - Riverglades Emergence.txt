@@ -15,7 +15,7 @@ wwu_rg_establish_fhk = {
         6467 = {
             if = {
                 limit = { OR = { is_empty = yes owned_by = ROOT } }
-                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_ground_mounts }
+                wwu_rg_prepare_settlement = { GOODS = resource_ground_mounts }
                 cede_province = FHK
                 change_controller = FHK
                 discover_country = FHK
@@ -27,7 +27,7 @@ wwu_rg_establish_fhk = {
         6518 = {
             if = {
                 limit = { OR = { is_empty = yes owned_by = ROOT } }
-                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_common_cloth }
+                wwu_rg_prepare_settlement = { GOODS = resource_common_cloth }
                 cede_province = FHK
                 change_controller = FHK
                 discover_country = FHK
@@ -39,7 +39,7 @@ wwu_rg_establish_fhk = {
         6454 = {
             if = {
                 limit = { OR = { is_empty = yes owned_by = ROOT } }
-                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_common_wood }
+                wwu_rg_prepare_settlement = { GOODS = resource_common_wood }
                 cede_province = FHK
                 change_controller = FHK
                 discover_country = FHK
@@ -51,7 +51,7 @@ wwu_rg_establish_fhk = {
         6504 = {
             if = {
                 limit = { OR = { is_empty = yes owned_by = ROOT } }
-                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_common_fish }
+                wwu_rg_prepare_settlement = { GOODS = resource_common_fish }
                 cede_province = FHK
                 change_controller = FHK
                 discover_country = FHK
@@ -63,7 +63,7 @@ wwu_rg_establish_fhk = {
         6456 = {
             if = {
                 limit = { OR = { is_empty = yes owned_by = ROOT } }
-                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_artifacts }
+                wwu_rg_prepare_settlement = { GOODS = resource_artifacts }
                 cede_province = FHK
                 change_controller = FHK
                 discover_country = FHK
@@ -75,7 +75,7 @@ wwu_rg_establish_fhk = {
         6509 = {
             if = {
                 limit = { OR = { is_empty = yes owned_by = ROOT } }
-                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_common_herbs }
+                wwu_rg_prepare_settlement = { GOODS = resource_common_herbs }
                 cede_province = FHK
                 change_controller = FHK
                 discover_country = FHK
@@ -87,7 +87,7 @@ wwu_rg_establish_fhk = {
         6457 = {
             if = {
                 limit = { OR = { is_empty = yes owned_by = ROOT } }
-                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_food }
+                wwu_rg_prepare_settlement = { GOODS = resource_food }
                 cede_province = FHK
                 change_controller = FHK
                 discover_country = FHK
@@ -99,7 +99,7 @@ wwu_rg_establish_fhk = {
         6462 = {
             if = {
                 limit = { OR = { is_empty = yes owned_by = ROOT } }
-                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_common_wood }
+                wwu_rg_prepare_settlement = { GOODS = resource_common_wood }
                 cede_province = FHK
                 change_controller = FHK
                 discover_country = FHK
@@ -111,7 +111,7 @@ wwu_rg_establish_fhk = {
         6463 = {
             if = {
                 limit = { OR = { is_empty = yes owned_by = ROOT } }
-                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_melee_weaponry }
+                wwu_rg_prepare_settlement = { GOODS = resource_melee_weaponry }
                 cede_province = FHK
                 change_controller = FHK
                 discover_country = FHK
@@ -123,7 +123,7 @@ wwu_rg_establish_fhk = {
         6514 = {
             if = {
                 limit = { OR = { is_empty = yes owned_by = ROOT } }
-                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_rare_ores }
+                wwu_rg_prepare_settlement = { GOODS = resource_rare_ores }
                 cede_province = FHK
                 change_controller = FHK
                 discover_country = FHK
@@ -135,7 +135,7 @@ wwu_rg_establish_fhk = {
         6464 = {
             if = {
                 limit = { OR = { is_empty = yes owned_by = ROOT } }
-                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_common_skins }
+                wwu_rg_prepare_settlement = { GOODS = resource_common_skins }
                 cede_province = FHK
                 change_controller = FHK
                 discover_country = FHK
@@ -147,7 +147,7 @@ wwu_rg_establish_fhk = {
         6465 = {
             if = {
                 limit = { OR = { is_empty = yes owned_by = ROOT } }
-                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_food }
+                wwu_rg_prepare_settlement = { GOODS = resource_food }
                 cede_province = FHK
                 change_controller = FHK
                 discover_country = FHK
@@ -159,7 +159,7 @@ wwu_rg_establish_fhk = {
         6516 = {
             if = {
                 limit = { OR = { is_empty = yes owned_by = ROOT } }
-                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_food }
+                wwu_rg_prepare_settlement = { GOODS = resource_food }
                 cede_province = FHK
                 change_controller = FHK
                 discover_country = FHK
@@ -171,7 +171,7 @@ wwu_rg_establish_fhk = {
         6466 = {
             if = {
                 limit = { OR = { is_empty = yes owned_by = ROOT } }
-                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_food }
+                wwu_rg_prepare_settlement = { GOODS = resource_food }
                 cede_province = FHK
                 change_controller = FHK
                 discover_country = FHK
@@ -183,7 +183,7 @@ wwu_rg_establish_fhk = {
         6517 = {
             if = {
                 limit = { OR = { is_empty = yes owned_by = ROOT } }
-                wwu_rg_prepare_settlement = { TAG = FHK GOODS = resource_common_fish }
+                wwu_rg_prepare_settlement = { GOODS = resource_common_fish }
                 cede_province = FHK
                 change_controller = FHK
                 discover_country = FHK
