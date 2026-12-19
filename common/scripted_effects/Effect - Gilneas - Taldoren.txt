@@ -28,7 +28,8 @@ A12_gilneas_taldoren_restore = {
                 change_culture = culture_gilnean_worgen
             }
             else = { change_culture = culture_gilnean }
-            change_religion = A12
+            A12 = { save_event_target_as = A12_gilneas_taldoren_faith }
+            change_religion = event_target:A12_gilneas_taldoren_faith
         }
         A12 = {
             add_opinion = { who = A94 modifier = A12_gilneas_taldoren_agreement }
