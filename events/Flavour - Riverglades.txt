@@ -195,7 +195,7 @@ country_event = {
         add_prestige = -5
         add_country_modifier = { name = wwu_rg_border_compromise duration = 1825 }
         if = {
-            limit = { exists = event_target:wwu_rg_border_neighbor }
+            limit = { has_saved_event_target = wwu_rg_border_neighbor }
             add_opinion = { who = event_target:wwu_rg_border_neighbor modifier = wwu_rg_border_settlement }
             event_target:wwu_rg_border_neighbor = { add_opinion = { who = ROOT modifier = wwu_rg_border_settlement } }
         }
@@ -206,7 +206,7 @@ country_event = {
         add_army_tradition = 5
         add_country_modifier = { name = wwu_rg_harsh_tolls duration = 1095 }
         if = {
-            limit = { exists = event_target:wwu_rg_border_neighbor }
+            limit = { has_saved_event_target = wwu_rg_border_neighbor }
             event_target:wwu_rg_border_neighbor = { add_opinion = { who = ROOT modifier = wwu_rg_border_patrol } }
         }
     }
