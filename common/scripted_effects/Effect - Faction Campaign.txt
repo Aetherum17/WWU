@@ -1,3 +1,4 @@
+# Audax Validator EnableCommentMetadata
 # Shared progress is kept in faction flags. Only native mission clicks record personal completion.
 wwu_faction_shared_complete = {
     if = {
@@ -6,7 +7,11 @@ wwu_faction_shared_complete = {
             NOT = { has_global_flag = $MISSION$_completed }
             $MISSION$_ready = yes
         }
-        $SITE$ = { save_event_target_as = wwu_faction_common_site }
+        $SITE$ = {
+            # Used in customizable_localization/WWU - Faction Common.txt, which the validator does not read
+            # Audax Validator "." Ignore_NEXT
+            save_event_target_as = wwu_faction_common_site
+        }
         set_global_flag = $MISSION$_completed
         every_country = {
             limit = { wwu_faction_common_member = { FACTION = $FACTION$ } }

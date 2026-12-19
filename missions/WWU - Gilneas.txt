@@ -1,3 +1,4 @@
+# Audax Validator EnableCommentMetadata
 A12_gilneas_column_1 = {
     slot = 1
     generic = no
@@ -1393,6 +1394,8 @@ A12_gilneas_column_5 = {
                     A12_gilneas_set_community_culture = yes
                 }
                 else = {
+                    # Used in events/Story - Gilneas.txt; the validator cannot follow it
+                    # Audax Validator "." Ignore_NEXT
                     save_event_target_as = gilnean_settlement
                     owner = {
                         country_event = {
