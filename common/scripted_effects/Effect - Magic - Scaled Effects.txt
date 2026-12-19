@@ -4526,26 +4526,26 @@ token_spell_effect__enrichment = {
     else = {
         if = {
             limit = {
-                OR = {
+                FROM = { OR = {
                     has_country_flag = random_flag_0
                     has_country_flag = random_flag_1
                     has_country_flag = random_flag_2
                     has_country_flag = random_flag_3
                     has_country_flag = random_flag_4
-                }
+                } }
             }
             
             change_trade_goods = resource_common_ores
         }
         else_if = {
             limit = {
-                OR = {
+                FROM = { OR = {
                     has_country_flag = random_flag_5
                     has_country_flag = random_flag_6
                     has_country_flag = random_flag_7
                     has_country_flag = random_flag_8
                     has_country_flag = random_flag_9
-                }
+                } }
             }
             
             change_trade_goods = resource_common_metals

@@ -1346,7 +1346,7 @@ auto_building_construction = {
     # Internment Camp
     if = {
         limit = {
-            has_country_flag = auto_build_interment_camp
+            has_country_flag = auto_build_internment_camp
         }
         
         if = {
