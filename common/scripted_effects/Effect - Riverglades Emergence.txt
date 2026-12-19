@@ -228,7 +228,7 @@ wwu_rg_establish_kdk = {
         6452 = {
             if = {
                 limit = { OR = { is_empty = yes owned_by = ROOT } }
-                wwu_rg_prepare_settlement = { TAG = KDK GOODS = resource_treasure }
+                wwu_rg_prepare_settlement = { GOODS = resource_treasure }
                 cede_province = KDK
                 change_controller = KDK
                 discover_country = KDK
@@ -240,7 +240,7 @@ wwu_rg_establish_kdk = {
         6478 = {
             if = {
                 limit = { OR = { is_empty = yes owned_by = ROOT } }
-                wwu_rg_prepare_settlement = { TAG = KDK GOODS = resource_melee_weaponry }
+                wwu_rg_prepare_settlement = { GOODS = resource_melee_weaponry }
                 cede_province = KDK
                 change_controller = KDK
                 discover_country = KDK
@@ -252,7 +252,7 @@ wwu_rg_establish_kdk = {
         6479 = {
             if = {
                 limit = { OR = { is_empty = yes owned_by = ROOT } }
-                wwu_rg_prepare_settlement = { TAG = KDK GOODS = resource_common_ores }
+                wwu_rg_prepare_settlement = { GOODS = resource_common_ores }
                 cede_province = KDK
                 change_controller = KDK
                 discover_country = KDK
@@ -264,7 +264,7 @@ wwu_rg_establish_kdk = {
         6480 = {
             if = {
                 limit = { OR = { is_empty = yes owned_by = ROOT } }
-                wwu_rg_prepare_settlement = { TAG = KDK GOODS = resource_slaves }
+                wwu_rg_prepare_settlement = { GOODS = resource_slaves }
                 cede_province = KDK
                 change_controller = KDK
                 discover_country = KDK
@@ -310,7 +310,7 @@ wwu_rg_establish_rgm = {
         6458 = {
             if = {
                 limit = { OR = { is_empty = yes owned_by = ROOT } }
-                wwu_rg_prepare_settlement = { TAG = RGM GOODS = resource_melee_weaponry }
+                wwu_rg_prepare_settlement = { GOODS = resource_melee_weaponry }
                 cede_province = RGM
                 change_controller = RGM
                 discover_country = RGM

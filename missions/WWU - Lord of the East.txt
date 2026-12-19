@@ -39,6 +39,14 @@ X02_lote_column2 = {
             country_event = {
                 id = wwu_mission_lordeast.1
             }
+            if = {
+                limit = { exists = A12 3017 = { controlled_by = ROOT } }
+                A12 = {
+                    country_event = {
+                        id = wwu_mission_lordeast.7
+                    }
+                }
+            }
         }
     }
 }
@@ -185,6 +193,14 @@ X02_lote_column5 = {
             country_event = {
                 id = wwu_mission_lordeast.5
             }
+            if = {
+                limit = { exists = A12 }
+                A12 = {
+                    country_event = {
+                        id = wwu_mission_lordeast.8
+                    }
+                }
+            }
         }
     }
     X02_the_end_of_the_civil_war = {
@@ -206,6 +222,14 @@ X02_lote_column5 = {
         effect = {
             country_event = {
                 id = wwu_mission_lordeast.6
+            }
+            if = {
+                limit = { exists = A12 }
+                A12 = {
+                    country_event = {
+                        id = wwu_mission_lordeast.9
+                    }
+                }
             }
         }
         required_missions = {
