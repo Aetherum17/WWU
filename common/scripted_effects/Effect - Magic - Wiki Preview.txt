@@ -55,30 +55,40 @@ scaled_modifier_preview = {
 
 scaled_province_modifier_preview = {
     custom_tooltip = AT_LEGENDARY_FINESSE
+    # Shown in a country-scope wiki tooltip on purpose; preview only
+    # Audax Validator "." Ignore_NEXT
     add_province_modifier = {
         name = $MODIFIER$_legendary
         duration = -1
     }
     
     custom_tooltip = AT_EPIC_FINESSE
+    # Shown in a country-scope wiki tooltip on purpose; preview only
+    # Audax Validator "." Ignore_NEXT
     add_province_modifier = {
         name = $MODIFIER$_epic
         duration = -1
     }
     
     custom_tooltip = AT_RARE_FINESSE
+    # Shown in a country-scope wiki tooltip on purpose; preview only
+    # Audax Validator "." Ignore_NEXT
     add_province_modifier = {
         name = $MODIFIER$_rare
         duration = -1
     }
     
     custom_tooltip = AT_COMMON_FINESSE
+    # Shown in a country-scope wiki tooltip on purpose; preview only
+    # Audax Validator "." Ignore_NEXT
     add_province_modifier = {
         name = $MODIFIER$_common
         duration = -1
     }
     
     custom_tooltip = AT_POOR_FINESSE
+    # Shown in a country-scope wiki tooltip on purpose; preview only
+    # Audax Validator "." Ignore_NEXT
     add_province_modifier = {
         name = $MODIFIER$_poor
         duration = -1
