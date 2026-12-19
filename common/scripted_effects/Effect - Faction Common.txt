@@ -1,3 +1,4 @@
+# Audax Validator EnableCommentMetadata
 wwu_faction_common_reward_dungeon = {
     add_prestige = 5
     add_adm_power = 25
@@ -289,7 +290,11 @@ wwu_faction_common_complete = {
             NOT = { has_global_flag = wwu_$FACTION$_common_$OBJECTIVE$_completed }
             wwu_faction_common_$OBJECTIVE$_ready = { FACTION = $FACTION$ }
         }
-        $SITE$ = { save_event_target_as = wwu_faction_common_site }
+        $SITE$ = {
+            # Used in customizable_localization/WWU - Faction Common.txt, which the validator does not read
+            # Audax Validator "." Ignore_NEXT
+            save_event_target_as = wwu_faction_common_site
+        }
         set_global_flag = wwu_$FACTION$_common_$OBJECTIVE$_completed
         every_country = {
             limit = { wwu_faction_common_member = { FACTION = $FACTION$ } }
