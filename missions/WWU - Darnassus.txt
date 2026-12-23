@@ -1,0 +1,970 @@
+# Darnassus personal missions
+
+A94_darnassus_column_1 = {
+    slot = 1
+    generic = no
+    ai = yes
+    has_country_shield = yes
+
+    potential = {
+        A94_darnassus_origin = yes
+        has_personal_tab_active = yes
+    }
+
+    A94_darnassus_darkshore = {
+        icon = mission_ship_sailing
+        position = 1
+        required_missions = { }
+
+        provinces_to_highlight = { province_id = 4703 }
+
+        trigger = {
+            4703 = { A94_darnassus_friendly_site = yes }
+            num_of_ports = 2
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_darkshore duration = 3650 }
+        }
+    }
+
+    A94_darnassus_escorts = {
+        icon = mission_ship_2
+        position = 2
+        required_missions = { A94_darnassus_darkshore }
+
+        provinces_to_highlight = { province_id = 4703 }
+
+        trigger = {
+            navy_size = 8
+            num_of_light_ship = 3
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_escorts duration = 3650 }
+        }
+    }
+
+    A94_darnassus_western_fleet = {
+        icon = mission_ship_8
+        position = 3
+        required_missions = { A94_darnassus_escorts }
+
+        provinces_to_highlight = { province_id = 4703 }
+
+        trigger = {
+            navy_size = 15
+            num_of_light_ship = 5
+            num_of_owned_provinces_with = { value = 2 has_port = yes has_dock_building_trigger = yes }
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_western_fleet duration = 5475 }
+        }
+    }
+
+    A94_darnassus_darkshore_yards = {
+        icon = mission_ship_2
+        position = 4
+        required_missions = { A94_darnassus_western_fleet }
+
+        trigger = {
+            navy_size = 30
+            num_of_owned_provinces_with = {
+                value = 3
+                has_port = yes
+                has_shipyard_building_trigger = yes
+            }
+            any_owned_province = { A94_darnassus_western_yard = yes }
+        }
+
+        effect = {
+            every_owned_province = {
+                limit = { A94_darnassus_western_yard = yes }
+                add_province_modifier = { name = A94_darnassus_darkshore_yards duration = -1 }
+            }
+        }
+    }
+
+    A94_darnassus_western_sea_lanes = {
+        icon = mission_ship_sailing
+        position = 5
+        required_missions = { A94_darnassus_darkshore_yards }
+
+        provinces_to_highlight = { OR = { province_id = 4703 province_id = 4463 province_id = 4477 } }
+
+        trigger = {
+            4703 = { A94_darnassus_friendly_site = yes }
+            OR = { 4463 = { A94_darnassus_friendly_site = yes } 4477 = { A94_darnassus_friendly_site = yes } }
+            navy_size = 45
+            num_of_light_ship = 15
+            num_of_heavy_ship = 8
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_western_sea_lanes duration = 9125 }
+        }
+    }
+
+    A94_darnassus_great_sea_patrol = {
+        icon = mission_ship_8
+        position = 6
+        required_missions = { A94_darnassus_western_sea_lanes }
+
+        trigger = {
+            dip_tech = 18
+            num_of_ports = 10
+            navy_size = 65
+            num_of_heavy_ship = 15
+            num_of_owned_provinces_with = { value = 6 has_port = yes has_trade_building_trigger = yes }
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_great_sea_patrol duration = -1 }
+            add_navy_tradition = 20
+        }
+    }
+}
+
+A94_darnassus_column_2 = {
+    slot = 2
+    generic = no
+    ai = yes
+    has_country_shield = yes
+
+    potential = {
+        A94_darnassus_origin = yes
+        has_personal_tab_active = yes
+    }
+
+    A94_darnassus_sentinel_council = {
+        icon = mission_council_sentinel
+        position = 1
+        required_missions = { }
+
+        provinces_to_highlight = { province_id = 1310 }
+
+        trigger = {
+            OR = { H01 = { A94_darnassus_friendly_country = yes } 1310 = { A94_darnassus_friendly_site = yes } }
+            army_size_percentage = 0.60
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_sentinel_council duration = 3650 }
+        }
+    }
+
+    A94_darnassus_silverwing_watch = {
+        icon = mission_ashenvale
+        position = 2
+        required_missions = { A94_darnassus_sentinel_council }
+
+        provinces_to_highlight = { OR = { province_id = 1310 province_id = 1349 province_id = 2231 } }
+
+        trigger = {
+            1310 = { A94_darnassus_friendly_site = yes }
+            1349 = { A94_darnassus_friendly_site = yes }
+            2231 = { A94_darnassus_friendly_site = yes }
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_silverwing_watch duration = 3650 }
+            country_event = { id = wwu_darnassus.12 days = 5 random = 20 }
+        }
+    }
+
+    A94_darnassus_feathermoon = {
+        icon = mission_night_elf_warrior
+        position = 3
+        required_missions = { A94_darnassus_silverwing_watch }
+
+        provinces_to_highlight = { OR = { province_id = 4463 province_id = 4477 } }
+
+        trigger = {
+            OR = { 4463 = { A94_darnassus_friendly_site = yes } 4477 = { A94_darnassus_friendly_site = yes } }
+            manpower_percentage = 0.40
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_feathermoon duration = 5475 }
+            add_mil_power = 50
+        }
+    }
+
+    A94_darnassus_hyjal_defenses = {
+        icon = mission_nordrassil
+        position = 4
+        required_missions = { A94_darnassus_feathermoon }
+
+        provinces_to_highlight = { region = region_mount_hyjal }
+
+        trigger = {
+            1334 = { A94_darnassus_friendly_site = yes }
+            num_of_owned_provinces_with = {
+                value = 3
+                OR = { region = region_mount_hyjal region = region_ashenvale }
+                has_fort_building_trigger = yes
+                controlled_by = ROOT
+            }
+            army_size_percentage = 0.75
+        }
+
+        effect = {
+            every_owned_province = {
+                limit = {
+                    OR = { region = region_mount_hyjal region = region_ashenvale }
+                    has_fort_building_trigger = yes
+                    controlled_by = ROOT
+                }
+                add_province_modifier = { name = A94_darnassus_hyjal_defenses duration = -1 }
+            }
+        }
+    }
+
+    A94_darnassus_sentinel_host = {
+        icon = mission_night_elf_warrior
+        position = 5
+        required_missions = { A94_darnassus_hyjal_defenses }
+
+        trigger = {
+            mil_tech = 17
+            num_of_infantry = 35
+            manpower_percentage = 0.50
+            num_of_owned_provinces_with = { value = 6 has_manpower_building_trigger = yes }
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_sentinel_host duration = -1 }
+            add_army_tradition = 20
+            set_country_flag = A94_darnassus_moonwatch_unlocked
+            custom_tooltip = A94_darnassus_unlock_moonwatch_tt
+        }
+    }
+}
+
+A94_darnassus_column_3 = {
+    slot = 3
+    generic = no
+    ai = yes
+    has_country_shield = yes
+
+    potential = {
+        A94_darnassus_origin = yes
+        has_personal_tab_active = yes
+    }
+
+    A94_darnassus_temple = {
+        icon = mission_elune_priestess
+        position = 1
+        required_missions = { }
+
+        provinces_to_highlight = { province_id = 1073 }
+
+        trigger = {
+            1073 = { owned_by = ROOT has_temple_building_trigger = yes }
+            stability = 1
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_temple duration = 3650 }
+            country_event = { id = wwu_darnassus.11 days = 5 random = 20 }
+            1073 = { add_base_tax = 1 }
+        }
+    }
+
+    A94_darnassus_dolanaar = {
+        icon = mission_teldrassil
+        position = 2
+        required_missions = { A94_darnassus_temple }
+
+        provinces_to_highlight = { province_id = 1072 }
+
+        trigger = {
+            1072 = { owned_by = ROOT development = 12 has_road_building_trigger = yes }
+            num_of_owned_provinces_with = { value = 2 region = region_teldrassil has_road_building_trigger = yes }
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_dolanaar duration = 3650 }
+            1072 = { add_base_production = 1 }
+        }
+    }
+
+    A94_darnassus_sisterhood = {
+        icon = mission_elune_blessing
+        position = 3
+        required_missions = { A94_darnassus_dolanaar }
+
+        provinces_to_highlight = { OR = { province_id = 1073 province_id = 1072 } }
+
+        trigger = {
+            religious_unity = 0.9
+            num_of_owned_provinces_with = { value = 3 region = region_teldrassil development = 10 }
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_sisterhood duration = 3650 }
+            add_adm_power = 50
+        }
+    }
+
+    A94_darnassus_guardians = {
+        icon = mission_world_tree
+        position = 4
+        required_missions = { A94_darnassus_feathermoon A94_darnassus_sisterhood A94_darnassus_greenward }
+
+        provinces_to_highlight = { OR = { province_id = 1073 province_id = 1334 } }
+
+        trigger = {
+            is_at_war = no
+            stability = 2
+            1073 = { owned_by = ROOT  }
+            1334 = { A94_darnassus_friendly_site = yes }
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_guardians duration = -1 }
+            add_prestige = 15
+        }
+    }
+
+
+
+
+
+
+
+
+    A94_darnassus_future_of_the_kaldorei = {
+        icon = mission_council_sentinel
+        position = 5
+        required_missions = { A94_darnassus_guardians }
+
+        trigger = {
+            mission_completed = A94_darnassus_western_fleet
+            mission_completed = A94_darnassus_gilnean_pact
+            is_at_war = no
+            is_subject = no
+            stability = 2
+            prestige = 50
+            total_development = 250
+            1073 = { owned_by = ROOT controlled_by = ROOT development = 25 }
+        }
+
+        effect = {
+            custom_tooltip = A94_darnassus_future_choice_tt
+            country_event = { id = wwu_darnassus.20 days = 1 }
+        }
+    }
+}
+
+A94_darnassus_column_4 = {
+    slot = 4
+    generic = no
+    ai = yes
+    has_country_shield = yes
+
+    potential = {
+        A94_darnassus_origin = yes
+        has_personal_tab_active = yes
+    }
+
+    A94_darnassus_moonglade = {
+        icon = mission_malfurion
+        position = 1
+        required_missions = { }
+
+        provinces_to_highlight = { province_id = 2135 }
+
+        trigger = {
+            OR = { H02 = { A94_darnassus_friendly_country = yes } 2135 = { A94_darnassus_friendly_site = yes } }
+            is_at_war = no
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_moonglade duration = 3650 }
+        }
+    }
+
+    A94_darnassus_nordrassil = {
+        icon = mission_nordrassil
+        position = 2
+        required_missions = { A94_darnassus_moonglade }
+
+        provinces_to_highlight = { OR = { province_id = 1334 province_id = 4989 } }
+
+        trigger = {
+            1334 = { A94_darnassus_friendly_site = yes }
+            4989 = { A94_darnassus_friendly_site = yes }
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_nordrassil duration = 5475 }
+        }
+    }
+
+    A94_darnassus_greenward = {
+        icon = mission_elune_druid
+        position = 3
+        required_missions = { A94_darnassus_nordrassil }
+
+        provinces_to_highlight = { OR = { province_id = 1302 province_id = 2135 } }
+
+        trigger = {
+            1302 = { A94_darnassus_friendly_site = yes }
+            2135 = { A94_darnassus_friendly_site = yes }
+            stability = 1
+        }
+
+        effect = {
+            A94_darnassus_befriend_groves = yes
+            add_country_modifier = { name = A94_darnassus_greenward duration = 3650 }
+        }
+    }
+}
+
+A94_darnassus_column_5 = {
+    slot = 5
+    generic = no
+    ai = yes
+    has_country_shield = yes
+
+    potential = {
+        A94_darnassus_origin = yes
+        has_personal_tab_active = yes
+    }
+
+    A94_darnassus_alliance_seat = {
+        icon = mission_alliance_mission
+        position = 1
+        required_missions = { }
+
+        provinces_to_highlight = { province_id = 1073 }
+
+        trigger = {
+            is_at_war = no
+            OR = { wwu_faction_common_member = { FACTION = alliance } alliance_with = STW }
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_alliance_seat duration = 3650 }
+        }
+    }
+
+    A94_darnassus_theramore = {
+        icon = mission_ship_3
+        position = 2
+        required_missions = { A94_darnassus_alliance_seat }
+
+        provinces_to_highlight = { province_id = 3477 }
+
+        trigger = {
+            OR = { A23 = { A94_darnassus_friendly_country = yes } 3477 = { A94_darnassus_friendly_site = yes } }
+            num_of_ports = 2
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_theramore duration = 3650 }
+            country_event = { id = wwu_darnassus.14 days = 5 random = 20 }
+        }
+    }
+
+    A94_darnassus_gilnean_pact = {
+        icon = mission_gilneas_flag
+        position = 3
+        required_missions = { A94_darnassus_theramore }
+
+        provinces_to_highlight = { province_id = 927 }
+
+        trigger = {
+            OR = { A12 = { A94_darnassus_friendly_country = yes } 927 = { A94_darnassus_friendly_site = yes } }
+            is_at_war = no
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_gilnean_pact duration = 3650 }
+            add_dip_power = 50
+        }
+    }
+}
+
+A94_darnassus_world_tree_missions = {
+    slot = 4
+    generic = no
+    ai = yes
+    has_country_shield = yes
+
+    potential = {
+        A94_darnassus_origin = yes
+        has_personal_tab_active = yes
+        
+    }
+
+    A94_darnassus_world_trees = {
+        icon = mission_nordrassil
+        position = 5
+        required_missions = { A94_darnassus_guardians }
+
+        provinces_to_highlight = {
+            OR = {
+                region = region_teldrassil
+                province_id = 1334
+                province_id = 2655
+                province_id = 833
+                province_id = 2112
+                province_id = 2113
+                province_id = 2114
+            }
+            is_sea = no
+            is_wasteland = no
+            NOT = { A94_darnassus_world_tree_owned = yes }
+        }
+
+        trigger = {
+            region_teldrassil = {
+                type = all
+                OR = {
+                    is_sea = yes
+                    is_wasteland = yes
+                    A94_darnassus_world_tree_owned = yes
+                }
+            }
+            1334 = { A94_darnassus_world_tree_owned = yes }
+            2655 = { A94_darnassus_world_tree_owned = yes }
+            833 = { A94_darnassus_world_tree_owned = yes }
+            2112 = { A94_darnassus_world_tree_owned = yes }
+            2113 = { A94_darnassus_world_tree_owned = yes }
+            2114 = { A94_darnassus_world_tree_owned = yes }
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_world_trees duration = -1 }
+            add_adm_power = 100
+            country_event = { id = wwu_darnassus.13 days = 1 }
+        }
+    }
+}
+
+A94_darnassus_sisterhood_missions = {
+    slot = 3
+    generic = no
+    ai = yes
+    has_country_shield = yes
+
+    potential = {
+        A94_darnassus_origin = yes
+        has_personal_tab_active = yes
+        has_country_flag = A94_darnassus_path_sisterhood
+    }
+
+    A94_darnassus_moonwell_sanctuaries = {
+        icon = mission_elune_priestess
+        position = 6
+        required_missions = { A94_darnassus_future_of_the_kaldorei }
+
+        provinces_to_highlight = { region = region_teldrassil owned_by = ROOT }
+
+        trigger = {
+            A94_darnassus_sisterhood_in_power = yes
+            num_of_owned_provinces_with = {
+                value = 3
+                region = region_teldrassil
+                religion = elune
+                has_temple_building_trigger = yes
+            }
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_moonwell_sanctuaries duration = 5475 }
+            country_event = { id = wwu_darnassus.15 days = 5 random = 20 }
+        }
+    }
+
+    A94_darnassus_moonwell_wardens = {
+        icon = mission_elune_warrior
+        position = 7
+        required_missions = { A94_darnassus_moonwell_sanctuaries }
+
+        provinces_to_highlight = {
+            OR = { province_id = 1073 province_id = 1302 province_id = 2135 }
+        }
+
+        trigger = {
+            A94_darnassus_sisterhood_in_power = yes
+            1073 = { owned_by = ROOT controlled_by = ROOT }
+            1302 = { A94_darnassus_friendly_site = yes }
+            2135 = { A94_darnassus_friendly_site = yes }
+            manpower_percentage = 0.40
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_moonwell_wardens duration = 5475 }
+        }
+    }
+
+    A94_darnassus_open_pilgrimage = {
+        icon = mission_oracle_of_elune
+        position = 8
+        required_missions = { A94_darnassus_moonwell_wardens }
+
+        trigger = {
+            A94_darnassus_sisterhood_in_power = yes
+            is_at_war = no
+            religious_unity = 0.90
+            OR = {
+                any_country = {
+                    NOT = { tag = ROOT }
+                    religion = elune
+                    A94_darnassus_friendly_country = yes
+                }
+                num_of_owned_provinces_with = { value = 8 religion = elune }
+            }
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_open_pilgrimage duration = 5475 }
+            add_prestige = 15
+        }
+    }
+
+    A94_darnassus_vigil_of_elune = {
+        icon = mission_elune_blessing
+        position = 9
+        required_missions = { A94_darnassus_open_pilgrimage }
+
+        provinces_to_highlight = { province_id = 1073 }
+
+        trigger = {
+            A94_darnassus_sisterhood_in_power = yes
+            is_at_war = no
+            is_subject = no
+            stability = 2
+            prestige = 50
+            1073 = { owned_by = ROOT controlled_by = ROOT }
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_vigil_of_elune duration = -1 }
+            country_event = { id = wwu_darnassus.16 days = 1 }
+        }
+    }
+
+    A94_darnassus_houses_of_healing = {
+        icon = mission_elune_priestess
+        position = 10
+        required_missions = { A94_darnassus_vigil_of_elune }
+
+        provinces_to_highlight = { province_id = 1073 }
+
+        trigger = {
+            A94_darnassus_sisterhood_in_power = yes
+            1073 = {
+                owned_by = ROOT
+                controlled_by = ROOT
+                development = 35
+                OR = { has_building = wow_temple_2 has_building = wow_temple_3 }
+            }
+            num_of_owned_provinces_with = { value = 6 religion = elune has_temple_building_trigger = yes }
+        }
+
+        effect = {
+            1073 = {
+                add_province_modifier = { name = A94_darnassus_houses_of_healing duration = -1 }
+                custom_tooltip = A94_darnassus_temple_patronage_tt
+                hidden_effect = {
+                    if = {
+                        limit = {
+                            has_dlc = Leviathan
+                            has_great_project = { type = gp_temple_of_the_moon }
+                            NOT = { has_great_project = { type = gp_temple_of_the_moon tier = 3 } }
+                        }
+                        add_great_project_tier = { type = gp_temple_of_the_moon tier = 1 }
+                    }
+                    else = { add_base_tax = 2 }
+                }
+            }
+        }
+    }
+
+    A94_darnassus_concord_of_the_groves = {
+        icon = mission_elune_druid
+        position = 11
+        required_missions = { A94_darnassus_houses_of_healing }
+
+        provinces_to_highlight = { OR = { province_id = 1334 province_id = 2655 province_id = 833 } }
+
+        trigger = {
+            A94_darnassus_sisterhood_in_power = yes
+            1334 = { A94_darnassus_friendly_site = yes }
+            OR = { 2655 = { A94_darnassus_friendly_site = yes } 833 = { A94_darnassus_friendly_site = yes } }
+            num_of_owned_provinces_with = { value = 10 religion = elune has_temple_building_trigger = yes }
+            religious_unity = 0.95
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_concord_of_the_groves duration = 9125 }
+            add_prestige = 20
+        }
+    }
+
+    A94_darnassus_moonwell_covenant = {
+        icon = mission_oracle_of_elune
+        position = 12
+        required_missions = { A94_darnassus_concord_of_the_groves }
+
+        trigger = {
+            A94_darnassus_sisterhood_in_power = yes
+            is_subject = no
+            is_at_war = no
+            adm_tech = 18
+            stability = 3
+            prestige = 75
+            num_of_owned_provinces_with = { value = 8 A94_darnassus_rite_province = yes }
+        }
+
+        effect = {
+            set_country_flag = A94_darnassus_unlocked_moonwell_rites
+            custom_tooltip = A94_darnassus_unlock_moonwell_rites_tt
+            add_country_modifier = { name = A94_darnassus_moonwell_covenant duration = -1 }
+            country_event = { id = wwu_darnassus.17 days = 1 }
+        }
+    }
+}
+
+A94_darnassus_imperial_missions = {
+    slot = 3
+    generic = no
+    ai = yes
+    has_country_shield = yes
+    potential = {
+        A94_darnassus_origin = yes
+        has_personal_tab_active = yes
+        has_country_flag = A94_darnassus_path_empire
+    }
+
+    A94_darnassus_imperial_court = {
+        icon = mission_crown_of_heavens
+        position = 6
+        required_missions = { A94_darnassus_future_of_the_kaldorei }
+        provinces_to_highlight = { is_capital = yes owned_by = ROOT }
+        trigger = {
+            tag = U04
+            government = monarchy
+            stability = 2
+            legitimacy = 75
+            capital_scope = { development = 30 has_courthouse_building_trigger = yes }
+        }
+        effect = {
+            add_country_modifier = { name = A94_darnassus_imperial_court duration = -1 }
+            add_adm_power = 100
+        }
+    }
+
+    A94_darnassus_imperial_roads = {
+        icon = mission_crown_of_heavens
+        position = 7
+        required_missions = { A94_darnassus_imperial_court }
+        provinces_to_highlight = { owned_by = ROOT is_state = yes NOT = { has_courthouse_building_trigger = yes } }
+        trigger = {
+            total_development = 600
+            num_of_owned_provinces_with = { value = 6 is_state = yes has_courthouse_building_trigger = yes }
+            num_of_owned_provinces_with = { value = 6 is_state = yes development = 15 }
+        }
+        effect = {
+            add_country_modifier = { name = A94_darnassus_imperial_roads duration = -1 }
+            add_dip_power = 100
+        }
+    }
+
+    A94_darnassus_imperial_banners = {
+        icon = mission_elune_warrior
+        position = 8
+        required_missions = { A94_darnassus_imperial_roads }
+        trigger = {
+            mission_completed = A94_darnassus_sentinel_host
+            army_size = 60
+            army_tradition = 50
+            mil_tech = 16
+            manpower_percentage = 0.5
+        }
+        effect = {
+            add_country_modifier = { name = A94_darnassus_imperial_banners duration = -1 }
+            add_mil_power = 100
+        }
+    }
+
+    A94_darnassus_imperial_havens = {
+        icon = mission_ship_3
+        position = 9
+        required_missions = { A94_darnassus_imperial_banners }
+        trigger = {
+            mission_completed = A94_darnassus_great_sea_patrol
+            num_of_ports = 12
+            navy_size = 40
+            navy_tradition = 40
+            total_development = 1000
+        }
+        effect = {
+            add_country_modifier = { name = A94_darnassus_imperial_havens duration = -1 }
+            add_prestige = 20
+        }
+    }
+
+    A94_darnassus_restore_empire = {
+        icon = mission_azshara
+        position = 10
+        required_missions = { A94_darnassus_imperial_havens }
+
+        provinces_to_highlight = {
+            OR = {
+                AND = {
+                    OR = { province_id = 2504 province_id = 3645 province_id = 1492 province_id = 1331 province_id = 1304 province_id = 2268 province_id = 1297 province_id = 2226 province_id = 1431 }
+                    NOT = { AND = { owned_by = ROOT is_core = ROOT } }
+                }
+                AND = {
+                    OR = { province_id = 3282 province_id = 3182 province_id = 3178 }
+                    NOT = { country_or_subject_holds = ROOT }
+                }
+            }
+        }
+
+        trigger = {
+            mission_completed = A94_darnassus_world_trees
+            tag = U04
+            wwu_kaldorei_empire_restoration_ready = yes
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_restore_empire duration = -1 }
+        }
+    }
+
+    A94_darnassus_kaldorei_provinces = {
+        icon = mission_crown_of_heavens
+        position = 11
+        required_missions = { A94_darnassus_restore_empire }
+
+        trigger = {
+            tag = U04
+            is_subject = no
+            is_at_war = no
+            total_development = 2400
+            num_of_owned_provinces_with = { value = 10 has_courthouse_building_trigger = yes is_state = yes }
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_kaldorei_provinces duration = -1 }
+            add_adm_power = 150
+        }
+    }
+    A94_darnassus_azshara_claim = {
+        icon = mission_crown_of_heavens
+        position = 12
+        required_missions = { A94_darnassus_kaldorei_provinces }
+
+        provinces_to_highlight = {
+            owner = { A94_darnassus_azshara_target = yes }
+        }
+
+        trigger = {
+            government = monarchy
+            is_subject = no
+            is_at_war = no
+            custom_trigger_tooltip = {
+                tooltip = A94_darnassus_azshara_target_tt
+                any_country = { A94_darnassus_azshara_target = yes }
+            }
+        }
+
+        effect = {
+            if = {
+                limit = { NJZ = { A94_darnassus_azshara_target = yes } }
+                add_casus_belli = { type = cb_restore_personal_union_mission target = NJZ months = 240 }
+            }
+            else = {
+                random_country = {
+                    limit = { A94_darnassus_azshara_target = yes }
+                    save_event_target_as = A94_darnassus_azshara_realm
+                }
+                add_casus_belli = { type = cb_restore_personal_union_mission target = event_target:A94_darnassus_azshara_realm months = 240 }
+            }
+            add_prestige = 10
+        }
+    }
+}
+
+A94_darnassus_highborne_missions = {
+    slot = 5
+    generic = no
+    ai = yes
+    has_country_shield = yes
+
+    potential = {
+        A94_darnassus_origin = yes
+        has_personal_tab_active = yes
+        has_country_flag = A94_darnassus_academy_licensed
+        OR = {
+            has_country_flag = A94_darnassus_path_sisterhood
+            has_country_flag = A94_darnassus_path_empire
+        }
+    }
+
+    A94_darnassus_highborne_lecterns = {
+        icon = mission_arcane_book
+        position = 6
+        required_missions = { A94_darnassus_gilnean_pact }
+
+        trigger = {
+            mission_completed = A94_darnassus_future_of_the_kaldorei
+            A94_darnassus_academy_active = yes
+            capital_scope = { development = 30 has_tower_building_trigger = yes }
+            num_of_owned_provinces_with = { value = 4 religion = ROOT has_tower_building_trigger = yes }
+        }
+
+        effect = {
+            capital_scope = { add_province_modifier = { name = A94_darnassus_highborne_lecterns duration = -1 } }
+            add_dip_power = 100
+        }
+    }
+
+    A94_darnassus_ley_observatories = {
+        icon = mission_arcane_tower
+        position = 7
+        required_missions = { A94_darnassus_highborne_lecterns }
+
+        trigger = {
+            A94_darnassus_academy_active = yes
+            adm_tech = 16
+            religious_unity = 0.90
+            num_of_owned_provinces_with = { value = 6 A94_darnassus_observatory_province = yes }
+        }
+
+        effect = {
+            add_country_modifier = { name = A94_darnassus_ley_observatories duration = 9125 }
+        }
+    }
+
+    A94_darnassus_arcane_charter = {
+        icon = mission_azshara
+        position = 8
+        required_missions = { A94_darnassus_ley_observatories }
+
+        trigger = {
+            A94_darnassus_academy_active = yes
+            is_subject = no
+            is_at_war = no
+            adm_tech = 18
+            dip_tech = 18
+            total_development = 500
+            num_of_owned_provinces_with = { value = 8 A94_darnassus_observatory_province = yes }
+        }
+
+        effect = {
+            set_country_flag = A94_darnassus_unlocked_ley_survey
+            custom_tooltip = A94_darnassus_unlock_ley_survey_tt
+            add_country_modifier = { name = A94_darnassus_arcane_charter duration = -1 }
+            country_event = { id = wwu_darnassus.18 days = 1 }
+        }
+    }
+}
+

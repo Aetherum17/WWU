@@ -1,0 +1,31 @@
+country_decisions = {
+    A94_darnassus_invite_malfurion = {
+        potential = {
+            A94_darnassus_tyrande_rules = yes
+            NOT = { has_country_flag = A94_darnassus_malfurion_received }
+            NOT = { has_country_flag = A94_darnassus_malfurion_pending }
+        }
+        allow = { A94_darnassus_malfurion_available = yes }
+        effect = {
+            set_country_flag = A94_darnassus_consort_office
+            set_country_flag = A94_darnassus_malfurion_pending
+            country_event = { id = wwu_darnassus.22 days = 1 }
+        }
+        ai_will_do = { factor = 1 }
+    }
+
+    A94_darnassus_designate_shandris = {
+        potential = {
+            A94_darnassus_tyrande_rules = yes
+            NOT = { has_country_flag = A94_darnassus_shandris_received }
+            NOT = { has_country_flag = A94_darnassus_shandris_pending }
+        }
+        allow = { A94_darnassus_shandris_available = yes }
+        effect = {
+            set_country_flag = A94_darnassus_heir_office
+            set_country_flag = A94_darnassus_shandris_pending
+            country_event = { id = wwu_darnassus.23 days = 1 }
+        }
+        ai_will_do = { factor = 1 }
+    }
+}

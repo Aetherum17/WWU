@@ -1,0 +1,103 @@
+on_startup__darnassus_teldrassil = {
+    # Restore the historical marker in saves made before it was set by history.
+    if = {
+        limit = {
+            tag = A94
+            is_date = 622.1.1
+            owns = 1073
+            NOT = { has_global_flag = seeds_of_teldrassil }
+            NOT = { has_global_flag = teldrassil_burned }
+        }
+        set_global_flag = seeds_of_teldrassil
+    }
+}
+
+on_pulse__darnassus_grove_diplomacy = {
+    if = {
+        limit = { OR = { tag = H01 A94_darnassus_origin = yes } }
+        A94_darnassus_sync_grove = { GROVE = H02 }
+        A94_darnassus_sync_grove = { GROVE = A95 }
+    }
+}
+
+A94_darnassus_sync_grove = {
+    if = {
+        limit = { war_with = $GROVE$ }
+        set_country_flag = A94_darnassus_grove_pact_broken_$GROVE$
+    }
+    if = {
+        limit = { A94_darnassus_grove_cooperation = { GROVE = $GROVE$ } }
+        # Seed the trust of established historical friends once, not every month.
+        if = {
+            limit = { NOT = { has_country_flag = A94_darnassus_grove_trust_initialized_$GROVE$ } }
+            if = {
+                limit = { NOT = { trust = { who = $GROVE$ value = 80 } } }
+                add_trust = { who = $GROVE$ value = 30 }
+            }
+            $GROVE$ = {
+                if = {
+                    limit = { NOT = { trust = { who = ROOT value = 80 } } }
+                    add_trust = { who = ROOT value = 30 }
+                }
+            }
+            set_country_flag = A94_darnassus_grove_trust_initialized_$GROVE$
+        }
+        $GROVE$ = {
+            if = {
+                limit = { ai = yes }
+                set_ai_attitude = { who = ROOT attitude = attitude_friendly locked = yes }
+                set_country_flag = A94_darnassus_grove_attitude_locked_@ROOT
+            }
+        }
+        if = {
+            limit = { ai = yes }
+            set_ai_attitude = { who = $GROVE$ attitude = attitude_friendly locked = yes }
+            set_country_flag = A94_darnassus_attitude_locked_$GROVE$
+        }
+    }
+    else = { A94_darnassus_unlock_grove = { GROVE = $GROVE$ } }
+}
+
+A94_darnassus_unlock_grove = {
+    $GROVE$ = {
+        if = {
+            limit = { exists = yes has_country_flag = A94_darnassus_grove_attitude_locked_@ROOT }
+            if = {
+                limit = {
+                    ai = yes
+                    NOT = { wwu_faction_same_camp = { OTHER = ROOT } }
+                    NOT = { wwu_faction_hostile_outlook = { OTHER = ROOT } }
+                    NOT = { ROOT = { wwu_faction_hostile_outlook = { OTHER = PREV } } }
+                }
+                if = {
+                    limit = { war_with = ROOT }
+                    set_ai_attitude = { who = ROOT attitude = attitude_hostile locked = no }
+                }
+                else = { set_ai_attitude = { who = ROOT attitude = attitude_neutral locked = no } }
+            }
+            clr_country_flag = A94_darnassus_grove_attitude_locked_@ROOT
+        }
+    }
+    if = {
+        limit = { has_country_flag = A94_darnassus_attitude_locked_$GROVE$ }
+        if = {
+            limit = {
+                ai = yes
+                NOT = { wwu_faction_same_camp = { OTHER = $GROVE$ } }
+                NOT = { wwu_faction_hostile_outlook = { OTHER = $GROVE$ } }
+                NOT = { $GROVE$ = { wwu_faction_hostile_outlook = { OTHER = ROOT } } }
+            }
+            if = {
+                limit = { war_with = $GROVE$ }
+                set_ai_attitude = { who = $GROVE$ attitude = attitude_hostile locked = no }
+            }
+            else = { set_ai_attitude = { who = $GROVE$ attitude = attitude_neutral locked = no } }
+        }
+        clr_country_flag = A94_darnassus_attitude_locked_$GROVE$
+    }
+}
+
+A94_darnassus_unlock_groves = {
+    A94_darnassus_unlock_grove = { GROVE = H02 }
+    A94_darnassus_unlock_grove = { GROVE = A95 }
+}

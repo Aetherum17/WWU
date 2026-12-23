@@ -1,3 +1,13 @@
+wwu_mercenary_moonwatch = {
+    country_trigger = { always = no }
+    sprite_infantry = {
+        0 = wwu_anim_kaldorei_sentinel_INFANTRY_1
+        1 = wwu_anim_kaldorei_sentinel_INFANTRY_2
+        2 = wwu_anim_kaldorei_sentinel_INFANTRY_3
+        3 = wwu_anim_kaldorei_sentinel_INFANTRY_4
+    }
+}
+
 wwu_mercenary_kalimdor_centaur = {
     country_trigger = { always = no }
     sprite_infantry = {

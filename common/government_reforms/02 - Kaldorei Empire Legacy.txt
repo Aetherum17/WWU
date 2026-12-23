@@ -1,0 +1,10 @@
+kaldorei_empire_legacy = {
+    icon = "paper_money_map"
+    legacy_government = yes
+    monarchy = yes
+    valid_for_new_country = no
+    allow_normal_conversion = no
+    allow_convert = no
+    valid_for_nation_designer = no
+    ai = { factor = 0 }
+}

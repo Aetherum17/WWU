@@ -1,0 +1,21 @@
+kaldorei_empire_reform = {
+    icon = "ancient_history"
+    legacy_equivalent = kaldorei_empire_legacy
+    valid_for_new_country = no
+    allow_normal_conversion = no
+    allow_convert = no
+    valid_for_nation_designer = no
+    lock_level_when_selected = yes
+    fixed_rank = 3
+    potential = { tag = U04 }
+    modifiers = {
+        governing_capacity = 150
+        diplomatic_reputation = 1
+        max_absolutism = 10
+    }
+    custom_attributes = {
+        locked_government_type = yes
+        enables_automatic_spellcasting_ruler = yes
+    }
+    ai = { factor = 0 }
+}

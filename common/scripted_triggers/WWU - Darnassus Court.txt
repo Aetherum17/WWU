@@ -1,0 +1,79 @@
+A94_darnassus_tyrande_rules = {
+    A94_darnassus_origin = yes
+    OR = { has_ruler_flag = ruler_portrait_tyrande has_ruler_flag = lore_character_k_tyrande has_ruler = "Tyrande" }
+}
+
+A94_darnassus_malfurion_available = {
+    A94_darnassus_tyrande_rules = yes
+    is_subject = no
+    is_at_war = no
+    is_date = 618.1.1
+    mission_completed = A94_darnassus_moonglade
+    NOT = { has_country_flag = A94_darnassus_malfurion_received }
+    NOT = { has_global_flag = lore_a_malfurion_stormrage_dead }
+    NOT = { has_global_flag = lore_a_malfurion_stormrage_unavailable }
+    H02 = { NOT = { has_country_modifier = dreaming } }
+    OR = {
+        H02 = { exists = yes A94_darnassus_friendly_country = yes }
+        2135 = { owned_by = ROOT }
+    }
+    OR = {
+        AND = { has_global_flag = enabled_lore_successions has_global_flag = lore_key_saved_a_malfurion_stormrage }
+        H02 = { exists = yes has_ruler = "Malfurion" }
+        any_country = {
+            exists = yes
+            OR = { has_ruler_flag = lore_character_a_malfurion_stormrage has_ruler_flag = ruler_portrait_malfurion }
+        }
+    }
+}
+
+A94_darnassus_shandris_available = {
+    A94_darnassus_tyrande_rules = yes
+    is_subject = no
+    is_at_war = no
+    stability = 1
+    prestige = 25
+    mission_completed = A94_darnassus_feathermoon
+    NOT = { has_country_flag = A94_darnassus_shandris_received }
+    NOT = { has_global_flag = lore_a_shandris_feathermoon_dead }
+    NOT = { has_global_flag = lore_a_shandris_feathermoon_unavailable }
+    OR = {
+        FRS = { exists = yes A94_darnassus_friendly_country = yes }
+        4463 = { owned_by = ROOT }
+    }
+    OR = {
+        AND = { has_global_flag = enabled_lore_successions has_global_flag = lore_key_saved_a_shandris_feathermoon }
+        FRS = { exists = yes has_ruler = "Shandris" }
+        any_country = { exists = yes has_ruler_flag = lore_character_a_shandris_feathermoon }
+    }
+}
+
+A94_darnassus_designated_succession = {
+    A94_darnassus_origin = yes
+    has_country_flag = A94_darnassus_shandris_received
+    OR = { has_heir_flag = A94_darnassus_shandris_heir has_ruler_flag = A94_darnassus_shandris_heir has_ruler = "Shandris" }
+}
+
+lore_succession_protects_heir = {
+    OR = {
+        AND = {
+            has_global_flag = enabled_lore_successions
+            A94_darnassus_origin = yes
+            has_heir_flag = A94_darnassus_shandris_heir
+            NOT = { has_global_flag = lore_a_shandris_feathermoon_dead }
+        }
+        lore_succession_protects_heir_standard = yes
+    }
+}
+
+lore_succession_protects_consort = {
+    OR = {
+        AND = {
+            has_global_flag = enabled_lore_successions
+            A94_darnassus_origin = yes
+            has_consort_flag = A94_darnassus_malfurion_consort
+            NOT = { has_global_flag = lore_a_malfurion_stormrage_dead }
+        }
+        lore_succession_protects_consort_standard = yes
+    }
+}

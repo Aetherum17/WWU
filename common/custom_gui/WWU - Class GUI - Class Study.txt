@@ -222,6 +222,7 @@ custom_button = {
     trigger = { 
         has_class_study_cost = yes
         can_be_mage = yes
+        FROM = { A94_darnassus_can_study_arcane = yes }
     }
     
     effect = { 

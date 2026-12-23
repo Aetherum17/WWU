@@ -9,6 +9,12 @@ country_decisions = {
             custom_tooltip = A12_GIL_TALDOREN_OFFER_TT
             hidden_effect = { A12_gilneas_taldoren_send_request = yes }
         }
-        ai_will_do = { factor = 0.1 }
+        ai_will_do = {
+            factor = 0.1
+            modifier = {
+                factor = 0
+                has_country_flag = A94_darnassus_taldoren_stewardship
+            }
+        }
     }
 }

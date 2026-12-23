@@ -1,0 +1,90 @@
+A94_darnassus_origin = {
+    OR = {
+        tag = A94
+        AND = {
+            tag = U04
+            OR = {
+                has_country_flag = A94_darnassus_restored_empire
+                was_tag = A94
+            }
+        }
+    }
+}
+
+A94_darnassus_friendly_country = {
+    exists = yes
+    OR = {
+        tag = ROOT
+        is_subject_of = ROOT
+        alliance_with = ROOT
+    }
+}
+
+A94_darnassus_friendly_site = {
+    custom_trigger_tooltip = {
+        tooltip = A94_darnassus_friendly_site_tt
+        is_city = yes
+        owner = { A94_darnassus_friendly_country = yes }
+        controller = { A94_darnassus_friendly_country = yes }
+    }
+}
+
+A94_darnassus_world_tree_owned = {
+    is_city = yes
+    owned_by = ROOT
+    controlled_by = ROOT
+}
+
+A94_darnassus_azshara_target = {
+    exists = yes
+    NOT = { tag = ROOT }
+    is_subject = no
+    government = monarchy
+    NOT = { war_with = ROOT }
+    OR = {
+        has_ruler_flag = ruler_portrait_azshara
+        AND = {
+            has_ruler = "Azshara"
+            dynasty = "the Vainglorious"
+        }
+    }
+}
+
+A94_darnassus_sisterhood_in_power = {
+    government = theocracy
+    religion = elune
+}
+
+A94_darnassus_academy_active = {
+    has_country_flag = A94_darnassus_academy_licensed
+}
+
+A94_darnassus_western_yard = {
+    OR = { region = region_teldrassil region = region_darkshore }
+    has_port = yes
+    has_shipyard_building_trigger = yes
+}
+
+A94_darnassus_rite_province = {
+    controlled_by = ROOT
+    is_state = yes
+    religion = elune
+    has_temple_building_trigger = yes
+}
+
+A94_darnassus_observatory_province = {
+    controlled_by = ROOT
+    is_state = yes
+    religion = ROOT
+    has_tower_building_trigger = yes
+}
+
+A94_darnassus_can_study_arcane = {
+    custom_trigger_tooltip = {
+        tooltip = A94_darnassus_mage_study_allowed_tt
+        OR = {
+            NOT = { A94_darnassus_origin = yes }
+            A94_darnassus_academy_active = yes
+        }
+    }
+}

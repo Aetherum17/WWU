@@ -1,0 +1,11 @@
+A94_darnassus_taldoren_send_request = {
+    if = {
+        limit = { A94_darnassus_taldoren_can_request = yes }
+        set_country_flag = A94_darnassus_taldoren_offer_seen
+        clr_country_flag = A94_darnassus_taldoren_last_request
+        set_country_flag = A94_darnassus_taldoren_last_request
+        clr_country_flag = A94_darnassus_taldoren_pending
+        set_country_flag = A94_darnassus_taldoren_pending
+        A12 = { country_event = { id = wwu_darnassus.31 } }
+    }
+}

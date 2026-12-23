@@ -2,15 +2,20 @@ country_decisions = {
     restore_kaldorei_empire = {
 		major = yes
         ai_importance = 0
-        
-		potential = { 
-            has_country_flag = display_formable_decisions  
-            
+
+		potential = {
+            NOT = { has_country_flag = A94_darnassus_path_sisterhood }
+            OR = {
+                NOT = { A94_darnassus_origin = yes }
+                has_country_flag = A94_darnassus_path_empire
+            }
+            has_country_flag = display_formable_decisions
+
             NOT = { has_country_flag = enacted_final_tag_formation }
-            
+
             # Exclusions
 			NOT = { exists = U04 }
-            
+
             # Requisites
 			OR = {
 			    has_country_flag = rebuild_ancient_elven_cities
@@ -20,7 +25,7 @@ country_decisions = {
 				tag = NJZ
 			}
 		}
-        
+
         provinces_to_highlight = {
 			OR = {
                 province_id = 2504
@@ -37,80 +42,11 @@ country_decisions = {
 				province_id = 3182
 			}
 		}
-        
-		allow = {
-            # Ownership   
-			owns_core_province = 2504
-			owns_core_province = 3645
-			owns_core_province = 1492
-			owns_core_province = 1331
-			owns_core_province = 1304
-            owns_core_province = 2268			
-			owns_core_province = 1297
-			owns_core_province = 2226
-			owns_core_province = 1431
 
-			3282 = {
-				country_or_subject_holds = ROOT
-			}
-			3182 ={
-				country_or_subject_holds = ROOT
-			}
-			3178 = {
-				country_or_subject_holds = ROOT
-			}
-            
-            # General
-			is_at_war = no	
-			stability = 3
-			total_development = 2000
-            
-		}
-        
-		effect = {           
-            # Switch
-			change_tag = U04
-			
-			if = {
-			    limit = {
-			        culture_group = culture_group_darnassian
-				}
-			    change_primary_culture = culture_night_elf
-			}
-			if = {
-			    limit = {
-			        culture_group = culture_group_shalassian
-				}
-			    change_primary_culture = culture_nightborne
-			}
-			
-            custom_tooltip = CHANGE_CULTURE_NIGHT_ELF_TT
-            custom_tooltip = CHANGE_CULTURE_NIGHTBORNE_TT
-            
-            hidden_effect = {
-                every_owned_province = { 
-                    limit = {
-                        culture_group = culture_group_darnassian
-                        NOT = { culture = culture_night_elf }
-                    }
-                    change_culture = culture_night_elf 
-                }
-                every_owned_province = { 
-                    limit = {
-                        culture_group = culture_group_shalassian
-                        NOT = { culture = culture_nightborne }
-                    }
-                    change_culture = culture_nightborne 
-                }
-            }
-            
-			# Bonus
-            add_formable_bonus = yes
-            trigger_ni_switch = yes
-            #trigger_mission_switch = yes
-            set_final_tag_status = yes
-		}
-		
+		allow = { wwu_kaldorei_empire_restoration_ready = yes }
+
+		effect = { wwu_restore_kaldorei_empire = yes }
+
 		ai_will_do = {
 			factor = 1
 		}

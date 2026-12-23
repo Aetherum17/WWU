@@ -1122,8 +1122,10 @@ A12_gilneas_column_4 = {
         }
         trigger = {
             3021 = {
-                owned_by = ROOT
-                controlled_by = ROOT
+                OR = {
+                    AND = { owned_by = ROOT controlled_by = ROOT }
+                    ROOT = { A12_gilneas_taldoren_stewardship_access = yes }
+                }
             }
             stability = 0
             adm_power = 100

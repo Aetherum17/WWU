@@ -9,6 +9,14 @@ country_decisions = {
             has_country_flag = display_major_decisions
             
 			NOT = { has_global_flag = seeds_of_teldrassil }
+
+            # The druid orders pursue this only when the story calls for a new tree.
+            OR = {
+                ai = no
+                NOR = { tag = H02 tag = A95 }
+                has_global_flag = nordrassil_burned
+                has_country_flag = night_elf_ambition
+            }
             
             # Allow for a non-Night Elf to create it if they are friends with a Night Elf nation
             OR = { 

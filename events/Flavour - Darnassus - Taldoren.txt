@@ -1,0 +1,99 @@
+namespace = wwu_darnassus
+
+country_event = {
+    id = wwu_darnassus.30
+    title = wwu_darnassus.30.title
+    desc = wwu_darnassus.30.desc
+    picture = MALFURION_eventPicture
+    trigger = {
+        A94_darnassus_taldoren_can_request = yes
+        mission_completed = A94_darnassus_gilnean_pact
+        NOT = { has_country_flag = A94_darnassus_taldoren_offer_seen }
+    }
+    mean_time_to_happen = { months = 3 }
+    immediate = { set_country_flag = A94_darnassus_taldoren_offer_seen }
+
+    option = {
+        name = wwu_darnassus.30.a
+        trigger = { A94_darnassus_taldoren_can_request = yes }
+        ai_chance = { factor = 80 }
+        custom_tooltip = A94_darnassus_taldoren_offer_tt
+        hidden_effect = { A94_darnassus_taldoren_send_request = yes }
+    }
+    option = {
+        name = wwu_darnassus.30.b
+        ai_chance = { factor = 20 }
+    }
+}
+
+country_event = {
+    id = wwu_darnassus.31
+    title = wwu_darnassus.31.title
+    desc = wwu_darnassus.31.desc
+    picture = MALFURION_eventPicture
+    is_triggered_only = yes
+
+    option = {
+        name = wwu_darnassus.31.a
+        trigger = { A94_darnassus_taldoren_transfer_valid = yes }
+        ai_chance = {
+            factor = 75
+            modifier = { factor = 2 alliance_with = FROM }
+        }
+        custom_tooltip = A94_darnassus_taldoren_accept_tt
+        hidden_effect = {
+            if = {
+                limit = { A94_darnassus_taldoren_transfer_valid = yes }
+                FROM = {
+                    add_treasury = -300
+                    clr_country_flag = A94_darnassus_taldoren_pending
+                    save_event_target_as = A94_darnassus_taldoren_new_keeper
+                }
+                add_treasury = 300
+                set_country_flag = A94_darnassus_taldoren_stewardship
+                set_country_flag = A12_gilneas_taldoren_offer_seen
+                3021 = {
+                    cede_province = event_target:A94_darnassus_taldoren_new_keeper
+                    change_controller = event_target:A94_darnassus_taldoren_new_keeper
+                    add_core = event_target:A94_darnassus_taldoren_new_keeper
+                }
+                add_opinion = { who = FROM modifier = A12_gilneas_taldoren_agreement }
+                FROM = {
+                    add_opinion = { who = A12 modifier = A12_gilneas_taldoren_agreement }
+                    country_event = { id = wwu_darnassus.32 }
+                }
+            }
+        }
+    }
+    option = {
+        name = wwu_darnassus.31.b
+        ai_chance = { factor = 25 }
+        hidden_effect = {
+            FROM = {
+                if = {
+                    limit = { exists = yes has_country_flag = A94_darnassus_taldoren_pending }
+                    clr_country_flag = A94_darnassus_taldoren_pending
+                    country_event = { id = wwu_darnassus.33 }
+                }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = wwu_darnassus.32
+    title = wwu_darnassus.32.title
+    desc = wwu_darnassus.32.desc
+    picture = MALFURION_eventPicture
+    is_triggered_only = yes
+    option = { name = wwu_darnassus.32.a }
+}
+
+country_event = {
+    id = wwu_darnassus.33
+    title = wwu_darnassus.33.title
+    desc = wwu_darnassus.33.desc
+    picture = MALFURION_eventPicture
+    is_triggered_only = yes
+    option = { name = wwu_darnassus.33.a }
+}

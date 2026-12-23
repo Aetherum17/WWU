@@ -1,0 +1,310 @@
+namespace = wwu_darnassus
+
+country_event = {
+    id = wwu_darnassus.1
+    title = wwu_darnassus.1.title
+    desc = wwu_darnassus.1.desc
+    picture = DARNASSUS_ASPIRANT_eventPicture
+
+    trigger = {
+        ai = no
+        A94_darnassus_origin = yes
+        mission_completed = A94_darnassus_sisterhood
+        is_at_war = no
+        NOT = { has_country_flag = A94_darnassus_highborne_hearing }
+    }
+
+    mean_time_to_happen = { months = 24 }
+    immediate = { set_country_flag = A94_darnassus_highborne_hearing }
+
+    option = {
+        name = wwu_darnassus.1.a
+        add_adm_power = -40
+        set_country_flag = A94_darnassus_highborne_admitted
+    }
+    option = {
+        name = wwu_darnassus.1.b
+        add_prestige = 10
+    }
+}
+
+country_event = {
+    id = wwu_darnassus.2
+    title = wwu_darnassus.2.title
+    desc = wwu_darnassus.2.desc
+    picture = MALFURION_eventPicture
+
+    trigger = {
+        ai = no
+        A94_darnassus_origin = yes
+        is_at_war = no
+        has_country_flag = A94_darnassus_highborne_admitted
+        had_country_flag = { flag = A94_darnassus_highborne_admitted days = 180 }
+        NOT = { has_country_flag = A94_darnassus_arcane_hearing }
+    }
+
+    mean_time_to_happen = { months = 16 }
+    immediate = { set_country_flag = A94_darnassus_arcane_hearing }
+
+    option = {
+        name = wwu_darnassus.2.a
+        add_dip_power = -50
+        add_stability = -1
+        add_country_modifier = { name = A94_darnassus_arcane_academy duration = 3650 }
+        set_country_flag = A94_darnassus_academy_licensed
+        swap_non_generic_missions = yes
+    }
+    option = {
+        name = wwu_darnassus.2.b
+        add_adm_power = 50
+    }
+}
+
+country_event = {
+    id = wwu_darnassus.3
+    title = wwu_darnassus.3.title
+    desc = wwu_darnassus.3.desc
+    picture = TYRANDE_WHISPERWIND_eventPicture
+
+    trigger = {
+        ai = no
+        A94_darnassus_origin = yes
+        is_at_war = no
+        is_subject = no
+        stability = 1
+        has_country_flag = A94_darnassus_academy_licensed
+        had_country_flag = { flag = A94_darnassus_academy_licensed days = 180 }
+        NOT = { has_country_flag = A94_darnassus_crown_debated }
+    }
+
+    mean_time_to_happen = { months = 12 }
+    immediate = { set_country_flag = A94_darnassus_crown_debated }
+
+    option = {
+        name = wwu_darnassus.3.a
+        add_country_modifier = { name = A94_darnassus_arcane_academy duration = 3650 }
+        add_adm_power = 50
+        add_prestige = 15
+    }
+    option = {
+        name = wwu_darnassus.3.b
+        add_stability = 1
+    }
+}
+
+country_event = {
+    id = wwu_darnassus.11
+    title = wwu_darnassus.11.title
+    desc = wwu_darnassus.11.desc
+    picture = TYRANDE_WHISPERWIND_eventPicture
+    is_triggered_only = yes
+    trigger = { A94_darnassus_origin = yes }
+
+    option = {
+        name = wwu_darnassus.11.a
+        add_prestige = 5
+    }
+    option = {
+        name = wwu_darnassus.11.b
+        add_adm_power = 25
+    }
+}
+
+country_event = {
+    id = wwu_darnassus.12
+    title = wwu_darnassus.12.title
+    desc = wwu_darnassus.12.desc
+    picture = DARNASSUS_ASPIRANT_eventPicture
+    is_triggered_only = yes
+    trigger = { A94_darnassus_origin = yes }
+
+    option = {
+        name = wwu_darnassus.12.a
+        add_manpower = 1
+    }
+    option = {
+        name = wwu_darnassus.12.b
+        add_mil_power = 25
+    }
+}
+
+country_event = {
+    id = wwu_darnassus.13
+    title = wwu_darnassus.13.title
+    desc = wwu_darnassus.13.desc
+    picture = MALFURION_eventPicture
+    is_triggered_only = yes
+    trigger = { A94_darnassus_origin = yes }
+
+    option = {
+        name = wwu_darnassus.13.a
+        add_prestige = 10
+    }
+}
+
+country_event = {
+    id = wwu_darnassus.14
+    title = wwu_darnassus.14.title
+    desc = wwu_darnassus.14.desc
+    picture = ROYAL_DATE_eventPicture
+    is_triggered_only = yes
+    trigger = { A94_darnassus_origin = yes }
+
+    option = {
+        name = wwu_darnassus.14.a
+        add_dip_power = 25
+    }
+    option = {
+        name = wwu_darnassus.14.b
+        add_navy_tradition = 5
+    }
+}
+
+country_event = {
+    id = wwu_darnassus.15
+    title = wwu_darnassus.15.title
+    desc = wwu_darnassus.15.desc
+    picture = DARNASSUS_ASPIRANT_eventPicture
+    is_triggered_only = yes
+    trigger = {
+        A94_darnassus_origin = yes
+        A94_darnassus_sisterhood_in_power = yes
+    }
+
+    option = {
+        name = wwu_darnassus.15.a
+        add_adm_power = 25
+    }
+    option = {
+        name = wwu_darnassus.15.b
+        add_manpower = 1
+    }
+}
+
+country_event = {
+    id = wwu_darnassus.16
+    title = wwu_darnassus.16.title
+    desc = wwu_darnassus.16.desc
+    picture = TYRANDE_WHISPERWIND_eventPicture
+    is_triggered_only = yes
+    trigger = {
+        A94_darnassus_origin = yes
+        A94_darnassus_sisterhood_in_power = yes
+    }
+
+    option = {
+        name = wwu_darnassus.16.a
+        add_prestige = 10
+    }
+}
+
+country_event = {
+    id = wwu_darnassus.17
+    title = wwu_darnassus.17.title
+    desc = wwu_darnassus.17.desc
+    picture = TYRANDE_WHISPERWIND_eventPicture
+    is_triggered_only = yes
+    trigger = {
+        A94_darnassus_origin = yes
+        A94_darnassus_sisterhood_in_power = yes
+    }
+
+    option = {
+        name = wwu_darnassus.17.a
+        add_prestige = 15
+    }
+}
+
+country_event = {
+    id = wwu_darnassus.18
+    title = wwu_darnassus.18.title
+    desc = wwu_darnassus.18.desc
+    picture = MALFURION_eventPicture
+    is_triggered_only = yes
+    trigger = {
+        A94_darnassus_origin = yes
+        A94_darnassus_academy_active = yes
+    }
+
+    option = {
+        name = wwu_darnassus.18.a
+        add_dip_power = 50
+    }
+}
+
+country_event = {
+    id = wwu_darnassus.20
+    title = wwu_darnassus.20.title
+    desc = wwu_darnassus.20.desc
+    picture = TYRANDE_WHISPERWIND_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        A94_darnassus_origin = yes
+        mission_completed = A94_darnassus_future_of_the_kaldorei
+        NOT = { has_country_flag = A94_darnassus_path_sisterhood }
+        NOT = { has_country_flag = A94_darnassus_path_empire }
+    }
+
+    option = {
+        name = wwu_darnassus.20.a
+        ai_chance = { factor = 90 }
+        custom_tooltip = A94_darnassus_choose_sisterhood_tt
+        A94_darnassus_choose_sisterhood = yes
+        add_stability = 1
+    }
+    option = {
+        name = wwu_darnassus.20.b
+        trigger = { OR = { tag = U04 NOT = { exists = U04 } } }
+        ai_chance = { factor = 10 }
+        custom_tooltip = A94_darnassus_choose_empire_tt
+        A94_darnassus_choose_empire = yes
+        add_prestige = 15
+    }
+}
+
+# Update political paths chosen before the imperial government and sanctuary name were added.
+country_event = {
+    id = wwu_darnassus.21
+    title = wwu_darnassus.20.title
+    desc = wwu_darnassus.20.desc
+    picture = TYRANDE_WHISPERWIND_eventPicture
+    hidden = yes
+    trigger = {
+        A94_darnassus_origin = yes
+        OR = {
+            AND = {
+                has_country_flag = A94_darnassus_path_sisterhood
+                OR = {
+                    NOT = { has_country_flag = A94_darnassus_sanctuary_named }
+                    NOT = { has_country_flag = A94_darnassus_grove_friendships_set }
+                }
+            }
+            AND = {
+                has_country_flag = A94_darnassus_path_empire
+                OR = {
+                    AND = { tag = A94 NOT = { exists = U04 } }
+                    AND = {
+                        tag = U04
+                        government = monarchy
+                        OR = {
+                            NOT = { has_reform = kaldorei_empire_reform }
+                            NOT = { has_country_flag = A94_darnassus_grove_friendships_renounced }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    mean_time_to_happen = { days = 1 }
+    immediate = {
+        if = {
+            limit = { has_country_flag = A94_darnassus_path_sisterhood }
+            override_country_name = A94_SANCTUARY_OF_ELUNE
+            set_country_flag = A94_darnassus_sanctuary_named
+            A94_darnassus_befriend_groves = yes
+        }
+        else = { A94_darnassus_choose_empire = yes }
+    }
+    option = { name = OK }
+}

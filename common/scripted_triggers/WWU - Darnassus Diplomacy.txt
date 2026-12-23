@@ -1,0 +1,21 @@
+A94_darnassus_grove_cooperation = {
+    OR = { tag = A94 tag = H01 }
+    NOT = { has_country_flag = A94_darnassus_path_empire }
+    NOT = { has_country_flag = A94_darnassus_grove_pact_broken_$GROVE$ }
+    historical_friend_with = $GROVE$
+    NOT = { war_with = $GROVE$ }
+    NOT = { is_rival = $GROVE$ }
+    trust = { who = $GROVE$ value = 50 }
+    NOT = { has_opinion_modifier = { who = $GROVE$ modifier = aggressive_expansion value = 50 } }
+    NOT = { has_opinion_modifier = { who = $GROVE$ modifier = wwu_faction_betrayal } }
+    NOT = { wwu_faction_hostile_outlook = { OTHER = $GROVE$ } }
+    $GROVE$ = {
+        exists = yes
+        historical_friend_with = ROOT
+        NOT = { is_rival = ROOT }
+        trust = { who = ROOT value = 50 }
+        NOT = { has_opinion_modifier = { who = ROOT modifier = aggressive_expansion value = 50 } }
+        NOT = { has_opinion_modifier = { who = ROOT modifier = wwu_faction_betrayal } }
+        NOT = { wwu_faction_hostile_outlook = { OTHER = ROOT } }
+    }
+}

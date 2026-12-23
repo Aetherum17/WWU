@@ -1,0 +1,57 @@
+A94_darnassus_choose_sisterhood = {
+    clr_country_flag = A94_darnassus_path_sisterhood
+    clr_country_flag = A94_darnassus_path_empire
+    set_country_flag = A94_darnassus_path_sisterhood
+    override_country_name = A94_SANCTUARY_OF_ELUNE
+    set_country_flag = A94_darnassus_sanctuary_named
+    A94_darnassus_befriend_groves = yes
+    if = { limit = { NOT = { government = theocracy } } change_government = theocracy }
+    if = { limit = { NOT = { has_reform = sisterhood_of_elune_reform } } add_government_reform = sisterhood_of_elune_reform }
+    change_religion = elune
+    set_ruler_religion = elune
+    capital_scope = { change_religion = elune }
+    swap_non_generic_missions = yes
+}
+
+A94_darnassus_choose_empire = {
+    clr_country_flag = A94_darnassus_path_sisterhood
+    clr_country_flag = A94_darnassus_path_empire
+    set_country_flag = A94_darnassus_path_empire
+    A94_darnassus_renounce_grove_friendships = yes
+    if = {
+        limit = { tag = A94 NOT = { exists = U04 } }
+        wwu_restore_kaldorei_empire = yes
+    }
+    if = { limit = { NOT = { government = monarchy } } change_government = monarchy }
+    restore_country_name = yes
+    clr_country_flag = A94_darnassus_sanctuary_named
+    add_government_reform = kaldorei_empire_reform
+    set_government_rank = 3
+    swap_non_generic_missions = yes
+}
+
+
+A94_darnassus_befriend_groves = {
+    if = {
+        limit = {
+            NOT = { has_country_flag = A94_darnassus_path_empire }
+            NOT = { tag = U04 }
+        }
+        add_historical_friend = H02
+        add_historical_friend = A95
+        H02 = { if = { limit = { exists = yes } add_historical_friend = ROOT } }
+        A95 = { if = { limit = { exists = yes } add_historical_friend = ROOT } }
+        set_country_flag = A94_darnassus_grove_friendships_set
+        clr_country_flag = A94_darnassus_grove_friendships_renounced
+    }
+}
+
+A94_darnassus_renounce_grove_friendships = {
+    A94_darnassus_unlock_groves = yes
+    remove_historical_friend = H02
+    remove_historical_friend = A95
+    H02 = { if = { limit = { exists = yes } remove_historical_friend = ROOT } }
+    A95 = { if = { limit = { exists = yes } remove_historical_friend = ROOT } }
+    clr_country_flag = A94_darnassus_grove_friendships_set
+    set_country_flag = A94_darnassus_grove_friendships_renounced
+}

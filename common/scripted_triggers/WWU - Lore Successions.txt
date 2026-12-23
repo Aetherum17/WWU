@@ -120,7 +120,7 @@ lore_succession_protects_ruler = {
 
 # Protection applies to the actual character, including a protected heir
 # during a council regency. It does not mark anybody as an immortal race.
-lore_succession_protects_heir = {
+lore_succession_protects_heir_standard = {
     has_global_flag = enabled_lore_successions
     lore_succession_country = yes
     OR = { NOT = { has_country_flag = lore_succession_house_fallen } lore_azeroth_remnant_regime = yes }
@@ -201,7 +201,7 @@ lore_succession_protects_heir = {
     }
 }
 
-lore_succession_protects_consort = {
+lore_succession_protects_consort_standard = {
     has_global_flag = enabled_lore_successions
     lore_succession_country = yes
     NOT = { has_country_flag = lore_succession_house_fallen }

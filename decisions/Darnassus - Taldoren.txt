@@ -1,0 +1,14 @@
+country_decisions = {
+    A94_darnassus_request_taldoren = {
+        potential = {
+            A94_darnassus_origin = yes
+            3021 = { owned_by = A12 }
+        }
+        allow = { A94_darnassus_taldoren_can_request = yes }
+        effect = {
+            custom_tooltip = A94_darnassus_taldoren_offer_tt
+            hidden_effect = { A94_darnassus_taldoren_send_request = yes }
+        }
+        ai_will_do = { factor = 0.1 }
+    }
+}

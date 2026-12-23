@@ -781,6 +781,15 @@ sisterhood_of_elune_reform = {
         max_absolutism = -20
 	}
     
+    conditional = {
+        allow = { has_country_flag = A94_darnassus_consort_office }
+        queen = yes
+    }
+    conditional = {
+        allow = { has_country_flag = A94_darnassus_heir_office }
+        heir = yes
+    }
+
     custom_attributes = {
 		locked_government_type = yes
         succession_theocracy = yes

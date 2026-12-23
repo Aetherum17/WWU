@@ -2134,6 +2134,7 @@ country_event = {
 		
         trigger = {
             can_be_mage = yes
+            A94_darnassus_can_study_arcane = yes
         }
         
         take_class_study_cost = yes

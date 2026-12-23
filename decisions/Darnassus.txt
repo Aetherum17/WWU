@@ -1,0 +1,91 @@
+country_decisions = {
+    A94_darnassus_renew_moonwells = {
+        potential = {
+            A94_darnassus_origin = yes
+            A94_darnassus_sisterhood_in_power = yes
+            has_country_flag = A94_darnassus_unlocked_moonwell_rites
+        }
+
+        allow = {
+            is_at_war = no
+            adm_power = 75
+            treasury = 250
+            any_owned_province = { A94_darnassus_rite_province = yes }
+            custom_trigger_tooltip = {
+                tooltip = A94_darnassus_rite_cooldown_tt
+                OR = {
+                    NOT = { has_country_flag = A94_darnassus_last_moonwell_rite }
+                    had_country_flag = { flag = A94_darnassus_last_moonwell_rite days = 3650 }
+                }
+            }
+        }
+
+        effect = {
+            add_adm_power = -75
+            add_treasury = -250
+            custom_tooltip = A94_darnassus_moonwell_rite_effect_tt
+            hidden_effect = {
+                clr_country_flag = A94_darnassus_last_moonwell_rite
+                set_country_flag = A94_darnassus_last_moonwell_rite
+                every_owned_province = {
+                    limit = { A94_darnassus_rite_province = yes }
+                    add_devastation = -15
+                    add_province_modifier = { name = A94_darnassus_moonwell_blessing duration = 1825 }
+                }
+            }
+        }
+
+        ai_will_do = {
+            factor = 1
+            modifier = { factor = 0 NOT = { treasury = 500 } }
+            modifier = {
+                factor = 0
+                NOT = {
+                    any_owned_province = { A94_darnassus_rite_province = yes devastation = 10 }
+                }
+            }
+        }
+    }
+
+    A94_darnassus_commission_ley_survey = {
+        potential = {
+            A94_darnassus_origin = yes
+            A94_darnassus_academy_active = yes
+            has_country_flag = A94_darnassus_unlocked_ley_survey
+        }
+
+        allow = {
+            is_at_war = no
+            dip_power = 100
+            treasury = 350
+            any_owned_province = { A94_darnassus_observatory_province = yes }
+            custom_trigger_tooltip = {
+                tooltip = A94_darnassus_survey_cooldown_tt
+                OR = {
+                    NOT = { has_country_flag = A94_darnassus_last_ley_survey }
+                    had_country_flag = { flag = A94_darnassus_last_ley_survey days = 3650 }
+                }
+            }
+        }
+
+        effect = {
+            add_dip_power = -100
+            add_treasury = -350
+            custom_tooltip = A94_darnassus_ley_survey_effect_tt
+            hidden_effect = {
+                clr_country_flag = A94_darnassus_last_ley_survey
+                set_country_flag = A94_darnassus_last_ley_survey
+                every_owned_province = {
+                    limit = { A94_darnassus_observatory_province = yes }
+                    add_province_modifier = { name = A94_darnassus_surveyed_ley_lines duration = 1825 }
+                }
+            }
+        }
+
+        ai_will_do = {
+            factor = 1
+            modifier = { factor = 0 NOT = { treasury = 750 } }
+            modifier = { factor = 0 NOT = { dip_power = 350 } }
+        }
+    }
+}

@@ -1,0 +1,48 @@
+A94_darnassus_taldoren_can_request = {
+    A94_darnassus_origin = yes
+    is_at_war = no
+    treasury = 300
+    A12 = {
+        exists = yes
+        is_at_war = no
+        has_opinion = { who = ROOT value = 100 }
+        NOT = { has_country_flag = A12_gilneas_taldoren_request_pending }
+    }
+    3021 = { is_city = yes owned_by = A12 controlled_by = A12 is_capital = no }
+    OR = {
+        NOT = { has_country_flag = A94_darnassus_taldoren_last_request }
+        had_country_flag = { flag = A94_darnassus_taldoren_last_request days = 1825 }
+    }
+    OR = {
+        NOT = { has_country_flag = A94_darnassus_taldoren_pending }
+        had_country_flag = { flag = A94_darnassus_taldoren_pending days = 365 }
+    }
+}
+
+A94_darnassus_taldoren_transfer_valid = {
+    tag = A12
+    is_at_war = no
+    NOT = { has_country_flag = A12_gilneas_taldoren_request_pending }
+    3021 = { is_city = yes owned_by = ROOT controlled_by = ROOT is_capital = no }
+    FROM = {
+        exists = yes
+        A94_darnassus_origin = yes
+        is_at_war = no
+        treasury = 300
+        has_country_flag = A94_darnassus_taldoren_pending
+    }
+}
+
+A12_gilneas_taldoren_stewardship_access = {
+    has_country_flag = A94_darnassus_taldoren_stewardship
+    is_at_war = no
+    3021 = {
+        is_city = yes
+        owner = {
+            A94_darnassus_origin = yes
+            is_at_war = no
+            alliance_with = ROOT
+            controls = 3021
+        }
+    }
+}

@@ -1,0 +1,94 @@
+namespace = wwu_darnassus
+
+country_event = {
+    id = wwu_darnassus.22
+    title = wwu_darnassus.22.title
+    desc = wwu_darnassus.22.desc
+    picture = MALFURION_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_darnassus.22.a
+        trigger = { has_country_flag = A94_darnassus_malfurion_pending A94_darnassus_malfurion_available = yes has_dlc = "Rights of Man" }
+        ai_chance = { factor = 100 }
+        set_country_flag = A94_darnassus_malfurion_received
+        clr_country_flag = A94_darnassus_malfurion_pending
+        set_country_flag = lore_family_update_in_progress
+        define_consort = {
+            name = "Malfurion"
+            dynasty = "Stormrage"
+            age = 40
+            female = no
+            adm = 6
+            dip = 6
+            mil = 6
+            religion = druidism
+            culture = culture_night_elf
+        }
+        set_consort_flag = A94_darnassus_malfurion_consort
+        set_consort_flag = druid_personality
+        set_consort_flag = is_immortal
+        clr_country_flag = lore_family_update_in_progress
+    }
+    option = {
+        name = wwu_darnassus.22.c
+        trigger = {
+            has_country_flag = A94_darnassus_malfurion_pending
+            A94_darnassus_malfurion_available = yes
+            NOT = { has_dlc = "Rights of Man" }
+        }
+        ai_chance = { factor = 100 }
+        set_country_flag = A94_darnassus_malfurion_received
+        clr_country_flag = A94_darnassus_malfurion_pending
+        clr_country_flag = A94_darnassus_consort_office
+        add_country_modifier = { name = A94_darnassus_malfurions_counsel duration = -1 }
+    }
+
+    option = {
+        name = wwu_darnassus.22.b
+        ai_chance = { factor = 0 }
+        clr_country_flag = A94_darnassus_malfurion_pending
+        clr_country_flag = A94_darnassus_consort_office
+    }
+}
+
+country_event = {
+    id = wwu_darnassus.23
+    title = wwu_darnassus.23.title
+    desc = wwu_darnassus.23.desc
+    picture = TYRANDE_WHISPERWIND_eventPicture
+    is_triggered_only = yes
+    option = {
+        name = wwu_darnassus.23.a
+        trigger = { has_country_flag = A94_darnassus_shandris_pending A94_darnassus_shandris_available = yes }
+        ai_chance = { factor = 100 }
+        set_country_flag = lore_family_update_in_progress
+        if = {
+            limit = { has_heir = yes }
+            exile_heir_as = A94_darnassus_former_successor
+        }
+        define_heir = {
+            name = "Shandris"
+            dynasty = "Feathermoon"
+            birth_date = 180.1.1
+            female = yes
+            adm = 4
+            dip = 4
+            mil = 5
+            claim = 100
+            religion = elune
+            culture = culture_night_elf
+        }
+        set_heir_flag = A94_darnassus_shandris_heir
+        set_heir_flag = is_immortal
+        set_heir_flag = warrior_personality
+        set_country_flag = A94_darnassus_shandris_received
+        clr_country_flag = A94_darnassus_shandris_pending
+        clr_country_flag = lore_family_update_in_progress
+    }
+    option = {
+        name = wwu_darnassus.23.b
+        ai_chance = { factor = 0 }
+        clr_country_flag = A94_darnassus_shandris_pending
+        clr_country_flag = A94_darnassus_heir_office
+    }
+}

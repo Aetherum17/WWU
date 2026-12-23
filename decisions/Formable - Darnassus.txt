@@ -37,8 +37,10 @@ country_decisions = {
 		}
         
 		effect = {
-            # Switch
+            # Release attitudes tied to the old tag before setting the new ones.
+            A94_darnassus_unlock_groves = yes
 			change_tag = A94
+            on_pulse__darnassus_grove_diplomacy = yes
             
             region_teldrassil = {
                 cede_province = ROOT
@@ -60,8 +62,8 @@ country_decisions = {
             # Bonus
             add_formable_bonus = yes
             trigger_ni_switch = yes
-            #trigger_mission_switch = yes
             set_final_tag_status = yes
+            switch_mission_set__personal = yes
 		}
 		
 		ai_will_do = {

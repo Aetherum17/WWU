@@ -1,0 +1,53 @@
+wwu_restore_kaldorei_empire = {
+    if = {
+        limit = { tag = H01 }
+        A94_darnassus_renounce_grove_friendships = yes
+    }
+    if = {
+        limit = { tag = A94 }
+        if = {
+            limit = { NOT = { has_country_flag = A94_darnassus_grove_friendships_renounced } }
+            A94_darnassus_renounce_grove_friendships = yes
+        }
+        set_country_flag = A94_darnassus_restored_empire
+    }
+    change_tag = U04
+
+    if = {
+        limit = {
+            culture_group = culture_group_darnassian
+        }
+        change_primary_culture = culture_night_elf
+    }
+    if = {
+        limit = {
+            culture_group = culture_group_shalassian
+        }
+        change_primary_culture = culture_nightborne
+    }
+
+    custom_tooltip = CHANGE_CULTURE_NIGHT_ELF_TT
+    custom_tooltip = CHANGE_CULTURE_NIGHTBORNE_TT
+
+    hidden_effect = {
+        every_owned_province = {
+            limit = {
+                culture_group = culture_group_darnassian
+                NOT = { culture = culture_night_elf }
+            }
+            change_culture = culture_night_elf
+        }
+        every_owned_province = {
+            limit = {
+                culture_group = culture_group_shalassian
+                NOT = { culture = culture_nightborne }
+            }
+            change_culture = culture_nightborne
+        }
+    }
+
+    # Bonus
+    add_formable_bonus = yes
+    trigger_ni_switch = yes
+    set_final_tag_status = yes
+}

@@ -1,0 +1,10 @@
+gov_restored_kaldorei_empire = {
+    rank = {
+        1 = GOV_RESTORED_KALDOREI_EMPIRE
+        2 = GOV_RESTORED_KALDOREI_EMPIRE
+        3 = GOV_RESTORED_KALDOREI_EMPIRE
+    }
+    ruler_male = { 1 = GOV_EMPEROR 2 = GOV_EMPEROR 3 = GOV_EMPEROR }
+    ruler_female = { 1 = GOV_EMPRESS 2 = GOV_EMPRESS 3 = GOV_EMPRESS }
+    trigger = { has_reform = kaldorei_empire_reform }
+}

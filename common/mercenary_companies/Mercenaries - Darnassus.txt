@@ -1,0 +1,24 @@
+wwu_darnassus_moonwatch = {
+    home_province = 1073
+    regiments_per_development = 0.04
+    min_size = 8
+    max_size = 18
+    manpower_pool = 35
+    cavalry_weight = 0
+    artillery_weight = 0
+    cost_modifier = 1.25
+    sprites = { wwu_mercenary_moonwatch }
+
+    trigger = {
+        is_allowed_to_recruit_mercenaries = yes
+        A94_darnassus_origin = yes
+        has_country_flag = A94_darnassus_moonwatch_unlocked
+        1073 = { owned_by = ROOT controlled_by = ROOT }
+    }
+
+    modifier = {
+        infantry_power = 0.10
+        shock_damage_received = -0.10
+        movement_speed = 0.10
+    }
+}

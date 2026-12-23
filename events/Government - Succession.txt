@@ -235,6 +235,7 @@ country_event = {
 
 	trigger = {
         has_government_attribute = succession_theocracy
+        NOT = { A94_darnassus_designated_succession = yes }
 	}
 
     immediate = {
