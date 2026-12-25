@@ -1,5 +1,20 @@
 namespace = wwu_faction_relations
 
+# Membership and war-state caches are refreshed on the next daily tick.
+country_event = {
+    id = wwu_faction_relations.2
+    title = wwu_faction_relations.1.title
+    desc = wwu_faction_relations.1.desc
+    picture = ROYAL_DATE_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+    immediate = {
+        clr_country_flag = wwu_faction_relation_update_pending
+        wwu_faction_remove_internal_rivalries = yes
+    }
+    option = { name = OK }
+}
+
 country_event = {
     id = wwu_faction_relations.1
     title = wwu_faction_relations.1.title
@@ -43,5 +58,56 @@ country_event = {
         name = wwu_faction_relations.1.b
         ai_chance = { factor = 5 }
         add_prestige = -5
+    }
+}
+
+# The active lane expires when the next month of checks is scheduled.
+country_event = {
+    id = wwu_faction_relations.3
+    title = wwu_faction_relations.1.title
+    desc = wwu_faction_relations.1.desc
+    picture = ROYAL_DATE_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+    option = {
+        name = OK
+        wwu_faction_attitude_clock_tick = { LANE = a }
+    }
+}
+country_event = {
+    id = wwu_faction_relations.4
+    title = wwu_faction_relations.1.title
+    desc = wwu_faction_relations.1.desc
+    picture = ROYAL_DATE_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+    option = {
+        name = OK
+        wwu_faction_attitude_clock_tick = { LANE = b }
+    }
+}
+
+# Defer queue creation until after the monthly callback has completed.
+country_event = {
+    id = wwu_faction_relations.5
+    title = wwu_faction_relations.1.title
+    desc = wwu_faction_relations.1.desc
+    picture = ROYAL_DATE_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+    option = {
+        name = OK
+        if = {
+            limit = { has_country_flag = wwu_faction_attitude_clock_owner }
+            if = {
+                limit = { has_global_flag = wwu_faction_attitude_clock_lane_a }
+                wwu_faction_attitude_clock_tick = { LANE = a }
+                wwu_faction_schedule_attitude_checks = { EVENT = wwu_faction_relations.3 }
+            }
+            else = {
+                wwu_faction_attitude_clock_tick = { LANE = b }
+                wwu_faction_schedule_attitude_checks = { EVENT = wwu_faction_relations.4 }
+            }
+        }
     }
 }

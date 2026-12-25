@@ -4,8 +4,8 @@ wwu_faction_campaign_province_secured = {
         is_wasteland = yes
         is_empty = yes
         AND = {
-            owner = { wwu_faction_common_member = { FACTION = $FACTION$ } }
-            controller = { wwu_faction_common_member = { FACTION = $FACTION$ } }
+            owner = { wwu_faction_mission_member = { FACTION = $FACTION$ } }
+            controller = { wwu_faction_mission_member = { FACTION = $FACTION$ } }
         }
     }
 }

@@ -84,6 +84,7 @@ is_in_mission_tab__alliance = {
 
 # Horde
 has_mission_tab__horde = {
+    has_global_flag = horde_reformation
     OR = {
         has_country_modifier = head_of_horde
         has_country_modifier = member_of_horde

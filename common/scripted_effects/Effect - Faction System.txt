@@ -55,6 +55,13 @@ on_monarch_death__faction = {
 
 # ROOT = Country, FROM = Annexed Country
 on_annexed__faction = {
+    if = {
+        limit = { FROM = { has_country_flag = wwu_faction_attitude_clock_owner } }
+        FROM = { clr_country_flag = wwu_faction_attitude_clock_owner }
+        set_country_flag = wwu_faction_attitude_clock_owner
+        clr_global_flag = wwu_faction_attitude_clock_started
+        wwu_faction_start_attitude_clock = yes
+    }
     # If Head of faction is annexed, re-assign leadership
     if = {
         limit = {   
@@ -852,6 +859,7 @@ set_head_of_faction = {
         name = head_of_$faction$
         duration = -1
     }
+    hidden_effect = { wwu_faction_friendship_for = { FACTION = $faction$ } wwu_faction_schedule_relation_update = yes }
 }
 
 set_member_of_faction = {
@@ -859,12 +867,14 @@ set_member_of_faction = {
         name = member_of_$faction$
         duration = -1
     }
+    hidden_effect = { wwu_faction_friendship_for = { FACTION = $faction$ } wwu_faction_schedule_relation_update = yes }
 }
 
 destroy_faction = {
     every_country = {
         remove_country_modifier = head_of_$FACTION$
         remove_country_modifier = member_of_$FACTION$
+        wwu_faction_schedule_relation_update = yes
     }
     clr_global_flag = $FACTION$_exists
 }
@@ -1414,7 +1424,7 @@ horde_decision_effect_1 = {
     }
 
     if = {
-        limit = { wwu_faction_common_member = { FACTION = horde } has_global_flag = wwu_horde_bonds_solidarity_completed }
+        limit = { wwu_faction_mission_member = { FACTION = horde } has_global_flag = wwu_horde_bonds_solidarity_completed }
         add_yearly_manpower = 0.5
     }
 }
@@ -1691,4 +1701,3 @@ dragon_aspects_decision_effect_5 = {
         }
     }
 }
-    

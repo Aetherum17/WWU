@@ -14,7 +14,7 @@ wwu_horde_bonds_ai_progress = {
 wwu_horde_bonds_clear_rewards = {
     if = {
         limit = {
-            NOT = { wwu_faction_common_member = { FACTION = horde } }
+            NOT = { wwu_faction_mission_member = { FACTION = horde } }
             OR = {
                 has_country_modifier = wwu_horde_bonds_markets
                 has_country_modifier = wwu_horde_bonds_workshops

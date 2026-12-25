@@ -2,7 +2,7 @@
 
 lore_key_ruler_d_nerzhul = {
     OR = { tag = A34 tag = P11 }
-    OR = { has_ruler_flag = lore_character_d_nerzhul AND = { OR = { has_ruler = "Ner'zhul" } OR = { dynasty = "Shadowmoon" } } }
+    OR = { has_ruler_flag = lore_character_d_nerzhul AND = { OR = { has_ruler = "Ner'zhul" } OR = { dynasty = "Shadowmoon" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_nerzhul = {
@@ -12,7 +12,7 @@ lore_key_heir_d_nerzhul = {
 
 lore_key_ruler_d_terongor = {
     OR = { tag = A34 }
-    OR = { has_ruler_flag = lore_character_d_terongor AND = { OR = { has_ruler = "Teron'gor" } OR = { dynasty = "Shadowmoon" dynasty = "the Death Knight" } } }
+    OR = { has_ruler_flag = lore_character_d_terongor AND = { OR = { has_ruler = "Teron'gor" } OR = { dynasty = "Shadowmoon" dynasty = "the Death Knight" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_terongor = {
@@ -22,7 +22,7 @@ lore_key_heir_d_terongor = {
 
 lore_key_ruler_d_orbarokh = {
     OR = { tag = A34 }
-    OR = { has_ruler_flag = lore_character_d_orbarokh AND = { OR = { has_ruler = "Or'barokh" } OR = { dynasty = "Shadowmoon" } } }
+    OR = { has_ruler_flag = lore_character_d_orbarokh AND = { OR = { has_ruler = "Or'barokh" } OR = { dynasty = "Shadowmoon" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_orbarokh = {
@@ -32,7 +32,7 @@ lore_key_heir_d_orbarokh = {
 
 lore_key_ruler_d_kargath = {
     OR = { tag = A36 tag = B89 }
-    OR = { has_ruler_flag = lore_character_d_kargath AND = { OR = { has_ruler = "Kargath" } OR = { dynasty = "Bladefist" } } }
+    OR = { has_ruler_flag = lore_character_d_kargath AND = { OR = { has_ruler = "Kargath" } OR = { dynasty = "Bladefist" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_kargath = {
@@ -42,7 +42,7 @@ lore_key_heir_d_kargath = {
 
 lore_key_ruler_d_fenris = {
     OR = { tag = A37 }
-    OR = { has_ruler_flag = lore_character_d_fenris AND = { OR = { has_ruler = "Fenris" } OR = { dynasty = "Wolfbrother" } } }
+    OR = { has_ruler_flag = lore_character_d_fenris AND = { OR = { has_ruler = "Fenris" } OR = { dynasty = "Wolfbrother" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_fenris = {
@@ -52,7 +52,7 @@ lore_key_heir_d_fenris = {
 
 lore_key_ruler_d_garm = {
     OR = { tag = A37 }
-    OR = { has_ruler_flag = lore_character_d_garm AND = { OR = { has_ruler = "Garm" } OR = { dynasty = "Wolfbrother" } } }
+    OR = { has_ruler_flag = lore_character_d_garm AND = { OR = { has_ruler = "Garm" } OR = { dynasty = "Wolfbrother" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_garm = {
@@ -62,7 +62,7 @@ lore_key_heir_d_garm = {
 
 lore_key_ruler_d_mogor = {
     OR = { tag = A38 }
-    OR = { has_ruler_flag = lore_character_d_mogor AND = { OR = { has_ruler = "Mogor" } OR = { dynasty = "the Ogre" } } }
+    OR = { has_ruler_flag = lore_character_d_mogor AND = { OR = { has_ruler = "Mogor" } OR = { dynasty = "the Ogre" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_mogor = {
@@ -72,7 +72,7 @@ lore_key_heir_d_mogor = {
 
 lore_key_ruler_d_hurkan = {
     OR = { tag = A39 }
-    OR = { has_ruler_flag = lore_character_d_hurkan AND = { OR = { has_ruler = "Hurkan" } OR = { dynasty = "Skullsplinter" } } }
+    OR = { has_ruler_flag = lore_character_d_hurkan AND = { OR = { has_ruler = "Hurkan" } OR = { dynasty = "Skullsplinter" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_hurkan = {
@@ -82,7 +82,7 @@ lore_key_heir_d_hurkan = {
 
 lore_key_ruler_d_tagar = {
     OR = { tag = A39 }
-    OR = { has_ruler_flag = lore_character_d_tagar AND = { OR = { has_ruler = "Tagar" } OR = { dynasty = "Spinebreaker" } } }
+    OR = { has_ruler_flag = lore_character_d_tagar AND = { OR = { has_ruler = "Tagar" } OR = { dynasty = "Spinebreaker" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_tagar = {
@@ -92,7 +92,7 @@ lore_key_heir_d_tagar = {
 
 lore_key_ruler_d_kilrogg = {
     OR = { tag = A40 }
-    OR = { has_ruler_flag = lore_character_d_kilrogg AND = { OR = { has_ruler = "Kilrogg" } OR = { dynasty = "Deadeye" } } }
+    OR = { has_ruler_flag = lore_character_d_kilrogg AND = { OR = { has_ruler = "Kilrogg" } OR = { dynasty = "Deadeye" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_kilrogg = {
@@ -102,7 +102,7 @@ lore_key_heir_d_kilrogg = {
 
 lore_key_ruler_d_grillok = {
     OR = { tag = A40 }
-    OR = { has_ruler_flag = lore_character_d_grillok AND = { OR = { has_ruler = "Grillok" } OR = { dynasty = "Darkeye" } } }
+    OR = { has_ruler_flag = lore_character_d_grillok AND = { OR = { has_ruler = "Grillok" } OR = { dynasty = "Darkeye" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_grillok = {
@@ -112,7 +112,7 @@ lore_key_heir_d_grillok = {
 
 lore_key_ruler_d_blackhand = {
     OR = { tag = A41 tag = U03 }
-    OR = { has_ruler_flag = lore_character_d_blackhand AND = { OR = { has_ruler = "Blackhand" } OR = { dynasty = "the Destroyer" } } }
+    OR = { has_ruler_flag = lore_character_d_blackhand AND = { OR = { has_ruler = "Blackhand" } OR = { dynasty = "the Destroyer" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_blackhand = {
@@ -122,7 +122,7 @@ lore_key_heir_d_blackhand = {
 
 lore_key_ruler_d_orgrim = {
     OR = { tag = A41 tag = U03 }
-    OR = { has_ruler_flag = lore_character_d_orgrim AND = { OR = { has_ruler = "Orgrim" } OR = { dynasty = "Doomhammer" } } }
+    OR = { has_ruler_flag = lore_character_d_orgrim AND = { OR = { has_ruler = "Orgrim" } OR = { dynasty = "Doomhammer" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_orgrim = {
@@ -132,7 +132,7 @@ lore_key_heir_d_orgrim = {
 
 lore_key_ruler_d_rend = {
     OR = { tag = A41 tag = P98 }
-    OR = { has_ruler_flag = lore_character_d_rend AND = { OR = { has_ruler = "Rend" } OR = { dynasty = "Blackhand" } } }
+    OR = { has_ruler_flag = lore_character_d_rend AND = { OR = { has_ruler = "Rend" } OR = { dynasty = "Blackhand" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_rend = {
@@ -142,7 +142,7 @@ lore_key_heir_d_rend = {
 
 lore_key_ruler_d_guldan = {
     OR = { tag = B88 tag = A42 }
-    OR = { has_ruler_flag = lore_character_d_guldan AND = { OR = { has_ruler = "Gul'dan" } OR = { dynasty = "Shadowmoon" } } }
+    OR = { has_ruler_flag = lore_character_d_guldan AND = { OR = { has_ruler = "Gul'dan" } OR = { dynasty = "Shadowmoon" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_guldan = {
@@ -152,7 +152,7 @@ lore_key_heir_d_guldan = {
 
 lore_key_ruler_d_feldan = {
     OR = { tag = B88 }
-    OR = { has_ruler_flag = lore_character_d_feldan AND = { OR = { has_ruler = "Fel'dan" } OR = { dynasty = "Thunderlord" } } }
+    OR = { has_ruler_flag = lore_character_d_feldan AND = { OR = { has_ruler = "Fel'dan" } OR = { dynasty = "Thunderlord" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_feldan = {
@@ -162,7 +162,7 @@ lore_key_heir_d_feldan = {
 
 lore_key_ruler_d_chogall = {
     OR = { tag = A43 }
-    OR = { has_ruler_flag = lore_character_d_chogall AND = { OR = { has_ruler = "Cho'gall" } OR = { dynasty = "of Highmaul" } } }
+    OR = { has_ruler_flag = lore_character_d_chogall AND = { OR = { has_ruler = "Cho'gall" } OR = { dynasty = "of Highmaul" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_chogall = {
@@ -172,7 +172,7 @@ lore_key_heir_d_chogall = {
 
 lore_key_ruler_d_dharl = {
     OR = { tag = A44 }
-    OR = { has_ruler_flag = lore_character_d_dharl AND = { OR = { has_ruler = "Dharl" } OR = { dynasty = "Bladefury" } } }
+    OR = { has_ruler_flag = lore_character_d_dharl AND = { OR = { has_ruler = "Dharl" } OR = { dynasty = "Bladefury" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_dharl = {
@@ -182,7 +182,7 @@ lore_key_heir_d_dharl = {
 
 lore_key_ruler_d_zuluhed = {
     OR = { tag = A45 tag = F48 }
-    OR = { has_ruler_flag = lore_character_d_zuluhed AND = { OR = { has_ruler = "Zuluhed" } OR = { dynasty = "the Whacked" } } }
+    OR = { has_ruler_flag = lore_character_d_zuluhed AND = { OR = { has_ruler = "Zuluhed" } OR = { dynasty = "the Whacked" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_zuluhed = {
@@ -192,7 +192,7 @@ lore_key_heir_d_zuluhed = {
 
 lore_key_ruler_d_nekrosh = {
     OR = { tag = A45 }
-    OR = { has_ruler_flag = lore_character_d_nekrosh AND = { OR = { has_ruler = "Nek'Rosh" } OR = { dynasty = "Skullcrusher" } } }
+    OR = { has_ruler_flag = lore_character_d_nekrosh AND = { OR = { has_ruler = "Nek'Rosh" } OR = { dynasty = "Skullcrusher" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_nekrosh = {
@@ -202,7 +202,7 @@ lore_key_heir_d_nekrosh = {
 
 lore_key_ruler_d_morghor = {
     OR = { tag = A45 }
-    OR = { has_ruler_flag = lore_character_d_morghor AND = { OR = { has_ruler = "Mor'ghor" } OR = { dynasty = "the Fel" } } }
+    OR = { has_ruler_flag = lore_character_d_morghor AND = { OR = { has_ruler = "Mor'ghor" } OR = { dynasty = "the Fel" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_morghor = {
@@ -212,7 +212,7 @@ lore_key_heir_d_morghor = {
 
 lore_key_ruler_d_zaela = {
     OR = { tag = A45 }
-    OR = { has_ruler_flag = lore_character_d_zaela AND = { OR = { has_ruler = "Zaela" } OR = { dynasty = "Dragonmaw" } } }
+    OR = { has_ruler_flag = lore_character_d_zaela AND = { OR = { has_ruler = "Zaela" } OR = { dynasty = "Dragonmaw" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_zaela = {
@@ -222,7 +222,7 @@ lore_key_heir_d_zaela = {
 
 lore_key_ruler_d_gorfax = {
     OR = { tag = A45 }
-    OR = { has_ruler_flag = lore_character_d_gorfax AND = { OR = { has_ruler = "Gorfax" } OR = { dynasty = "Angerfang" } } }
+    OR = { has_ruler_flag = lore_character_d_gorfax AND = { OR = { has_ruler = "Gorfax" } OR = { dynasty = "Angerfang" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_gorfax = {
@@ -232,7 +232,7 @@ lore_key_heir_d_gorfax = {
 
 lore_key_ruler_d_leoroxx = {
     OR = { tag = A47 }
-    OR = { has_ruler_flag = lore_character_d_leoroxx AND = { OR = { has_ruler = "Leoroxx" } OR = { dynasty = "Mok'Nathal" } } }
+    OR = { has_ruler_flag = lore_character_d_leoroxx AND = { OR = { has_ruler = "Leoroxx" } OR = { dynasty = "Mok'Nathal" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_leoroxx = {
@@ -242,7 +242,7 @@ lore_key_heir_d_leoroxx = {
 
 lore_key_ruler_d_gorrdim = {
     OR = { tag = A49 }
-    OR = { has_ruler_flag = lore_character_d_gorrdim AND = { OR = { has_ruler = "Gorr'Dim" } OR = { dynasty = "the Brutal" } } }
+    OR = { has_ruler_flag = lore_character_d_gorrdim AND = { OR = { has_ruler = "Gorr'Dim" } OR = { dynasty = "the Brutal" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_gorrdim = {
@@ -252,7 +252,7 @@ lore_key_heir_d_gorrdim = {
 
 lore_key_ruler_d_maulgar = {
     OR = { tag = A49 }
-    OR = { has_ruler_flag = lore_character_d_maulgar AND = { OR = { has_ruler = "Maulgar" } OR = { dynasty = "the Tyrant" } } }
+    OR = { has_ruler_flag = lore_character_d_maulgar AND = { OR = { has_ruler = "Maulgar" } OR = { dynasty = "the Tyrant" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_maulgar = {
@@ -262,7 +262,7 @@ lore_key_heir_d_maulgar = {
 
 lore_key_ruler_d_nazgrel = {
     OR = { tag = A50 }
-    OR = { has_ruler_flag = lore_character_d_nazgrel AND = { OR = { has_ruler = "Nazgrel" } OR = { dynasty = "Frostwolf" } } }
+    OR = { has_ruler_flag = lore_character_d_nazgrel AND = { OR = { has_ruler = "Nazgrel" } OR = { dynasty = "Frostwolf" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_nazgrel = {
@@ -272,7 +272,7 @@ lore_key_heir_d_nazgrel = {
 
 lore_key_ruler_d_ishanah = {
     OR = { tag = A54 tag = ALD }
-    OR = { has_ruler_flag = lore_character_d_ishanah AND = { OR = { has_ruler = "Ishanah" } OR = { dynasty = "the Aldor" dynasty = "the High Priestess" } } }
+    OR = { has_ruler_flag = lore_character_d_ishanah AND = { OR = { has_ruler = "Ishanah" } OR = { dynasty = "the Aldor" dynasty = "the High Priestess" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_ishanah = {
@@ -282,7 +282,7 @@ lore_key_heir_d_ishanah = {
 
 lore_key_ruler_d_adal = {
     OR = { tag = A54 }
-    OR = { has_ruler_flag = lore_character_d_adal AND = { OR = { has_ruler = "A'dal" } OR = { dynasty = "Sha'tar" } } }
+    OR = { has_ruler_flag = lore_character_d_adal AND = { OR = { has_ruler = "A'dal" } OR = { dynasty = "Sha'tar" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_adal = {
@@ -292,7 +292,7 @@ lore_key_heir_d_adal = {
 
 lore_key_ruler_d_remnobu = {
     OR = { tag = A55 }
-    OR = { has_ruler_flag = lore_character_d_remnobu AND = { OR = { has_ruler = "Remnobu" } OR = { dynasty = "Spiritwhisper" } } }
+    OR = { has_ruler_flag = lore_character_d_remnobu AND = { OR = { has_ruler = "Remnobu" } OR = { dynasty = "Spiritwhisper" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_remnobu = {
@@ -302,7 +302,7 @@ lore_key_heir_d_remnobu = {
 
 lore_key_ruler_d_pezakkum = {
     OR = { tag = B77 }
-    OR = { has_ruler_flag = lore_character_d_pezakkum AND = { OR = { has_ruler = "Pezakkum" } OR = { dynasty = "Bloodcaw" } } }
+    OR = { has_ruler_flag = lore_character_d_pezakkum AND = { OR = { has_ruler = "Pezakkum" } OR = { dynasty = "Bloodcaw" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_pezakkum = {
@@ -312,7 +312,7 @@ lore_key_heir_d_pezakkum = {
 
 lore_key_ruler_d_shohhazgrash = {
     OR = { tag = B77 }
-    OR = { has_ruler_flag = lore_character_d_shohhazgrash AND = { OR = { has_ruler = "Shohhazgrash" } OR = { dynasty = "Bloodcaw" } } }
+    OR = { has_ruler_flag = lore_character_d_shohhazgrash AND = { OR = { has_ruler = "Shohhazgrash" } OR = { dynasty = "Bloodcaw" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_shohhazgrash = {
@@ -322,7 +322,7 @@ lore_key_heir_d_shohhazgrash = {
 
 lore_key_ruler_d_illidan = {
     OR = { tag = B87 }
-    OR = { has_ruler_flag = lore_character_d_illidan AND = { OR = { has_ruler = "Illidan" } OR = { dynasty = "Stormrage" } } }
+    OR = { has_ruler_flag = lore_character_d_illidan AND = { OR = { has_ruler = "Illidan" } OR = { dynasty = "Stormrage" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_illidan = {
@@ -332,7 +332,7 @@ lore_key_heir_d_illidan = {
 
 lore_key_ruler_d_ruusk = {
     OR = { tag = B87 }
-    OR = { has_ruler_flag = lore_character_d_ruusk AND = { OR = { has_ruler = "Ruusk" } OR = { dynasty = "Eclipsion" } } }
+    OR = { has_ruler_flag = lore_character_d_ruusk AND = { OR = { has_ruler = "Ruusk" } OR = { dynasty = "Eclipsion" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_ruusk = {
@@ -342,7 +342,7 @@ lore_key_heir_d_ruusk = {
 
 lore_key_ruler_d_magtheridon = {
     OR = { tag = B89 }
-    OR = { has_ruler_flag = lore_character_d_magtheridon AND = { OR = { has_ruler = "Magtheridon" } OR = { dynasty = "the Annihilan" } } }
+    OR = { has_ruler_flag = lore_character_d_magtheridon AND = { OR = { has_ruler = "Magtheridon" } OR = { dynasty = "the Annihilan" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_magtheridon = {
@@ -352,7 +352,7 @@ lore_key_heir_d_magtheridon = {
 
 lore_key_ruler_d_maladaar = {
     OR = { tag = F49 }
-    OR = { has_ruler_flag = lore_character_d_maladaar AND = { OR = { has_ruler = "Maladaar" } OR = { dynasty = "of Argus" } } }
+    OR = { has_ruler_flag = lore_character_d_maladaar AND = { OR = { has_ruler = "Maladaar" } OR = { dynasty = "of Argus" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_maladaar = {
@@ -362,7 +362,7 @@ lore_key_heir_d_maladaar = {
 
 lore_key_ruler_d_raahazkeem = {
     OR = { tag = AKO }
-    OR = { has_ruler_flag = lore_character_d_raahazkeem AND = { OR = { has_ruler = "Raahazkeem" } OR = { dynasty = "the Wise" } } }
+    OR = { has_ruler_flag = lore_character_d_raahazkeem AND = { OR = { has_ruler = "Raahazkeem" } OR = { dynasty = "the Wise" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_raahazkeem = {
@@ -372,7 +372,7 @@ lore_key_heir_d_raahazkeem = {
 
 lore_key_ruler_d_vorenthal = {
     OR = { tag = SCR }
-    OR = { has_ruler_flag = lore_character_d_vorenthal AND = { OR = { has_ruler = "Vorenthal" } OR = { dynasty = "the Seer" } } }
+    OR = { has_ruler_flag = lore_character_d_vorenthal AND = { OR = { has_ruler = "Vorenthal" } OR = { dynasty = "the Seer" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_vorenthal = {
@@ -382,7 +382,7 @@ lore_key_heir_d_vorenthal = {
 
 lore_key_ruler_d_geyah = {
     OR = { tag = F72 }
-    OR = { has_ruler_flag = lore_character_d_geyah AND = { OR = { has_ruler = "Geyah" } OR = { dynasty = "Frostwolf" } } }
+    OR = { has_ruler_flag = lore_character_d_geyah AND = { OR = { has_ruler = "Geyah" } OR = { dynasty = "Frostwolf" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_geyah = {
@@ -392,7 +392,7 @@ lore_key_heir_d_geyah = {
 
 lore_key_ruler_d_margok = {
     OR = { tag = OGR }
-    OR = { has_ruler_flag = lore_character_d_margok AND = { OR = { has_ruler = "Mar'gok" } OR = { dynasty = "the Imperator" } } }
+    OR = { has_ruler_flag = lore_character_d_margok AND = { OR = { has_ruler = "Mar'gok" } OR = { dynasty = "the Imperator" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_margok = {
@@ -402,7 +402,7 @@ lore_key_heir_d_margok = {
 
 lore_key_ruler_d_sethik = {
     OR = { tag = STK }
-    OR = { has_ruler_flag = lore_character_d_sethik AND = { OR = { has_ruler = "Sethik" } OR = { dynasty = "the Bloodthirsty" } } }
+    OR = { has_ruler_flag = lore_character_d_sethik AND = { OR = { has_ruler = "Sethik" } OR = { dynasty = "the Bloodthirsty" NOT = { has_government_attribute = heir } } } }
 }
 
 lore_key_heir_d_sethik = {

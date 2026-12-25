@@ -286,7 +286,7 @@ wwu_faction_common_sync_raid_rank = {
 wwu_faction_common_complete = {
     if = {
         limit = {
-            wwu_faction_common_member = { FACTION = $FACTION$ }
+            wwu_faction_mission_member = { FACTION = $FACTION$ }
             NOT = { has_global_flag = wwu_$FACTION$_common_$OBJECTIVE$_completed }
             wwu_faction_common_$OBJECTIVE$_ready = { FACTION = $FACTION$ }
         }
@@ -297,7 +297,7 @@ wwu_faction_common_complete = {
         }
         set_global_flag = wwu_$FACTION$_common_$OBJECTIVE$_completed
         every_country = {
-            limit = { wwu_faction_common_member = { FACTION = $FACTION$ } }
+            limit = { wwu_faction_mission_member = { FACTION = $FACTION$ } }
             set_country_flag = wwu_faction_common_participated
             if = {
                 limit = { NOT = { has_country_flag = wwu_faction_common_$OBJECTIVE$_rewarded } }
@@ -402,7 +402,6 @@ wwu_faction_common_ai_progress = {
     }
 }
 on_pulse__faction_common = {
-    wwu_faction_remove_internal_rivalries = yes
     wwu_alliance_diplomacy_clear_rewards = yes
     wwu_alliance_bonds_clear_rewards = yes
     wwu_alliance_campaign_clear_rewards = yes
@@ -412,19 +411,19 @@ on_pulse__faction_common = {
     if = {
         limit = {
             is_in_mission_tab__alliance = yes
-            NOT = { wwu_faction_common_member = { FACTION = alliance } }
+            NOT = { wwu_faction_mission_member = { FACTION = alliance } }
         }
         switch_mission_set__personal = yes
     }
     if = {
         limit = {
             is_in_mission_tab__horde = yes
-            NOT = { wwu_faction_common_member = { FACTION = horde } }
+            NOT = { wwu_faction_mission_member = { FACTION = horde } }
         }
         switch_mission_set__personal = yes
     }
     if = {
-        limit = { wwu_faction_common_member = { FACTION = alliance } }
+        limit = { wwu_faction_mission_member = { FACTION = alliance } }
         set_country_flag = wwu_faction_common_participated
         if = {
             limit = {
@@ -454,7 +453,7 @@ on_pulse__faction_common = {
         wwu_alliance_campaign_ai_progress = yes
     }
     else_if = {
-        limit = { wwu_faction_common_member = { FACTION = horde } }
+        limit = { wwu_faction_mission_member = { FACTION = horde } }
         set_country_flag = wwu_faction_common_participated
         if = {
             limit = {
@@ -485,4 +484,6 @@ on_pulse__faction_common = {
         wwu_faction_common_clear_rank = { CATEGORY = raid }
         clr_country_flag = wwu_faction_common_participated
     }
+    wwu_faction_remove_internal_rivalries = yes
+    wwu_faction_start_attitude_clock = yes
 }

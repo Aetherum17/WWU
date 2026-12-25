@@ -5,14 +5,14 @@ wwu_horde_common_column_1 = {
     has_country_shield = yes
     potential = {
         is_in_mission_tab__horde = yes
-        wwu_faction_common_member = { FACTION = horde }
+        wwu_faction_mission_member = { FACTION = horde }
     }
     wwu_horde_common_shadowfang_keep = {
         icon = mission_instance_portal
         position = 1
         required_missions = { }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_common_shadowfang_keep_completed
                 custom_trigger_tooltip = {
@@ -37,7 +37,7 @@ wwu_horde_common_column_1 = {
         position = 2
         required_missions = { }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_common_arathi_basin_completed
                 custom_trigger_tooltip = {
@@ -62,7 +62,7 @@ wwu_horde_common_column_1 = {
         position = 3
         required_missions = { }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_common_molten_core_completed
                 custom_trigger_tooltip = {
@@ -92,7 +92,7 @@ wwu_horde_common_column_1 = {
             NOT = { wwu_faction_campaign_province_secured = { FACTION = horde } }
         }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_campaign_arathi_completed
                 custom_trigger_tooltip = {
@@ -121,7 +121,7 @@ wwu_horde_common_column_1 = {
             NOT = { wwu_faction_campaign_province_secured = { FACTION = horde } }
         }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_campaign_eastern_kingdoms_completed
                 custom_trigger_tooltip = {
@@ -142,7 +142,7 @@ wwu_horde_bonds_markets = {
         position = 6
         required_missions = {  }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_bonds_markets_completed
                 custom_trigger_tooltip = {
@@ -163,7 +163,7 @@ wwu_horde_bonds_workshops = {
         position = 7
         required_missions = { wwu_horde_bonds_markets }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_bonds_workshops_completed
                 custom_trigger_tooltip = {
@@ -184,7 +184,7 @@ wwu_horde_bonds_garrisons = {
         position = 8
         required_missions = { wwu_horde_bonds_workshops }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_bonds_garrisons_completed
                 custom_trigger_tooltip = {
@@ -205,7 +205,7 @@ wwu_horde_bonds_fund = {
         position = 9
         required_missions = { wwu_horde_bonds_garrisons }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_bonds_fund_completed
                 custom_trigger_tooltip = {
@@ -230,14 +230,14 @@ wwu_horde_common_column_2 = {
     has_country_shield = yes
     potential = {
         is_in_mission_tab__horde = yes
-        wwu_faction_common_member = { FACTION = horde }
+        wwu_faction_mission_member = { FACTION = horde }
     }
     wwu_horde_common_stratholme = {
         icon = mission_instance_portal
         position = 1
         required_missions = { }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_common_stratholme_completed
                 custom_trigger_tooltip = {
@@ -262,7 +262,7 @@ wwu_horde_common_column_2 = {
         position = 2
         required_missions = { }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_common_alterac_valley_completed
                 custom_trigger_tooltip = {
@@ -287,7 +287,7 @@ wwu_horde_common_column_2 = {
         position = 3
         required_missions = { }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_common_onyxia_completed
                 custom_trigger_tooltip = {
@@ -317,7 +317,7 @@ wwu_horde_common_column_2 = {
             NOT = { wwu_faction_campaign_province_secured = { FACTION = horde } }
         }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_campaign_ashenvale_completed
                 custom_trigger_tooltip = {
@@ -346,7 +346,7 @@ wwu_horde_common_column_2 = {
             NOT = { wwu_faction_campaign_province_secured = { FACTION = horde } }
         }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_campaign_kalimdor_completed
                 custom_trigger_tooltip = {
@@ -367,7 +367,7 @@ wwu_horde_bonds_council = {
         position = 7
         required_missions = {  }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_bonds_council_completed
                 custom_trigger_tooltip = {
@@ -388,7 +388,7 @@ wwu_horde_bonds_oaths = {
         position = 8
         required_missions = { wwu_horde_bonds_council }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_bonds_oaths_completed
                 custom_trigger_tooltip = {
@@ -409,7 +409,7 @@ wwu_horde_bonds_solidarity = {
         position = 9
         required_missions = { wwu_horde_bonds_oaths }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_bonds_solidarity_completed
                 custom_trigger_tooltip = {
@@ -434,14 +434,14 @@ wwu_horde_common_column_3 = {
     has_country_shield = yes
     potential = {
         is_in_mission_tab__horde = yes
-        wwu_faction_common_member = { FACTION = horde }
+        wwu_faction_mission_member = { FACTION = horde }
     }
     wwu_horde_common_deadmines = {
         icon = mission_instance_portal
         position = 1
         required_missions = { }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_common_deadmines_completed
                 custom_trigger_tooltip = {
@@ -466,7 +466,7 @@ wwu_horde_common_column_3 = {
         position = 2
         required_missions = { }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_common_crystalvein_mine_completed
                 custom_trigger_tooltip = {
@@ -491,7 +491,7 @@ wwu_horde_common_column_3 = {
         position = 3
         required_missions = { }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_common_black_temple_completed
                 custom_trigger_tooltip = {
@@ -521,7 +521,7 @@ wwu_horde_common_column_3 = {
             NOT = { wwu_faction_campaign_province_secured = { FACTION = horde } }
         }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_campaign_dragonblight_completed
                 custom_trigger_tooltip = {
@@ -546,7 +546,7 @@ wwu_horde_common_column_3 = {
             NOT = { wwu_faction_campaign_province_secured = { FACTION = horde } }
         }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_campaign_northrend_completed
                 custom_trigger_tooltip = {
@@ -589,7 +589,7 @@ wwu_horde_common_column_3 = {
             NOT = { wwu_faction_campaign_province_secured = { FACTION = horde } }
         }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_campaign_azeroth_completed
                 custom_trigger_tooltip = {
@@ -613,14 +613,14 @@ wwu_horde_common_column_4 = {
     has_country_shield = yes
     potential = {
         is_in_mission_tab__horde = yes
-        wwu_faction_common_member = { FACTION = horde }
+        wwu_faction_mission_member = { FACTION = horde }
     }
     wwu_horde_common_wailing_caverns = {
         icon = mission_instance_portal
         position = 1
         required_missions = { }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_common_wailing_caverns_completed
                 custom_trigger_tooltip = {
@@ -645,7 +645,7 @@ wwu_horde_common_column_4 = {
         position = 2
         required_missions = { }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_common_wintergrasp_completed
                 custom_trigger_tooltip = {
@@ -670,7 +670,7 @@ wwu_horde_common_column_4 = {
         position = 3
         required_missions = { }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_common_ulduar_completed
                 custom_trigger_tooltip = {
@@ -700,7 +700,7 @@ wwu_horde_common_column_4 = {
             NOT = { wwu_faction_campaign_province_secured = { FACTION = horde } }
         }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_campaign_krasarang_completed
                 custom_trigger_tooltip = {
@@ -725,7 +725,7 @@ wwu_horde_common_column_4 = {
             NOT = { wwu_faction_campaign_province_secured = { FACTION = horde } }
         }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_campaign_pandaria_completed
                 custom_trigger_tooltip = {
@@ -758,7 +758,7 @@ wwu_horde_common_column_4 = {
 }
         provinces_to_highlight = { province_id = 2642 }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_diplomacy_highmountain_completed
                 custom_trigger_tooltip = {
@@ -782,7 +782,7 @@ wwu_horde_common_column_4 = {
 }
         provinces_to_highlight = { province_id = 2627 }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_diplomacy_vulpera_completed
                 custom_trigger_tooltip = {
@@ -806,7 +806,7 @@ wwu_horde_common_column_4 = {
 }
         provinces_to_highlight = { province_id = 3241 }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_diplomacy_huojin_completed
                 custom_trigger_tooltip = {
@@ -830,7 +830,7 @@ wwu_horde_common_column_4 = {
 }
         provinces_to_highlight = { province_id = 3182 }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_diplomacy_suramar_completed
                 custom_trigger_tooltip = {
@@ -854,14 +854,14 @@ wwu_horde_common_column_5 = {
     has_country_shield = yes
     potential = {
         is_in_mission_tab__horde = yes
-        wwu_faction_common_member = { FACTION = horde }
+        wwu_faction_mission_member = { FACTION = horde }
     }
     wwu_horde_common_dire_maul = {
         icon = mission_instance_portal
         position = 1
         required_missions = { }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_common_dire_maul_completed
                 custom_trigger_tooltip = {
@@ -886,7 +886,7 @@ wwu_horde_common_column_5 = {
         position = 2
         required_missions = { }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_common_warsong_gulch_completed
                 custom_trigger_tooltip = {
@@ -911,7 +911,7 @@ wwu_horde_common_column_5 = {
         position = 3
         required_missions = { }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_common_icecrown_citadel_completed
                 custom_trigger_tooltip = {
@@ -941,7 +941,7 @@ wwu_horde_common_column_5 = {
             NOT = { wwu_faction_campaign_province_secured = { FACTION = horde } }
         }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_campaign_zuldazar_completed
                 custom_trigger_tooltip = {
@@ -976,7 +976,7 @@ wwu_horde_common_column_5 = {
             NOT = { wwu_faction_campaign_province_secured = { FACTION = horde } }
         }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_campaign_great_sea_completed
                 custom_trigger_tooltip = {
@@ -1009,7 +1009,7 @@ wwu_horde_common_column_5 = {
         required_missions = {
 }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_diplomacy_envoys_completed
                 custom_trigger_tooltip = {
@@ -1033,7 +1033,7 @@ wwu_horde_common_column_5 = {
 }
         provinces_to_highlight = { province_id = 4085 }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_diplomacy_bilgewater_completed
                 custom_trigger_tooltip = {
@@ -1057,7 +1057,7 @@ wwu_horde_common_column_5 = {
 }
         provinces_to_highlight = { province_id = 660 }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_diplomacy_silvermoon_completed
                 custom_trigger_tooltip = {
@@ -1080,7 +1080,7 @@ wwu_horde_common_column_5 = {
             wwu_horde_diplomacy_silvermoon
 }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_diplomacy_council_completed
                 custom_trigger_tooltip = {
@@ -1104,7 +1104,7 @@ wwu_horde_common_column_5 = {
 }
         provinces_to_highlight = { province_id = 2469 }
         trigger = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             OR = {
                 has_global_flag = wwu_horde_diplomacy_zandalar_completed
                 custom_trigger_tooltip = {

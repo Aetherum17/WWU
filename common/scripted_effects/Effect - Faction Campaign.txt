@@ -3,7 +3,7 @@
 wwu_faction_shared_complete = {
     if = {
         limit = {
-            wwu_faction_common_member = { FACTION = $FACTION$ }
+            wwu_faction_mission_member = { FACTION = $FACTION$ }
             NOT = { has_global_flag = $MISSION$_completed }
             $MISSION$_ready = yes
         }
@@ -14,7 +14,7 @@ wwu_faction_shared_complete = {
         }
         set_global_flag = $MISSION$_completed
         every_country = {
-            limit = { wwu_faction_common_member = { FACTION = $FACTION$ } }
+            limit = { wwu_faction_mission_member = { FACTION = $FACTION$ } }
             add_country_modifier = { name = wwu_$FACTION$_$REWARD$ duration = $DURATION$ }
             if = {
                 limit = { ai = no NOT = { tag = ROOT } }

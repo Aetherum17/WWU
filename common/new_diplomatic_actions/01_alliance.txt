@@ -2438,6 +2438,7 @@ kick_from_alliance = {
         
 		FROM = {
             remove_country_modifier = member_of_alliance
+            hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
             country_event = { id = wwu_faction_system.40 }
             hidden_effect = { set_country_flag = clear_alliance_homeland }
             reset_faction_renown = yes
@@ -2525,6 +2526,7 @@ kick_from_horde = {
         
 		FROM = {
             remove_country_modifier = member_of_horde
+            hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
             country_event = { id = wwu_faction_system.41 }
             hidden_effect = { set_country_flag = clear_horde_homeland }
             reset_faction_renown = yes
@@ -2533,6 +2535,7 @@ kick_from_horde = {
 	on_decline = { 
         FROM = {
             remove_country_modifier = member_of_horde
+            hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
             country_event = { id = wwu_faction_system.41 }
         }
 		
@@ -2615,6 +2618,7 @@ kick_from_trade_coalition = {
         
 		FROM = {
             remove_country_modifier = member_of_trade_coalition
+            hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
             country_event = { id = wwu_faction_system.43 }
             hidden_effect = { set_country_flag = clear_trade_coalition_homeland }
             reset_faction_renown = yes
@@ -2623,6 +2627,7 @@ kick_from_trade_coalition = {
 	on_decline = { 
         FROM = {
             remove_country_modifier = member_of_trade_coalition
+            hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
             country_event = { id = wwu_faction_system.43 }
         }
 	}
@@ -2696,6 +2701,7 @@ kick_from_dragon_aspects = {
         
 		FROM = {
             remove_country_modifier = member_of_dragon_aspects
+            hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
             country_event = { id = wwu_faction_system.44 }
             hidden_effect = { set_country_flag = clear_dragon_aspects_homeland }
             reset_faction_renown = yes
@@ -2704,6 +2710,7 @@ kick_from_dragon_aspects = {
 	on_decline = { 
         FROM = {
             remove_country_modifier = member_of_dragon_aspects
+            hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
             country_event = { id = wwu_faction_system.44 }
         }
 	}
@@ -2793,6 +2800,7 @@ leave_the_alliance = {
 		}
         
 		remove_country_modifier = member_of_alliance
+		hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
         FROM = {
             country_event = { id = wwu_faction_system.50 }
             hidden_effect = { set_country_flag = clear_alliance_homeland }
@@ -2887,6 +2895,7 @@ leave_the_horde = {
 		}
 		
 		remove_country_modifier = member_of_horde
+		hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
         FROM = {
             country_event = { id = wwu_faction_system.51 }
             hidden_effect = { set_country_flag = clear_horde_homeland }
@@ -2895,6 +2904,7 @@ leave_the_horde = {
 	}
 	on_decline = { 
         remove_country_modifier = member_of_horde
+        hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
         FROM = {
             country_event = { id = wwu_faction_system.51 }
         }
@@ -2976,6 +2986,7 @@ leave_the_trade_coalition = {
         }
         
 		remove_country_modifier = member_of_trade_coalition
+		hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
         FROM = {
             country_event = { id = wwu_faction_system.53 }
             hidden_effect = { set_country_flag = clear_trade_coalition_homeland }
@@ -2984,6 +2995,7 @@ leave_the_trade_coalition = {
 	}
 	on_decline = { 
         remove_country_modifier = member_of_trade_coalition
+        hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
         FROM = {
             country_event = { id = wwu_faction_system.53 }
         }
@@ -3065,6 +3077,7 @@ leave_the_dragon_aspects = {
         }
         
 		remove_country_modifier = member_of_dragon_aspects
+		hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
         FROM = {
             country_event = { id = wwu_faction_system.54 }
             hidden_effect = { set_country_flag = clear_dragon_aspects_homeland }
@@ -3073,6 +3086,7 @@ leave_the_dragon_aspects = {
 	}
 	on_decline = { 
         remove_country_modifier = member_of_dragon_aspects
+        hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
         FROM = {
             country_event = { id = wwu_faction_system.54 }
         }
@@ -3145,6 +3159,7 @@ pass_the_alliance_leadership = {
         }
         
 		remove_country_modifier = head_of_alliance
+		hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
         set_member_of_faction = {
             faction = alliance
         }
@@ -3156,6 +3171,7 @@ pass_the_alliance_leadership = {
 	}
 	on_decline = { 
         remove_country_modifier = head_of_alliance
+        hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
         set_member_of_faction = {
             faction = alliance
         }
@@ -3219,6 +3235,7 @@ pass_the_trade_coalition_leadership = {
         }
         
 		remove_country_modifier = head_of_trade_coalition
+		hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
         set_member_of_faction = {
             faction = trade_coalition
         }
@@ -3230,6 +3247,7 @@ pass_the_trade_coalition_leadership = {
 	}
 	on_decline = { 
         remove_country_modifier = head_of_trade_coalition
+        hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
         set_member_of_faction = {
             faction = trade_coalition
         }
@@ -3293,6 +3311,7 @@ pass_the_dragon_aspects_leadership = {
         }
         
 		remove_country_modifier = head_of_dragon_aspects
+		hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
         set_member_of_faction = {
             faction = dragon_aspects
         }
@@ -3304,6 +3323,7 @@ pass_the_dragon_aspects_leadership = {
 	}
 	on_decline = { 
         remove_country_modifier = head_of_dragon_aspects
+        hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
         set_member_of_faction = {
             faction = dragon_aspects
         }
@@ -3383,6 +3403,7 @@ request_the_alliance_leadership = {
         
         FROM = {
             remove_country_modifier = head_of_alliance
+            hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
             set_member_of_faction = {
                 faction = alliance
             }
@@ -3459,6 +3480,7 @@ request_the_horde_leadership = {
         
         FROM = {
             remove_country_modifier = head_of_horde
+            hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
             set_member_of_faction = {
                 faction = horde
             }
@@ -3535,6 +3557,7 @@ request_the_trade_coalition_leadership = {
         
         FROM = {
             remove_country_modifier = head_of_trade_coalition
+            hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
             set_member_of_faction = {
                 faction = trade_coalition
             }
@@ -3611,6 +3634,7 @@ request_the_dragon_aspects_leadership = {
         
         FROM = {
             remove_country_modifier = head_of_dragon_aspects
+            hidden_effect = { wwu_faction_opposition_sync = yes wwu_faction_schedule_relation_update = yes }
             set_member_of_faction = {
                 faction = dragon_aspects
             }

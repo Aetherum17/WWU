@@ -23,9 +23,9 @@ on_startup = {
     on_pulse__spider_and_early_kingdoms = yes
     on_pulse__gilneas_progression = yes
     on_pulse__gilneas_taldoren = yes
-    on_pulse__faction_common = yes
     on_startup__darnassus_teldrassil = yes
     on_pulse__darnassus_grove_diplomacy = yes
+    on_pulse__faction_common = yes
 }
 
 # ROOT = Country
@@ -701,7 +701,6 @@ on_monthly_pulse = {
     on_monthly_pulse__racial_system = yes
     on_monthly_pulse__civilization = yes
     on_monthly_pulse__faction = yes
-    on_pulse__faction_common = yes
     on_pulse__darnassus_grove_diplomacy = yes
     on_monthly_pulse__estate = yes
     on_monthly_pulse__modifier_update = yes
@@ -711,6 +710,7 @@ on_monthly_pulse = {
     on_monthly_pulse__custom_gui = yes
     on_monthly_pulse__decision = yes
     on_monthly_pulse__omens = yes
+    on_pulse__faction_common = yes
 
     # Events
     events = {

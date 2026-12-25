@@ -1,0 +1,180 @@
+# Cover staggered monthly pulses with a bounded buffer of daily checks.
+wwu_faction_start_attitude_clock = {
+    if = {
+        limit = {
+            OR = { ai = no has_country_flag = host_player has_country_flag = wwu_faction_attitude_clock_owner }
+            OR = {
+                NOT = { has_global_flag = wwu_faction_attitude_clock_started }
+                had_global_flag = { flag = wwu_faction_attitude_clock_started days = 28 }
+                had_global_flag = { flag = wwu_faction_attitude_clock_tick days = 2 }
+                AND = {
+                    NOT = { has_global_flag = wwu_faction_attitude_clock_tick }
+                    had_global_flag = { flag = wwu_faction_attitude_clock_started days = 2 }
+                }
+            }
+        }
+        every_country = {
+            limit = { has_country_flag = wwu_faction_attitude_clock_owner }
+            clr_country_flag = wwu_faction_attitude_clock_owner
+        }
+        set_country_flag = wwu_faction_attitude_clock_owner
+        clr_global_flag = wwu_faction_attitude_clock_started
+        set_global_flag = wwu_faction_attitude_clock_started
+        clr_global_flag = wwu_faction_attitude_clock_tick
+        if = {
+            limit = { has_global_flag = wwu_faction_attitude_clock_lane_a }
+            clr_global_flag = wwu_faction_attitude_clock_lane_a
+            set_global_flag = wwu_faction_attitude_clock_lane_b
+            wwu_faction_attitude_clock_tick = { LANE = b }
+        }
+        else = {
+            clr_global_flag = wwu_faction_attitude_clock_lane_b
+            set_global_flag = wwu_faction_attitude_clock_lane_a
+            wwu_faction_attitude_clock_tick = { LANE = a }
+        }
+        country_event = { id = wwu_faction_relations.5 days = 1 }
+    }
+}
+wwu_faction_schedule_attitude_checks = {
+    country_event = { id = $EVENT$ days = 1 }
+    country_event = { id = $EVENT$ days = 2 }
+    country_event = { id = $EVENT$ days = 3 }
+    country_event = { id = $EVENT$ days = 4 }
+    country_event = { id = $EVENT$ days = 5 }
+    country_event = { id = $EVENT$ days = 6 }
+    country_event = { id = $EVENT$ days = 7 }
+    country_event = { id = $EVENT$ days = 8 }
+    country_event = { id = $EVENT$ days = 9 }
+    country_event = { id = $EVENT$ days = 10 }
+    country_event = { id = $EVENT$ days = 11 }
+    country_event = { id = $EVENT$ days = 12 }
+    country_event = { id = $EVENT$ days = 13 }
+    country_event = { id = $EVENT$ days = 14 }
+    country_event = { id = $EVENT$ days = 15 }
+    country_event = { id = $EVENT$ days = 16 }
+    country_event = { id = $EVENT$ days = 17 }
+    country_event = { id = $EVENT$ days = 18 }
+    country_event = { id = $EVENT$ days = 19 }
+    country_event = { id = $EVENT$ days = 20 }
+    country_event = { id = $EVENT$ days = 21 }
+    country_event = { id = $EVENT$ days = 22 }
+    country_event = { id = $EVENT$ days = 23 }
+    country_event = { id = $EVENT$ days = 24 }
+    country_event = { id = $EVENT$ days = 25 }
+    country_event = { id = $EVENT$ days = 26 }
+    country_event = { id = $EVENT$ days = 27 }
+    country_event = { id = $EVENT$ days = 28 }
+    country_event = { id = $EVENT$ days = 29 }
+    country_event = { id = $EVENT$ days = 30 }
+    country_event = { id = $EVENT$ days = 31 }
+    country_event = { id = $EVENT$ days = 32 }
+    country_event = { id = $EVENT$ days = 33 }
+    country_event = { id = $EVENT$ days = 34 }
+    country_event = { id = $EVENT$ days = 35 }
+    country_event = { id = $EVENT$ days = 36 }
+    country_event = { id = $EVENT$ days = 37 }
+    country_event = { id = $EVENT$ days = 38 }
+    country_event = { id = $EVENT$ days = 39 }
+    country_event = { id = $EVENT$ days = 40 }
+    country_event = { id = $EVENT$ days = 41 }
+    country_event = { id = $EVENT$ days = 42 }
+    country_event = { id = $EVENT$ days = 43 }
+    country_event = { id = $EVENT$ days = 44 }
+    country_event = { id = $EVENT$ days = 45 }
+    country_event = { id = $EVENT$ days = 46 }
+    country_event = { id = $EVENT$ days = 47 }
+    country_event = { id = $EVENT$ days = 48 }
+    country_event = { id = $EVENT$ days = 49 }
+    country_event = { id = $EVENT$ days = 50 }
+    country_event = { id = $EVENT$ days = 51 }
+    country_event = { id = $EVENT$ days = 52 }
+    country_event = { id = $EVENT$ days = 53 }
+    country_event = { id = $EVENT$ days = 54 }
+    country_event = { id = $EVENT$ days = 55 }
+    country_event = { id = $EVENT$ days = 56 }
+    country_event = { id = $EVENT$ days = 57 }
+    country_event = { id = $EVENT$ days = 58 }
+    country_event = { id = $EVENT$ days = 59 }
+    country_event = { id = $EVENT$ days = 60 }
+    country_event = { id = $EVENT$ days = 61 }
+    country_event = { id = $EVENT$ days = 62 }
+}
+wwu_faction_attitude_clock_tick = {
+    if = {
+        limit = {
+            has_global_flag = wwu_faction_attitude_clock_lane_$LANE$
+            OR = {
+                NOT = { has_global_flag = wwu_faction_attitude_clock_tick }
+                had_global_flag = { flag = wwu_faction_attitude_clock_tick days = 1 }
+            }
+        }
+        clr_global_flag = wwu_faction_attitude_clock_tick
+        set_global_flag = wwu_faction_attitude_clock_tick
+        wwu_faction_refresh_attitudes = yes
+    }
+}
+wwu_faction_refresh_attitudes = {
+    every_country = {
+        limit = {
+            ai = yes
+            OR = {
+                is_any_faction_member = yes
+                is_any_faction_head = yes
+                wwu_faction_is_scarlet = yes
+                wwu_faction_is_scourge = yes
+                has_country_flag = wwu_faction_attitude_active
+            }
+        }
+        save_event_target_as = wwu_faction_attitude_source
+        clr_country_flag = wwu_faction_attitude_has_locks
+        every_country = {
+            limit = {
+                NOT = { tag = event_target:wwu_faction_attitude_source }
+                OR = {
+                    event_target:wwu_faction_attitude_source = { wwu_faction_hostile_outlook = { OTHER = PREV } }
+                    wwu_faction_same_camp = { OTHER = event_target:wwu_faction_attitude_source }
+                    wwu_faction_same_outlook = { OTHER = event_target:wwu_faction_attitude_source }
+                    event_target:wwu_faction_attitude_source = { has_country_flag = wwu_faction_attitude_locked_@PREV }
+                }
+            }
+            save_event_target_as = wwu_faction_attitude_other
+            event_target:wwu_faction_attitude_source = {
+                wwu_faction_refresh_pair_attitude = { OTHER = event_target:wwu_faction_attitude_other }
+            }
+        }
+        if = {
+            limit = { NOT = { has_country_flag = wwu_faction_attitude_has_locks } }
+            clr_country_flag = wwu_faction_attitude_active
+        }
+        clr_country_flag = wwu_faction_attitude_has_locks
+    }
+}
+wwu_faction_refresh_pair_attitude = {
+    if = {
+        limit = { wwu_faction_hostile_outlook = { OTHER = $OTHER$ } }
+        set_ai_attitude = { who = $OTHER$ attitude = attitude_hostile locked = yes }
+        set_country_flag = wwu_faction_attitude_locked_@$OTHER$
+        set_country_flag = wwu_faction_attitude_active
+        set_country_flag = wwu_faction_attitude_has_locks
+    }
+    else_if = {
+        limit = {
+            NOT = { war_with = $OTHER$ }
+            NOT = { $OTHER$ = { wwu_faction_hostile_outlook = { OTHER = PREV } } }
+            NOT = { has_opinion_modifier = { who = $OTHER$ modifier = wwu_faction_betrayal } }
+            NOT = { reverse_has_opinion_modifier = { who = $OTHER$ modifier = wwu_faction_betrayal } }
+            OR = {
+                wwu_faction_same_outlook = { OTHER = $OTHER$ }
+                AND = {
+                    wwu_faction_same_camp = { OTHER = $OTHER$ }
+                    NOT = { has_opinion_modifier = { who = $OTHER$ modifier = aggressive_expansion value = 50 } }
+                }
+            }
+        }
+        set_ai_attitude = { who = $OTHER$ attitude = attitude_friendly locked = yes }
+        set_country_flag = wwu_faction_attitude_locked_@$OTHER$
+        set_country_flag = wwu_faction_attitude_active
+        set_country_flag = wwu_faction_attitude_has_locks
+    }
+    else = { wwu_faction_release_attitude = { OTHER = $OTHER$ } }
+}

@@ -2,7 +2,7 @@ wwu_horde_bonds_markets_ready = {
     calc_true_if = {
         amount = 2
         all_country = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             capital_scope = { has_tax_building_trigger = yes }
         }
     }
@@ -13,7 +13,7 @@ wwu_horde_bonds_workshops_ready = {
     calc_true_if = {
         amount = 3
         all_country = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             capital_scope = { has_production_building_trigger = yes }
         }
     }
@@ -24,7 +24,7 @@ wwu_horde_bonds_garrisons_ready = {
     calc_true_if = {
         amount = 3
         all_country = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             capital_scope = { has_manpower_building_trigger = yes }
         }
     }
@@ -35,7 +35,7 @@ wwu_horde_bonds_fund_ready = {
     calc_true_if = {
         amount = 4
         all_country = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             capital_scope = { development = 15 }
         }
     }
@@ -45,7 +45,7 @@ wwu_horde_bonds_council_ready = {
     calc_true_if = {
         amount = 2
         all_country = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             is_at_war = no stability = 1
         }
     }
@@ -56,7 +56,7 @@ wwu_horde_bonds_oaths_ready = {
     calc_true_if = {
         amount = 3
         all_country = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             has_faction_renown_15 = yes
         }
     }
@@ -67,7 +67,7 @@ wwu_horde_bonds_solidarity_ready = {
     calc_true_if = {
         amount = 4
         all_country = {
-            wwu_faction_common_member = { FACTION = horde }
+            wwu_faction_mission_member = { FACTION = horde }
             has_faction_renown_25 = yes
         }
     }

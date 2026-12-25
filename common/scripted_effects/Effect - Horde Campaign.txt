@@ -29,7 +29,7 @@ wwu_horde_campaign_finish = {
 
 wwu_horde_campaign_clear_rewards = {
     if = {
-        limit = { NOT = { wwu_faction_common_member = { FACTION = horde } } }
+        limit = { NOT = { wwu_faction_mission_member = { FACTION = horde } } }
         remove_country_modifier = wwu_horde_campaign_arathi
         remove_country_modifier = wwu_horde_campaign_ashenvale
         remove_country_modifier = wwu_horde_campaign_dragonblight

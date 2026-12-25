@@ -4,13 +4,22 @@ wwu_faction_common_member = {
         has_country_modifier = member_of_$FACTION$
     }
 }
+# Shared mission progress belongs to the reformed Horde.
+wwu_alliance_missions_available = { always = yes }
+wwu_horde_missions_available = { has_global_flag = horde_reformation }
+
+wwu_faction_mission_member = {
+    wwu_faction_common_member = { FACTION = $FACTION$ }
+    wwu_$FACTION$_missions_available = yes
+}
+
 wwu_faction_common_controls = {
     is_city = yes
-    controller = { wwu_faction_common_member = { FACTION = $FACTION$ } }
+    controller = { wwu_faction_mission_member = { FACTION = $FACTION$ } }
 }
 wwu_faction_common_owns = {
     is_city = yes
-    owner = { wwu_faction_common_member = { FACTION = $FACTION$ } }
+    owner = { wwu_faction_mission_member = { FACTION = $FACTION$ } }
 }
 wwu_faction_common_shadowfang_keep_controlled = {
     686 = { wwu_faction_common_controls = { FACTION = $FACTION$ } }
